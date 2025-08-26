@@ -1,0 +1,286 @@
+/* ************************************************************************************
+
+component
+
+************************************************************************************ */
+
+/* 퀵 메뉴 */ 
+.quick-menu {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 41px;
+  background-color: $white;
+  padding: 10px 0;
+  border-radius: 12px;
+  .quick-list {
+    > li {
+      @include body2(500);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      &:first-child {
+        margin-bottom: 8px;
+      }
+      &:nth-child(n+3) {
+        &::before {
+          content: '';
+          display: block;
+          width: 74px;
+          height: 1px;
+          margin: 8px 0;
+          background-color: $grayscale-line03;
+        }
+      }
+    }
+    .list-user {
+      width: 100%;
+      margin-top: 8px;
+      padding: 8px 0;
+      background-color: #EEF2FA;
+      color: #114AB1;
+      .item-user {
+        & + .item-user {
+          margin-top: 4px;
+        }
+      }
+    }
+    .quick-link {
+      min-height: 39px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 17px;
+    }
+  }
+}
+
+/* breadcrumb */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  .breadcrumb-item {
+    position: relative;
+    margin-left: 16px;
+    color: $grayscale02;
+    &:not(:last-child)::after{
+      content: '';
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      right: -16px;
+      display: block;
+      width: 1px;
+      height: 10px;
+      background-color: #ccc;
+    }
+    &.active {
+      color: $black;
+    }
+    &.home {
+      width: 16px;
+      height: 16px;
+      background: url(../images/common/ico_home_16.svg) no-repeat center / cover;
+    }
+    .link-bread {
+      display: block;
+      width: inherit;
+      height: inherit;
+    }
+    @include body3(400);
+  }
+}
+
+/* button */
+.fin-btn-plus {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  padding: 16px 24px 16px 32px;
+  border-radius: 40px;  
+  color: $white;
+  background-color:  rgba(0, 0, 0, 0.4);
+  @include label(600);
+  &::after {
+    content: '';
+    display: block;
+    width: 18px;
+    height: 18px;
+    background: url(../images/common/ico_plus_white_18.svg) no-repeat center / cover;
+  }
+} 
+.fin-btn-line {
+  display: inline-block;
+  @include body1();
+  padding: 13.5px 32px;
+  border-radius: 50px;
+  border: 1px solid $black;
+  &.blue {
+    border: 1px solid $primary;
+    color: $primary;
+  }
+  &.small {
+    @include body2();
+    padding: 8px 16px;
+  }
+} 
+.fin-btn-download {
+  @include label(600);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 40px;
+  border-radius: 4px;
+  background-color: $grayscale03;
+  color: $white;
+  &.line {
+    background-color: transparent;
+    border: 2px solid $white;
+    color: $white;
+  }
+  &::before {
+    content: '';
+    width: 24px;
+    height: 24px;
+    display: block;
+    background: url(../images/common/ico_download_24.svg) no-repeat center / cover;
+  } 
+  &.small {
+    gap: 12px;
+    @include body2();
+    padding: 8px 16px;
+    border: 1px solid $black;
+    color: $black;
+    background-color: transparent;
+    &::before {
+      content: '';
+      width: 14px;
+      height: 14px;
+      display: block;
+      background: url(../images/common/ico_download_14.svg) no-repeat center / cover;
+    }
+  }
+}
+.fin-btn-square {
+  display: inline-flex;
+  align-items: center;
+  @include label(600);
+  padding: 18px 40px;
+  border-radius: 4px;
+  background-color: $grayscale03;
+  color: $white;
+  &.line {
+    background-color: transparent;
+    border: 2px solid $black;
+    color: $black;
+  }
+  &.preview {
+    gap: 12px;
+    &::before {
+      content: '';
+      width: 14px;
+      height: 14px;
+      display: block;
+      background: url(../images/common/ico_search_24.svg)no-repeat center / cover;
+    }
+  }
+  &.small {
+    @include body2();
+    padding: 8px 16px;
+    border: 1px solid $black;
+    color: $black;
+  }
+}
+
+/* title */
+
+// 메인 타이틀 박스
+.box-title {
+  display: flex;
+  align-items: flex-end;
+  .column-left {
+    .label {
+      @include body1(700);
+      color: $primary;
+    }
+    .title {
+      @include title(700);
+      margin-top: 16px;
+    }
+    .desc {
+      margin-top: 16px;
+    }
+  }
+  .column-right {
+    margin-left: auto;
+  }
+}
+
+// 페이지 타이틀
+.page-title {
+  .ico-page-tag {
+    display: block;
+    width: 44px;
+    height: 44px;
+    background: url(../images/common/page_title_pin.svg) no-repeat center / cover;
+  }
+  .title {
+    margin-top: 24px;
+    @include page-title();
+  }
+}
+
+// 페이지 서브 타이틀
+.page-sub-title {
+  .title {
+    @include page-sub-title01();
+  }
+  .desc {
+    @include body1(400);
+    margin-top: 40px;
+  }
+}
+
+/* 검색 박스 */
+.box-search {
+  .finco-input-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    border: 2px solid $black;
+    border-radius: 50px;
+    padding: 20px 40px;
+    .finco-input {
+      @include sub-title02();
+      flex: .9;
+    }
+    .btn-clear,
+    .btn-search {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 24px;
+      height: 24px;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      border: none;
+      background-color: transparent;
+      cursor: pointer;
+    }
+
+    .btn-clear {
+      right: 84px; 
+      background-image: url('../images/common/ico_clear_24.svg');
+      display: none;
+    }
+
+    .btn-search {
+      right: 32px;
+      background-image: url('../images/common/ico_search_24.svg');
+    }
+  }
+}

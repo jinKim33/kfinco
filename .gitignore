@@ -1,0 +1,12 @@
+# Node.js modules
+node_modules/
+
+# Sass source maps
+*.css.map
+
+# macOS & Windows system files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/

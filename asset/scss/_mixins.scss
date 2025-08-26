@@ -1,0 +1,98 @@
+/* ************************************************************************************
+
+mixins
+
+************************************************************************************ */
+
+/*fonts*/ 
+
+@mixin main-visual-title($font-weight:700) {
+  font-size: 4.375rem; 
+  font-weight: $font-weight; // 70px
+}
+
+@mixin sub-visual-title($font-weight:700) {
+  font-size: 3.75rem; 
+  font-weight: $font-weight; // 60px
+}
+
+@mixin page-title($font-weight:700) {
+  font-size: 4rem; 
+  font-weight: $font-weight; // 64px
+}
+
+// @mixin main-title ($font-weight:800){
+//   font-size: 3rem; // 48px
+//   font-weight: $font-weight;
+// }
+
+@mixin page-sub-title01 ($font-weight:700){
+  font-size: 2.75rem; // 44px
+  font-weight: $font-weight;
+}
+
+@mixin title ($font-weight:700){
+  font-size: 2.5rem; // 40px
+  font-weight: $font-weight;
+}
+
+@mixin page-sub-title02 ($font-weight:700){
+  font-size: 2rem; // 32px
+  font-weight: $font-weight;
+}
+
+@mixin sub-title01($font-weight: 600) {
+  font-size: 1.75rem; // 28px
+  font-weight: $font-weight;
+}
+
+@mixin sub-title02($font-weight: 500) {
+  font-size: 1.5rem; // 24px
+  font-weight: $font-weight;
+}
+
+@mixin label($font-weight: 500) {
+  font-size: 1.25rem; // 20px
+  font-weight: $font-weight;
+}
+
+@mixin body1($font-weight: 500) {
+  font-size: 1.125rem; // 18px
+  font-weight: $font-weight;
+}
+
+@mixin body2($font-weight: 500) {
+  font-size: 1rem; // 16px
+  font-weight: $font-weight;
+}
+
+@mixin body3($font-weight: 500) {
+  font-size: 0.875rem; // 14px
+  font-weight: $font-weight;
+}
+
+/* responsive */
+$mobile: 767px; //320 최소
+$tablet: 1023px; // 768 최소
+$desktop: 1400px; //1401 최소 
+
+/*767px 이하*/
+@mixin mobile{
+  @media (max-width: $mobile){
+    @content;
+  }
+}
+
+/*1023px 이하*/
+@mixin tablet{
+  @media (max-width: $tablet){
+    @content;
+  }
+}
+
+/*1400px 이하*/
+@mixin desktop{
+  @media (max-width: $desktop){
+    @content;
+  }
+}
