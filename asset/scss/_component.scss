@@ -94,6 +94,23 @@ component
 }
 
 /* button */
+.fin-btn {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 18px 40px;
+  border-radius: 50px;
+  @include label(600);
+  color: $white;
+  background-color: $grayscale03;
+  &.small {
+    @include body2();
+    padding: 8px 16px;
+  }
+  &.blue {
+    background-color: $primary;
+  }
+}
 .fin-btn-plus {
   display: inline-flex;
   align-items: center;
@@ -212,6 +229,7 @@ component
     }
     .desc {
       margin-top: 16px;
+      color: $grayscale05;
     }
   }
   .column-right {

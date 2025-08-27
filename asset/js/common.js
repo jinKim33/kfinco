@@ -16,7 +16,7 @@ window.addEventListener("load", function () {
 
   searchToggle(); // 검색 버튼 토글
   headerMenu(); // lnb 노출
-  clearSearch(); // 검색박스 텍스트 삭제
+  serviceHover(); // 메인 Service Box Hover Action
 });
 
 /**
@@ -114,17 +114,30 @@ function headerMenu() {
   });
 }
 
-function clearSearch() {
-  const input = document.getElementById("search-input");
-  const clearBtn = document.querySelector(".btn-clear");
+function serviceHover() {
+  const services = document.querySelectorAll(".box-service > div");
 
-  input.addEventListener("input", () => {
-    clearBtn.style.display = input.value ? "block" : "none";
-  });
+  services.forEach((service) => {
+    const parent = service.parentElement;
+    service.addEventListener("mouseenter", () => {
+      parent.classList.add("change");
+      services.forEach((s) => {
+        if (s === service) {
+          s.classList.add("active");
+          s.classList.remove("inactive-hover");
+        } else {
+          s.classList.remove("active");
+          s.classList.add("inactive-hover");
+        }
+      });
+    });
 
-  clearBtn.addEventListener("click", () => {
-    input.value = "";
-    clearBtn.style.display = "none";
-    input.focus();
+    service.addEventListener("mouseleave", () => {
+      parent.classList.remove("change");
+      services.forEach((s) => {
+        s.classList.remove("active");
+        s.classList.remove("inactive-hover");
+      });
+    });
   });
 }
