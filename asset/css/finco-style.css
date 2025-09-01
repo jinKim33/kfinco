@@ -1339,3 +1339,245 @@ component
   background: url("../images/common/ico_first_prev.svg") no-repeat center center/1.8rem auto, #F3F3F3;
   transform: scaleX(-1);
 }
+
+.sc-ceo-act .title {
+  font-size: 4.4rem;
+  font-weight: 700;
+}
+.sc-ceo-act .default-swiper {
+  position: relative;
+  overflow: hidden;
+  padding-top: 92px;
+}
+.sc-ceo-act .default-swiper .control-box {
+  width: 124px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+.sc-ceo-act .default-swiper .control-box > div {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-top: 0;
+  border: 1px solid #DDDDDD;
+  border-radius: 50%;
+}
+.sc-ceo-act .default-swiper .swiper-button-prev.swiper-button-disabled {
+  opacity: 1;
+}
+.sc-ceo-act .default-swiper .swiper-button-prev.swiper-button-disabled::after {
+  background: url(../images/common/ico_arrow_prev_24.svg) no-repeat center/cover;
+}
+.sc-ceo-act .default-swiper .swiper-button-next.swiper-button-disabled {
+  opacity: 1;
+}
+.sc-ceo-act .default-swiper .swiper-button-next {
+  position: static;
+}
+.sc-ceo-act .default-swiper .swiper-button-next::after {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 24px;
+  background: url(../images/common/ico_arrow_next_24.svg) no-repeat center/cover;
+}
+.sc-ceo-act .default-swiper .swiper-button-prev::after {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+.sc-ceo-act .list-ceo-act {
+  display: flex;
+  align-items: center;
+}
+.sc-ceo-act .item-ceo-act {
+  min-height: 360px;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #F8F8F8;
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.sc-ceo-act .item-ceo-act:nth-child(2n+1) {
+  border: 1px solid #e5e5e5;
+}
+.sc-ceo-act .item-ceo-act:nth-child(2) {
+  background-image: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.6) 80%), url(../images/sub/@img_ceo_cnt01.png);
+}
+.sc-ceo-act .item-ceo-act:nth-child(4) {
+  background-image: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.6) 80%), url(../images/sub/@img_ceo_cnt02.png);
+}
+.sc-ceo-act .item-ceo-act .link-detail {
+  min-height: inherit;
+  display: block;
+  padding: 48px 32px 40px 32px;
+}
+.sc-ceo-act .item-ceo-act .cate {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1065FF;
+}
+.sc-ceo-act .item-ceo-act .ctn-title {
+  font-size: 2.4rem;
+  font-weight: 600;
+  margin-top: 62.5px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sc-ceo-act .item-ceo-act .more-cnt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 62.5px;
+}
+.sc-ceo-act .item-ceo-act .more-cnt .date {
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #888;
+}
+.sc-ceo-act .item-ceo-act .more-cnt .btn-more {
+  position: relative;
+  width: 16px;
+  height: 16px;
+  z-index: 10;
+}
+.sc-ceo-act .item-ceo-act .more-cnt .btn-more:after, .sc-ceo-act .item-ceo-act .more-cnt .btn-more:before {
+  content: "";
+  display: block;
+  position: absolute;
+  background: #aaa;
+  width: 1px;
+  height: 16px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.sc-ceo-act .item-ceo-act .more-cnt .btn-more::after {
+  width: 16px;
+  height: 1px;
+}
+.sc-ceo-act .item-ceo-act:nth-child(2n) .ctn-title {
+  margin-top: 104px;
+  color: #fff;
+}
+.sc-ceo-act .item-ceo-act:nth-child(2n) .more-cnt {
+  margin-top: 40px;
+}
+.sc-ceo-act .item-ceo-act:nth-child(2n) .more-cnt .date {
+  color: #fff;
+}
+.sc-ceo-act .item-ceo-act:nth-child(2n) .more-cnt .btn-more:after, .sc-ceo-act .item-ceo-act:nth-child(2n) .more-cnt .btn-more:before {
+  background: #fff;
+}
+
+.sc-history {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+}
+.sc-history .page-sub-title {
+  font-size: 4.4rem;
+  font-weight: 700;
+  margin-bottom: 60px;
+}
+.sc-history .column-left {
+  position: relative;
+  padding-right: 190px;
+  position: sticky;
+  top: 160px;
+  height: 100vh;
+}
+.sc-history .column-left .list-year {
+  position: relative;
+}
+.sc-history .column-left .list-year .year {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #BBB;
+}
+.sc-history .column-left .list-year .year.active {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #000;
+}
+.sc-history .column-left .list-year .year + .year {
+  margin-top: 24px;
+}
+.sc-history .column-left .box-anchor-img {
+  position: relative;
+  width: 380px;
+  height: 228px;
+  border-radius: 0 40px 0 0;
+  margin-top: 129px;
+  overflow: hidden;
+}
+.sc-history .column-left .box-anchor-img img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  transition: opacity 0.3s ease;
+  opacity: 0;
+  object-fit: cover;
+}
+.sc-history .column-left .box-anchor-img img.active {
+  opacity: 1;
+  z-index: 1;
+}
+.sc-history .column-right .history-detail {
+  display: flex;
+  align-items: flex-start;
+  padding-top: 113px;
+  padding-bottom: 160px;
+}
+.sc-history .column-right .history-detail .list-history {
+  position: relative;
+  padding-left: 140px;
+  padding-bottom: 416px;
+}
+.sc-history .column-right .history-detail .list-history::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 1px;
+  height: 100%;
+  background-color: #ddd;
+}
+.sc-history .column-right .history-detail .list-history .item-history {
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+  padding: 39.5px 20px;
+  border-top: 1px solid #ddd;
+}
+.sc-history .column-right .history-detail .list-history .item-history .date {
+  font-size: 2rem;
+  font-weight: 700;
+}
+.sc-history .column-right .history-detail .list-history .item-history .text {
+  font-size: 2rem;
+  font-weight: 400;
+}
+.sc-history .column-right .history-detail .list-history .item-history .ico-gallery {
+  display: block;
+  width: 24px;
+  height: 24px;
+  margin-left: auto;
+  background: url(../images/common/ico_gallery_24.svg) no-repeat center/cover;
+}
