@@ -94,10 +94,22 @@ component
 }
 
 /* button */
+.btn_area a ~ a{margin-left:1.6rem;}
+.btn_area .large ~ .large{margin-left:2rem;}
 .btn,
 .btn-line,
 .btn-round,
 .btn-line-round{
+  position: relative;
+  &[class^="ico"]::after{
+    display: block;
+    content: "";
+    position: absolute;
+    top:50%;
+    transform: translateY(-50%);
+    background-repeat: no-repeat;
+    background-position: center center;
+  }
   @include button();
   &.large{ 
     @include button-large();
@@ -113,7 +125,7 @@ component
   }   
 
 }
-
+ 
 .btn, .btn-round{
   &.primary{
     background-color: $primary;
@@ -404,10 +416,13 @@ component
       opacity: 0;
       }
     }
+  &.small{
+    height:40rem;
+  }  
 }
 
-.tab_wrap{
-  .tab_inner{
+.tab-wrap{
+  .tab-inner{
     border-bottom:1px solid $grayscale-line03;
     &.sticky{
       position: sticky;
@@ -486,6 +501,22 @@ component
           }
         }
       }
+      &.tab-square{
+        .tab{
+          text-align: center;
+          flex:1;
+          padding:1.6rem 2rem;
+          height: 5.3rem;
+          border:1px solid $grayscale-line03;
+          color:$grayscale02;
+          @include body1(500);
+          &.active{
+            color:$white;
+            background-color: $primary;
+            border: 1px solid $primary;
+          }
+        }
+      }
     }
 
 
@@ -504,7 +535,7 @@ component
 
 
 
-.table_wrap{
+.table-wrap{
   .table{
     caption{
       position: absolute;
@@ -533,7 +564,16 @@ component
        &:last-child{
         border-right: 0;
        }
-    }    
+    }  
+    .tb_label{
+        display:inline-block; 
+        padding:1.2rem 2.4rem;
+        background-color:$LightGrayblue;
+        @include button-round-radius();
+        color:$black;
+        @include label(600);
+        margin-right:5.5rem;
+    }  
   }
 }
 
@@ -543,10 +583,19 @@ component
   width:100%;border-top:2px solid $black;
   .faq_box{
     border-bottom:1px solid #ddd;
-    &.active .more_view::before,
-    &.active .more_view::after
-    {background-color:$black;transform:translate3d(-50%, -50%, 0);}
+    &.active{
+     .question{
+      .more_view::before,
+      .more_view::after
+      {background-color:$black;
+        transform:translate3d(-50%, -50%, 0);
+      }
+      }
+    } 
+
+
     .question{
+      position: relative;
       display: flex;
       align-items: center;
       padding:4.7rem 4rem 4.7rem 4rem;
@@ -556,7 +605,12 @@ component
       line-height: 1.2;
       .label{
         height: 4.6rem;
-        display:inline-block; padding:1.2rem 2.4rem;background-color:$LightGrayblue;@include button-round-radius();color:$black;@include label(600);margin-right:5.5rem;
+        display:inline-block; 
+        padding:1.2rem 2.4rem;
+        background-color:$LightGrayblue;
+        @include button-round-radius();
+        color:$black;@include label(600);
+        margin-right:5.5rem;
         .ico_que{
           display:block;
           width:3rem;
@@ -567,6 +621,7 @@ component
       .question_txt{
         flex: 1;
       }
+      
       .more_view{
         position:absolute;
         top:0;
@@ -589,16 +644,19 @@ component
         background-color:#333;
         transform:translate3d(-50%, -50%, 0);
         transition:all 0.4s;}
-      }
-      .state{
-        @include body1();
-        &.finish{
-          color:$primary;
-        }
-        &.pending{
-          color:$grayscale08;
+        &::after{
+          transform:translate3d(-50%, -50%, 0)  rotate(90deg);;
         }
       }
+    .state{
+      @include body1();
+      &.finish{
+        color:$primary;
+      }
+      &.pending{
+        color:$grayscale08;
+      }
+    }      
     
     }
     .answer{
