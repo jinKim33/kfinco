@@ -1,11 +1,10 @@
 .sc-ceo-act {
+  position: relative;
   .title {
     @include page-sub-title01;
   }
   .default-swiper {
-    position: relative;
     overflow: hidden;
-    padding-top: 92px;
     .control-box {
       width: 124px;
       height: 52px;
@@ -25,9 +24,27 @@
         margin-top: 0;   
         border: 1px solid #DDDDDD;
         border-radius: 50%;
+        &::after {
+          content: '';
+          display: block;
+          width: 24px;
+          height: 24px;
+        }
+      }
+    }
+    .swiper-button-prev {
+      transform: rotate(180deg);
+      &::after {
+        background: url(../images/common/ico_arrow_next_24.svg) no-repeat center / cover;
+      }
+    }
+    .swiper-button-next {
+      &::after {
+        background: url(../images/common/ico_arrow_next_24.svg) no-repeat center / cover;
       }
     }
     .swiper-button-prev.swiper-button-disabled {
+      transform: rotate(0deg);
       opacity: 1;
       &::after {
         background: url(../images/common/ico_arrow_prev_24.svg) no-repeat center / cover;
@@ -36,27 +53,8 @@
     .swiper-button-next.swiper-button-disabled {
       opacity: 1;
       &::after {
-        
-      }
-    }
-    .swiper-button-next {
-      position: static;
-      &::after {
-        content: '';
-        display: block;
-        width: 24px;
-        height: 24px;
-        background: url(../images/common/ico_arrow_next_24.svg) no-repeat center / cover;
-      }
-    }
-    .swiper-button-prev {
-      // position: static;
-      &::after {
-        content: '';
-        display: block;
-        width: 24px;
-        height: 24px;
-        
+        transform: rotate(180deg);
+        background: url(../images/common/ico_arrow_prev_24.svg) no-repeat center / cover;
       }
     }
   }

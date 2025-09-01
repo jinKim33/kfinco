@@ -1340,14 +1340,15 @@ component
   transform: scaleX(-1);
 }
 
+.sc-ceo-act {
+  position: relative;
+}
 .sc-ceo-act .title {
   font-size: 4.4rem;
   font-weight: 700;
 }
 .sc-ceo-act .default-swiper {
-  position: relative;
   overflow: hidden;
-  padding-top: 92px;
 }
 .sc-ceo-act .default-swiper .control-box {
   width: 124px;
@@ -1370,7 +1371,23 @@ component
   border: 1px solid #DDDDDD;
   border-radius: 50%;
 }
+.sc-ceo-act .default-swiper .control-box > div::after {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+.sc-ceo-act .default-swiper .swiper-button-prev {
+  transform: rotate(180deg);
+}
+.sc-ceo-act .default-swiper .swiper-button-prev::after {
+  background: url(../images/common/ico_arrow_next_24.svg) no-repeat center/cover;
+}
+.sc-ceo-act .default-swiper .swiper-button-next::after {
+  background: url(../images/common/ico_arrow_next_24.svg) no-repeat center/cover;
+}
 .sc-ceo-act .default-swiper .swiper-button-prev.swiper-button-disabled {
+  transform: rotate(0deg);
   opacity: 1;
 }
 .sc-ceo-act .default-swiper .swiper-button-prev.swiper-button-disabled::after {
@@ -1379,21 +1396,9 @@ component
 .sc-ceo-act .default-swiper .swiper-button-next.swiper-button-disabled {
   opacity: 1;
 }
-.sc-ceo-act .default-swiper .swiper-button-next {
-  position: static;
-}
-.sc-ceo-act .default-swiper .swiper-button-next::after {
-  content: "";
-  display: block;
-  width: 24px;
-  height: 24px;
-  background: url(../images/common/ico_arrow_next_24.svg) no-repeat center/cover;
-}
-.sc-ceo-act .default-swiper .swiper-button-prev::after {
-  content: "";
-  display: block;
-  width: 24px;
-  height: 24px;
+.sc-ceo-act .default-swiper .swiper-button-next.swiper-button-disabled::after {
+  transform: rotate(180deg);
+  background: url(../images/common/ico_arrow_prev_24.svg) no-repeat center/cover;
 }
 .sc-ceo-act .list-ceo-act {
   display: flex;
