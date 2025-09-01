@@ -17,6 +17,8 @@ window.addEventListener("load", function () {
   searchToggle(); // 검색 버튼 토글
   headerMenu(); // lnb 노출
   serviceHover(); // 메인 Service Box Hover Action
+  tabMenu(); //탭메뉴
+  faq();
 });
 
 /**
@@ -141,3 +143,44 @@ function serviceHover() {
     });
   });
 }
+
+//tab menu
+function tabMenu(){
+    const tabs = document.querySelectorAll('.tab');
+    const contents = document.querySelectorAll('.tab-content');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        // 탭 활성화 변경
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        // 콘텐츠 활성화 변경
+        contents.forEach(c => c.classList.remove('active'));
+        const target = document.getElementById(tab.dataset.tab);
+        target.classList.add('active');
+      });
+    });  
+}
+
+
+//FAQ
+function faq(){
+  const questions = document.querySelectorAll(".question.link");
+
+  questions.forEach(function (question) {
+    question.addEventListener("click", function () {
+      const faqBox = this.closest(".faq_box"); 
+      const answer = this.nextElementSibling; 
+
+      if (faqBox.classList.contains("active")) {
+        faqBox.classList.remove("active");
+        answer.style.display = "none"; 
+      } else {
+        faqBox.classList.add("active");
+        answer.style.display = "block";
+      }
+    });
+  });
+}
+// 서브비쥬얼 이미지 인터렉션

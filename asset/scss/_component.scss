@@ -94,23 +94,87 @@ component
 }
 
 /* button */
-.fin-btn {
-  display: inline-flex;
-  align-items: center;
-  width: fit-content;
-  padding: 18px 40px;
-  border-radius: 50px;
-  @include label(600);
-  color: $white;
-  background-color: $grayscale03;
-  &.small {
-    @include body2();
-    padding: 8px 16px;
+.btn,
+.btn-line,
+.btn-round,
+.btn-line-round{
+  @include button();
+  &.large{ 
+    @include button-large();
   }
-  &.blue {
+  &.medium{ 
+    @include button-medium();
+  }
+  &.small{ 
+    @include button-small();
+  }
+  &.xsmall{ 
+    @include button-xsmall();
+  }   
+
+}
+
+.btn, .btn-round{
+  &.primary{
     background-color: $primary;
+    color:$white;
+  }
+  &.secondary{
+    background-color: $secondary01;
+    color: $white;
   }
 }
+.btn-line{
+  border:1px solid ;
+  &.primary{
+    border-color: $primary;
+    color:$primary;
+  }
+  &.secondary{
+    border-color: $secondary01;
+    color:$secondary01;
+  }  
+}
+
+.btn-round{
+  @include button-round-radius();
+}
+
+.btn-line-round{
+  @include button();
+   border:1px solid ;
+  @include button-round-radius();
+  &.primary{
+    border-color: $primary;
+    color:$primary;
+  }
+  &.secondary{
+    border-color: $secondary01;
+    color:$secondary01;
+  }
+  &.white{
+    border-color:$white;
+    color:$white;
+  }
+}
+
+// .fin-btn {
+//   display: inline-flex;
+//   align-items: center;
+//   width: fit-content;
+//   padding: 18px 40px;
+//   border-radius: 50px;
+//   @include label(600);
+//   color: $white;
+//   background-color: $grayscale03;
+//   &.small {
+//     @include body2();
+//     padding: 8px 16px;
+//   }
+//   &.blue {
+//     background-color: $primary;
+//   }
+// }
 .fin-btn-plus {
   display: inline-flex;
   align-items: center;
@@ -129,88 +193,88 @@ component
     background: url(../images/common/ico_plus_white_18.svg) no-repeat center / cover;
   }
 } 
-.fin-btn-line {
-  display: inline-block;
-  @include body1();
-  padding: 13.5px 32px;
-  border-radius: 50px;
-  border: 1px solid $black;
-  &.blue {
-    border: 1px solid $primary;
-    color: $primary;
-  }
-  &.small {
-    @include body2();
-    padding: 8px 16px;
-  }
-} 
-.fin-btn-download {
-  @include label(600);
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  padding: 20px 40px;
-  border-radius: 4px;
-  background-color: $grayscale03;
-  color: $white;
-  &.line {
-    background-color: transparent;
-    border: 2px solid $white;
-    color: $white;
-  }
-  &::before {
-    content: '';
-    width: 24px;
-    height: 24px;
-    display: block;
-    background: url(../images/common/ico_download_24.svg) no-repeat center / cover;
-  } 
-  &.small {
-    gap: 12px;
-    @include body2();
-    padding: 8px 16px;
-    border: 1px solid $black;
-    color: $black;
-    background-color: transparent;
-    &::before {
-      content: '';
-      width: 14px;
-      height: 14px;
-      display: block;
-      background: url(../images/common/ico_download_14.svg) no-repeat center / cover;
-    }
-  }
-}
-.fin-btn-square {
-  display: inline-flex;
-  align-items: center;
-  @include label(600);
-  padding: 18px 40px;
-  border-radius: 4px;
-  background-color: $grayscale03;
-  color: $white;
-  &.line {
-    background-color: transparent;
-    border: 2px solid $black;
-    color: $black;
-  }
-  &.preview {
-    gap: 12px;
-    &::before {
-      content: '';
-      width: 14px;
-      height: 14px;
-      display: block;
-      background: url(../images/common/ico_search_24.svg)no-repeat center / cover;
-    }
-  }
-  &.small {
-    @include body2();
-    padding: 8px 16px;
-    border: 1px solid $black;
-    color: $black;
-  }
-}
+// .fin-btn-line {
+//   display: inline-block;
+//   @include body1();
+//   padding: 13.5px 32px;
+//   border-radius: 50px;
+//   border: 1px solid $black;
+//   &.blue {
+//     border: 1px solid $primary;
+//     color: $primary;
+//   }
+//   &.small {
+//     @include body2();
+//     padding: 8px 16px;
+//   }
+// } 
+// .fin-btn-download {
+//   @include label(600);
+//   display: inline-flex;
+//   align-items: center;
+//   gap: 12px;
+//   padding: 20px 40px;
+//   border-radius: 4px;
+//   background-color: $grayscale03;
+//   color: $white;
+//   &.line {
+//     background-color: transparent;
+//     border: 2px solid $white;
+//     color: $white;
+//   }
+//   &::before {
+//     content: '';
+//     width: 24px;
+//     height: 24px;
+//     display: block;
+//     background: url(../images/common/ico_download_24.svg) no-repeat center / cover;
+//   } 
+//   &.small {
+//     gap: 12px;
+//     @include body2();
+//     padding: 8px 16px;
+//     border: 1px solid $black;
+//     color: $black;
+//     background-color: transparent;
+//     &::before {
+//       content: '';
+//       width: 14px;
+//       height: 14px;
+//       display: block;
+//       background: url(../images/common/ico_download_14.svg) no-repeat center / cover;
+//     }
+//   }
+// }
+// .fin-btn-square {
+//   display: inline-flex;
+//   align-items: center;
+//   @include label(600);
+//   padding: 18px 40px;
+//   border-radius: 4px;
+//   background-color: $grayscale03;
+//   color: $white;
+//   &.line {
+//     background-color: transparent;
+//     border: 2px solid $black;
+//     color: $black;
+//   }
+//   &.preview {
+//     gap: 12px;
+//     &::before {
+//       content: '';
+//       width: 14px;
+//       height: 14px;
+//       display: block;
+//       background: url(../images/common/ico_search_24.svg)no-repeat center / cover;
+//     }
+//   }
+//   &.small {
+//     @include body2();
+//     padding: 8px 16px;
+//     border: 1px solid $black;
+//     color: $black;
+//   }
+// }
 
 /* title */
 
@@ -227,6 +291,10 @@ component
       @include title(700);
       margin-top: 16px;
     }
+    .title02{
+      @include page-main-title(600);
+      line-height:1.4;
+    }
     .desc {
       margin-top: 16px;
       color: $grayscale05;
@@ -238,7 +306,9 @@ component
 }
 
 // 페이지 타이틀
+.title_area{display:flex;justify-content:space-between;}
 .page-title {
+  margin-bottom:10rem;
   .ico-page-tag {
     display: block;
     width: 44px;
@@ -255,6 +325,16 @@ component
 .page-sub-title {
   .title {
     @include page-sub-title01();
+  }
+  .desc {
+    @include body1(400);
+    margin-top: 40px;
+  }
+}
+//페이지 서브 - 서브 타이틀
+.page-sub-sub-title {
+  .title {
+    @include sub-title02(700);
   }
   .desc {
     @include body1(400);
@@ -301,4 +381,289 @@ component
       background-image: url('../images/common/ico_search_24.svg');
     }
   }
+}
+
+
+/*서브비쥬얼*/
+.wrap-visual_sub{
+  border-radius:0 10rem 0 0;
+  overflow: hidden;
+  max-width:1905px;
+  height:60rem;
+    .visual_sub-txt{
+      .title{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 80px;
+      position: absolute;
+      transform: translate(-50%, -50%);
+      top: 50%;
+      left: 50%;
+      opacity: 0;
+      }
+    }
+}
+
+.tab_wrap{
+  .tab_inner{
+    border-bottom:1px solid $grayscale-line03;
+    &.sticky{
+      position: sticky;
+      top:0;
+    }
+    .tabs {
+      max-width: $desktop;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: start;
+      align-items: center;
+      cursor: pointer;
+      @include sub-title02();
+      .tabs_inner{
+        display: flex;
+        margin: 0 auto;
+        max-width: $desktop;
+      }
+      &.tab-basic{
+        .tab {
+          flex:1;
+          padding: 3.2rem 2rem;
+          min-height:9.2rem;
+          box-sizing: border-box;
+          text-align: center;
+          background-color: $white;
+          height:2.9rem;
+          color:$grayscale02;
+          &.active {
+          background-color: $primary;
+          color:$white;
+          @include sub-title02(700);
+          border-radius:0 0 4rem 0;
+          }  
+        }
+      }
+
+      &.tab-round{
+        gap:1.6rem;
+        .tab{
+          padding:2rem 4rem; 
+          @include label(600);
+          border-radius:5rem;
+          border:1px solid $grayscale-line04;
+          color:$grayscale02;
+          background: $white;
+          &.active{
+            color:$white; 
+            background: $primary;
+            border:1px solid $primary;
+          }
+        }
+      }   
+      
+      &.tab-underline{
+        .tab{
+          position: relative;
+          padding:3.2rem;
+          @include sub-title02(600);
+          color:$grayscale02;
+          line-height: 1.2;
+          &.active{
+            color:$primary;            
+            &::after{
+              position: absolute;
+              left:0;
+              bottom:0;
+              content:"";
+              display: block;
+              width: 100%;
+              height:2px;
+              background-color:$primary;
+            }
+
+          }
+        }
+      }
+    }
+
+
+
+  }
+  .tab-content {
+    max-width:$desktop;
+    margin: 0 auto;
+    padding: 15px;
+    display: none;
+    &.active {
+      display: block;
+    }
+  }
+}
+
+
+
+.table_wrap{
+  .table{
+    caption{
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      margin: -1px;
+      clip: rect(0 0 0 0);
+    }
+    width:100%;
+    th,td{
+      padding:3.2rem 1.6rem;
+      line-height: 1.6;
+      @include body1(600);
+      color:$black;
+      text-align: center
+    }
+    th{
+      border-top:1px solid $black;
+      border-bottom:1px solid $black;
+    }
+    td{
+       @include body1(400);
+       border-right:1px solid $grayscale-line03;
+       border-bottom:1px solid $grayscale-line03;
+       &:last-child{
+        border-right: 0;
+       }
+    }    
+  }
+}
+
+/*FAQ*/
+
+.faq_area{
+  width:100%;border-top:2px solid $black;
+  .faq_box{
+    border-bottom:1px solid #ddd;
+    &.active .more_view::before,
+    &.active .more_view::after
+    {background-color:$black;transform:translate3d(-50%, -50%, 0);}
+    .question{
+      display: flex;
+      align-items: center;
+      padding:4.7rem 4rem 4.7rem 4rem;
+      font-weight:600;
+      background-color:#fff;
+      font-size:20px;color:#333;
+      line-height: 1.2;
+      .label{
+        height: 4.6rem;
+        display:inline-block; padding:1.2rem 2.4rem;background-color:$LightGrayblue;@include button-round-radius();color:$black;@include label(600);margin-right:5.5rem;
+        .ico_que{
+          display:block;
+          width:3rem;
+          height:2.2rem;
+          background:url('../images/common/ico_question.svg')no-repeat center/ 3rem;
+        }
+      }
+      .question_txt{
+        flex: 1;
+      }
+      .more_view{
+        position:absolute;
+        top:0;
+        right:0;
+        width:120px;
+        height:100%;
+        border:0 none;
+        font-size:0;
+        background-color:#fff;cursor:
+        pointer;outline:none;
+        &::before,
+        &::after{
+        content:"";
+        position:absolute;
+        top:50%;
+        left:50%;
+        display:block;
+        width:22px;
+        height:3px;
+        background-color:#333;
+        transform:translate3d(-50%, -50%, 0);
+        transition:all 0.4s;}
+      }
+      .state{
+        @include body1();
+        &.finish{
+          color:$primary;
+        }
+        &.pending{
+          color:$grayscale08;
+        }
+      }
+    
+    }
+    .answer{
+      display: block;padding:8rem 6rem 8rem 14.5rem;background-color:#f7f7f7;font-size:16px;color:#666;
+      &::before{
+        position:absolute;top:50%;left:4rem;display:block;transform:translateY(-50%);background:url(../images/sub/ico_question.svg) no-repeat center / 100% auto;width: 2.3rem;height:3rem
+      }
+    }
+    }
+  }
+  //page navi
+  .page_navi {
+  width: 100%;
+  margin: 60px 0 0 0;
+  text-align: center;
+
+  ul {
+    display: inline-block;
+    li {
+      float: left;
+      margin: 0 1.2rem;
+      &.disabled {
+        a {
+          cursor: not-allowed;
+          background-color: #fff;
+          border-color: #fff;
+
+        }
+      }
+      
+      a {
+        display: block;
+        color: $secondary01;
+        width: 4rem;
+        height: 4rem;
+        font-size: 1.6rem;
+        text-align:center;
+        line-height:4rem;
+        border-radius: 50%;
+        &.on,
+        &:hover {
+          font-weight: 600;
+          padding: 0 0 2px 0;
+          border: none;
+          color:$white;
+          background:$secondary01;
+        }
+      }
+      &.first a {
+        background:url('../images/common/ico_first_prev.svg')no-repeat center center/ 1.8rem auto,$grayscale07;
+      }
+      &.prev a {
+        background:url('../images/common/ico_prev.svg')no-repeat center center/ 1.8rem auto,$grayscale07;
+      }
+      &.next a {
+        background:url('../images/common/ico_prev.svg')no-repeat center center/ 1.8rem auto,$grayscale07;
+        transform: scaleX(-1);
+      }
+      &.last a {
+        background:url('../images/common/ico_first_prev.svg')no-repeat center center/ 1.8rem auto,$grayscale07;
+        transform: scaleX(-1);
+      }
+    }
+  }
+
+ /*팝업*/
+  
 }

@@ -307,7 +307,7 @@ footer {
       }
       .family-site-list {
         position: absolute;
-        bottom: 59px;
+        bottom: 54px;
         left: 0;
         width: 100%;
         padding: 10px 0;
@@ -393,6 +393,45 @@ footer {
 
 /* container */
 .container {
-  max-width: 1400px;
   margin: 0 auto;
 } 
+
+/*section - 메인*/
+.section-main {
+  .section_inner{
+    max-width: $desktop;
+    margin:0 auto;
+  }
+  &.type01{
+    background-color:$blue01;
+  }
+}
+
+/*section - 서브*/
+
+section{
+  &.bg_gray{
+    background-color: $grayscale06;
+  }
+}
+.section-title{
+  .section_inner{
+    max-width:1400px;
+    margin:0 auto;
+  }
+}
+
+.section-sub{
+  .section_inner{
+  max-width:$desktop;
+  margin:0 auto;
+  padding:16rem 0;    
+  }
+}
+.section-sub02{
+  .section_inner{
+  max-width:$desktop;
+  margin:0 auto;
+  padding:8rem 0;
+  }
+}
