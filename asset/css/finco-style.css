@@ -780,7 +780,32 @@ main
 
 /* ************************************************************************************
 
-@@@ - 각 서브페이지 명칭 var
+사업 
+
+************************************************************************************ */
+/* ************************************************************************************
+
+조합
+
+************************************************************************************ */
+/* ************************************************************************************
+
+고객지원
+
+************************************************************************************ */
+/* ************************************************************************************
+
+공시
+
+************************************************************************************ */
+/* ************************************************************************************
+
+홍보센터
+
+************************************************************************************ */
+/* ************************************************************************************
+
+검색
 
 ************************************************************************************ */
 /* ************************************************************************************
@@ -1807,4 +1832,66 @@ component
 }
 .list-organization .ico-organization.home {
   background-image: url(../images/common/ico_home_60.svg);
+}
+
+.list-ceo-history {
+  display: flex;
+  flex-direction: column;
+}
+.list-ceo-history .item-ceo-history {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 39.5px 20px;
+  border-top: 1px solid #ddd;
+}
+.list-ceo-history .item-ceo-history:last-child {
+  border-bottom: 1px solid #ddd;
+}
+.list-ceo-history .item-ceo-history .year {
+  font-size: 2rem;
+  font-weight: 700;
+}
+.list-ceo-history .item-ceo-history .desc {
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.greeting {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 136px;
+}
+.greeting .ceo-img {
+  width: 453px;
+  height: 560px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.greeting .txt-greeting {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.greeting .txt-greeting .title {
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+.greeting .txt-greeting .context {
+  margin-top: 40px;
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+.greeting .txt-greeting .ceo-title {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-top: 40px;
+}
+.greeting .txt-greeting .ceo-name {
+  margin-top: 12px;
+  display: block;
+  font-size: 2.4rem;
+  font-weight: 700;
 }
