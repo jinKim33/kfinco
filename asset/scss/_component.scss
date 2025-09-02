@@ -3,6 +3,38 @@
 component
 
 ************************************************************************************ */
+//skip navi
+#skipNavi {
+  font-size: 0;
+  line-height: 0;
+  overflow: hidden;
+
+  a {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+    color: #fff;
+    position: absolute;
+    left: 0;
+    top: -100px;
+    text-align: center;
+    background: #000;
+    border: 0 none;
+    z-index: 9999;
+
+    &:focus,
+    &:hover,
+    &:active {
+      top: 0;
+      font-weight: bold;
+      font-size: 18px;
+      line-height: 1.5;
+      border-bottom: 1px solid #fff;
+      outline: none;
+    }
+  }
+}
+
 
 /* 퀵 메뉴 */ 
 .quick-menu {
@@ -475,6 +507,7 @@ component
 
     &.tab-round{
       gap:1.6rem;
+      margin-bottom: 6rem;
       .tab{
         padding:2rem 4rem; 
         @include label(600);

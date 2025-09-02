@@ -734,6 +734,50 @@ main
   background-color: rgba(0, 0, 0, 0.6);
 }
 
+.section-main .comment {
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: -0.08rem;
+}
+
+.section-main.type01 .box-title .title02 {
+  color: #fff;
+}
+.section-main.type01 .summary-stats {
+  margin-top: 14rem;
+}
+.section-main.type01 .summary-stats .comment {
+  color: #fff;
+}
+.section-main.type01 .summary-stats ul {
+  display: flex;
+  justify-content: start;
+  align-items: end;
+}
+.section-main.type01 .summary-stats ul li {
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+}
+.section-main.type01 .summary-stats ul li:last-child {
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+.section-main.type01 .summary-stats ul .first dl {
+  padding: 6rem 9.35rem;
+}
+.section-main.type01 .summary-stats ul .first dl dt {
+  font-size: 2.8rem;
+  font-weight: 600;
+  color: #fff;
+}
+.section-main.type01 .summary-stats ul .first dl dd {
+  margin-top: 2rem;
+  font-size: 6.4rem;
+  font-weight: 700;
+  color: #fff;
+}
+.section-main.type01 .summary-stats ul .first dl dd .comment {
+  margin-top: 2.4rem;
+}
+
 /* ************************************************************************************
 
 @@@ - 각 서브페이지 명칭 var
@@ -744,6 +788,33 @@ main
 component
 
 ************************************************************************************ */
+#skipNavi {
+  font-size: 0;
+  line-height: 0;
+  overflow: hidden;
+}
+#skipNavi a {
+  display: block;
+  width: 100%;
+  padding: 10px 0;
+  color: #fff;
+  position: absolute;
+  left: 0;
+  top: -100px;
+  text-align: center;
+  background: #000;
+  border: 0 none;
+  z-index: 9999;
+}
+#skipNavi a:focus, #skipNavi a:hover, #skipNavi a:active {
+  top: 0;
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 1.5;
+  border-bottom: 1px solid #fff;
+  outline: none;
+}
+
 /* 퀵 메뉴 */
 .quick-menu {
   position: fixed;
@@ -860,6 +931,14 @@ component
   min-height: 6rem;
   font-size: 2rem;
   font-weight: 600;
+}
+.btn.large.ico-download,
+.btn-line.large.ico-download,
+.btn-round.large.ico-download,
+.btn-line-round.large.ico-download {
+  display: block;
+  height: 100%;
+  width: 2rem;
 }
 .btn.medium,
 .btn-line.medium,
@@ -1130,6 +1209,7 @@ component
 }
 .tab-wrap .tabs.tab-round {
   gap: 1.6rem;
+  margin-bottom: 6rem;
 }
 .tab-wrap .tabs.tab-round .tab {
   padding: 2rem 4rem;
@@ -1628,4 +1708,103 @@ component
   height: 24px;
   margin-left: auto;
   background: url(../images/common/ico_gallery_24.svg) no-repeat center/cover;
+}
+
+.list-executive {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.list-executive .item-executive {
+  width: calc((100% - 160px) / 3);
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f8f8;
+}
+.list-executive .profile {
+  width: 200px;
+  height: 200px;
+  overflow: hidden;
+}
+.list-executive .wrap-profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+}
+.list-executive .wrap-profile-info .name-box {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.list-executive .wrap-profile-info .name-box .rank {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+.list-executive .wrap-profile-info .name-box .name {
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+.list-executive .wrap-profile-info .period {
+  margin-top: 24px;
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+.list-executive .wrap-profile-info .position {
+  font-size: 1.6rem;
+  font-weight: 400;
+  margin-top: 12px;
+}
+
+.list-organization {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-width: 1px 0 1px 0;
+}
+.list-organization .item-organization {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 280px;
+  flex: 1;
+  padding: 40px 60px;
+}
+.list-organization .item-organization:not(:last-child) {
+  border-right: 1px solid #ddd;
+}
+.list-organization .branch {
+  color: #666;
+}
+.list-organization .title {
+  display: block;
+  margin-top: 20px;
+  font-size: 2.8rem;
+  font-weight: 600;
+}
+.list-organization .ico-organization {
+  display: block;
+  width: 60px;
+  height: 60px;
+  margin-left: auto;
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.list-organization .ico-organization.window {
+  background-image: url(../images/common/ico_window_60.svg);
+}
+.list-organization .ico-organization.wallet {
+  background-image: url(../images/common/ico_wallet_60.svg);
+}
+.list-organization .ico-organization.avatar {
+  background-image: url(../images/common/ico_avatar_60.svg);
+}
+.list-organization .ico-organization.home {
+  background-image: url(../images/common/ico_home_60.svg);
 }

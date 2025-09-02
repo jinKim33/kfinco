@@ -149,3 +149,53 @@ main
     }
   }
 }
+
+.section-main{
+   .comment{
+    @include body2(400);
+    letter-spacing:-0.08rem;
+   }
+}
+.section-main.type01{
+  .box-title{
+    .title02{ 
+      color:$white;
+    }
+  }
+  .summary-stats{
+    margin-top:14rem;
+    .comment{
+      color:$white;
+    }
+    ul{
+      display:flex;
+      justify-content: start;
+      align-items: end;
+      li{
+        border-left:1px solid rgba($color:$white, $alpha: 0.2);
+      &:last-child{border-right: 1px solid rgba($color:$white, $alpha: 0.2)}  
+        dl{
+
+        }
+      }
+      .first{
+        dl{
+          padding:6rem 9.35rem;
+          dt{
+            @include sub-title01(600);
+            color:$white;
+          }
+          dd{
+            margin-top:2rem;
+            @include page-title();
+            color:$white;
+            .comment{
+              margin-top: 2.4rem;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
