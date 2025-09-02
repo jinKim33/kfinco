@@ -116,6 +116,15 @@ mixins
 //   background-repeat: no-repeat;
 //   background-position: center center;
 // }
+
+@mixin flexDefault {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
 /* responsive */
 $mobile: 767px; //320 최소
 $tablet: 1023px; // 768 최소

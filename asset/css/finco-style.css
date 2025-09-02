@@ -1960,3 +1960,49 @@ component
   font-size: 2.4rem;
   font-weight: 700;
 }
+
+.list-ideology {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.list-ideology .item-ideology {
+  flex: 1;
+  padding: 40px;
+  background-color: #f8f8f8;
+}
+.list-ideology .item-ideology .ico-ide {
+  display: block;
+  width: 60px;
+  height: 60px;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.list-ideology .item-ideology .ico-ide.chat {
+  background-image: url(../images/common/ico_chat_60.svg);
+}
+.list-ideology .item-ideology .ico-ide.awards {
+  background-image: url(../images/common/ico_awards_60.svg);
+}
+.list-ideology .item-ideology .ico-ide.hand {
+  background-image: url(../images/common/ico_hand_60.svg);
+}
+.list-ideology .item-ideology .ico-ide.contact {
+  background-image: url(../images/common/ico_contact_60.svg);
+}
+.list-ideology .item-ideology .title {
+  display: block;
+  margin-top: 32px;
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+.list-ideology .item-ideology .desc {
+  margin-top: 32px;
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #666;
+}
