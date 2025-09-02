@@ -398,3 +398,43 @@
     }
   }
 }
+
+.list-ideology {
+  @include flexDefault;
+  .item-ideology {
+    flex: 1;
+    padding: 40px;
+    background-color:$grayscale06;
+    .ico-ide {
+      display: block;
+      width: 60px;
+      height: 60px;
+      background-position: 50%;
+      background-repeat: no-repeat;
+      background-size: cover;
+      &.chat {
+        background-image: url(../images/common/ico_chat_60.svg);
+      }
+      &.awards {
+        background-image: url(../images/common/ico_awards_60.svg);
+      }
+      &.hand {
+        background-image: url(../images/common/ico_hand_60.svg);
+      }
+      &.contact {
+        background-image: url(../images/common/ico_contact_60.svg);
+      }
+    }
+    .title {
+      display: block;
+      margin-top: 32px;
+      @include page-sub-title02;
+    }
+    .desc {
+      margin-top: 32px;
+      @include body1(400);
+      line-height: 1.6;
+      color: $grayscale05;
+    }
+  }
+}
