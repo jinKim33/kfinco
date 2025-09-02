@@ -573,6 +573,31 @@ component
       display: block;
     }
   }
+  &.type02 {
+    display: flex;
+    gap: 216px;
+    .tabs {
+      margin: 0;
+       &.tab-text{
+        align-items: flex-start;
+        flex-direction: column;
+        .tab {
+          color: #ccc;
+          @include page-sub-title02(700);
+          &.active {
+            color: $black;
+          }
+          & + .tab {
+            margin-top: 24px;
+          }
+        }
+      }
+    }
+    .tab-content {
+      margin: 0;
+      padding: 0;
+    }
+  }
 }
 
 

@@ -438,3 +438,66 @@
     }
   }
 }
+
+.wrap-make-decision {
+  display: flex;
+  align-items: stretch;
+  border-top: 1px solid $black;
+  border-bottom: 1px solid $grayscale-line03;
+  .box-make-decision {
+    flex: 1;
+    height: inherit;
+    padding: 40px;
+    &:not(:last-child) {
+      border-right: 1px solid $grayscale-line03;
+    }
+    .ico-make {
+      display: block;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background-color: #F6F6F6;
+      background-position: 50% 50%;
+      background-repeat: no-repeat;
+      background-size: 32px 32px;
+      &.baton {
+        background-image: url(../images/common/ico_baton_32.svg);
+      }
+      &.people {
+        background-image: url(../images/common/ico_people_32.svg);
+      }
+    }
+    .txt-box {
+      margin-top: 32px;
+      .list-title {
+        display: block;
+        margin-bottom: 20px;
+        @include body1(700);
+      }
+    }
+  }
+}
+
+
+.list-bullet {
+  > li {
+    position: relative;
+    padding-left: 16px;
+    & + li {
+      margin-top: 16px;
+    }
+    &::before {
+      content: '';
+      position: absolute;
+      left: 4px;
+      top: 50%;
+      transform: translateY(-50%);
+      display: block;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background-color: $black
+    }
+    @include body1(400);
+  }
+}

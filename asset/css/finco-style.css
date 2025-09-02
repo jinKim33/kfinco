@@ -1726,6 +1726,32 @@ component
 .tab-wrap .tab-content.active {
   display: block;
 }
+.tab-wrap.type02 {
+  display: flex;
+  gap: 216px;
+}
+.tab-wrap.type02 .tabs {
+  margin: 0;
+}
+.tab-wrap.type02 .tabs.tab-text {
+  align-items: flex-start;
+  flex-direction: column;
+}
+.tab-wrap.type02 .tabs.tab-text .tab {
+  color: #ccc;
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+.tab-wrap.type02 .tabs.tab-text .tab.active {
+  color: #000;
+}
+.tab-wrap.type02 .tabs.tab-text .tab + .tab {
+  margin-top: 24px;
+}
+.tab-wrap.type02 .tab-content {
+  margin: 0;
+  padding: 0;
+}
 
 .table-wrap .table {
   width: 100%;
@@ -2467,4 +2493,66 @@ component
   font-weight: 400;
   line-height: 1.6;
   color: #666;
+}
+
+.wrap-make-decision {
+  display: flex;
+  align-items: stretch;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #e5e5e5;
+}
+.wrap-make-decision .box-make-decision {
+  flex: 1;
+  height: inherit;
+  padding: 40px;
+}
+.wrap-make-decision .box-make-decision:not(:last-child) {
+  border-right: 1px solid #e5e5e5;
+}
+.wrap-make-decision .box-make-decision .ico-make {
+  display: block;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #F6F6F6;
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: 32px 32px;
+}
+.wrap-make-decision .box-make-decision .ico-make.baton {
+  background-image: url(../images/common/ico_baton_32.svg);
+}
+.wrap-make-decision .box-make-decision .ico-make.people {
+  background-image: url(../images/common/ico_people_32.svg);
+}
+.wrap-make-decision .box-make-decision .txt-box {
+  margin-top: 32px;
+}
+.wrap-make-decision .box-make-decision .txt-box .list-title {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.list-bullet > li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+.list-bullet > li + li {
+  margin-top: 16px;
+}
+.list-bullet > li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: block;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: #000;
 }
