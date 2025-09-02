@@ -783,7 +783,10 @@ component
   z-index: 1000;
 
   .popup_container {
+    &.xl{
     width: 100rem;
+    }
+
     position: absolute;
     top: 50%;
     left: 50%;
@@ -793,14 +796,14 @@ component
 
   .popup_header {
     margin: 0 4rem;
-
     .popup_tit {
       display: block;
-      padding-top: 2.8rem;
+      padding:2.8rem 0 2.4rem;
+      border-bottom:1px solid $black;
       color: #333;
-      text-align: center;
+      text-align: left;
       font-weight: 600;
-      font-size: 24px;
+      font-size: 2.8rem;
     }
   }
 
@@ -811,9 +814,37 @@ component
     overflow-y: auto;
     background: #fff;
     scrollbar-width: none; // Firefox
-
     &::-webkit-scrollbar {
       display: none; // Chrome, Safari, Opera
+    }
+    .title-box{
+      padding:2rem;
+      background-color:$bluesky01;
+    }
+    .pop-table{
+      caption{
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        margin: -1px;
+        clip: rect(0 0 0 0);
+      }
+      width: 100%;
+      color:$black;
+      th{
+        text-align: center;
+        padding:1.6rem;
+        border-top:1px solid $black;
+        border-bottom:1px solid $black;
+      }
+      td{
+        text-align: center;
+        padding:1.6rem;
+        border-right:1px solid $grayscale-line03;
+        border-bottom:1px solid $grayscale-line03;
+
+      }
     }
   }
 
@@ -829,11 +860,11 @@ component
     .modal_off {
       display: block;
       position: absolute;
-      top: 18px;
-      right: 18px;
-      width: 18px;
-      height: 18px;
-      background: url("../asset/images/ico_popup_close.svg") no-repeat center center;
+      top: 2.8rem;
+      right: 4rem;
+      width: 1.8rem;
+      height: 1.8rem;
+      background: url("../images/common/ico_popup_close.svg") no-repeat center center;
       background-size: 3.2rem 3.2rem;
     }
   }

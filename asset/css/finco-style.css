@@ -583,13 +583,13 @@ footer .footer-link-area .list-footer-link {
   margin: 0 auto;
 }
 
-.section-sub .section_inner {
+.section-sub .section-inner {
   max-width: 1400px;
   margin: 0 auto;
   padding: 16rem 0;
 }
 
-.section-sub02 .section_inner {
+.section-sub02 .section-inner {
   max-width: 1400px;
   margin: 0 auto;
   padding: 8rem 0;
@@ -1017,7 +1017,7 @@ main
   text-align: left;
 }
 .section-main.infomative .info_cont ul li.info-link p {
-  line-height: 1.2;
+  line-height: 1.6;
   color: #fff;
 }
 .section-main.infomative .info_cont ul li.info-link .link-box {
@@ -1935,23 +1935,26 @@ component
   z-index: 1000;
 }
 .popup_box .popup_container {
-  width: 100rem;
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   background: #fff;
 }
+.popup_box .popup_container.xl {
+  width: 100rem;
+}
 .popup_box .popup_header {
   margin: 0 4rem;
 }
 .popup_box .popup_header .popup_tit {
   display: block;
-  padding-top: 2.8rem;
+  padding: 2.8rem 0 2.4rem;
+  border-bottom: 1px solid #000;
   color: #333;
-  text-align: center;
+  text-align: left;
   font-weight: 600;
-  font-size: 24px;
+  font-size: 2.8rem;
 }
 .popup_box .popup_body {
   margin: 0 4rem;
@@ -1963,6 +1966,34 @@ component
 }
 .popup_box .popup_body::-webkit-scrollbar {
   display: none;
+}
+.popup_box .popup_body .title-box {
+  padding: 2rem;
+  background-color: #F6F8FC;
+}
+.popup_box .popup_body .pop-table {
+  width: 100%;
+  color: #000;
+}
+.popup_box .popup_body .pop-table caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  margin: -1px;
+  clip: rect(0 0 0 0);
+}
+.popup_box .popup_body .pop-table th {
+  text-align: center;
+  padding: 1.6rem;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+.popup_box .popup_body .pop-table td {
+  text-align: center;
+  padding: 1.6rem;
+  border-right: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
 }
 .popup_box .popup_footer {
   float: left;
@@ -1976,11 +2007,11 @@ component
 .popup_box .popup_footer .modal_off {
   display: block;
   position: absolute;
-  top: 18px;
-  right: 18px;
-  width: 18px;
-  height: 18px;
-  background: url("../asset/images/ico_popup_close.svg") no-repeat center center;
+  top: 2.8rem;
+  right: 4rem;
+  width: 1.8rem;
+  height: 1.8rem;
+  background: url("../images/common/ico_popup_close.svg") no-repeat center center;
   background-size: 3.2rem 3.2rem;
 }
 
