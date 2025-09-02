@@ -406,18 +406,35 @@ footer {
     background-color:$blue01;
   }
 }
+.section-wrap{
+  padding:12rem 20rem;
+   > div[class^="section-"]:last-of-type {
+     .section-inner{
+      padding-bottom: 0;
+     }
 
+  }
+}
 /*section - 서브*/
-
 .section-main,
 .section-sub,
 .section-sub02{
+  &.pd0{
+    .section-inner{
+      padding: 0;
+    }
+  }
+  &.pb0{
+    .section-inner{
+      padding-bottom:0;
+    }
+  }
   &.bg_gray{
     background-color: $grayscale06;
   }
 }
 .section-title{
-  .section_inner{
+  .section-inner{
     max-width:1400px;
     margin:0 auto;
   }

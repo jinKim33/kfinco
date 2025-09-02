@@ -387,7 +387,20 @@ component
     margin-top: 40px;
   }
 }
-//페이지 서브 - 서브 타이틀
+
+// 페이지 서브 - 서브 타이틀
+.page-sub-title02 {
+  .title {
+    @include page-sub-title02(700);
+    line-height: 1.5;
+  }
+  .desc {
+    @include body1(400);
+    margin-top: 40px;
+  }
+}
+
+//페이지 서브 - 서브 - 서브 타이틀
 .page-sub-sub-title {
   .title {
     @include sub-title02(700);
@@ -397,6 +410,7 @@ component
     margin-top: 40px;
   }
 }
+
 
 /* 검색 박스 */
 .box-search {
