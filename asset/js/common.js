@@ -145,6 +145,96 @@ function serviceHover() {
   });
 }
 
+/*popup*/
+document.querySelectorAll(".btn_move").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    const popup = document.getElementById("layer_popup_01");
+    const popupBody = document.querySelector(".popup_container");
+
+    // 보이게 처리
+    popup.style.display = "block";
+
+    // 닫기 버튼으로 포커스 이동
+    const closeBtn = popupBody.querySelector(".modal_off");
+    if (closeBtn) {
+      closeBtn.focus();
+    }
+  });
+});
+document.addEventListener("DOMContentLoaded", function () {
+  // 레이어 팝업
+  if (document.querySelectorAll(".popup_box").length) {
+    popupInit();
+  }
+
+  if (typeof onPubInitCompleted === "function") {
+    onPubInitCompleted();
+  }
+});
+
+
+var layerPopupFn;
+
+function popupInit(popUpSelector) {
+  if (!popUpSelector) {
+    popUpSelector = ".popup_container";
+  }
+
+  const popupEl = document.querySelector(popUpSelector);
+  if (popupEl && popupEl.offsetHeight % 2 === 1) {
+    // 높이가 홀수일 경우 추가 로직 가능
+  }
+
+  if (!layerPopupFn) {
+    layerPopupFn = {
+      // 팝업 열기
+      openFn: function (ID, clickEle) {
+        const popup = document.getElementById(ID);
+        if (!popup) return;
+
+        // 표시
+        popup.setAttribute("tabindex", "0");
+        popup.style.display = "block";
+        popup.focus();
+
+        // 팝업을 연 버튼 기억
+        if (clickEle) {
+          clickEle.classList.add("openClickEle");
+        }
+
+        // 첫 번째 자식 높이 확인
+        const conHeight =
+          popup.children.length > 0 ? popup.children[0].offsetHeight : 0;
+
+        // 스크롤 막기
+        document.body.style.overflow = "hidden";
+      },
+
+      // 팝업 닫기
+      closeFn: function (ID) {
+        const popup = document.getElementById(ID);
+        if (!popup) return;
+
+        if (popup.style.display !== "none" && getComputedStyle(popup).display !== "none") {
+          // 열었던 버튼으로 포커스 복귀
+          const openClickEle = document.querySelector(".openClickEle");
+          if (openClickEle) {
+            openClickEle.focus();
+            openClickEle.classList.remove("openClickEle");
+          }
+
+          // 팝업 닫기
+          popup.style.display = "none";
+
+          // 스크롤 복원
+          document.body.style.overflow = "";
+        }
+      },
+    };
+  }
+}
+
+
 //tab menu
 function tabMenu() {
 // 탭 컨테이너들 모두 선택 (여기서는 .tab-wrap 기준)

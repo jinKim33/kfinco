@@ -563,7 +563,7 @@ footer .footer-link-area .list-footer-link {
 }
 
 /*section - 메인*/
-.section-main .section_inner {
+.section-main .section-inner {
   max-width: 1400px;
   margin: 0 auto;
 }
@@ -1091,7 +1091,7 @@ component
   margin-left: auto;
 }
 
-.title_area {
+.title-area {
   display: flex;
   justify-content: space-between;
 }
@@ -1442,7 +1442,6 @@ component
   width: 100%;
   margin: 60px 0 0 0;
   text-align: center;
-  /*팝업*/
 }
 .page_navi ul {
   display: inline-block;
@@ -1486,6 +1485,72 @@ component
 .page_navi ul li.last a {
   background: url("../images/common/ico_first_prev.svg") no-repeat center center/1.8rem auto, #F3F3F3;
   transform: scaleX(-1);
+}
+
+/*팝업*/
+.dimmed {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.popup_box {
+  display: none;
+  height: 100%;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+.popup_box .popup_container {
+  width: 100rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+}
+.popup_box .popup_header {
+  margin: 0 4rem;
+}
+.popup_box .popup_header .popup_tit {
+  display: block;
+  padding-top: 2.8rem;
+  color: #333;
+  text-align: center;
+  font-weight: 600;
+  font-size: 24px;
+}
+.popup_box .popup_body {
+  margin: 0 4rem;
+  padding: 3.2rem 0 4rem 0;
+  max-height: 63.2rem;
+  overflow-y: auto;
+  background: #fff;
+  scrollbar-width: none;
+}
+.popup_box .popup_body::-webkit-scrollbar {
+  display: none;
+}
+.popup_box .popup_footer {
+  float: left;
+  width: 100%;
+  background: #fff;
+  padding-top: 30px;
+  padding-bottom: 40px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.popup_box .popup_footer .modal_off {
+  display: block;
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 18px;
+  height: 18px;
+  background: url("../asset/images/ico_popup_close.svg") no-repeat center center;
+  background-size: 3.2rem 3.2rem;
 }
 
 .sc-ceo-act {
