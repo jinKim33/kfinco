@@ -830,10 +830,20 @@ component
 }
 
 /* button */
+.btn_area a ~ a {
+  margin-left: 1.6rem;
+}
+
+.btn_area .large ~ .large {
+  margin-left: 2rem;
+}
+
 .btn,
 .btn-line,
 .btn-round,
 .btn-line-round {
+  position: relative;
+  display: block;
   display: inline-flex;
   align-items: center;
   width: fit-content;
@@ -1074,15 +1084,18 @@ component
   left: 50%;
   opacity: 0;
 }
+.wrap-visual_sub.small {
+  height: 40rem;
+}
 
-.tab_wrap .tab_inner {
+.tab-wrap .tab-inner {
   border-bottom: 1px solid #e5e5e5;
 }
-.tab_wrap .tab_inner.sticky {
+.tab-wrap .tab-inner.sticky {
   position: sticky;
   top: 0;
 }
-.tab_wrap .tab_inner .tabs {
+.tab-wrap .tabs {
   max-width: 1400px;
   margin: 0 auto;
   display: flex;
@@ -1093,12 +1106,12 @@ component
   font-size: 2.4rem;
   font-weight: 500;
 }
-.tab_wrap .tab_inner .tabs .tabs_inner {
+.tab-wrap .tabs .tabs_inner {
   display: flex;
   margin: 0 auto;
   max-width: 1400px;
 }
-.tab_wrap .tab_inner .tabs.tab-basic .tab {
+.tab-wrap .tabs.tab-basic .tab {
   flex: 1;
   padding: 3.2rem 2rem;
   min-height: 9.2rem;
@@ -1108,17 +1121,17 @@ component
   height: 2.9rem;
   color: #888;
 }
-.tab_wrap .tab_inner .tabs.tab-basic .tab.active {
+.tab-wrap .tabs.tab-basic .tab.active {
   background-color: #1065FF;
   color: #fff;
   font-size: 2.4rem;
   font-weight: 700;
   border-radius: 0 0 4rem 0;
 }
-.tab_wrap .tab_inner .tabs.tab-round {
+.tab-wrap .tabs.tab-round {
   gap: 1.6rem;
 }
-.tab_wrap .tab_inner .tabs.tab-round .tab {
+.tab-wrap .tabs.tab-round .tab {
   padding: 2rem 4rem;
   font-size: 2rem;
   font-weight: 600;
@@ -1127,12 +1140,12 @@ component
   color: #888;
   background: #fff;
 }
-.tab_wrap .tab_inner .tabs.tab-round .tab.active {
+.tab-wrap .tabs.tab-round .tab.active {
   color: #fff;
   background: #1065FF;
   border: 1px solid #1065FF;
 }
-.tab_wrap .tab_inner .tabs.tab-underline .tab {
+.tab-wrap .tabs.tab-underline .tab {
   position: relative;
   padding: 3.2rem;
   font-size: 2.4rem;
@@ -1140,10 +1153,10 @@ component
   color: #888;
   line-height: 1.2;
 }
-.tab_wrap .tab_inner .tabs.tab-underline .tab.active {
+.tab-wrap .tabs.tab-underline .tab.active {
   color: #1065FF;
 }
-.tab_wrap .tab_inner .tabs.tab-underline .tab.active::after {
+.tab-wrap .tabs.tab-underline .tab.active::after {
   position: absolute;
   left: 0;
   bottom: 0;
@@ -1153,20 +1166,35 @@ component
   height: 2px;
   background-color: #1065FF;
 }
-.tab_wrap .tab-content {
+.tab-wrap .tabs.tab-square .tab {
+  text-align: center;
+  flex: 1;
+  padding: 1.6rem 2rem;
+  height: 5.3rem;
+  border: 1px solid #e5e5e5;
+  color: #888;
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+.tab-wrap .tabs.tab-square .tab.active {
+  color: #fff;
+  background-color: #1065FF;
+  border: 1px solid #1065FF;
+}
+.tab-wrap .tab-content {
   max-width: 1400px;
   margin: 0 auto;
   padding: 15px;
   display: none;
 }
-.tab_wrap .tab-content.active {
+.tab-wrap .tab-content.active {
   display: block;
 }
 
-.table_wrap .table {
+.table-wrap .table {
   width: 100%;
 }
-.table_wrap .table caption {
+.table-wrap .table caption {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -1174,7 +1202,7 @@ component
   margin: -1px;
   clip: rect(0 0 0 0);
 }
-.table_wrap .table th, .table_wrap .table td {
+.table-wrap .table th, .table-wrap .table td {
   padding: 3.2rem 1.6rem;
   line-height: 1.6;
   font-size: 1.8rem;
@@ -1182,18 +1210,28 @@ component
   color: #000;
   text-align: center;
 }
-.table_wrap .table th {
+.table-wrap .table th {
   border-top: 1px solid #000;
   border-bottom: 1px solid #000;
 }
-.table_wrap .table td {
+.table-wrap .table td {
   font-size: 1.8rem;
   font-weight: 400;
   border-right: 1px solid #e5e5e5;
   border-bottom: 1px solid #e5e5e5;
 }
-.table_wrap .table td:last-child {
+.table-wrap .table td:last-child {
   border-right: 0;
+}
+.table-wrap .table .tb_label {
+  display: inline-block;
+  padding: 1.2rem 2.4rem;
+  background-color: #F3F7FE;
+  border-radius: 5rem;
+  color: #000;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-right: 5.5rem;
 }
 
 /*FAQ*/
@@ -1204,11 +1242,13 @@ component
 .faq_area .faq_box {
   border-bottom: 1px solid #ddd;
 }
-.faq_area .faq_box.active .more_view::before, .faq_area .faq_box.active .more_view::after {
+.faq_area .faq_box.active .question .more_view::before,
+.faq_area .faq_box.active .question .more_view::after {
   background-color: #000;
   transform: translate3d(-50%, -50%, 0);
 }
 .faq_area .faq_box .question {
+  position: relative;
   display: flex;
   align-items: center;
   padding: 4.7rem 4rem 4.7rem 4rem;
@@ -1261,6 +1301,9 @@ component
   background-color: #333;
   transform: translate3d(-50%, -50%, 0);
   transition: all 0.4s;
+}
+.faq_area .faq_box .question .more_view::after {
+  transform: translate3d(-50%, -50%, 0) rotate(90deg);
 }
 .faq_area .faq_box .question .state {
   font-size: 1.8rem;

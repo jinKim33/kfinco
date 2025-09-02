@@ -94,36 +94,47 @@ component
 }
 
 /* button */
+// .btn:after{    display: block;
+//     content: "";
+//     position: absolute;
+//     top:50%;
+//     transform: translateY(-50%);
+//     background-repeat: no-repeat;
+//     background-position: center center;}
 .btn_area a ~ a{margin-left:1.6rem;}
 .btn_area .large ~ .large{margin-left:2rem;}
 .btn,
 .btn-line,
 .btn-round,
 .btn-line-round{
+  // &:after{
+  //   @include ico-after;
+  //   position: absolute;
+  // }
   position: relative;
-  &[class^="ico"]::after{
-    display: block;
-    content: "";
-    position: absolute;
-    top:50%;
-    transform: translateY(-50%);
-    background-repeat: no-repeat;
-    background-position: center center;
-  }
+  display: block;
+  // &.ico-download:after{
+  //   background:url('../images/common/ico_download_white.svg') no-repeat center / 100% auto;
+  // }
   @include button();
   &.large{ 
     @include button-large();
+    // &.ico-download{padding-left: 7.6rem;}
+     &.ico-download{display: block;height: 100%;width:2rem}
+
   }
   &.medium{ 
     @include button-medium();
+    // &.ico-download:after{width:1.8rem;height:1.8rem}    
   }
   &.small{ 
     @include button-small();
+    // &.ico-download:after{width:1.6rem;height:1.6rem}  
   }
   &.xsmall{ 
     @include button-xsmall();
+    // &.ico-download:after{width:1.4rem;height:1.4rem}      
   }   
-
 }
  
 .btn, .btn-round{
@@ -428,99 +439,96 @@ component
       position: sticky;
       top:0;
     }
-    .tabs {
-      max-width: $desktop;
-      margin: 0 auto;
+  }
+  .tabs {
+    max-width: $desktop;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+    align-items: center;
+    cursor: pointer;
+    @include sub-title02();
+    .tabs_inner{
       display: flex;
-      flex-wrap: wrap;
-      justify-content: start;
-      align-items: center;
-      cursor: pointer;
-      @include sub-title02();
-      .tabs_inner{
-        display: flex;
-        margin: 0 auto;
-        max-width: $desktop;
-      }
-      &.tab-basic{
-        .tab {
-          flex:1;
-          padding: 3.2rem 2rem;
-          min-height:9.2rem;
-          box-sizing: border-box;
-          text-align: center;
-          background-color: $white;
-          height:2.9rem;
-          color:$grayscale02;
-          &.active {
-          background-color: $primary;
-          color:$white;
-          @include sub-title02(700);
-          border-radius:0 0 4rem 0;
-          }  
-        }
-      }
-
-      &.tab-round{
-        gap:1.6rem;
-        .tab{
-          padding:2rem 4rem; 
-          @include label(600);
-          border-radius:5rem;
-          border:1px solid $grayscale-line04;
-          color:$grayscale02;
-          background: $white;
-          &.active{
-            color:$white; 
-            background: $primary;
-            border:1px solid $primary;
-          }
-        }
-      }   
-      
-      &.tab-underline{
-        .tab{
-          position: relative;
-          padding:3.2rem;
-          @include sub-title02(600);
-          color:$grayscale02;
-          line-height: 1.2;
-          &.active{
-            color:$primary;            
-            &::after{
-              position: absolute;
-              left:0;
-              bottom:0;
-              content:"";
-              display: block;
-              width: 100%;
-              height:2px;
-              background-color:$primary;
-            }
-
-          }
-        }
-      }
-      &.tab-square{
-        .tab{
-          text-align: center;
-          flex:1;
-          padding:1.6rem 2rem;
-          height: 5.3rem;
-          border:1px solid $grayscale-line03;
-          color:$grayscale02;
-          @include body1(500);
-          &.active{
-            color:$white;
-            background-color: $primary;
-            border: 1px solid $primary;
-          }
-        }
+      margin: 0 auto;
+      max-width: $desktop;
+    }
+    &.tab-basic{
+      .tab {
+        flex:1;
+        padding: 3.2rem 2rem;
+        min-height:9.2rem;
+        box-sizing: border-box;
+        text-align: center;
+        background-color: $white;
+        height:2.9rem;
+        color:$grayscale02;
+        &.active {
+        background-color: $primary;
+        color:$white;
+        @include sub-title02(700);
+        border-radius:0 0 4rem 0;
+        }  
       }
     }
 
+    &.tab-round{
+      gap:1.6rem;
+      .tab{
+        padding:2rem 4rem; 
+        @include label(600);
+        border-radius:5rem;
+        border:1px solid $grayscale-line04;
+        color:$grayscale02;
+        background: $white;
+        &.active{
+          color:$white; 
+          background: $primary;
+          border:1px solid $primary;
+        }
+      }
+    }   
+    
+    &.tab-underline{
+      .tab{
+        position: relative;
+        padding:3.2rem;
+        @include sub-title02(600);
+        color:$grayscale02;
+        line-height: 1.2;
+        &.active{
+          color:$primary;            
+          &::after{
+            position: absolute;
+            left:0;
+            bottom:0;
+            content:"";
+            display: block;
+            width: 100%;
+            height:2px;
+            background-color:$primary;
+          }
 
-
+        }
+      }
+    }
+    &.tab-square{
+      .tab{
+        text-align: center;
+        flex:1;
+        padding:1.6rem 2rem;
+        height: 5.3rem;
+        border:1px solid $grayscale-line03;
+        color:$grayscale02;
+        @include body1(500);
+        &.active{
+          color:$white;
+          background-color: $primary;
+          border: 1px solid $primary;
+        }
+      }
+    }
   }
   .tab-content {
     max-width:$desktop;
