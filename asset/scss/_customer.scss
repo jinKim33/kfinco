@@ -40,3 +40,100 @@
     }
   }
 }
+
+.list-issued {
+  margin-top: 100px;
+  @include flexDefault;
+  .link-issued {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 40px;
+  }
+  .ico-issued {
+    display: block;
+    width: 52px;
+    height: 52px;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    &.prize {
+      background-image: url(../images/common/ico_prize_52.svg);
+    }
+    &.tool01 {
+      background-image: url(../images/common/ico_tool01_52.svg);
+    }
+    &.tool02 {
+      background-image: url(../images/common/ico_tool02_52.svg);
+    }
+    &.money01 {
+      background-image: url(../images/common/ico_money01_52.svg);
+    }
+    &.money02 {
+      background-image: url(../images/common/ico_money02_52.svg);
+    }
+    &.paper {
+      background-image: url(../images/common/ico_paper_52.svg);
+    }
+    &.laptop {
+      background-image: url(../images/common/ico_laptop_52.svg);
+    }
+    &.certi {
+      background-image: url(../images/common/ico_certi_52.svg);
+    }
+    &.print {
+      background-image: url(../images/common/ico_print_52.svg);
+    }
+  }
+  .title {
+    display: flex;
+    align-items: center;
+    height: 48px;
+    // display: block;
+    // margin-top: 24px;
+    @include label(600);
+  }
+  .item-issued {
+    width: calc((100% - 60px) / 4);
+    min-height: 204px;
+    border-radius: 12px;
+    border: 1px solid $grayscale-line04;
+    transition: .1s ease-in-out;
+    &:hover {
+      border-radius: 12px 80px 12px 12px;
+      border: none;
+      background-color: $primary;
+      color: $white;
+      .ico-issued {
+        &.prize {
+          background-image: url(../images/common/ico_prize_white_52.svg);
+        }
+        &.tool01 {
+          background-image: url(../images/common/ico_tool01_white_52.svg);
+        }
+        &.tool02 {
+          background-image: url(../images/common/ico_tool02_white_52.svg);
+        }
+        &.money01 {
+          background-image: url(../images/common/ico_money01_white_52.svg);
+        }
+        &.money02 {
+          background-image: url(../images/common/ico_money02_white_52.svg);
+        }
+        &.paper {
+          background-image: url(../images/common/ico_paper_white_52.svg);
+        }
+        &.laptop {
+          background-image: url(../images/common/ico_laptop_white_52.svg);
+        }
+        &.certi {
+          background-image: url(../images/common/ico_certi_white_52.svg);
+        }
+        &.print {
+          background-image: url(../images/common/ico_print_white_52.svg);
+        }
+      }
+    }
+  }
+}
