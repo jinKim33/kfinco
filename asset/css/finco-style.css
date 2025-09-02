@@ -1356,11 +1356,11 @@ component
 }
 
 /* button */
-.btn_area a ~ a {
+.btn-area a ~ a {
   margin-left: 1.6rem;
 }
 
-.btn_area .large ~ .large {
+.btn-area .large ~ .large {
   margin-left: 2rem;
 }
 
@@ -1506,6 +1506,7 @@ component
 .box-title .column-left .title {
   font-size: 4rem;
   font-weight: 700;
+  line-height: 1.4;
   margin-top: 16px;
 }
 .box-title .column-left .title02 {
@@ -1981,60 +1982,6 @@ component
   height: 18px;
   background: url("../asset/images/ico_popup_close.svg") no-repeat center center;
   background-size: 3.2rem 3.2rem;
-}
-
-/* pagination */
-.pagination {
-  display: flex;
-  justify-content: center;
-  margin-top: 80px;
-}
-.pagination .list-pagination {
-  display: flex;
-  align-items: center;
-  gap: 28px;
-}
-.pagination .list-pagination > li .page.active {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  color: #fff;
-  background-color: #464555;
-}
-.pagination .list-pagination [class^=btn] {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background-color: #F3F3F3;
-  background-position: 50% 50%;
-  background-repeat: no-repeat;
-  background-size: 18px 18px;
-}
-.pagination .list-pagination .btn-go-first {
-  background-image: url(../images/common/ico_arrow_left_double_18.svg);
-  margin-right: -16px;
-}
-.pagination .list-pagination .btn-go-last {
-  background-image: url(../images/common/ico_arrow_right_double_18.svg);
-  margin-left: -16px;
-}
-.pagination .list-pagination .btn-prev {
-  background-image: url(../images/common/ico_arrow_left_18.svg);
-}
-.pagination .list-pagination .btn-next {
-  background-image: url(../images/common/ico_arrow_right_18.svg);
-}
-
-/* pr-img (서브페이지 상단 비주얼 이미지) */
-.pr-img {
-  width: 100%;
-  height: 400px;
 }
 
 .sc-ceo-act {
