@@ -8,11 +8,14 @@
   @include flexDefault;
   align-items: flex-start;
   .item-video {
-
     width: calc((100% - 40px) / 3);
   }
   .link-video {
     display: block;
+    .thumb {
+      border-radius: 12px;
+      overflow: hidden;
+    }
     .wrap-txt-info {
       margin-top: 20px;
       .date {
