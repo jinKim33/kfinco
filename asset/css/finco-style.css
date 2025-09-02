@@ -1726,6 +1726,32 @@ component
 .tab-wrap .tab-content.active {
   display: block;
 }
+.tab-wrap.type02 {
+  display: flex;
+  gap: 216px;
+}
+.tab-wrap.type02 .tabs {
+  margin: 0;
+}
+.tab-wrap.type02 .tabs.tab-text {
+  align-items: flex-start;
+  flex-direction: column;
+}
+.tab-wrap.type02 .tabs.tab-text .tab {
+  color: #ccc;
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+.tab-wrap.type02 .tabs.tab-text .tab.active {
+  color: #000;
+}
+.tab-wrap.type02 .tabs.tab-text .tab + .tab {
+  margin-top: 24px;
+}
+.tab-wrap.type02 .tab-content {
+  margin: 0;
+  padding: 0;
+}
 
 .table-wrap .table {
   width: 100%;
