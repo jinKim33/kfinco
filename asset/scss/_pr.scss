@@ -3,3 +3,33 @@
 홍보센터
 
 ************************************************************************************ */ 
+
+.list-video {
+  @include flexDefault;
+  align-items: flex-start;
+  .item-video {
+
+    width: calc((100% - 40px) / 3);
+  }
+  .link-video {
+    display: block;
+    .wrap-txt-info {
+      margin-top: 20px;
+      .date {
+        display: block;
+        margin-top: 20px;
+        color: $grayscale05; 
+      }
+      .title-video {
+        @include sub-title02(600);
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        word-break: break-word;
+      }
+    }
+    
+  }
+}

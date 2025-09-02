@@ -576,18 +576,18 @@ section.bg_gray {
   background-color: #f8f8f8;
 }
 
-.section-title .section_inner {
+.section-title .section-inner {
   max-width: 1400px;
   margin: 0 auto;
 }
 
-.section-sub .section_inner {
+.section-sub .section-inner {
   max-width: 1400px;
   margin: 0 auto;
   padding: 16rem 0;
 }
 
-.section-sub02 .section_inner {
+.section-sub02 .section-inner {
   max-width: 1400px;
   margin: 0 auto;
   padding: 8rem 0;
@@ -793,6 +793,144 @@ main
 고객지원
 
 ************************************************************************************ */
+.list-qna {
+  border-top: 2px solid #000;
+}
+.list-qna > li {
+  border-bottom: 1px solid #e5e5e5;
+}
+.list-qna .link-qna {
+  display: flex;
+  align-items: center;
+  padding: 32px 40px;
+}
+.list-qna .link-qna .wrap-text-badge {
+  min-width: 132px;
+}
+.list-qna .link-qna .text-badge {
+  display: inline-block;
+  background-color: #F3F7FE;
+  border-radius: 50px;
+  font-size: 1.8rem;
+  font-weight: 500;
+  padding: 12px 24px;
+}
+.list-qna .link-qna .qna-title {
+  margin-left: 40px;
+  font-size: 2rem;
+  font-weight: 500;
+}
+.list-qna .link-qna .state {
+  display: inline-block;
+  margin-left: auto;
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+.list-qna .link-qna .state.wait {
+  color: #999;
+}
+.list-qna .link-qna .state.completed {
+  color: #1065FF;
+}
+
+.list-issued {
+  margin-top: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.list-issued .link-issued {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 40px;
+}
+.list-issued .ico-issued {
+  display: block;
+  width: 52px;
+  height: 52px;
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+}
+.list-issued .ico-issued.prize {
+  background-image: url(../images/common/ico_prize_52.svg);
+}
+.list-issued .ico-issued.tool01 {
+  background-image: url(../images/common/ico_tool01_52.svg);
+}
+.list-issued .ico-issued.tool02 {
+  background-image: url(../images/common/ico_tool02_52.svg);
+}
+.list-issued .ico-issued.money01 {
+  background-image: url(../images/common/ico_money01_52.svg);
+}
+.list-issued .ico-issued.money02 {
+  background-image: url(../images/common/ico_money02_52.svg);
+}
+.list-issued .ico-issued.paper {
+  background-image: url(../images/common/ico_paper_52.svg);
+}
+.list-issued .ico-issued.laptop {
+  background-image: url(../images/common/ico_laptop_52.svg);
+}
+.list-issued .ico-issued.certi {
+  background-image: url(../images/common/ico_certi_52.svg);
+}
+.list-issued .ico-issued.print {
+  background-image: url(../images/common/ico_print_52.svg);
+}
+.list-issued .title {
+  display: flex;
+  align-items: center;
+  height: 48px;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.list-issued .item-issued {
+  width: calc((100% - 60px) / 4);
+  min-height: 204px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  transition: 0.1s ease-in-out;
+}
+.list-issued .item-issued:hover {
+  border-radius: 12px 80px 12px 12px;
+  border: none;
+  background-color: #1065FF;
+  color: #fff;
+}
+.list-issued .item-issued:hover .ico-issued.prize {
+  background-image: url(../images/common/ico_prize_white_52.svg);
+}
+.list-issued .item-issued:hover .ico-issued.tool01 {
+  background-image: url(../images/common/ico_tool01_white_52.svg);
+}
+.list-issued .item-issued:hover .ico-issued.tool02 {
+  background-image: url(../images/common/ico_tool02_white_52.svg);
+}
+.list-issued .item-issued:hover .ico-issued.money01 {
+  background-image: url(../images/common/ico_money01_white_52.svg);
+}
+.list-issued .item-issued:hover .ico-issued.money02 {
+  background-image: url(../images/common/ico_money02_white_52.svg);
+}
+.list-issued .item-issued:hover .ico-issued.paper {
+  background-image: url(../images/common/ico_paper_white_52.svg);
+}
+.list-issued .item-issued:hover .ico-issued.laptop {
+  background-image: url(../images/common/ico_laptop_white_52.svg);
+}
+.list-issued .item-issued:hover .ico-issued.certi {
+  background-image: url(../images/common/ico_certi_white_52.svg);
+}
+.list-issued .item-issued:hover .ico-issued.print {
+  background-image: url(../images/common/ico_print_white_52.svg);
+}
+
 /* ************************************************************************************
 
 공시
@@ -803,6 +941,39 @@ main
 홍보센터
 
 ************************************************************************************ */
+.list-video {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+.list-video .item-video {
+  width: calc((100% - 40px) / 3);
+}
+.list-video .link-video {
+  display: block;
+}
+.list-video .link-video .wrap-txt-info {
+  margin-top: 20px;
+}
+.list-video .link-video .wrap-txt-info .date {
+  display: block;
+  margin-top: 20px;
+  color: #666;
+}
+.list-video .link-video .wrap-txt-info .title-video {
+  font-size: 2.4rem;
+  font-weight: 600;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-word;
+}
+
 /* ************************************************************************************
 
 검색
@@ -1551,6 +1722,60 @@ component
   height: 18px;
   background: url("../asset/images/ico_popup_close.svg") no-repeat center center;
   background-size: 3.2rem 3.2rem;
+}
+
+/* pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+}
+.pagination .list-pagination {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.pagination .list-pagination > li .page.active {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #fff;
+  background-color: #464555;
+}
+.pagination .list-pagination [class^=btn] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #F3F3F3;
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: 18px 18px;
+}
+.pagination .list-pagination .btn-go-first {
+  background-image: url(../images/common/ico_arrow_left_double_18.svg);
+  margin-right: -16px;
+}
+.pagination .list-pagination .btn-go-last {
+  background-image: url(../images/common/ico_arrow_right_double_18.svg);
+  margin-left: -16px;
+}
+.pagination .list-pagination .btn-prev {
+  background-image: url(../images/common/ico_arrow_left_18.svg);
+}
+.pagination .list-pagination .btn-next {
+  background-image: url(../images/common/ico_arrow_right_18.svg);
+}
+
+/* pr-img (서브페이지 상단 비주얼 이미지) */
+.pr-img {
+  width: 100%;
+  height: 400px;
 }
 
 .sc-ceo-act {
