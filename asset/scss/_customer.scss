@@ -3,3 +3,40 @@
 고객지원
 
 ************************************************************************************ */ 
+
+.list-qna {
+  border-top: 2px solid $black;
+  > li {
+    border-bottom: 1px solid $grayscale-line03;
+  }
+  .link-qna {
+    display: flex;
+    align-items: center;
+    padding: 32px 40px;
+    .wrap-text-badge {
+      min-width: 132px;
+    }
+    .text-badge {
+      display: inline-block;
+      background-color: $LightGrayblue;
+      border-radius: 50px;
+      @include body1(500);
+      padding: 12px 24px;
+    }
+    .qna-title {
+      margin-left: 40px;
+      @include label;
+    }
+    .state {
+      display: inline-block;
+      margin-left: auto;
+      @include body1(500);
+      &.wait {
+        color: $grayscale08;
+      }
+      &.completed {
+        color: $primary;
+      }
+    }
+  }
+}
