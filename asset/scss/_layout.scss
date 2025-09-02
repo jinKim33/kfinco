@@ -409,27 +409,29 @@ footer {
 
 /*section - 서브*/
 
-section{
+.section-main,
+.section-sub,
+.section-sub02{
   &.bg_gray{
     background-color: $grayscale06;
   }
 }
 .section-title{
-  .section-inner{
+  .section_inner{
     max-width:1400px;
     margin:0 auto;
   }
 }
 
 .section-sub{
-  .section-inner{
+  .section_inner{
   max-width:$desktop;
   margin:0 auto;
   padding:16rem 0;    
   }
 }
 .section-sub02{
-  .section-inner{
+  .section_inner{
   max-width:$desktop;
   margin:0 auto;
   padding:8rem 0;
