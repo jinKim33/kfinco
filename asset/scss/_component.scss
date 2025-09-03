@@ -461,20 +461,27 @@ component
   overflow: hidden;
   width:140rem;
   height:60rem;
-    .visual-sub-txt{
-      .title{
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      gap: 8rem;
-      position: absolute;
-      transform: translate(-50%, -50%);
-      top: 50%;
-      left: 50%;
-      opacity: 0;
-      }
+  .visual-sub-txt{
+    .title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8rem;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    opacity: 0;
     }
+  }
+  .visual-sub-bg {
+    img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+  }
   &.small{
     height:40rem;
   }  
