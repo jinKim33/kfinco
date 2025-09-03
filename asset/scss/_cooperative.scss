@@ -27,6 +27,63 @@
     }
 }
 
+.coop-vision{
+  margin-top:10rem;
+}
+
+.coop-goal{
+  margin-top: 10rem
+  ul{
+    display: flex;
+    gap:2rem;
+    justify-content:space-between;
+
+    // li{
+    //   &:after{
+    //     content:"";
+    //     display: block;
+    //     width: 6rem;
+    //     height: 6rem;
+    //     background-repeat:no-repeat;
+    //     background-position:center;
+    //     background-size: 6rem auto;
+    //   }
+    //   &.goal-01::after{
+    //     background-image:url('../images/sub/ico_coop_goal01.svg');
+    //   }
+    //   &.goal-02::after{
+    //     background-image:url('../images/sub/ico_coop_goal01.svg');
+    //   }        
+    //   p{
+    //     @include sub-title02(500);
+    //     line-height:1.4;
+    //     color:$black;
+    //   }
+    // }
+  }
+}
+
+
+.coop-task{
+  margin-top: 2rem;
+  .task-item{
+    ul{
+      display: flex;
+      justify-content:start;
+      gap:2rem;
+      li{
+        
+      }
+      }
+
+    }
+  }
+
+
+
+
+
+
 .list-executive {
   display: flex;
   align-items: center;
@@ -74,6 +131,7 @@
     }
   }
 }
+
 .list-organization {
   display: flex;
   align-items: center;
@@ -118,10 +176,8 @@
     &.home {
       background-image: url(../images/common/ico_home_60.svg);
     }
-  }
 }
-
-
+}
 
 .list-basic-box {
   @include flexDefault;
@@ -134,7 +190,7 @@
     flex: 1;
     // flex: 1 1 calc(33.3% - 2rem);
     min-width: 0;
-    color: $white;
+    color: $white; 
     background-position: 50% 50%;
     background-repeat: no-repeat;
     background-size: cover;
@@ -146,8 +202,26 @@
     .cnt-txt {
       position: relative;
       z-index: 1;
+      line-height: 1.5;
       margin-top: 4rem;
       @include sub-title02(700);
+      .list-bullet{
+        position: relative;
+        display:block;
+        padding-left:2rem;
+        &::after{
+          content:"";
+          position: absolute;
+          display: block;
+          left: 1rem;
+          top:50%;
+          transform:translateX(-50%);
+          width:0.4rem;
+          height:0.4rem;
+          border-radius:50%;
+          background:$white;
+        }
+      }
     }
     .sub-txt {
       position: relative;
@@ -174,5 +248,14 @@
     &.strategy03 {
       background-image: url(../images/sub/@img_strategy03.jpg);
     }
+    &.vision01{
+      background-image: url(../images/sub/@img_vision01.png);      
+    }
+    &.vision02{
+      background-image: url(../images/sub/@img_vision02.jpg);      
+    }
+    &.vision03{
+      background-image: url(../images/sub/@img_vision03.jpg);      
+    }        
   }
 }
