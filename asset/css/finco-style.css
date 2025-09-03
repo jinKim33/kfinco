@@ -598,9 +598,9 @@ footer .footer-link-area .list-footer-link {
 .section-sub02.pt0 .section-inner {
   padding-top: 0;
 }
-.section-main.bg_gray,
-.section-sub.bg_gray,
-.section-sub02.bg_gray {
+.section-main.bg-gray,
+.section-sub.bg-gray,
+.section-sub02.bg-gray {
   background-color: #f8f8f8;
 }
 
@@ -1069,7 +1069,6 @@ main
 조합
 
 ************************************************************************************ */
-/* 조합소개 */
 .coop-service {
   margin-top: 10rem;
 }
@@ -1095,68 +1094,103 @@ main
   letter-spacing: 1.4px;
 }
 
-.list-basic-box {
+.list-executive {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
-  align-items: stretch;
 }
-.list-basic-box .item-basic-box {
-  position: relative;
+.list-executive .item-executive {
+  width: calc((100% - 16rem) / 3);
+  padding: 6rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f8f8;
+}
+.list-executive .profile {
+  width: 20rem;
+  height: 20rem;
   overflow: hidden;
-  padding: 6rem;
-  border-radius: 1.2rem;
+}
+.list-executive .wrap-profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2.4rem;
+}
+.list-executive .wrap-profile-info .name-box {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+.list-executive .wrap-profile-info .name-box .rank {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+.list-executive .wrap-profile-info .name-box .name {
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+.list-executive .wrap-profile-info .period {
+  margin-top: 2.4rem;
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+.list-executive .wrap-profile-info .position {
+  font-size: 1.6rem;
+  font-weight: 400;
+  margin-top: 1.2rem;
+}
+
+.list-organization {
+  display: flex;
+  align-items: center;
+  border: 0.1rem solid #ddd;
+  border-width: 0.1rem 0 0.1rem 0;
+}
+.list-organization .item-organization {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 28rem;
   flex: 1;
-  min-width: 0;
-  color: #fff;
+  padding: 4rem 6rem;
+}
+.list-organization .item-organization:not(:last-child) {
+  border-right: 0.1rem solid #ddd;
+}
+.list-organization .branch {
+  color: #666;
+}
+.list-organization .title {
+  display: block;
+  margin-top: 2rem;
+  font-size: 2.8rem;
+  font-weight: 600;
+}
+.list-organization .ico-organization {
+  display: block;
+  width: 6rem;
+  height: 6rem;
+  margin-left: auto;
   background-position: 50% 50%;
   background-repeat: no-repeat;
   background-size: cover;
 }
-.list-basic-box .item-basic-box .accent {
-  position: relative;
-  z-index: 1;
-  font-size: 3.2rem;
-  font-weight: 700;
+.list-organization .ico-organization.window {
+  background-image: url(../images/common/ico_window_60.svg);
 }
-.list-basic-box .item-basic-box .cnt-txt {
-  position: relative;
-  z-index: 1;
-  margin-top: 4rem;
-  font-size: 2.4rem;
-  font-weight: 700;
+.list-organization .ico-organization.wallet {
+  background-image: url(../images/common/ico_wallet_60.svg);
 }
-.list-basic-box .item-basic-box .sub-txt {
-  position: relative;
-  z-index: 1;
-  display: block;
-  margin-top: 2rem;
-  font-size: 1.8rem;
-  font-weight: 400;
+.list-organization .ico-organization.avatar {
+  background-image: url(../images/common/ico_avatar_60.svg);
 }
-.list-basic-box .item-basic-box::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.3);
-}
-.list-basic-box .item-basic-box.strategy01 {
-  background-image: url(../images/sub/@img_strategy01.jpg);
-}
-.list-basic-box .item-basic-box.strategy02 {
-  background-image: url(../images/sub/@img_strategy02.jpg);
-}
-.list-basic-box .item-basic-box.strategy03 {
-  background-image: url(../images/sub/@img_strategy03.jpg);
-}
-
-.coop-vision {
-  margin-top: 10rem;
+.list-organization .ico-organization.home {
+  background-image: url(../images/common/ico_home_60.svg);
 }
 
 /* ************************************************************************************
@@ -1727,14 +1761,14 @@ component
 }
 
 /*서브비쥬얼*/
-.wrap-visual_sub {
+.wrap-visual-sub {
   margin: 0 auto;
   border-radius: 0 10rem 0 0;
   overflow: hidden;
   width: 140rem;
-  height: 6rem;
+  height: 60rem;
 }
-.wrap-visual_sub .visual_sub-txt .title {
+.wrap-visual-sub .visual-sub-txt .title {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1746,7 +1780,12 @@ component
   left: 50%;
   opacity: 0;
 }
-.wrap-visual_sub.small {
+.wrap-visual-sub .visual-sub-bg img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.wrap-visual-sub.small {
   height: 40rem;
 }
 
@@ -2442,105 +2481,6 @@ component
   height: 2.4rem;
   margin-left: auto;
   background: url(../images/common/ico_gallery_24.svg) no-repeat center/cover;
-}
-
-.list-executive {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-.list-executive .item-executive {
-  width: calc((100% - 16rem) / 3);
-  padding: 6rem 2rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  background-color: #f8f8f8;
-}
-.list-executive .profile {
-  width: 20rem;
-  height: 20rem;
-  overflow: hidden;
-}
-.list-executive .wrap-profile-info {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  margin-top: 2.4rem;
-}
-.list-executive .wrap-profile-info .name-box {
-  text-align: center;
-  display: flex;
-  align-items: center;
-  gap: 1.6rem;
-}
-.list-executive .wrap-profile-info .name-box .rank {
-  font-size: 1.8rem;
-  font-weight: 600;
-}
-.list-executive .wrap-profile-info .name-box .name {
-  font-size: 2.4rem;
-  font-weight: 700;
-}
-.list-executive .wrap-profile-info .period {
-  margin-top: 2.4rem;
-  font-size: 1.6rem;
-  font-weight: 400;
-}
-.list-executive .wrap-profile-info .position {
-  font-size: 1.6rem;
-  font-weight: 400;
-  margin-top: 1.2rem;
-}
-
-.list-organization {
-  display: flex;
-  align-items: center;
-  border: 0.1rem solid #ddd;
-  border-width: 0.1rem 0 0.1rem 0;
-}
-.list-organization .item-organization {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  min-height: 28rem;
-  flex: 1;
-  padding: 4rem 6rem;
-}
-.list-organization .item-organization:not(:last-child) {
-  border-right: 0.1rem solid #ddd;
-}
-.list-organization .branch {
-  color: #666;
-}
-.list-organization .title {
-  display: block;
-  margin-top: 2rem;
-  font-size: 2.8rem;
-  font-weight: 600;
-}
-.list-organization .ico-organization {
-  display: block;
-  width: 6rem;
-  height: 6rem;
-  margin-left: auto;
-  background-position: 50% 50%;
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-.list-organization .ico-organization.window {
-  background-image: url(../images/common/ico_window_60.svg);
-}
-.list-organization .ico-organization.wallet {
-  background-image: url(../images/common/ico_wallet_60.svg);
-}
-.list-organization .ico-organization.avatar {
-  background-image: url(../images/common/ico_avatar_60.svg);
-}
-.list-organization .ico-organization.home {
-  background-image: url(../images/common/ico_home_60.svg);
 }
 
 .list-ceo-history {

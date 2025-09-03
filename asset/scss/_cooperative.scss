@@ -3,10 +3,7 @@
 조합
 
 ************************************************************************************ */ 
-
-/* 조합소개 */
-
-.coop-service{
+ .coop-service{
     margin-top: 10rem;
     ul{
         display: flex;
@@ -30,61 +27,96 @@
     }
 }
 
-
-.list-basic-box {
-  @include flexDefault;
-  align-items: stretch;
-  .item-basic-box {
-    position: relative;
+.list-executive {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  .item-executive {
+    width: calc((100% - 16rem) / 3);
+    padding: 6rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: $grayscale06;
+  }
+  .profile {
+    width: 20rem;
+    height: 20rem;
     overflow: hidden;
-    padding: 6rem;
-    border-radius: 1.2rem;
-    flex: 1;
-    // flex: 1 1 calc(33.3% - 2rem);
-    min-width: 0;
-    color: $white;
-    background-position: 50% 50%;
-    background-repeat: no-repeat;
-    background-size: cover;
-    .accent {
-      position: relative;
-      z-index: 1;
-      @include page-sub-title02;
+  }
+  .wrap-profile-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2.4rem;
+    .name-box {
+      text-align: center;
+      display: flex;
+      align-items: center;
+      gap: 1.6rem;
+      .rank {
+        @include body1(600); 
+      }
+      .name {
+        @include sub-title02(700);
+        
+      }
     }
-    .cnt-txt {
-      position: relative;
-      z-index: 1;
-      margin-top: 4rem;
-      @include sub-title02(700);
+    .period {
+      margin-top: 2.4rem;
+      @include body2(400);
     }
-    .sub-txt {
-      position: relative;
-      z-index: 1;
-      display: block;
-      margin-top: 2rem;
-      @include body1(400);
-    }
-    &::after {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background-color: rgba($color: #000000, $alpha: 0.3);
-    }
-    &.strategy01 {
-      background-image: url(../images/sub/@img_strategy01.jpg);
-    }
-    &.strategy02 {
-      background-image: url(../images/sub/@img_strategy02.jpg);
-    }
-    &.strategy03 {
-      background-image: url(../images/sub/@img_strategy03.jpg);
+    .position {
+      @include body2(400);
+      margin-top: 1.2rem;
     }
   }
 }
-
-.coop-vision{
-    margin-top:10rem;
+.list-organization {
+  display: flex;
+  align-items: center;
+  border: .1rem solid $grayscale-line04;
+  border-width: .1rem 0 .1rem 0;
+  .item-organization {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 28rem;
+    flex: 1;
+    padding: 4rem 6rem;
+    &:not(:last-child) {
+      border-right: .1rem solid $grayscale-line04;
+    }
+  }
+  .branch {
+    color: $grayscale05;
+  }
+  .title {
+    display: block;
+    margin-top: 2rem;
+    @include sub-title01(600);
+  }
+  .ico-organization {
+    display: block;
+    width: 6rem;
+    height: 6rem;
+    margin-left: auto;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    &.window {
+      background-image: url(../images/common/ico_window_60.svg);
+    }
+    &.wallet {
+      background-image: url(../images/common/ico_wallet_60.svg);
+    }
+    &.avatar {
+      background-image: url(../images/common/ico_avatar_60.svg);
+    }
+    &.home {
+      background-image: url(../images/common/ico_home_60.svg);
+    }
+  }
 }
