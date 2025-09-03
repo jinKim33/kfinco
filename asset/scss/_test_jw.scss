@@ -373,6 +373,25 @@
   }
 }
 
+.list-management-rule {
+  .item-management-rule {
+
+    padding: 5.2rem 3.2rem;
+    border-top: .1rem solid $grayscale-line04;
+    &:last-child {
+      border-bottom: .1rem solid $grayscale-line04;
+    }
+    @include sub-title02;
+    .accent {
+      color: $primary;
+    }
+    .desc {
+      margin-left: 3.2rem;
+      font-weight: 500;
+    }
+  }
+}
+
 /* pagination */
 .pagination {
   display: flex;
