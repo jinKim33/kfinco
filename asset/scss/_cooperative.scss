@@ -120,3 +120,59 @@
     }
   }
 }
+
+
+
+.list-basic-box {
+  @include flexDefault;
+  align-items: stretch;
+  .item-basic-box {
+    position: relative;
+    overflow: hidden;
+    padding: 6rem;
+    border-radius: 1.2rem;
+    flex: 1;
+    // flex: 1 1 calc(33.3% - 2rem);
+    min-width: 0;
+    color: $white;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    .accent {
+      position: relative;
+      z-index: 1;
+      @include page-sub-title02;
+    }
+    .cnt-txt {
+      position: relative;
+      z-index: 1;
+      margin-top: 4rem;
+      @include sub-title02(700);
+    }
+    .sub-txt {
+      position: relative;
+      z-index: 1;
+      display: block;
+      margin-top: 2rem;
+      @include body1(400);
+    }
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba($color: #000000, $alpha: 0.3);
+    }
+    &.strategy01 {
+      background-image: url(../images/sub/@img_strategy01.jpg);
+    }
+    &.strategy02 {
+      background-image: url(../images/sub/@img_strategy02.jpg);
+    }
+    &.strategy03 {
+      background-image: url(../images/sub/@img_strategy03.jpg);
+    }
+  }
+}

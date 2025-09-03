@@ -1193,6 +1193,66 @@ main
   background-image: url(../images/common/ico_home_60.svg);
 }
 
+.list-basic-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+.list-basic-box .item-basic-box {
+  position: relative;
+  overflow: hidden;
+  padding: 6rem;
+  border-radius: 1.2rem;
+  flex: 1;
+  min-width: 0;
+  color: #fff;
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.list-basic-box .item-basic-box .accent {
+  position: relative;
+  z-index: 1;
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+.list-basic-box .item-basic-box .cnt-txt {
+  position: relative;
+  z-index: 1;
+  margin-top: 4rem;
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+.list-basic-box .item-basic-box .sub-txt {
+  position: relative;
+  z-index: 1;
+  display: block;
+  margin-top: 2rem;
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+.list-basic-box .item-basic-box::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+.list-basic-box .item-basic-box.strategy01 {
+  background-image: url(../images/sub/@img_strategy01.jpg);
+}
+.list-basic-box .item-basic-box.strategy02 {
+  background-image: url(../images/sub/@img_strategy02.jpg);
+}
+.list-basic-box .item-basic-box.strategy03 {
+  background-image: url(../images/sub/@img_strategy03.jpg);
+}
+
 /* ************************************************************************************
 
 고객지원
