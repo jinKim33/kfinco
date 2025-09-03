@@ -74,7 +74,7 @@ component
       color: #114AB1;
       .item-user {
         & + .item-user {
-          margin-top: 4px;
+          margin-top: .4rem;
         }
       }
     }
@@ -83,7 +83,7 @@ component
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 0 17px;
+      padding: 0 1.7rem;
     }
   }
 }
@@ -251,7 +251,7 @@ component
 // .fin-btn-line {
 //   display: inline-block;
 //   @include body1();
-//   padding: 13.5px 3.2rem;
+//   padding: 1.35rem 3.2rem;
 //   border-radius: 5rem;
 //   border: .1rem solid $black;
 //   &.blue {
@@ -269,7 +269,7 @@ component
 //   align-items: center;
 //   gap: 1.2rem;
 //   padding: 2rem 4rem;
-//   border-radius: 4px;
+//   border-radius: .4rem;
 //   background-color: $grayscale03;
 //   color: $white;
 //   &.line {
@@ -293,8 +293,8 @@ component
 //     background-color: transparent;
 //     &::before {
 //       content: '';
-//       width: 14px;
-//       height: 14px;
+//       width: 1.4rem;
+//       height: 1.4rem;
 //       display: block;
 //       background: url(../images/common/ico_download_14.svg) no-repeat center / cover;
 //     }
@@ -305,7 +305,7 @@ component
 //   align-items: center;
 //   @include label(600);
 //   padding: 1.8rem 4rem;
-//   border-radius: 4px;
+//   border-radius: .4rem;
 //   background-color: $grayscale03;
 //   color: $white;
 //   &.line {
@@ -317,8 +317,8 @@ component
 //     gap: 1.2rem;
 //     &::before {
 //       content: '';
-//       width: 14px;
-//       height: 14px;
+//       width: 1.4rem;
+//       height: 1.4rem;
 //       display: block;
 //       background: url(../images/common/ico_search_24.svg)no-repeat center / cover;
 //     }
