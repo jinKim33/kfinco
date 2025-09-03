@@ -6,11 +6,11 @@
   .default-swiper {
     overflow: hidden;
     .control-box {
-      width: 124px;
-      height: 52px;
+      width: 12.4rem;
+      height: 5.2rem;
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 2rem;
       position: absolute;
       top: 0;
       right: 0;
@@ -19,16 +19,16 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        width: 52px;
-        height: 52px;
+        width: 5.2rem;
+        height: 5.2rem;
         margin-top: 0;   
-        border: 1px solid #DDDDDD;
+        border: .1rem solid #DDDDDD;
         border-radius: 50%;
         &::after {
           content: '';
           display: block;
-          width: 24px;
-          height: 24px;
+          width: 2.4rem;
+          height: 2.4rem;
         }
       }
     }
@@ -63,15 +63,15 @@
       align-items: center;
     }
     .item-ceo-act {
-      min-height: 360px;
-      border-radius: 12px;
+      min-height: 36rem;
+      border-radius: 1.2rem;
       overflow: hidden;
       .link-detail {
         min-height: inherit;
         display: block;
       }
       .wrap-info-txt {
-        margin-top: 20px;
+        margin-top: 2rem;
         .ctn-title {
           @include sub-title02(600);
           display: -webkit-box;
@@ -82,7 +82,7 @@
         }
         .date {
           display: block;
-          margin-top: 20px;
+          margin-top: 2rem;
           @include body2(400);
           color: $grayscale02;
         }
@@ -91,27 +91,27 @@
         display: flex;
         align-items: center;
         justify-content: space-between;
-        margin-top: 62.5px;
+        margin-top: 6.25rem;
         
         .btn-more {
           position: relative;
-          width: 16px;
-          height: 16px;
+          width: 1.6rem;
+          height: 1.6rem;
           z-index: 10;
           &:after, &:before {
             content: '';
             display: block;
             position: absolute;
             background: #aaa;
-            width: 1px;
-            height: 16px;
+            width: .1rem;
+            height: 1.6rem;
             left: 50%;
             top: 50%;
             transform: translate(-50%, -50%);
           }
           &::after {
-            width: 16px;
-            height: 1px;
+            width: 1.6rem;
+            height: .1rem;
           }
         }
       }
@@ -125,13 +125,13 @@
   align-items: flex-start;
   .page-sub-title {
     @include page-sub-title01;
-    margin-bottom: 60px;
+    margin-bottom: 6rem;
   }
   .column-left {  
     position: relative;
-    padding-right: 190px;
+    padding-right: 19rem;
     position: sticky;
-    top: 160px;
+    top: 16rem;
     height: 100vh;
     .list-year {
       position: relative;
@@ -143,16 +143,16 @@
           color: $black;
         }
         & + .year {
-          margin-top: 24px;
+          margin-top: 2.4rem;
         }
       }
     }
     .box-anchor-img {
       position: relative;
-      width: 380px;
-      height: 228px;
-      border-radius: 0 40px 0 0;
-      margin-top: 129px;
+      width: 38rem;
+      height: 22.8rem;
+      border-radius: 0 4rem 0 0;
+      margin-top: 12.9rem;
       overflow: hidden;
       img {
         position: absolute;
@@ -174,28 +174,28 @@
     .history-detail {
       display: flex;
       align-items: flex-start;
-      padding-top: 113px;
-      padding-bottom: 160px;
+      padding-top: 11.3rem;
+      padding-bottom: 16rem;
       .list-history {
         position: relative;
-        padding-left: 140px;
-        padding-bottom: 416px;
+        padding-left: 14rem;
+        padding-bottom: 41.6rem;
          &::before {
           content: '';
           position: absolute;
           top: 0;
           left: 0;
           display: block;
-          width: 1px;
+          width: .1rem;
           height: 100%;
           background-color: #ddd;
         }
         .item-history {
           display: flex;
-          gap: 60px;
+          gap: 6rem;
           align-items: flex-start;
-          padding: 39.5px 20px;
-          border-top: 1px solid #ddd;
+          padding: 3.95rem 2rem;
+          border-top: .1rem solid #ddd;
           .date {
             @include label(700);
           }
@@ -204,8 +204,8 @@
           }
           .ico-gallery {
             display: block;
-            width: 24px;
-            height: 24px;
+            width: 2.4rem;
+            height: 2.4rem;
             margin-left: auto;
             background: url(../images/common/ico_gallery_24.svg) no-repeat center / cover;
           }
@@ -221,8 +221,8 @@
   align-items: center;
   justify-content: space-between;
   .item-executive {
-    width: calc((100% - 160px) / 3);
-    padding: 60px 20px;
+    width: calc((100% - 16rem) / 3);
+    padding: 6rem 2rem;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -230,8 +230,8 @@
     background-color: $grayscale06;
   }
   .profile {
-    width: 200px;
-    height: 200px;
+    width: 20rem;
+    height: 20rem;
     overflow: hidden;
   }
   .wrap-profile-info {
@@ -239,12 +239,12 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    margin-top: 24px;
+    margin-top: 2.4rem;
     .name-box {
       text-align: center;
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 1.6rem;
       .rank {
         @include body1(600); 
       }
@@ -254,29 +254,29 @@
       }
     }
     .period {
-      margin-top: 24px;
+      margin-top: 2.4rem;
       @include body2(400);
     }
     .position {
       @include body2(400);
-      margin-top: 12px;
+      margin-top: 1.2rem;
     }
   }
 }
 .list-organization {
   display: flex;
   align-items: center;
-  border: 1px solid $grayscale-line04;
-  border-width: 1px 0 1px 0;
+  border: .1rem solid $grayscale-line04;
+  border-width: .1rem 0 .1rem 0;
   .item-organization {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    min-height: 280px;
+    min-height: 28rem;
     flex: 1;
-    padding: 40px 60px;
+    padding: 4rem 6rem;
     &:not(:last-child) {
-      border-right: 1px solid $grayscale-line04;
+      border-right: .1rem solid $grayscale-line04;
     }
   }
   .branch {
@@ -284,13 +284,13 @@
   }
   .title {
     display: block;
-    margin-top: 20px;
+    margin-top: 2rem;
     @include sub-title01(600);
   }
   .ico-organization {
     display: block;
-    width: 60px;
-    height: 60px;
+    width: 6rem;
+    height: 6rem;
     margin-left: auto;
     background-position: 50% 50%;
     background-repeat: no-repeat;
@@ -315,11 +315,11 @@
   .item-ceo-history {
     display: flex;
     align-items: center;
-    gap: 60px;
-    padding: 39.5px 20px;
-    border-top: 1px solid $grayscale-line04;
+    gap: 6rem;
+    padding: 3.95rem 2rem;
+    border-top: .1rem solid $grayscale-line04;
     &:last-child {
-      border-bottom: 1px solid $grayscale-line04;
+      border-bottom: .1rem solid $grayscale-line04;
     }
     .year {
       @include label(700);
@@ -333,11 +333,11 @@
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  gap: 136px;
+  gap: 13.6rem;
   .ceo-img {
-    width: 453px;
-    height: 560px;
-    border-radius: 20px;
+    width: 45.3rem;
+    height: 56rem;
+    border-radius: 2rem;
     overflow: hidden;
   }
   .txt-greeting {
@@ -347,17 +347,17 @@
       @include page-sub-title02(700);
     }
     .context {
-      margin-top: 40px;
+      margin-top: 4rem;
       @include body1(400);
       line-height: 1.6;
     }
     .ceo-title {
       display: block;
       @include body1(600);
-      margin-top: 40px;
+      margin-top: 4rem;
     }
     .ceo-name {
-      margin-top: 12px;
+      margin-top: 1.2rem;
       display: block;
       @include sub-title02(700);
     }
@@ -368,12 +368,12 @@
   @include flexDefault;
   .item-ideology {
     flex: 1;
-    padding: 40px;
+    padding: 4rem;
     background-color:$grayscale06;
     .ico-ide {
       display: block;
-      width: 60px;
-      height: 60px;
+      width: 6rem;
+      height: 6rem;
       background-position: 50%;
       background-repeat: no-repeat;
       background-size: cover;
@@ -392,11 +392,11 @@
     }
     .title {
       display: block;
-      margin-top: 32px;
+      margin-top: 3.2rem;
       @include page-sub-title02;
     }
     .desc {
-      margin-top: 32px;
+      margin-top: 3.2rem;
       @include body1(400);
       line-height: 1.6;
       color: $grayscale05;
@@ -407,24 +407,24 @@
 .wrap-make-decision {
   display: flex;
   align-items: stretch;
-  border-top: 1px solid $black;
-  border-bottom: 1px solid $grayscale-line03;
+  border-top: .1rem solid $black;
+  border-bottom: .1rem solid $grayscale-line03;
   .box-make-decision {
     flex: 1;
     height: inherit;
-    padding: 40px;
+    padding: 4rem;
     &:not(:last-child) {
-      border-right: 1px solid $grayscale-line03;
+      border-right: .1rem solid $grayscale-line03;
     }
     .ico-make {
       display: block;
-      width: 60px;
-      height: 60px;
+      width: 6rem;
+      height: 6rem;
       border-radius: 50%;
       background-color: #F6F6F6;
       background-position: 50% 50%;
       background-repeat: no-repeat;
-      background-size: 32px 32px;
+      background-size: 3.2rem 3.2rem;
       &.baton {
         background-image: url(../images/common/ico_baton_32.svg);
       }
@@ -433,10 +433,10 @@
       }
     }
     .txt-box {
-      margin-top: 32px;
+      margin-top: 3.2rem;
       .list-title {
         display: block;
-        margin-bottom: 20px;
+        margin-bottom: 2rem;
         @include body1(700);
       }
     }
@@ -447,22 +447,78 @@
 .list-bullet {
   > li {
     position: relative;
-    padding-left: 16px;
+    padding-left: 1.6rem;
     & + li {
-      margin-top: 16px;
+      margin-top: 1.6rem;
     }
     &::before {
       content: '';
       position: absolute;
-      left: 4px;
+      left: .4rem;
       top: 50%;
       transform: translateY(-50%);
       display: block;
-      width: 4px;
-      height: 4px;
+      width: .4rem;
+      height: .4rem;
       border-radius: 50%;
       background-color: $black
     }
     @include body1(400);
+  }
+}
+
+
+
+.list-basic-box {
+  @include flexDefault;
+  align-items: stretch;
+  .item-basic-box {
+    position: relative;
+    overflow: hidden;
+    padding: 6rem;
+    border-radius: 1.2rem;
+    flex: 1;
+    // flex: 1 1 calc(33.3% - 2rem);
+    min-width: 0;
+    color: $white;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    .accent {
+      position: relative;
+      z-index: 1;
+      @include page-sub-title02;
+    }
+    .cnt-txt {
+      position: relative;
+      z-index: 1;
+      margin-top: 4rem;
+      @include sub-title02(700);
+    }
+    .sub-txt {
+      position: relative;
+      z-index: 1;
+      display: block;
+      margin-top: 2rem;
+      @include body1(400);
+    }
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba($color: #000000, $alpha: 0.3);
+    }
+    &.strategy01 {
+      background-image: url(../images/sub/@img_strategy01.jpg);
+    }
+    &.strategy02 {
+      background-image: url(../images/sub/@img_strategy02.jpg);
+    }
+    &.strategy03 {
+      background-image: url(../images/sub/@img_strategy03.jpg);
+    }
   }
 }

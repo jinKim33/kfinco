@@ -8,19 +8,19 @@
   @include flexDefault;
   align-items: flex-start;
   .item-video {
-    width: calc((100% - 40px) / 3);
+    width: calc((100% - 4rem) / 3);
   }
   .link-video {
     display: block;
     .thumb {
-      border-radius: 12px;
+      border-radius: 1.2rem;
       overflow: hidden;
     }
     .wrap-txt-info {
-      margin-top: 20px;
+      margin-top: 2rem;
       .date {
         display: block;
-        margin-top: 20px;
+        margin-top: 2rem;
         color: $grayscale05; 
       }
       .title-video {
