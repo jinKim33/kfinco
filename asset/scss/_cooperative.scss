@@ -3,3 +3,98 @@
 조합
 
 ************************************************************************************ */ 
+
+
+.list-executive {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  .item-executive {
+    width: calc((100% - 16rem) / 3);
+    padding: 6rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: $grayscale06;
+  }
+  .profile {
+    width: 20rem;
+    height: 20rem;
+    overflow: hidden;
+  }
+  .wrap-profile-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2.4rem;
+    .name-box {
+      text-align: center;
+      display: flex;
+      align-items: center;
+      gap: 1.6rem;
+      .rank {
+        @include body1(600); 
+      }
+      .name {
+        @include sub-title02(700);
+        
+      }
+    }
+    .period {
+      margin-top: 2.4rem;
+      @include body2(400);
+    }
+    .position {
+      @include body2(400);
+      margin-top: 1.2rem;
+    }
+  }
+}
+.list-organization {
+  display: flex;
+  align-items: center;
+  border: .1rem solid $grayscale-line04;
+  border-width: .1rem 0 .1rem 0;
+  .item-organization {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 28rem;
+    flex: 1;
+    padding: 4rem 6rem;
+    &:not(:last-child) {
+      border-right: .1rem solid $grayscale-line04;
+    }
+  }
+  .branch {
+    color: $grayscale05;
+  }
+  .title {
+    display: block;
+    margin-top: 2rem;
+    @include sub-title01(600);
+  }
+  .ico-organization {
+    display: block;
+    width: 6rem;
+    height: 6rem;
+    margin-left: auto;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    &.window {
+      background-image: url(../images/common/ico_window_60.svg);
+    }
+    &.wallet {
+      background-image: url(../images/common/ico_wallet_60.svg);
+    }
+    &.avatar {
+      background-image: url(../images/common/ico_avatar_60.svg);
+    }
+    &.home {
+      background-image: url(../images/common/ico_home_60.svg);
+    }
+  }
+}
