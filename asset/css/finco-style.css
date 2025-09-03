@@ -1651,6 +1651,40 @@ component
   height: 40rem;
 }
 
+/*앵커 포인트 영역*/
+.anc-wrap .anc-inner {
+  border-bottom: 1px solid #e5e5e5;
+}
+.anc-wrap .anc-box {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+  align-items: center;
+  cursor: pointer;
+  font-size: 2.4rem;
+  font-weight: 500;
+}
+.anc-wrap .anc-box .anc-item {
+  flex: 1;
+  padding: 3.2rem 2rem;
+  min-height: 9.2rem;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #fff;
+  height: 2.9rem;
+  color: #888;
+}
+.anc-wrap .anc-box .anc-item.active {
+  background-color: #1065FF;
+  color: #fff;
+  font-size: 2.4rem;
+  font-weight: 700;
+  border-radius: 0 0 4rem 0;
+}
+
+/*탭*/
 .tab-wrap .tab-inner {
   border-bottom: 1px solid #e5e5e5;
 }
@@ -1673,23 +1707,6 @@ component
   display: flex;
   margin: 0 auto;
   max-width: 1400px;
-}
-.tab-wrap .tabs.tab-basic .tab {
-  flex: 1;
-  padding: 3.2rem 2rem;
-  min-height: 9.2rem;
-  box-sizing: border-box;
-  text-align: center;
-  background-color: #fff;
-  height: 2.9rem;
-  color: #888;
-}
-.tab-wrap .tabs.tab-basic .tab.active {
-  background-color: #1065FF;
-  color: #fff;
-  font-size: 2.4rem;
-  font-weight: 700;
-  border-radius: 0 0 4rem 0;
 }
 .tab-wrap .tabs.tab-round {
   gap: 1.6rem;

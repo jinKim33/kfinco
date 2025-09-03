@@ -20,6 +20,7 @@ window.addEventListener("load", function () {
   tabMenu(); //탭메뉴
   faq();
   historyScroll();
+  anchor();
 });
 
 /**
@@ -394,5 +395,19 @@ function historyScroll() {
       // data-img 없으면 현재 이미지만 fade-out
       currentImg.classList.remove("active");
     }
+  });
+}
+
+function anchor() {
+  const items = document.querySelectorAll('.anc-item');
+
+  items.forEach(item => {
+    item.addEventListener('click', function () {
+      // 기존에 active 클래스가 있는 항목에서 제거
+      items.forEach(i => i.classList.remove('active'));
+
+      // 클릭한 항목에 active 클래스 추가
+      this.classList.add('active');
+    });
   });
 }

@@ -479,6 +479,40 @@ component
   }  
 }
 
+/*앵커 포인트 영역*/
+.anc-wrap{
+  .anc-inner{
+    border-bottom:1px solid $grayscale-line03;
+  }
+  .anc-box{
+    max-width: $desktop;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+    align-items: center;
+    cursor: pointer;
+    @include sub-title02();
+    .anc-item{
+      flex:1;
+      padding: 3.2rem 2rem;
+      min-height:9.2rem;
+      box-sizing: border-box;
+      text-align: center;
+      background-color: $white;
+      height:2.9rem;
+      color:$grayscale02;
+      &.active {
+      background-color: $primary;
+      color:$white;
+      @include sub-title02(700);
+      border-radius:0 0 4rem 0;
+      }  
+    }
+  }
+}
+
+/*탭*/
 .tab-wrap{
   .tab-inner{
     border-bottom:1px solid $grayscale-line03;
@@ -501,24 +535,24 @@ component
       margin: 0 auto;
       max-width: $desktop;
     }
-    &.tab-basic{
-      .tab {
-        flex:1;
-        padding: 3.2rem 2rem;
-        min-height:9.2rem;
-        box-sizing: border-box;
-        text-align: center;
-        background-color: $white;
-        height:2.9rem;
-        color:$grayscale02;
-        &.active {
-        background-color: $primary;
-        color:$white;
-        @include sub-title02(700);
-        border-radius:0 0 4rem 0;
-        }  
-      }
-    }
+    // &.tab-basic{
+    //   .tab {
+    //     flex:1;
+    //     padding: 3.2rem 2rem;
+    //     min-height:9.2rem;
+    //     box-sizing: border-box;
+    //     text-align: center;
+    //     background-color: $white;
+    //     height:2.9rem;
+    //     color:$grayscale02;
+    //     &.active {
+    //     background-color: $primary;
+    //     color:$white;
+    //     @include sub-title02(700);
+    //     border-radius:0 0 4rem 0;
+    //     }  
+    //   }
+    // }
 
     &.tab-round{
       gap:1.6rem;
