@@ -125,14 +125,7 @@ component
   }
 }
 
-/* button */
-// .btn:after{    display: block;
-//     content: "";
-//     position: absolute;
-//     top:50%;
-//     transform: translateY(-50%);
-//     background-repeat: no-repeat;
-//     background-position: center center;}
+
 .btn-area a ~ a{margin-left:1.6rem;}
 .btn-area .large ~ .large{margin-left:2rem;}
 .btn,
@@ -836,12 +829,12 @@ component
       }
     }
   }
-
+    
 }
-
+ 
  /*팝업*/
  .dimmed {
-  background: rgba(0, 0, 0, 0.6);
+  background:rgba(0, 0, 0, 0.6);
 }
 
 // .section-inner {
