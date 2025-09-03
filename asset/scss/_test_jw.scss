@@ -350,32 +350,11 @@
 }
 
 
-.list-bullet {
-  > li {
-    position: relative;
-    padding-left: 1.6rem;
-    & + li {
-      margin-top: 1.6rem;
-    }
-    &::before {
-      content: '';
-      position: absolute;
-      left: .4rem;
-      top: 50%;
-      transform: translateY(-50%);
-      display: block;
-      width: .4rem;
-      height: .4rem;
-      border-radius: 50%;
-      background-color: $black
-    }
-    @include body1(400);
-  }
-}
+
 
 .list-management-rule {
   .item-management-rule {
-
+    display: flex;
     padding: 5.2rem 3.2rem;
     border-top: .1rem solid $grayscale-line04;
     &:last-child {
@@ -392,54 +371,46 @@
   }
 }
 
-/* pagination */
-.pagination {
-  display: flex;
-  justify-content: center;
-  margin-top: 80px;
-  .list-pagination {
-    display: flex;
-    align-items: center;
-    gap: 28px;
-    > li {
-      .page {
-        &.active {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          width: 40px;
-          height: 40px;
-          border-radius: 50%;
-          color: $white;
-          background-color: $secondary01;
+
+
+.box-rough-line {
+  .txt-area {
+    flex-shrink: 1;
+    .top {
+      padding-bottom: 3.2rem;
+      border-bottom: .1rem solid $grayscale-line04;
+      .manage-rule-txt {
+        @include page-sub-title02(700);
+      }
+      .desc {
+        line-height: 1.6;
+        margin-top: 2rem;
+      }
+    }
+    .bottom {
+      margin-top: 3.2rem;
+      .wrap-sign {
+        margin-top: 3.2rem;
+        span {
+          display: block;
+          text-align: right;
+          @include body2;
+          color: $grayscale05;
+        }
+        .date {
+          margin-top: 0.8rem;
         }
       }
     }
-    [class^="btn"] {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background-color: $grayscale07;
-      background-position: 50% 50%;
-      background-repeat: no-repeat;
-      background-size: 18px 18px;
-    }
-    .btn-go-first {
-      background-image: url(../images/common/ico_arrow_left_double_18.svg);
-      margin-right: -16px;
-    }
-    .btn-go-last {
-      background-image: url(../images/common/ico_arrow_right_double_18.svg);
-      margin-left: -16px;
-    }
-    .btn-prev {
-      background-image: url(../images/common/ico_arrow_left_18.svg);
-    }
-    .btn-next {
-      background-image: url(../images/common/ico_arrow_right_18.svg);
+  }
+  .img-area {
+    width: 36rem;
+    border-radius: 2rem;
+    overflow: hidden;
+    img {
+      object-fit: cover;
+      width: 100%;
+      height: auto;
     }
   }
 }
