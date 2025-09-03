@@ -354,7 +354,7 @@
 
 .list-management-rule {
   .item-management-rule {
-
+    display: flex;
     padding: 5.2rem 3.2rem;
     border-top: .1rem solid $grayscale-line04;
     &:last-child {
@@ -374,5 +374,43 @@
 
 
 .box-rough-line {
-
+  .txt-area {
+    flex-shrink: 1;
+    .top {
+      padding-bottom: 3.2rem;
+      border-bottom: .1rem solid $grayscale-line04;
+      .manage-rule-txt {
+        @include page-sub-title02(700);
+      }
+      .desc {
+        line-height: 1.6;
+        margin-top: 2rem;
+      }
+    }
+    .bottom {
+      margin-top: 3.2rem;
+      .wrap-sign {
+        margin-top: 3.2rem;
+        span {
+          display: block;
+          text-align: right;
+          @include body2;
+          color: $grayscale05;
+        }
+        .date {
+          margin-top: 0.8rem;
+        }
+      }
+    }
+  }
+  .img-area {
+    width: 36rem;
+    border-radius: 2rem;
+    overflow: hidden;
+    img {
+      object-fit: cover;
+      width: 100%;
+      height: auto;
+    }
+  }
 }

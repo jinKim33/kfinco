@@ -1071,8 +1071,10 @@ component
   > li {
     counter-increment: num; 
     position: relative;
-    margin: 1.6rem 0;
     padding-left: 2rem; 
+    & + li {
+      margin-top: 1.6rem;
+    }
     &::before {
       content: counter(num)". "; 
       position: absolute;
@@ -1088,4 +1090,9 @@ component
   padding: 6rem;
   border-radius: 2rem;
   border: .6rem solid #F2F2F2;
+  &.flex {
+    display: flex;
+    align-items: flex-start;
+    gap: 6rem;
+  }
 }
