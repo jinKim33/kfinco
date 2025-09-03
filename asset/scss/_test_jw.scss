@@ -350,28 +350,7 @@
 }
 
 
-.list-bullet {
-  > li {
-    position: relative;
-    padding-left: 1.6rem;
-    & + li {
-      margin-top: 1.6rem;
-    }
-    &::before {
-      content: '';
-      position: absolute;
-      left: .4rem;
-      top: 50%;
-      transform: translateY(-50%);
-      display: block;
-      width: .4rem;
-      height: .4rem;
-      border-radius: 50%;
-      background-color: $black
-    }
-    @include body1(400);
-  }
-}
+
 
 .list-management-rule {
   .item-management-rule {
@@ -392,54 +371,8 @@
   }
 }
 
-/* pagination */
-.pagination {
-  display: flex;
-  justify-content: center;
-  margin-top: 80px;
-  .list-pagination {
-    display: flex;
-    align-items: center;
-    gap: 28px;
-    > li {
-      .page {
-        &.active {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          width: 40px;
-          height: 40px;
-          border-radius: 50%;
-          color: $white;
-          background-color: $secondary01;
-        }
-      }
-    }
-    [class^="btn"] {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background-color: $grayscale07;
-      background-position: 50% 50%;
-      background-repeat: no-repeat;
-      background-size: 18px 18px;
-    }
-    .btn-go-first {
-      background-image: url(../images/common/ico_arrow_left_double_18.svg);
-      margin-right: -16px;
-    }
-    .btn-go-last {
-      background-image: url(../images/common/ico_arrow_right_double_18.svg);
-      margin-left: -16px;
-    }
-    .btn-prev {
-      background-image: url(../images/common/ico_arrow_left_18.svg);
-    }
-    .btn-next {
-      background-image: url(../images/common/ico_arrow_right_18.svg);
-    }
-  }
+
+
+.box-rough-line {
+
 }
