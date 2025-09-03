@@ -561,7 +561,7 @@
       // 타임라인을 사용해서 scale → 텍스트 순서대로 실행
       const tl = gsap.timeline({
         scrollTrigger: {
-          trigger: ".wrap-visual_sub",
+          trigger: ".wrap-visual-sub",
           start: "top-=100 top",
           end: "+=900",
           scrub: 1.2,
@@ -570,14 +570,14 @@
         },
       });
 
-      tl.to(".visual_sub-bg .img-bg", {
+      tl.to(".visual-sub-bg .img-bg", {
         scale: 1.6,
         ease: "none",
         duration: 0.7,
       });
 
       tl.to(
-        ".visual_sub-txt .title",
+        ".visual-sub-txt .title",
         {
           yPercent: 0,
           opacity: 1,
@@ -588,7 +588,7 @@
       );
 
       tl.to(
-        ".visual_sub-txt .btn-file-download",
+        ".visual-sub-txt .btn-file-download",
         {
           yPercent: 0,
           opacity: 1,
