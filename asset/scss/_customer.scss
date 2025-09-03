@@ -5,26 +5,26 @@
 ************************************************************************************ */ 
 
 .list-qna {
-  border-top: 2px solid $black;
+  border-top: .2rem solid $black;
   > li {
-    border-bottom: 1px solid $grayscale-line03;
+    border-bottom: .1rem solid $grayscale-line03;
   }
   .link-qna {
     display: flex;
     align-items: center;
-    padding: 32px 40px;
+    padding: 3.2rem 4rem;
     .wrap-text-badge {
-      min-width: 132px;
+      min-width: 13.2rem;
     }
     .text-badge {
       display: inline-block;
       background-color: $LightGrayblue;
-      border-radius: 50px;
+      border-radius: 5rem;
       @include body1(500);
-      padding: 12px 24px;
+      padding: 1.2rem 2.4rem;
     }
     .qna-title {
-      margin-left: 40px;
+      margin-left: 4rem;
       @include label;
     }
     .state {
@@ -42,20 +42,20 @@
 }
 
 .list-issued {
-  margin-top: 100px;
+  margin-top: 10rem;
   @include flexDefault;
   .link-issued {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 24px;
-    padding: 40px;
+    gap: 2.4rem;
+    padding: 4rem;
   }
   .ico-issued {
     display: block;
-    width: 52px;
-    height: 52px;
+    width: 5.2rem;
+    height: 5.2rem;
     background-position: 50% 50%;
     background-repeat: no-repeat;
     &.prize {
@@ -89,19 +89,19 @@
   .title {
     display: flex;
     align-items: center;
-    height: 48px;
+    height: 4.8rem;
     // display: block;
-    // margin-top: 24px;
+    // margin-top: 2.4rem;
     @include label(600);
   }
   .item-issued {
-    width: calc((100% - 60px) / 4);
-    min-height: 204px;
-    border-radius: 12px;
-    border: 1px solid $grayscale-line04;
+    width: calc((100% - 6rem) / 4);
+    min-height: 20.4rem;
+    border-radius: 1.2rem;
+    border: .1rem solid $grayscale-line04;
     transition: .1s ease-in-out;
     &:hover {
-      border-radius: 12px 80px 12px 12px;
+      border-radius: 1.2rem 8rem 1.2rem 1.2rem;
       border: none;
       background-color: $primary;
       color: $white;
