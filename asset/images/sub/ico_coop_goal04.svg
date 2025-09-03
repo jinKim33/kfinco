@@ -1,0 +1,15 @@
+<svg width="62" height="62" viewBox="0 0 62 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_807_10108)">
+<path d="M31 35V23H41" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M20 34V29H31" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M51.9474 37V15.5347H58V13.2789L46.5 2L35 13.2789V15.5347H41.0526V37" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M11.5625 53.669H15.142L30.7795 59.1269C31.6659 59.4269 32.5898 59.5974 33.5273 59.6281C34.8227 59.6724 36.1114 59.4508 37.3182 58.9803L46.3932 55.4451C46.6898 55.3292 46.9761 55.1962 47.2557 55.0428C47.917 54.6781 48.5205 54.211 49.0352 53.6553L55.0932 47.1712C55.6318 46.5951 55.6011 45.6883 55.025 45.1497L53.8216 44.0247C52.2977 42.5997 49.9727 42.4769 48.3091 43.7315L43.8227 47.1133L42.1011 47.7849" stroke="black" stroke-width="3"/>
+<path d="M11.5625 41.386L20.0852 38.0621C21.9773 37.486 23.9614 37.2542 25.9148 38.1099L39.5375 44.0894C41.7091 45.044 42.6943 47.5735 41.7432 49.7451C40.7886 51.9167 38.2591 52.9019 36.0875 51.9508L28.5773 48.6542" stroke="black" stroke-width="3"/>
+<path d="M4.40625 38.1602H11.5653V58.4442H4.40625" stroke="black" stroke-width="3" stroke-linecap="square"/>
+</g>
+<defs>
+<clipPath id="clip0_807_10108">
+<rect width="62" height="62" fill="white"/>
+</clipPath>
+</defs>
+</svg>

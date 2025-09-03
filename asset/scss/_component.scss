@@ -182,6 +182,10 @@ component
     border-color: $secondary01;
     color:$secondary01;
   }  
+  &.white{
+    border-color: $white;
+    color:$white;    
+  }
 }
 
 .btn-round{
@@ -736,7 +740,6 @@ component
       .question_txt{
         flex: 1;
       }
-      
       .more_view{
         position:absolute;
         top:0;
@@ -837,6 +840,78 @@ component
     }
   }
     
+}
+
+/*아코디언 메뉴*/
+.accordion-area{
+  .accordion-box{
+    overflow: hidden;
+    border-radius: 1.2rem;
+    &.active{
+      .accordion-title{
+        background:$grayscale03;      
+        color:$white;
+        .more{
+          &::before,
+          &::after{
+            background-color:$white;
+          }
+          &::after{
+            transform: translate3d(-50%, -50%, 0);
+          }            
+        }
+      }
+    }
+    .accordion-title{
+      transition: all 0.3s;
+      position: relative;
+      @include sub-title02(600);
+      padding: 4rem  6rem;
+      background-color: $grayscale09;
+      .label{
+        display:inline-block;
+        margin-right: 2.4rem;
+      }
+      .more{
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 12rem;
+        height: 100%;
+        border: 0 none;
+        font-size: 0;
+        cursor: pointer;
+        outline: none;
+        &::before,
+        &::after{
+          content: "";
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          display: block;
+          width: 2.2rem;
+          height: 0.3rem;
+          background-color:$black;
+          transform: translate3d(-50%, -50%, 0);
+          transition: all 0.4s;
+        }
+        &::after{
+          transform: translate3d(-50%, -50%, 0) rotate(90deg);
+        }        
+      }
+    }
+    .accordion-cont{
+      padding:4rem 6rem;
+      background:$grayscale09;
+      ul{
+        li{
+          margin-bottom: 1.4rem;
+          &:last-child{margin-bottom: 0;}
+        }
+      }
+    }    
+  }
+  
 }
  
  /*팝업*/

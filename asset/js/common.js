@@ -293,7 +293,7 @@ function tabMenu() {
 
 //FAQ
 function faq() {
-  const questions = document.querySelectorAll(".question.link");
+  const questions = document.querySelectorAll(".alink");
 
   questions.forEach(function (question) {
     question.addEventListener("click", function () {

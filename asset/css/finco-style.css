@@ -141,6 +141,10 @@ commmon
   max-width: 100% !important;
 }
 
+.pb0 {
+  padding-bottom: 0 !important;
+}
+
 /* ************************************************************************************
 
 typhograpy
@@ -1106,20 +1110,184 @@ main
 }
 
 .coop-goal {
-  margin-top: 10rem ul;
-  margin-top-display: flex;
-  margin-top-gap: 2rem;
-  margin-top-justify-content: space-between;
+  margin-top: 10rem;
+}
+.coop-goal ul {
+  margin-top: 3.2rem;
+  display: flex;
+  gap: 2rem;
+}
+.coop-goal ul li {
+  position: relative;
+  background-color: #fff;
+  padding: 4rem 6rem;
+  height: 20rem;
+  width: 25%;
+}
+.coop-goal ul li:after {
+  position: absolute;
+  right: 6rem;
+  bottom: 4rem;
+  content: "";
+  display: block;
+  width: 6rem;
+  height: 6rem;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 6rem auto;
+}
+.coop-goal ul li.goal-01::after {
+  background-image: url("../images/sub/ico_coop_goal01.svg");
+}
+.coop-goal ul li.goal-02::after {
+  background-image: url("../images/sub/ico_coop_goal02.svg");
+}
+.coop-goal ul li.goal-03::after {
+  background-image: url("../images/sub/ico_coop_goal03.svg");
+}
+.coop-goal ul li.goal-04::after {
+  background-image: url("../images/sub/ico_coop_goal04.svg");
+}
+.coop-goal ul li p {
+  font-size: 2.4rem;
+  font-weight: 500;
+  line-height: 1.4;
 }
 
 .coop-task {
+  margin-top: 10rem;
+}
+.coop-task .task-wrap {
+  margin-top: 3.2rem;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+.coop-task .task-wrap .task-item {
+  width: 25%;
+  padding: 4rem;
+  background: #172355;
+  border-radius: 0 6rem 0 0;
+}
+.coop-task .task-wrap .task-item:nth-child(2) {
+  border-radius: 0 0 0 6rem;
+}
+.coop-task .task-wrap .task-item:nth-child(3) {
+  border-radius: 6rem 0 0 0;
+}
+.coop-task .task-wrap .task-item:nth-child(4) {
+  border-radius: 0 0 6rem 0;
+}
+.coop-task .task-wrap .task-item ul li {
+  line-height: 3rem;
+  height: 3rem;
+  position: relative;
+  color: #fff;
+  padding-left: 2rem;
+}
+.coop-task .task-wrap .task-item ul li::after {
+  position: absolute;
+  content: "";
+  display: block;
+  background-color: #fff;
+  width: 0.4rem;
+  height: 0.4rem;
+  left: 0.3rem;
+  top: 1.5rem;
+  transform: translateY(-50%);
+  border-radius: 50%;
+}
+
+.coop-innovation {
+  margin-top: 10rem;
+}
+.coop-innovation .innovation-chart {
+  text-align: center;
+  margin-top: 3.2rem;
+}
+.coop-innovation .innovation-chart .chart-line {
+  text-align: center;
+}
+.coop-innovation .innovation-chart .chart-line img {
+  display: inline-block;
+}
+.coop-innovation .innovation-chart .chart-wrap {
+  display: flex;
+  gap: 4rem;
+  justify-content: center;
+}
+.coop-innovation .innovation-chart .chart-item {
+  display: inline-block;
+  padding: 4rem 6rem;
+  border-radius: 6rem;
+  color: #00B8C1;
+  background: #fff;
+  border: 2px solid #00B8C1;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.coop-innovation .innovation-chart .chart-item.primary {
+  background: #00B8C1;
+  color: #fff;
+}
+
+.ci-box {
+  display: flex;
+  justify-content: space-between;
+}
+.ci-box ~ .ci-box {
+  margin-top: 12rem;
+}
+.ci-box .ci-box-cont {
+  width: 104.5rem;
+}
+.ci-box .ci-box-cont img {
+  display: inline-block;
+}
+
+.headquarters {
+  position: relative;
+  background: linear-gradient(70deg, #6EA3F2, #81B7FF);
+  padding-bottom: 22rem;
+}
+.headquarters .page-sub-title .title {
+  color: #fff;
+}
+.headquarters .page-sub-title02 .title {
+  color: #fff;
+}
+.headquarters ul {
+  padding: 6rem 0;
+}
+.headquarters ul li {
   margin-top: 2rem;
 }
-.coop-task .task-item ul {
-  display: flex;
-  justify-content: start;
-  gap: 2rem;
+.headquarters ul li:first-child {
+  margin-top: 0;
 }
+.headquarters ul li dl {
+  display: flex;
+  justify-content: space-between;
+}
+.headquarters ul li dl dt {
+  width: 10%;
+  margin-right: 6rem;
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 500;
+  text-align: left;
+}
+.headquarters ul li dl dd {
+  flex: 1;
+  text-align: left;
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+.headquarters ul li dl dd ~ .headquarters ul li dl dd {
+  margin-top: 2rem;
+}
+
 .list-executive {
   display: flex;
   align-items: center;
@@ -1706,6 +1874,10 @@ component
   border-color: #464555;
   color: #464555;
 }
+.btn-line.white {
+  border-color: #fff;
+  color: #fff;
+}
 
 .btn-round {
   border-radius: 5rem;
@@ -2237,6 +2409,70 @@ component
 .page_navi ul li.last a {
   background: url("../images/common/ico_first_prev.svg") no-repeat center center/1.8rem auto, #F3F3F3;
   transform: scaleX(-1);
+}
+
+/*아코디언 메뉴*/
+.accordion-area .accordion-box {
+  overflow: hidden;
+  border-radius: 1.2rem;
+}
+.accordion-area .accordion-box.active .accordion-title {
+  background: #464555;
+  color: #fff;
+}
+.accordion-area .accordion-box.active .accordion-title .more::before, .accordion-area .accordion-box.active .accordion-title .more::after {
+  background-color: #fff;
+}
+.accordion-area .accordion-box.active .accordion-title .more::after {
+  transform: translate3d(-50%, -50%, 0);
+}
+.accordion-area .accordion-box .accordion-title {
+  transition: all 0.3s;
+  position: relative;
+  font-size: 2.4rem;
+  font-weight: 600;
+  padding: 4rem 6rem;
+  background-color: #F5F7F9;
+}
+.accordion-area .accordion-box .accordion-title .label {
+  display: inline-block;
+  margin-right: 2.4rem;
+}
+.accordion-area .accordion-box .accordion-title .more {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 12rem;
+  height: 100%;
+  border: 0 none;
+  font-size: 0;
+  cursor: pointer;
+  outline: none;
+}
+.accordion-area .accordion-box .accordion-title .more::before, .accordion-area .accordion-box .accordion-title .more::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: 2.2rem;
+  height: 0.3rem;
+  background-color: #000;
+  transform: translate3d(-50%, -50%, 0);
+  transition: all 0.4s;
+}
+.accordion-area .accordion-box .accordion-title .more::after {
+  transform: translate3d(-50%, -50%, 0) rotate(90deg);
+}
+.accordion-area .accordion-box .accordion-cont {
+  padding: 4rem 6rem;
+  background: #F5F7F9;
+}
+.accordion-area .accordion-box .accordion-cont ul li {
+  margin-bottom: 1.4rem;
+}
+.accordion-area .accordion-box .accordion-cont ul li:last-child {
+  margin-bottom: 0;
 }
 
 /*팝업*/
