@@ -429,6 +429,12 @@ footer {
       padding-bottom:0;
     }
   }
+  &.pt0{
+    .section-inner{
+      padding-top:0;
+    }
+  }  
+
   &.bg_gray{
     background-color: $grayscale06;
   }

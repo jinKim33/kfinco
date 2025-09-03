@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>최근5년간 영업실적</title>
+  <script src="https://uicdn.toast.com/chart/latest/toastui-chart.min.js"></script>
+  <link rel="stylesheet" href="https://uicdn.toast.com/chart/latest/toastui-chart.min.css" />
+  <style>
+    body {
+      font-family: "Noto Sans KR", sans-serif;
+      margin: 40px;
+    }
+    #chart {
+      width: 100%;   /* 반응형 적용 */
+      max-width: 1000px;
+      height: 420px;
+    }
+        #chart2 {
+      width: 100%;   /* 반응형 적용 */
+      max-width: 1000px;
+      height: 420px;
+    }
+        #chart3 {
+      width: 100%;   /* 반응형 적용 */
+      max-width: 1000px;
+      height: 420px;
+    }
+    h2 {
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h2>최근5년간 영업실적</h2>
+  <div id="chart" style="width: 700px;"></div>
+  <script>
+    const el = document.getElementById('chart');
+    const data = {
+      categories: ['2020', '2021', '2022', '2023', '2024'],
+      series: [
+        { name: '수익합계', data: [3853, 4283, 4216, 4726, 5100] },
+        { name: '비용합계', data: [2147, 2213, 2992, 3181, 3014] },
+        { name: '당기순이익', data: [1231, 1451, 837, 1160, 1535] }
+      ]
+    };
+
+    const options = {
+      series: {
+        widthRatio: 0.1,
+        dataLabels: { visible: true, offsetY: -4, fontSize: 12, fontWeight: 'bold' }
+      },
+      legend: {
+        align: 'top',
+        visible: true,
+        showCheckbox: false,
+      },
+      xAxis: { title: '' },
+      yAxis: { title: '' },
+      theme: {
+        series: { colors: ['#2979FF', '#7C4DFF', '#00BFA5'] },
+        chart: { fontFamily: 'Noto Sans KR' },
+      },
+    responsive: {
+    animation: { duration: 500 },
+    rules: [
+      {
+        condition: ({ width: w }) => {
+          return w <= 800;
+        },
+        options: {
+          xAxis: {
+            tick: { interval: 2 },
+            label: { interval: 2 }
+          },
+          legend: {
+            align: 'bottom'
+          }
+        }
+      },
+      {
+        condition: ({ width: w }) => {
+          return w <= 600;
+        },
+        options: {
+          xAxis: {
+            tick: { interval: 6 },
+            label: { interval: 6 }
+          }
+        }
+      },
+      {
+        condition: ({ width: w, height: h }) => {
+          return w <= 500 && h <= 400;
+        },
+        options: {
+          chart: { title: '' },
+          legend: {
+            visible: false
+          },
+          exportMenu: {
+            visible: false
+          }
+        }
+      }
+    ]
+  },    
+      tooltip: { visible: true }
+    };
+
+    toastui.Chart.columnChart({ el, data, options });
+
+
+
+  </script>
+</body>
+</html>
+

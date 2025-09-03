@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Toast UI Line Chart</title>
+  <link rel="stylesheet" href="https://uicdn.toast.com/chart/latest/toastui-chart.min.css" />
+  <script src="https://uicdn.toast.com/chart/latest/toastui-chart.min.js"></script>
+</head>
+<body>
+  <div id="chart" style="width: 800px; height: 400px;"></div>
+
+  <script>
+    const el = document.getElementById('chart');
+    const data = {
+      categories: ['7/12', '8/12', '9/12', '10/12', '11/12', '12/12', '13/12'],
+      series: [
+        {
+          name: '보라색 라인',
+          data: [110, 190, 185, 200, 185, 240, 300]
+        },
+        {
+          name: '하늘색 라인',
+          data: [50, 40, 100, 140, 220, 270, 130]
+        }
+      ]
+    };
+
+    const options = {
+      chart: { width: 800, height: 400 },
+      xAxis: { title: '' },
+      yAxis: { title: '' },
+      theme: {
+        series: { colors: ['#2979FF', '#7C4DFF', '#00BFA5'] },
+        chart: { fontFamily: 'Noto Sans KR' },
+      },
+      series: {
+        spline: false,   // 곡선 형태
+        showDot: false   // 점 표시
+      },
+      legend: {
+        align: 'bottom'
+      }
+    };
+
+    toastui.Chart.lineChart({ el, data, options });
+  </script>
+</body>
+</html>

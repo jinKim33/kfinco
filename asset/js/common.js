@@ -164,7 +164,7 @@ document.querySelectorAll(".btn_move").forEach(function (btn) {
 });
 document.addEventListener("DOMContentLoaded", function () {
   // 레이어 팝업
-  if (document.querySelectorAll(".popup_box").length) {
+  if (document.querySelectorAll(".popup-box").length) {
     popupInit();
   }
 
@@ -178,7 +178,7 @@ var layerPopupFn;
 
 function popupInit(popUpSelector) {
   if (!popUpSelector) {
-    popUpSelector = ".popup_container";
+    popUpSelector = ".popup-container";
   }
 
   const popupEl = document.querySelector(popUpSelector);

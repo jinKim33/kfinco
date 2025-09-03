@@ -456,9 +456,10 @@ component
 
 /*서브비쥬얼*/
 .wrap-visual_sub{
+  margin: 0 auto;
   border-radius:0 10rem 0 0;
   overflow: hidden;
-  max-width:1905px;
+  width:1400px;
   height:60rem;
     .visual_sub-txt{
       .title{
@@ -615,7 +616,6 @@ component
   .tab-content {
     max-width:$desktop;
     margin: 0 auto;
-    padding: 15px;
     display: none;
     &.active {
       display: block;
@@ -844,8 +844,19 @@ component
   background: rgba(0, 0, 0, 0.6);
 }
 
-.popup_box {
-  display: none;
+// .section-inner {
+//   display: none;
+//   height: 100%;
+//   width: 100%;
+//   position: fixed;
+//   top: 0;
+//   bottom: 0;
+//   left: 0;
+//   right: 0;
+//   z-index: 1000;
+//   }
+.popup-box {
+  display: block;
   height: 100%;
   width: 100%;
   position: fixed;
@@ -854,8 +865,7 @@ component
   left: 0;
   right: 0;
   z-index: 1000;
-
-  .popup_container {
+  .popup-container {
     &.xl{
     width: 100rem;
     }
@@ -867,7 +877,7 @@ component
     background: #fff;
   }
 
-  .popup_header {
+  .popup-header {
     margin: 0 4rem;
     .popup_tit {
       display: block;
@@ -880,7 +890,7 @@ component
     }
   }
 
-  .popup_body {
+  .popup-body {
     margin: 0 4rem;
     padding: 3.2rem 0 4rem 0;
     max-height: 63.2rem;
@@ -891,8 +901,43 @@ component
       display: none; // Chrome, Safari, Opera
     }
     .title-box{
+      display:flex;
+      justify-content:space-between;
       padding:2rem;
       background-color:$bluesky01;
+      .title-left{
+        color:$black;
+        @include label(700);
+      }
+      .title-sec{
+        display:flex;
+        justify-content: space-between;
+        align-items: center;
+        .title-item ~ .title-item{margin-left:4rem}
+        .title-dt{
+          position: relative;
+          display: inline-block;
+          padding-left:1.2rem;
+          &::after{
+            position: absolute;
+            left:0;
+            top:50%;
+            transform: translateY(-50%);
+            display: block;
+            content:"";
+            width:0.4rem;
+            height:0.4rem;
+            background-color: $primary;
+          }
+          margin-right:0.8rem;
+          @include body2(400);
+          color:$primary;
+        }
+        .title-dd{
+          color:$black;
+        }
+
+      }
     }
     .pop-table{
       caption{
@@ -912,6 +957,7 @@ component
         border-bottom:1px solid $black;
       }
       td{
+        &:last-child{border-right:0}
         text-align: center;
         padding:1.6rem;
         border-right:1px solid $grayscale-line03;
