@@ -1,8 +1,5 @@
-.sc-ceo-act {
+.wrap-ceo-swiper {
   position: relative;
-  .title {
-    @include page-sub-title01;
-  }
   .default-swiper {
     overflow: hidden;
     .control-box {
@@ -61,61 +58,61 @@
   .list-ceo-act {
       display: flex;
       align-items: center;
+  }
+  .item-ceo-act {
+    min-height: 36rem;
+    border-radius: 1.2rem;
+    overflow: hidden;
+    .link-detail {
+      min-height: inherit;
+      display: block;
     }
-    .item-ceo-act {
-      min-height: 36rem;
-      border-radius: 1.2rem;
-      overflow: hidden;
-      .link-detail {
-        min-height: inherit;
+    .wrap-info-txt {
+      margin-top: 2rem;
+      .ctn-title {
+        @include sub-title02(600);
+        display: -webkit-box;
+        -webkit-line-clamp: 3; 
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .date {
         display: block;
-      }
-      .wrap-info-txt {
         margin-top: 2rem;
-        .ctn-title {
-          @include sub-title02(600);
-          display: -webkit-box;
-          -webkit-line-clamp: 3; 
-          -webkit-box-orient: vertical;
-          overflow: hidden;
-          text-overflow: ellipsis;
-        }
-        .date {
-          display: block;
-          margin-top: 2rem;
-          @include body2(400);
-          color: $grayscale02;
-        }
+        @include body2(400);
+        color: $grayscale02;
       }
-      .more-cnt {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        margin-top: 6.25rem;
-        
-        .btn-more {
-          position: relative;
-          width: 1.6rem;
+    }
+    .more-cnt {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 6.25rem;
+      
+      .btn-more {
+        position: relative;
+        width: 1.6rem;
+        height: 1.6rem;
+        z-index: 10;
+        &:after, &:before {
+          content: '';
+          display: block;
+          position: absolute;
+          background: #aaa;
+          width: .1rem;
           height: 1.6rem;
-          z-index: 10;
-          &:after, &:before {
-            content: '';
-            display: block;
-            position: absolute;
-            background: #aaa;
-            width: .1rem;
-            height: 1.6rem;
-            left: 50%;
-            top: 50%;
-            transform: translate(-50%, -50%);
-          }
-          &::after {
-            width: 1.6rem;
-            height: .1rem;
-          }
+          left: 50%;
+          top: 50%;
+          transform: translate(-50%, -50%);
+        }
+        &::after {
+          width: 1.6rem;
+          height: .1rem;
         }
       }
     }
+  }
 }
 
 
@@ -219,6 +216,8 @@
 .list-ceo-history {
   display: flex;
   flex-direction: column;
+  flex: 80.8rem 0 0;
+  // margin-left: 47.7rem;
   .item-ceo-history {
     display: flex;
     align-items: center;

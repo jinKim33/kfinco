@@ -21,6 +21,7 @@ window.addEventListener("load", function () {
   faq();
   historyScroll();
   anchor();
+  defaultSwiper();
 });
 
 /**
@@ -173,7 +174,6 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 });
 
-
 var layerPopupFn;
 
 function popupInit(popUpSelector) {
@@ -216,7 +216,10 @@ function popupInit(popUpSelector) {
         const popup = document.getElementById(ID);
         if (!popup) return;
 
-        if (popup.style.display !== "none" && getComputedStyle(popup).display !== "none") {
+        if (
+          popup.style.display !== "none" &&
+          getComputedStyle(popup).display !== "none"
+        ) {
           // 열었던 버튼으로 포커스 복귀
           const openClickEle = document.querySelector(".openClickEle");
           if (openClickEle) {
@@ -235,41 +238,39 @@ function popupInit(popUpSelector) {
   }
 }
 
-
 //tab menu
 function tabMenu() {
-// 탭 컨테이너들 모두 선택 (여기서는 .tab-wrap 기준)
-  const tabWraps = document.querySelectorAll('.tab-wrap');
+  // 탭 컨테이너들 모두 선택 (여기서는 .tab-wrap 기준)
+  const tabWraps = document.querySelectorAll(".tab-wrap");
 
   tabWraps.forEach(function (wrap) {
-    const tabs = wrap.querySelectorAll('.tab');
-    const contents = wrap.querySelectorAll('.tab-content');
+    const tabs = wrap.querySelectorAll(".tab");
+    const contents = wrap.querySelectorAll(".tab-content");
 
     tabs.forEach(function (tab) {
-      tab.addEventListener('click', function () {
+      tab.addEventListener("click", function () {
         // 현재 클릭한 탭과 같은 영역 내에서만 작동
 
         // 탭들 active 해제
-        tabs.forEach(t => t.classList.remove('active'));
+        tabs.forEach((t) => t.classList.remove("active"));
 
         // 콘텐츠 active 해제
-        contents.forEach(c => c.classList.remove('active'));
+        contents.forEach((c) => c.classList.remove("active"));
 
         // 클릭한 탭에 active 클래스 추가
-        tab.classList.add('active');
+        tab.classList.add("active");
 
         // 클릭한 탭의 data-tabNumb 속성값 가져오기
-        const targetId = tab.getAttribute('data-tabNumb');
+        const targetId = tab.getAttribute("data-tabNumb");
 
         // 해당 id를 가진 콘텐츠에 active 추가
-        const targetContent = wrap.querySelector('#' + targetId);
+        const targetContent = wrap.querySelector("#" + targetId);
         if (targetContent) {
-          targetContent.classList.add('active');
+          targetContent.classList.add("active");
         }
       });
     });
   });
-
 }
 
 // function tabMenu() {
@@ -399,15 +400,34 @@ function historyScroll() {
 }
 
 function anchor() {
-  const items = document.querySelectorAll('.anc-item');
+  const items = document.querySelectorAll(".anc-item");
 
-  items.forEach(item => {
-    item.addEventListener('click', function () {
+  items.forEach((item) => {
+    item.addEventListener("click", function () {
       // 기존에 active 클래스가 있는 항목에서 제거
-      items.forEach(i => i.classList.remove('active'));
+      items.forEach((i) => i.classList.remove("active"));
 
       // 클릭한 항목에 active 클래스 추가
-      this.classList.add('active');
+      this.classList.add("active");
     });
   });
 }
+
+window.addEventListener("load", function () {});
+
+const defaultSwiper = function () {
+  document.querySelectorAll(".default-swiper").forEach((el) => {
+    new Swiper(el, {
+      slidesPerView: 3,
+      spaceBetween: 24,
+      pagination: {
+        el: el.querySelector(".swiper-pagination"),
+        clickable: true,
+      },
+      navigation: {
+        nextEl: el.querySelector(".swiper-button-next"),
+        prevEl: el.querySelector(".swiper-button-prev"),
+      },
+    });
+  });
+};

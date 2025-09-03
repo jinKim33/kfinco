@@ -434,9 +434,15 @@ footer {
       padding-top:0;
     }
   }  
-
   &.bg-gray{
     background-color: $grayscale06;
+  }
+  .section-inner {
+    &.flex-50 {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
   }
 }
 .section-title{
@@ -448,15 +454,15 @@ footer {
 
 .section-sub{
   .section-inner{
-  max-width:$desktop;
-  margin:0 auto;
-  padding:16rem 0;    
+    max-width:$desktop;
+    margin:0 auto;
+    padding:16rem 0;    
   }
 }
 .section-sub02{
   .section-inner{
-  max-width:$desktop;
-  margin:0 auto;
-  padding:8rem 0;
+    max-width:$desktop;
+    margin:0 auto;
+    padding:8rem 0;
   }
 }
