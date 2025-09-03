@@ -603,6 +603,13 @@ footer .footer-link-area .list-footer-link {
 .section-sub02.bg-gray {
   background-color: #f8f8f8;
 }
+.section-main .section-inner.flex-50,
+.section-sub .section-inner.flex-50,
+.section-sub02 .section-inner.flex-50 {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
 
 .section-title .section-inner {
   max-width: 140rem;
@@ -1216,7 +1223,7 @@ main
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 2rem;
   flex-wrap: wrap;
   align-items: stretch;
 }
@@ -1349,7 +1356,7 @@ main
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 2rem;
   flex-wrap: wrap;
 }
 .list-issued .link-issued {
@@ -1456,7 +1463,7 @@ main
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 2rem;
   flex-wrap: wrap;
   align-items: flex-start;
 }
@@ -2370,17 +2377,13 @@ component
   background-size: 3.2rem 3.2rem;
 }
 
-.sc-ceo-act {
+.wrap-ceo-swiper {
   position: relative;
 }
-.sc-ceo-act .title {
-  font-size: 4.4rem;
-  font-weight: 700;
-}
-.sc-ceo-act .default-swiper {
+.wrap-ceo-swiper .default-swiper {
   overflow: hidden;
 }
-.sc-ceo-act .default-swiper .control-box {
+.wrap-ceo-swiper .default-swiper .control-box {
   width: 12.4rem;
   height: 5.2rem;
   display: flex;
@@ -2390,7 +2393,7 @@ component
   top: 0;
   right: 0;
 }
-.sc-ceo-act .default-swiper .control-box > div {
+.wrap-ceo-swiper .default-swiper .control-box > div {
   position: static;
   display: flex;
   align-items: center;
@@ -2401,52 +2404,52 @@ component
   border: 0.1rem solid #DDDDDD;
   border-radius: 50%;
 }
-.sc-ceo-act .default-swiper .control-box > div::after {
+.wrap-ceo-swiper .default-swiper .control-box > div::after {
   content: "";
   display: block;
   width: 2.4rem;
   height: 2.4rem;
 }
-.sc-ceo-act .default-swiper .swiper-button-prev {
+.wrap-ceo-swiper .default-swiper .swiper-button-prev {
   transform: rotate(180deg);
 }
-.sc-ceo-act .default-swiper .swiper-button-prev::after {
+.wrap-ceo-swiper .default-swiper .swiper-button-prev::after {
   background: url(../images/common/ico_arrow_next_24.svg) no-repeat center/cover;
 }
-.sc-ceo-act .default-swiper .swiper-button-next::after {
+.wrap-ceo-swiper .default-swiper .swiper-button-next::after {
   background: url(../images/common/ico_arrow_next_24.svg) no-repeat center/cover;
 }
-.sc-ceo-act .default-swiper .swiper-button-prev.swiper-button-disabled {
+.wrap-ceo-swiper .default-swiper .swiper-button-prev.swiper-button-disabled {
   transform: rotate(0deg);
   opacity: 1;
 }
-.sc-ceo-act .default-swiper .swiper-button-prev.swiper-button-disabled::after {
+.wrap-ceo-swiper .default-swiper .swiper-button-prev.swiper-button-disabled::after {
   background: url(../images/common/ico_arrow_prev_24.svg) no-repeat center/cover;
 }
-.sc-ceo-act .default-swiper .swiper-button-next.swiper-button-disabled {
+.wrap-ceo-swiper .default-swiper .swiper-button-next.swiper-button-disabled {
   opacity: 1;
 }
-.sc-ceo-act .default-swiper .swiper-button-next.swiper-button-disabled::after {
+.wrap-ceo-swiper .default-swiper .swiper-button-next.swiper-button-disabled::after {
   transform: rotate(180deg);
   background: url(../images/common/ico_arrow_prev_24.svg) no-repeat center/cover;
 }
-.sc-ceo-act .list-ceo-act {
+.wrap-ceo-swiper .list-ceo-act {
   display: flex;
   align-items: center;
 }
-.sc-ceo-act .item-ceo-act {
+.wrap-ceo-swiper .item-ceo-act {
   min-height: 36rem;
   border-radius: 1.2rem;
   overflow: hidden;
 }
-.sc-ceo-act .item-ceo-act .link-detail {
+.wrap-ceo-swiper .item-ceo-act .link-detail {
   min-height: inherit;
   display: block;
 }
-.sc-ceo-act .item-ceo-act .wrap-info-txt {
+.wrap-ceo-swiper .item-ceo-act .wrap-info-txt {
   margin-top: 2rem;
 }
-.sc-ceo-act .item-ceo-act .wrap-info-txt .ctn-title {
+.wrap-ceo-swiper .item-ceo-act .wrap-info-txt .ctn-title {
   font-size: 2.4rem;
   font-weight: 600;
   display: -webkit-box;
@@ -2455,26 +2458,26 @@ component
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.sc-ceo-act .item-ceo-act .wrap-info-txt .date {
+.wrap-ceo-swiper .item-ceo-act .wrap-info-txt .date {
   display: block;
   margin-top: 2rem;
   font-size: 1.6rem;
   font-weight: 400;
   color: #888;
 }
-.sc-ceo-act .item-ceo-act .more-cnt {
+.wrap-ceo-swiper .item-ceo-act .more-cnt {
   display: flex;
   align-items: center;
   justify-content: space-between;
   margin-top: 6.25rem;
 }
-.sc-ceo-act .item-ceo-act .more-cnt .btn-more {
+.wrap-ceo-swiper .item-ceo-act .more-cnt .btn-more {
   position: relative;
   width: 1.6rem;
   height: 1.6rem;
   z-index: 10;
 }
-.sc-ceo-act .item-ceo-act .more-cnt .btn-more:after, .sc-ceo-act .item-ceo-act .more-cnt .btn-more:before {
+.wrap-ceo-swiper .item-ceo-act .more-cnt .btn-more:after, .wrap-ceo-swiper .item-ceo-act .more-cnt .btn-more:before {
   content: "";
   display: block;
   position: absolute;
@@ -2485,7 +2488,7 @@ component
   top: 50%;
   transform: translate(-50%, -50%);
 }
-.sc-ceo-act .item-ceo-act .more-cnt .btn-more::after {
+.wrap-ceo-swiper .item-ceo-act .more-cnt .btn-more::after {
   width: 1.6rem;
   height: 0.1rem;
 }
@@ -2592,6 +2595,7 @@ component
 .list-ceo-history {
   display: flex;
   flex-direction: column;
+  flex: 80.8rem 0 0;
 }
 .list-ceo-history .item-ceo-history {
   display: flex;
@@ -2655,7 +2659,7 @@ component
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 2rem;
   flex-wrap: wrap;
 }
 .list-ideology .item-ideology {
@@ -2757,6 +2761,23 @@ component
   height: 0.4rem;
   border-radius: 50%;
   background-color: #000;
+}
+
+.list-management-rule .item-management-rule {
+  padding: 5.2rem 3.2rem;
+  border-top: 0.1rem solid #ddd;
+  font-size: 2.4rem;
+  font-weight: 500;
+}
+.list-management-rule .item-management-rule:last-child {
+  border-bottom: 0.1rem solid #ddd;
+}
+.list-management-rule .item-management-rule .accent {
+  color: #1065FF;
+}
+.list-management-rule .item-management-rule .desc {
+  margin-left: 3.2rem;
+  font-weight: 500;
 }
 
 /* pagination */
