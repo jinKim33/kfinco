@@ -571,14 +571,31 @@ footer .footer-link-area .list-footer-link {
   background-color: #0D51CC;
 }
 
+.section-wrap {
+  padding: 12rem 0 20rem;
+}
+.section-wrap > div[class^=section-]:last-of-type .section-inner {
+  padding-bottom: 0;
+}
+
 /*section - 서브*/
+.section-main.pd0 .section-inner,
+.section-sub.pd0 .section-inner,
+.section-sub02.pd0 .section-inner {
+  padding: 0;
+}
+.section-main.pb0 .section-inner,
+.section-sub.pb0 .section-inner,
+.section-sub02.pb0 .section-inner {
+  padding-bottom: 0;
+}
 .section-main.bg_gray,
 .section-sub.bg_gray,
 .section-sub02.bg_gray {
   background-color: #f8f8f8;
 }
 
-.section-title .section_inner {
+.section-title .section-inner {
   max-width: 1400px;
   margin: 0 auto;
 }
@@ -1547,6 +1564,17 @@ component
   font-weight: 700;
 }
 .page-sub-title .desc {
+  font-size: 1.8rem;
+  font-weight: 400;
+  margin-top: 40px;
+}
+
+.page-sub-title02 .title {
+  font-size: 3.2rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.page-sub-title02 .desc {
   font-size: 1.8rem;
   font-weight: 400;
   margin-top: 40px;
