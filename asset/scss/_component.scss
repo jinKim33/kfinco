@@ -1445,3 +1445,9 @@ component
     gap: 6rem;
   }
 }
+ 
+/* link-txt */ 
+.link-txt {
+  color: $primary;
+  text-decoration: underline;
+}
