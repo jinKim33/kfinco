@@ -210,6 +210,28 @@ component
   }
 }
 
+.btn-preview, .btn-file-download{
+  gap: .8rem;
+  &::before {
+    content: '';
+    display: block;
+    width: 14px;
+    height: 14px;
+  }
+}
+
+.btn-preview {
+  &::before {
+    background: url(../images/common/ico_search_black.svg) no-repeat center / cover;
+  }
+}
+
+.btn-file-download{
+  &::before {
+    background: url(../images/common/ico_download_14.svg) no-repeat center / cover;
+  }
+}
+
 // .fin-btn {
 //   display: inline-flex;
 //   align-items: center;
@@ -916,7 +938,70 @@ component
       margin-top: 2rem;
     }
   }
-  
+  &.type-line {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2rem;
+    .accordion-box {
+      flex: 1 1 47rem;
+      border-radius: 0;
+      border: 1px solid $black;
+      border-width: .1rem 0;
+      .accordion-title {
+        display: flex;
+        justify-content: space-between;
+        padding: 3.35rem 4rem;
+        border-bottom: .1rem solid $grayscale-line03;
+        background-color: transparent;
+        .label {
+          margin: 0;
+          @include body1(700);
+        }
+        .btn-more {
+          display: block;
+          width: 24px;
+          height: 24px;
+          background: url(../images/common/ico_arrow_down_24.svg)no-repeat center / cover;
+          transition: .3s linear;
+        }
+      }
+      .accordion-cont {
+        background: transparent;
+        padding: 2rem 4rem;
+        .list-line-acco {
+          > li {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            min-height: 4.8rem;
+            margin-bottom: 0;
+            .name {
+              flex: 1 1 35.4rem ;
+            }
+          }
+        }
+        .file-actions {
+          display: flex;
+          align-items: center;
+          gap: 1.6rem;
+        }
+      }
+      &.active {
+        .accordion-title {
+          color: $black;
+          background: transparent;
+          .btn-more {
+            transform: rotate(180deg);
+          }
+        }
+      }
+      & + .accordion-box {
+        margin-top: 0;
+      }
+    }
+    
+  }
 }
  
  /*팝업*/
@@ -1176,3 +1261,5 @@ component
     gap: 6rem;
   }
 }
+
+
