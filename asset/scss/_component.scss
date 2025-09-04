@@ -892,6 +892,7 @@ component
       @include sub-title02(600);
       padding: 4rem  6rem;
       background-color: $grayscale09;
+      cursor: pointer;
       .label{
         display:inline-block;
         margin-right: 2.4rem;
@@ -925,6 +926,7 @@ component
       }
     }
     .accordion-cont{
+      display: none;
       padding:4rem 6rem;
       background:$grayscale09;
       ul{
