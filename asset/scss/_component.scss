@@ -154,10 +154,84 @@ component
   }
   &.small{ 
     @include button-small();
+    gap: 1.2rem;
+    &.download {
+      &::before {
+        content: '';
+        display: block; 
+        width: 18px;
+        height: 18px;
+        background: url(../images/common/ico_download_14.svg) no-repeat center / cover;
+      }
+    }
+    &.share {
+      &::before {
+        content: '';
+        display: block; 
+        width: 18px;
+        height: 18px;
+        background: url(../images/common/ico_share_16.svg)no-repeat center / cover;
+      }
+    }
+    &.search {
+      &::before {
+        content: '';
+        display: block; 
+        width: 18px;
+        height: 18px;
+        background: url(../images/common/ico_search_black.svg) no-repeat center / cover;
+      }
+    }
+    &.preview {
+      &::before {
+        content: '';
+        display: block; 
+        width: 18px;
+        height: 18px;
+        background: url(../images/common/ico_search_black.svg) no-repeat center / cover;
+      }
+    }
     // &.ico-download:after{width:1.6rem;height:1.6rem}  
   }
   &.xsmall{ 
     @include button-xsmall();
+    gap: .8rem;
+    &.download {
+      &::before {
+        content: '';
+        display: block; 
+        width: 14px;
+        height: 14px;
+        background: url(../images/common/ico_download_14.svg) no-repeat center / cover;
+      }
+    }
+    &.share {
+      &::before {
+        content: '';
+        display: block; 
+        width: 14px;
+        height: 14px;
+        background: url(../images/common/ico_share_16.svg)no-repeat center / cover;
+      }
+    }
+    &.search {
+      &::before {
+        content: '';
+        display: block; 
+        width: 14px;
+        height: 14px;
+        background: url(../images/common/ico_search_black.svg) no-repeat center / cover;
+      }
+    }
+    &.preview {
+      &::before {
+        content: '';
+        display: block; 
+        width: 14px;
+        height: 14px;
+        background: url(../images/common/ico_search_black.svg) no-repeat center / cover;
+      }
+    }
     // &.ico-download:after{width:1.4rem;height:1.4rem}      
   }   
 }
@@ -207,34 +281,6 @@ component
   &.white{
     border-color:$white;
     color:$white;
-  }
-}
-
-.btn-preview, .btn-file-download, .btn-road-view, .btn-share{
-  gap: .8rem;
-  &::before {
-    content: '';
-    display: block; 
-    width: 14px;
-    height: 14px;
-  }
-}
-
-.btn-preview, .btn-road-view {
-  &::before {
-    background: url(../images/common/ico_search_black.svg) no-repeat center / cover;
-  }
-}
-
-.btn-share {
-  &::before {
-    background: url(../images/common/ico_share_16.svg)no-repeat center / cover;
-  }
-}
-
-.btn-file-download{
-  &::before {
-    background: url(../images/common/ico_download_14.svg) no-repeat center / cover;
   }
 }
 // .fin-btn {
@@ -382,11 +428,11 @@ component
   }
   .column-right {
     margin-left: auto;
-    .wrap-btn {
-      display: flex;
-      align-items: center;
-      gap: 1.6rem;
-    }
+    // .wrap-btn {
+    //   display: flex;
+    //   align-items: center;
+    //   gap: 1.6rem;
+    // }
   }
 }
 
