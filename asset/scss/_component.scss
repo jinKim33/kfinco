@@ -210,6 +210,27 @@ component
   }
 }
 
+.btn-preview, .btn-file-download{
+  gap: .8rem;
+  &::before {
+    content: '';
+    display: block;
+    width: 14px;
+    height: 14px;
+  }
+}
+
+.btn-preview {
+  &::before {
+    background: url(../images/common/ico_search_black.svg) no-repeat center / cover;
+  }
+}
+
+.btn-file-download{
+  &::before {
+    background: url(../images/common/ico_download_14.svg) no-repeat center / cover;
+  }
+}
 // .fin-btn {
 //   display: inline-flex;
 //   align-items: center;
@@ -376,6 +397,9 @@ component
 
 // 페이지 서브 타이틀
 .page-sub-title {
+  & ~ .page-sub-title02{
+    margin-top:6rem
+  }
   .title {
     @include page-sub-title01();
   }
@@ -393,7 +417,7 @@ component
   }
   .desc {
     @include body1(400);
-    margin-top: 4rem;
+    margin-top: 3.2rem;
   }
 }
 
@@ -404,7 +428,7 @@ component
   }
   .desc {
     @include body1(400);
-    margin-top: 4rem;
+    margin-top: 2.4rem;
   }
 }
 
@@ -914,6 +938,78 @@ component
   
 }
  
+/*아코디언faq - 가입및 출자*/
+.accFaq-box ~  .accFaq-box{margin-top: 1.2rem;}
+.accFaq-area{
+  .accFaq-box{
+    overflow: hidden;
+    border-radius:1.2rem;
+    border:1px solid $grayscale-line05;
+    &.active{
+      .accFaq-title{
+      .more::after{
+      transform: translate3d(-50%, -50%, 0);
+      }
+      }
+
+    }
+  .accFaq-title{
+    position: relative;
+    display: flex;
+    justify-content: start;
+    align-items:start;    
+    padding:2.4rem 6rem;
+    .label{
+      width:2.4rem;
+      height:2.4rem;      
+      margin-right:3rem;      
+      display: inline-block;
+      background:url('../images/sub/ico_question.svg')no-repeat  center/ 1.8rem auto; 
+    }
+    .accFaq-txt{
+      @include label(600);
+    }
+    .more{
+      position: absolute;
+      right:0;
+      top:0;
+      width: 12rem;
+      height:100%;
+      outline:none;    
+      &::after{
+      content:"";
+      position: absolute;
+      top:50%;
+      left:50%; 
+      display: block;
+      transform: translate3d(-50%, -50%, 0) rotate(180deg);
+      width:2.4rem;
+      height:2.4rem;
+      background:url('../images/sub/ico_arrow_faq.svg')no-repeat  center/ 2.1rem auto ; 
+    }
+  }
+  }
+  .accFaq-cont{
+    display: flex;
+    justify-content: start;
+    align-items:start;
+    padding:4rem 6rem;
+    background:$bluesky01;
+      .answer{
+        margin-right:3rem;
+        display: inline-block;
+        width:2.4rem;
+        height:2.4rem;
+        background:url('../images/sub/ico_answer.svg')no-repeat  center/ 2.4rem auto; 
+      }
+      .accFaq-txt{
+        display: inline-block;
+        line-height: 1.75;
+      }
+  } 
+} 
+}
+
  /*팝업*/
  .dimmed {
   background:rgba(0, 0, 0, 0.6);

@@ -1907,6 +1907,24 @@ component
   color: #fff;
 }
 
+.btn-preview, .btn-file-download {
+  gap: 0.8rem;
+}
+.btn-preview::before, .btn-file-download::before {
+  content: "";
+  display: block;
+  width: 14px;
+  height: 14px;
+}
+
+.btn-preview::before {
+  background: url(../images/common/ico_search_black.svg) no-repeat center/cover;
+}
+
+.btn-file-download::before {
+  background: url(../images/common/ico_download_14.svg) no-repeat center/cover;
+}
+
 .fin-btn-plus {
   display: inline-flex;
   align-items: center;
@@ -1976,6 +1994,9 @@ component
   font-weight: 700;
 }
 
+.page-sub-title ~ .page-sub-title02 {
+  margin-top: 6rem;
+}
 .page-sub-title .title {
   font-size: 4.4rem;
   font-weight: 700;
@@ -1994,7 +2015,7 @@ component
 .page-sub-title02 .desc {
   font-size: 1.8rem;
   font-weight: 400;
-  margin-top: 4rem;
+  margin-top: 3.2rem;
 }
 
 .page-sub-sub-title .title {
@@ -2004,7 +2025,7 @@ component
 .page-sub-sub-title .desc {
   font-size: 1.8rem;
   font-weight: 400;
-  margin-top: 4rem;
+  margin-top: 2.4rem;
 }
 
 /* 검색 박스 */
@@ -2475,6 +2496,75 @@ component
   margin-bottom: 0;
 }
 
+/*아코디언faq - 가입및 출자*/
+.accFaq-box ~ .accFaq-box {
+  margin-top: 1.2rem;
+}
+
+.accFaq-area .accFaq-box {
+  overflow: hidden;
+  border-radius: 1.2rem;
+  border: 1px solid #AAA9BC;
+}
+.accFaq-area .accFaq-box.active .accFaq-title .more::after {
+  transform: translate3d(-50%, -50%, 0);
+}
+.accFaq-area .accFaq-box .accFaq-title {
+  position: relative;
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  padding: 2.4rem 6rem;
+}
+.accFaq-area .accFaq-box .accFaq-title .label {
+  width: 2.4rem;
+  height: 2.4rem;
+  margin-right: 3rem;
+  display: inline-block;
+  background: url("../images/sub/ico_question.svg") no-repeat center/1.8rem auto;
+}
+.accFaq-area .accFaq-box .accFaq-title .accFaq-txt {
+  font-size: 2rem;
+  font-weight: 600;
+}
+.accFaq-area .accFaq-box .accFaq-title .more {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 12rem;
+  height: 100%;
+  outline: none;
+}
+.accFaq-area .accFaq-box .accFaq-title .more::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  transform: translate3d(-50%, -50%, 0) rotate(180deg);
+  width: 2.4rem;
+  height: 2.4rem;
+  background: url("../images/sub/ico_arrow_faq.svg") no-repeat center/2.1rem auto;
+}
+.accFaq-area .accFaq-box .accFaq-cont {
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  padding: 4rem 6rem;
+  background: #F6F8FC;
+}
+.accFaq-area .accFaq-box .accFaq-cont .answer {
+  margin-right: 3rem;
+  display: inline-block;
+  width: 2.4rem;
+  height: 2.4rem;
+  background: url("../images/sub/ico_answer.svg") no-repeat center/2.4rem auto;
+}
+.accFaq-area .accFaq-box .accFaq-cont .accFaq-txt {
+  display: inline-block;
+  line-height: 1.75;
+}
+
 /*팝업*/
 .dimmed {
   background: rgba(0, 0, 0, 0.6);
@@ -2611,6 +2701,107 @@ component
   height: 1.8rem;
   background: url("../images/common/ico_popup_close.svg") no-repeat center center;
   background-size: 3.2rem 3.2rem;
+}
+
+/* pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+}
+.pagination .list-pagination {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.pagination .list-pagination > li .page.active {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #fff;
+  background-color: #464555;
+}
+.pagination .list-pagination [class^=btn] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #F3F3F3;
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: 18px 18px;
+}
+.pagination .list-pagination .btn-go-first {
+  background-image: url(../images/common/ico_arrow_left_double_18.svg);
+  margin-right: -16px;
+}
+.pagination .list-pagination .btn-go-last {
+  background-image: url(../images/common/ico_arrow_right_double_18.svg);
+  margin-left: -16px;
+}
+.pagination .list-pagination .btn-prev {
+  background-image: url(../images/common/ico_arrow_left_18.svg);
+}
+.pagination .list-pagination .btn-next {
+  background-image: url(../images/common/ico_arrow_right_18.svg);
+}
+
+/* list */
+.list-bullet > li {
+  position: relative;
+  padding-left: 1.6rem;
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+.list-bullet > li + li {
+  margin-top: 1.6rem;
+}
+.list-bullet > li::before {
+  content: "";
+  position: absolute;
+  left: 0.4rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: block;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background-color: #000;
+}
+
+.list-num {
+  counter-reset: num;
+}
+.list-num > li {
+  counter-increment: num;
+  position: relative;
+  padding-left: 2rem;
+}
+.list-num > li + li {
+  margin-top: 1.6rem;
+}
+.list-num > li::before {
+  content: counter(num) ". ";
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* rough-line-box */
+.box-rough-line {
+  padding: 6rem;
+  border-radius: 2rem;
+  border: 0.6rem solid #F2F2F2;
+}
+.box-rough-line.flex {
+  display: flex;
+  align-items: flex-start;
+  gap: 6rem;
 }
 
 .wrap-ceo-swiper {
@@ -2977,29 +3168,8 @@ component
   font-weight: 700;
 }
 
-.list-bullet > li {
-  position: relative;
-  padding-left: 1.6rem;
-  font-size: 1.8rem;
-  font-weight: 400;
-}
-.list-bullet > li + li {
-  margin-top: 1.6rem;
-}
-.list-bullet > li::before {
-  content: "";
-  position: absolute;
-  left: 0.4rem;
-  top: 50%;
-  transform: translateY(-50%);
-  display: block;
-  width: 0.4rem;
-  height: 0.4rem;
-  border-radius: 50%;
-  background-color: #000;
-}
-
 .list-management-rule .item-management-rule {
+  display: flex;
   padding: 5.2rem 3.2rem;
   border-top: 0.1rem solid #ddd;
   font-size: 2.4rem;
@@ -3016,50 +3186,44 @@ component
   font-weight: 500;
 }
 
-/* pagination */
-.pagination {
-  display: flex;
-  justify-content: center;
-  margin-top: 80px;
+.box-rough-line .txt-area {
+  flex-shrink: 1;
 }
-.pagination .list-pagination {
-  display: flex;
-  align-items: center;
-  gap: 28px;
+.box-rough-line .txt-area .top {
+  padding-bottom: 3.2rem;
+  border-bottom: 0.1rem solid #ddd;
 }
-.pagination .list-pagination > li .page.active {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  color: #fff;
-  background-color: #464555;
+.box-rough-line .txt-area .top .manage-rule-txt {
+  font-size: 3.2rem;
+  font-weight: 700;
 }
-.pagination .list-pagination [class^=btn] {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background-color: #F3F3F3;
-  background-position: 50% 50%;
-  background-repeat: no-repeat;
-  background-size: 18px 18px;
+.box-rough-line .txt-area .top .desc {
+  line-height: 1.6;
+  margin-top: 2rem;
 }
-.pagination .list-pagination .btn-go-first {
-  background-image: url(../images/common/ico_arrow_left_double_18.svg);
-  margin-right: -16px;
+.box-rough-line .txt-area .bottom {
+  margin-top: 3.2rem;
 }
-.pagination .list-pagination .btn-go-last {
-  background-image: url(../images/common/ico_arrow_right_double_18.svg);
-  margin-left: -16px;
+.box-rough-line .txt-area .bottom .wrap-sign {
+  margin-top: 3.2rem;
 }
-.pagination .list-pagination .btn-prev {
-  background-image: url(../images/common/ico_arrow_left_18.svg);
+.box-rough-line .txt-area .bottom .wrap-sign span {
+  display: block;
+  text-align: right;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #666;
 }
-.pagination .list-pagination .btn-next {
-  background-image: url(../images/common/ico_arrow_right_18.svg);
+.box-rough-line .txt-area .bottom .wrap-sign .date {
+  margin-top: 0.8rem;
+}
+.box-rough-line .img-area {
+  width: 36rem;
+  border-radius: 2rem;
+  overflow: hidden;
+}
+.box-rough-line .img-area img {
+  object-fit: cover;
+  width: 100%;
+  height: auto;
 }
