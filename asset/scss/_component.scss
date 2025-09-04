@@ -1284,11 +1284,22 @@ component
         }
         .title-dd{
           color:$black;
+          &:not(:last-child) {
+             &::after {
+              content: '';
+              display: inline-block;
+              width: 1px;
+              height: 1.2rem;
+              background-color: #ccc;
+              margin: 0 2rem;
+            }
+          }
         }
 
       }
     }
     .pop-table{
+      margin-top: 3.2rem;
       caption{
         position: absolute;
         width: .1rem;
@@ -1444,6 +1455,13 @@ component
   }
 }
 
+.list-dash {
+  > li {
+    & + li {
+      margin-top: .8rem;
+    }
+  }
+}
 /* rough-line-box */
 
 .box-rough-line {

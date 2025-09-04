@@ -54,8 +54,15 @@
         }
       } 
     }
-    .txt {
+  }
+}
 
-    }
+.reference {
+  display: flex;
+  align-items: flex-start;
+  gap: 3.2rem;
+  margin-top: 3.2rem;
+  .list-dash {
+    margin-top: 1rem;
   }
 }
