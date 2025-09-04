@@ -407,10 +407,12 @@ component
 }
 
 // 페이지 서브 타이틀
+
 .page-sub-title {
   & ~ .page-sub-title02{
     margin-top:6rem
   }
+  & ~ .tab-wrap{margin-top: 6rem;}
   .title {
     @include page-sub-title01();
   }
