@@ -3,3 +3,30 @@
 사업 
 
 ************************************************************************************ */ 
+
+.wrap-building-info {
+  display: flex;
+  align-items: stretch;
+  .box-fin-building {
+    height: 60rem;
+    overflow: hidden;
+    flex: 1 1 51%;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+  .table-wrap {
+    flex: 1 1 49%;
+    .table {
+      td {
+        padding: 1.6rem;
+        @include body2;
+      }
+      .al {
+        text-align: left;
+      }
+    }
+  }
+}
