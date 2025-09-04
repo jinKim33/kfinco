@@ -1005,7 +1005,7 @@ component
     .accordion-box {
       flex: 1 1 47rem;
       border-radius: 0;
-      border: 1px solid $black;
+      border: .1rem solid $black;
       border-width: .1rem 0;
       .accordion-title {
         display: flex;
@@ -1019,8 +1019,8 @@ component
         }
         .btn-more {
           display: block;
-          width: 24px;
-          height: 24px;
+          width: 2.4rem;
+          height: 2.4rem;
           background: url(../images/common/ico_arrow_down_24.svg)no-repeat center / cover;
           transition: .3s linear;
         }
@@ -1060,6 +1060,59 @@ component
       }
     }
     
+  }
+  &.type-list {
+    border-top: .1rem solid $black;
+    border-width: .1rem 0;
+    .accordion-box {
+      border-radius: 0;
+      border-bottom: .1rem solid $grayscale-line04;
+      .accordion-title {
+        background-color: transparent;
+        display: flex;
+        justify-content: space-between;
+        padding: 2.4rem 4rem;
+        .title {
+          margin: 0;
+          @include body1(600);
+          color: $black;
+        }
+        .more{
+          &::before,
+          &::after{
+            width: 1.4rem;
+            height: 0.2rem;
+          }    
+        }
+      }
+      .accordion-cont {
+        border-bottom: .1rem solid $black;
+        background: transparent;
+        .cnt-detail {
+          .img-box {
+            width: 40rem;
+            height: auto;
+          }
+          display: flex;
+          gap: 6rem;
+          align-items: center;
+        }
+      }
+      &.active {
+        .accordion-title {
+          background-color: $bluesky01;
+        }
+        .more{
+          &::before,
+          &::after{
+            background-color:$black;
+          }
+          &::after{
+            transform: translate3d(-50%, -50%, 0);
+          }            
+        }
+      }
+    }
   }
 }
  
