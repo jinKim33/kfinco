@@ -1314,6 +1314,16 @@ component
 
       }
     }
+    .pop-txt {
+      @include body1();
+      line-height: 1.6;
+    }
+    .btn-area {
+      margin-top: 4rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
   }
 
   .popup_footer {
@@ -1335,6 +1345,7 @@ component
       background: url("../images/common/ico_popup_close.svg") no-repeat center center;
       background-size: 3.2rem 3.2rem;
     }
+
   }
 }
 
