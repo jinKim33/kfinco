@@ -693,6 +693,7 @@ component
 
 .table-wrap{
   .table{
+    border-top: .1rem solid $black;
     caption{
       position: absolute;
       width: .1rem;
