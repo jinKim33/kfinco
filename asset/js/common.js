@@ -239,57 +239,72 @@ function popupInit(popUpSelector) {
 }
 
 //tab menu
+// function tabMenu() {
+//   // 탭 컨테이너들 모두 선택 (여기서는 .tab-wrap 기준)
+//   const tabWraps = document.querySelectorAll(".tab-wrap");
+
+//   tabWraps.forEach(function (wrap) {
+//     const tabs = wrap.querySelectorAll(".tab");
+//     const contents = wrap.querySelectorAll(".tab-content");
+
+//     tabs.forEach(function (tab) {
+//       tab.addEventListener("click", function () {
+//         // 현재 클릭한 탭과 같은 영역 내에서만 작동
+
+//         // 탭들 active 해제
+//         tabs.forEach((t) => t.classList.remove("active"));
+
+//         // 콘텐츠 active 해제
+//         contents.forEach((c) => c.classList.remove("active"));
+
+//         // 클릭한 탭에 active 클래스 추가
+//         tab.classList.add("active");
+
+//         // 클릭한 탭의 data-tabNumb 속성값 가져오기
+//         const targetId = tab.getAttribute("data-tabNumb");
+
+//         // 해당 id를 가진 콘텐츠에 active 추가
+//         const targetContent = wrap.querySelector("#" + targetId);
+//         if (targetContent) {
+//           targetContent.classList.add("active");
+//         }
+//       });
+//     });
+//   });
+// }
+
 function tabMenu() {
-  // 탭 컨테이너들 모두 선택 (여기서는 .tab-wrap 기준)
   const tabWraps = document.querySelectorAll(".tab-wrap");
 
-  tabWraps.forEach(function (wrap) {
-    const tabs = wrap.querySelectorAll(".tab");
-    const contents = wrap.querySelectorAll(".tab-content");
+  tabWraps.forEach((wrap) => {
+    const tabGroups = wrap.querySelectorAll(".tabs");
 
-    tabs.forEach(function (tab) {
-      tab.addEventListener("click", function () {
-        // 현재 클릭한 탭과 같은 영역 내에서만 작동
+    tabGroups.forEach((tabsContainer) => {
+      const tabs = tabsContainer.querySelectorAll(".tab");
 
-        // 탭들 active 해제
-        tabs.forEach((t) => t.classList.remove("active"));
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", (e) => {
+          e.stopPropagation();
 
-        // 콘텐츠 active 해제
-        contents.forEach((c) => c.classList.remove("active"));
+          const targetId = tab.dataset.tabnumb;
 
-        // 클릭한 탭에 active 클래스 추가
-        tab.classList.add("active");
+          tabs.forEach((t) => t.classList.remove("active"));
+          tab.classList.add("active");
 
-        // 클릭한 탭의 data-tabNumb 속성값 가져오기
-        const targetId = tab.getAttribute("data-tabNumb");
+          const targetContent = document.getElementById(targetId);
+          if (!targetContent) return;
 
-        // 해당 id를 가진 콘텐츠에 active 추가
-        const targetContent = wrap.querySelector("#" + targetId);
-        if (targetContent) {
+          const siblingContents = Array.from(
+            targetContent.parentElement.children
+          ).filter((el) => el.classList.contains("tab-content"));
+
+          siblingContents.forEach((c) => c.classList.remove("active"));
           targetContent.classList.add("active");
-        }
+        });
       });
     });
   });
 }
-
-// function tabMenu() {
-//   const tabs = document.querySelectorAll(".tab");
-//   const contents = document.querySelectorAll(".tab-content");
-
-//   tabs.forEach((tab) => {
-//     tab.addEventListener("click", () => {
-//       // 탭 활성화 변경
-//       tabs.forEach((t) => t.classList.remove("active"));
-//       tab.classList.add("active");
-
-//       // 콘텐츠 활성화 변경
-//       contents.forEach((c) => c.classList.remove("active"));
-//       const target = document.getElementById(tab.dataset.tab);
-//       target.classList.add("active");
-//     });
-//   });
-// }
 
 //FAQ
 function faq() {

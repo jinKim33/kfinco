@@ -210,19 +210,25 @@ component
   }
 }
 
-.btn-preview, .btn-file-download{
+.btn-preview, .btn-file-download, .btn-road-view, .btn-share{
   gap: .8rem;
   &::before {
     content: '';
-    display: block;
+    display: block; 
     width: 14px;
     height: 14px;
   }
 }
 
-.btn-preview {
+.btn-preview, .btn-road-view {
   &::before {
     background: url(../images/common/ico_search_black.svg) no-repeat center / cover;
+  }
+}
+
+.btn-share {
+  &::before {
+    background: url(../images/common/ico_share_16.svg)no-repeat center / cover;
   }
 }
 
@@ -376,6 +382,11 @@ component
   }
   .column-right {
     margin-left: auto;
+    .wrap-btn {
+      display: flex;
+      align-items: center;
+      gap: 1.6rem;
+    }
   }
 }
 
