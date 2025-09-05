@@ -484,6 +484,10 @@ component
     margin-top: 2.4rem;
     @include page-title();
   }
+  .desc {
+    @include sub-title02(400);
+    margin-top: 4rem;
+  }
 }
 
 // 페이지 서브 타이틀
