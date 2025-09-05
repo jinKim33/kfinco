@@ -505,6 +505,7 @@ component
   .desc {
     @include body1(400);
     margin-top: 4rem;
+    line-height: 1.6;
   }
 }
 
@@ -520,6 +521,7 @@ component
   .desc {
     @include body1(400);
     margin-top: 3.2rem;
+    line-height: 1.6;
   }
 }
 
@@ -634,13 +636,16 @@ component
     @include sub-title02();
     .anc-item {
       flex: 1;
-      padding: 3.2rem 2rem;
+      padding: 3.2rem 0.1rem;
       min-height: 9.2rem;
       box-sizing: border-box;
       text-align: center;
       background-color: $white;
       height: 2.9rem;
       color: $grayscale02;
+      &.pdlr0 {
+        padding: 3.2rem 0rem;
+      }
       &.active {
         background-color: $primary;
         color: $white;
@@ -1196,7 +1201,6 @@ component
         .file-actions {
           display: flex;
           align-items: center;
-          gap: 1.6rem;
         }
       }
       &.active {
@@ -1683,6 +1687,13 @@ component
   }
 }
 
+/*small-font*/
+.small-txt {
+  display: block;
+  color: $grayscale05;
+  @include body2(400);
+}
+
 /* link-txt */
 .link-txt {
   color: $primary;
@@ -1726,4 +1737,12 @@ component
   .box-line-right {
     margin-left: auto;
   }
+}
+
+/* chart */
+.chart-box {
+  padding: 4rem;
+  width: 100%;
+  max-width: 1400px;
+  aspect-ratio: 1400 / 470; /* 2.9787:1 */
 }

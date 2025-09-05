@@ -5,6 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>공시 > 경영실적 > 사업현황 및 실적</title>
     <script src="../asset/js/head.js"></script>
+    <script src="../asset/js/chart.js"></script>
+    <script src="https://uicdn.toast.com/chart/latest/toastui-chart.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://uicdn.toast.com/chart/latest/toastui-chart.min.css" />
   </head>
   <body>
     <header class="header">
@@ -383,6 +388,7 @@
                       <span class="sub-txt">(단위 : 억원)</span>
                     </div>
                   </div>
+                  <div class="chart-box" id="chart"></div>
                   <div class="table-wrap">
                     <table class="table">
                       <caption>
@@ -572,6 +578,7 @@
                       </div>
                     </div>
                   </div>
+                  <div class="chart-box" id="revenue"></div>
                   <div class="table-wrap">
                     <table class="table">
                       <caption>

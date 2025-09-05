@@ -5,10 +5,10 @@ commmon
 ************************************************************************************ */
 .blind {
   position: absolute;
-  width: .1rem;
-  height: .1rem;
-  overflow: hidden; 
-  margin: -.1rem;
+  width: 0.1rem;
+  height: 0.1rem;
+  overflow: hidden;
+  margin: -0.1rem;
   clip: rect(0 0 0 0);
 }
 
@@ -16,20 +16,20 @@ commmon
   font-weight: 700;
 }
 
-.mx-100p{
-  max-width:100%!important;
+.mx-100p {
+  max-width: 100% !important;
 }
 
-.pb0{
-  padding-bottom: 0!important;
+.pb0 {
+  padding-bottom: 0 !important;
 }
 
-.text-center{
-  text-align: center!important;
+.text-center {
+  text-align: center !important;
 }
-.text-left{
-  text-align: left!important;
+.text-left {
+  text-align: left !important;
 }
-.border-bottom0{
+.border-bottom0 {
   border-bottom: 0;
 }

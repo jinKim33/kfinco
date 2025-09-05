@@ -2,7 +2,7 @@
 
 사업 
 
-************************************************************************************ */ 
+************************************************************************************ */
 
 .wrap-building-info {
   display: flex;
@@ -52,7 +52,7 @@
           background-color: #ccc;
           margin: 0 1.6rem;
         }
-      } 
+      }
     }
   }
 }
@@ -64,5 +64,78 @@
   margin-top: 3.2rem;
   .list-dash {
     margin-top: 1rem;
+  }
+}
+
+.num-list {
+  ul {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    li {
+      padding: 4rem 6rem;
+      flex: 1;
+      border: 1px solid $grayscale-line04;
+      border-left: 0;
+      &:last-child {
+        border-right: 0;
+      }
+      height: 21.6rem;
+      .num-list-count {
+        color: $primary;
+        @include title(700);
+      }
+      .num-list-tit {
+        @include sub-title02(600);
+        margin-top: 2rem;
+        color: $black;
+        line-height: 1.4;
+        .small-txt {
+          margin-top: 1.2rem;
+        }
+      }
+    }
+  }
+}
+
+.box-blue {
+  padding: 6rem;
+  background: $bluesky01;
+  &.summary {
+    ul {
+      display: flex;
+      gap: 4rem;
+      li {
+        border: 1px solid $grayscale-line03;
+        .summary-tit {
+          @include body1(400);
+          padding: 2.4rem 3rem;
+          display: flex;
+          justify-self: start;
+          align-items: center;
+          .tit {
+            position: relative;
+            display: block;
+            padding: 0 3rem;
+            &:last-child::after {
+              display: none;
+            }
+            &::after {
+              position: absolute;
+              right: 0;
+              top: 0.4rem;
+              display: block;
+              content: '';
+              width: 1px;
+              height: 1.2rem;
+              background: $grayscale12;
+            }
+          }
+        }
+        .summary-cont {
+          padding: 2.4rem 3rem 4.8rem;
+        }
+      }
+    }
   }
 }
