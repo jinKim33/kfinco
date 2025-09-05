@@ -258,6 +258,10 @@ component
     background-color: $secondary01;
     color: $white;
   }
+    &.gray{
+    background-color:$grayscale10;
+    color:$secondary01;
+  }
 }
 .btn-line{
   border:.1rem solid ;
@@ -721,6 +725,30 @@ component
         }
       }
     }
+    &.tab-topline{
+      .tab{
+        flex:1;
+        padding:2.8rem 3rem;
+        text-align:center;
+        color:$grayscale02;
+        @include sub-title02();
+        line-height: 1.4;
+        height: 9rem;
+        border-left:1px solid $grayscale-line04;
+        border-top: 1px solid $grayscale-line04;
+        border-bottom: 1px solid $grayscale-line04;
+        box-sizing: border-box;
+        &.active{
+          border-top:3px solid $primary;
+          border-bottom: 0;
+        }
+        &:last-child{
+          border-right:1px solid $grayscale-line04;
+        }
+      }
+    }
+
+
   }
   .tab-content {
     max-width:$desktop;
@@ -1615,3 +1643,34 @@ component
   border-radius: 1.2rem;
   padding: 3.45rem 6rem;
 } 
+
+
+/*box-line*/
+.box-line{
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding:4.2rem 6rem;
+  border: 6px solid $grayscale11;
+  .box-line-img{
+    width: 6.4rem;
+    height: 6.4rem;
+    margin-right: 6rem;
+    img{
+      width: 100%;
+    }
+  }
+  .box-line-txt{
+    .tit{
+      color:&black;
+      @include sub-title02(600);
+      line-height: 1.4;
+    }
+    .txt{
+      margin-top: 1.2rem;
+      color:$grayscale05;
+      @include body2(500);
+    }
+  }
+  .box-line-right{margin-left: auto;}
+}
