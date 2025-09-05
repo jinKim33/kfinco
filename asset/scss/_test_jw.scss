@@ -18,8 +18,8 @@
         justify-content: center;
         width: 5.2rem;
         height: 5.2rem;
-        margin-top: 0;   
-        border: .1rem solid #DDDDDD;
+        margin-top: 0;
+        border: 0.1rem solid #dddddd;
         border-radius: 50%;
         &::after {
           content: '';
@@ -32,32 +32,36 @@
     .swiper-button-prev {
       transform: rotate(180deg);
       &::after {
-        background: url(../images/common/ico_arrow_next_24.svg) no-repeat center / cover;
+        background: url(../images/common/ico_arrow_next_24.svg) no-repeat center /
+          cover;
       }
     }
     .swiper-button-next {
       &::after {
-        background: url(../images/common/ico_arrow_next_24.svg) no-repeat center / cover;
+        background: url(../images/common/ico_arrow_next_24.svg) no-repeat center /
+          cover;
       }
     }
     .swiper-button-prev.swiper-button-disabled {
       transform: rotate(0deg);
       opacity: 1;
       &::after {
-        background: url(../images/common/ico_arrow_prev_24.svg) no-repeat center / cover;
+        background: url(../images/common/ico_arrow_prev_24.svg) no-repeat center /
+          cover;
       }
     }
     .swiper-button-next.swiper-button-disabled {
       opacity: 1;
       &::after {
         transform: rotate(180deg);
-        background: url(../images/common/ico_arrow_prev_24.svg) no-repeat center / cover;
+        background: url(../images/common/ico_arrow_prev_24.svg) no-repeat center /
+          cover;
       }
     }
   }
   .list-ceo-act {
-      display: flex;
-      align-items: center;
+    display: flex;
+    align-items: center;
   }
   .item-ceo-act {
     min-height: 36rem;
@@ -72,7 +76,7 @@
       .ctn-title {
         @include sub-title02(600);
         display: -webkit-box;
-        -webkit-line-clamp: 3; 
+        -webkit-line-clamp: 3;
         -webkit-box-orient: vertical;
         overflow: hidden;
         text-overflow: ellipsis;
@@ -89,18 +93,19 @@
       align-items: center;
       justify-content: space-between;
       margin-top: 6.25rem;
-      
+
       .btn-more {
         position: relative;
         width: 1.6rem;
         height: 1.6rem;
         z-index: 10;
-        &:after, &:before {
+        &:after,
+        &:before {
           content: '';
           display: block;
           position: absolute;
           background: #aaa;
-          width: .1rem;
+          width: 0.1rem;
           height: 1.6rem;
           left: 50%;
           top: 50%;
@@ -108,13 +113,12 @@
         }
         &::after {
           width: 1.6rem;
-          height: .1rem;
+          height: 0.1rem;
         }
       }
     }
   }
 }
-
 
 .sc-history {
   position: relative;
@@ -124,7 +128,7 @@
     @include page-sub-title01;
     margin-bottom: 6rem;
   }
-  .column-left {  
+  .column-left {
     position: relative;
     padding-right: 19rem;
     position: sticky;
@@ -134,7 +138,7 @@
       position: relative;
       .year {
         @include page-sub-title02;
-        color: #BBB;
+        color: #bbb;
         &.active {
           @include title;
           color: $black;
@@ -177,13 +181,13 @@
         position: relative;
         padding-left: 14rem;
         padding-bottom: 41.6rem;
-         &::before {
+        &::before {
           content: '';
           position: absolute;
           top: 0;
           left: 0;
           display: block;
-          width: .1rem;
+          width: 0.1rem;
           height: 100%;
           background-color: #ddd;
         }
@@ -192,7 +196,7 @@
           gap: 6rem;
           align-items: flex-start;
           padding: 3.95rem 2rem;
-          border-top: .1rem solid #ddd;
+          border-top: 0.1rem solid #ddd;
           .date {
             @include label(700);
           }
@@ -204,12 +208,12 @@
             width: 2.4rem;
             height: 2.4rem;
             margin-left: auto;
-            background: url(../images/common/ico_gallery_24.svg) no-repeat center / cover;
+            background: url(../images/common/ico_gallery_24.svg) no-repeat
+              center / cover;
           }
         }
       }
     }
-    
   }
 }
 
@@ -223,9 +227,9 @@
     align-items: center;
     gap: 6rem;
     padding: 3.95rem 2rem;
-    border-top: .1rem solid $grayscale-line04;
+    border-top: 0.1rem solid $grayscale-line04;
     &:last-child {
-      border-bottom: .1rem solid $grayscale-line04;
+      border-bottom: 0.1rem solid $grayscale-line04;
     }
     .year {
       @include label(700);
@@ -275,7 +279,7 @@
   .item-ideology {
     flex: 1;
     padding: 4rem;
-    background-color:$grayscale06;
+    background-color: $grayscale06;
     .ico-ide {
       display: block;
       width: 6rem;
@@ -313,21 +317,21 @@
 .wrap-box-line-flex {
   display: flex;
   align-items: stretch;
-  border-top: .1rem solid $black;
-  border-bottom: .1rem solid $grayscale-line03;
+  border-top: 0.1rem solid $black;
+  border-bottom: 0.1rem solid $grayscale-line03;
   .box-line-flex {
     flex: 1;
     height: inherit;
     padding: 4rem;
     &:not(:last-child) {
-      border-right: .1rem solid $grayscale-line03;
+      border-right: 0.1rem solid $grayscale-line03;
     }
     .ico-round-60 {
       display: block;
       width: 6rem;
       height: 6rem;
       border-radius: 50%;
-      background-color: #F6F6F6;
+      background-color: #f6f6f6;
       background-position: 50% 50%;
       background-repeat: no-repeat;
       background-size: 3.2rem 3.2rem;
@@ -349,16 +353,13 @@
   }
 }
 
-
-
-
 .list-management-rule {
   .item-management-rule {
     display: flex;
     padding: 5.2rem 3.2rem;
-    border-top: .1rem solid $grayscale-line04;
+    border-top: 0.1rem solid $grayscale-line04;
     &:last-child {
-      border-bottom: .1rem solid $grayscale-line04;
+      border-bottom: 0.1rem solid $grayscale-line04;
     }
     @include sub-title02;
     .accent {
@@ -371,14 +372,12 @@
   }
 }
 
-
-
 .box-rough-line {
   .txt-area {
     flex-shrink: 1;
     .top {
       padding-bottom: 3.2rem;
-      border-bottom: .1rem solid $grayscale-line04;
+      border-bottom: 0.1rem solid $grayscale-line04;
       .manage-rule-txt {
         @include page-sub-title02(700);
       }
@@ -415,3 +414,99 @@
   }
 }
 
+.list-deduction-prd {
+  .card-deduction-prd {
+    position: relative;
+    padding: 2.55rem 8rem;
+    color: $white;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: all 1s cubic-bezier(0.25, 1, 0.5, 1);
+    cursor: pointer;
+    &:hover {
+      padding: 8rem;
+      .tit {
+        @include page-sub-title01(700);
+      }
+      .desc {
+        display: block;
+      }
+      .btn-view-detail {
+        display: flex;
+      }
+    }
+    // &.active {
+    //   padding: 8rem;
+    //   .tit {
+    //     @include page-sub-title01(700);
+    //   }
+    //   .desc {
+    //     display: block;
+    //   }
+    //   .btn-view-detail {
+    //     display: flex;
+    //   }
+    // }
+    .tit {
+      position: relative;
+
+      @include sub-title02(700);
+    }
+    .desc {
+      display: none;
+      position: relative;
+      margin-top: 2.4rem;
+      line-height: 1.6;
+      @include body1(400);
+    }
+    .btn-view-detail {
+      display: none;
+      position: relative;
+      gap: 2rem;
+      align-items: center;
+      margin-top: 6rem;
+      color: $white;
+      @include label(500);
+      &::after {
+        content: '';
+        display: block;
+        width: 3.2rem;
+        height: 3.2rem;
+        background: url(../images/common/ico_arrow_btn_white_32.svg) no-repeat
+          center / cover;
+      }
+    }
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.6);
+      pointer-events: none;
+    }
+    & + .card-deduction-prd {
+      margin-top: 1rem;
+    }
+    &:nth-child(1) {
+      background-image: url(../images/sub/@img_deduction01.jpg);
+    }
+    &:nth-child(2) {
+      background-image: url(../images/sub/@img_deduction02.jpg);
+    }
+    &:nth-child(3) {
+      background-image: url(../images/sub/@img_deduction03.jpg);
+    }
+    &:nth-child(4) {
+      background-image: url(../images/sub/@img_deduction04.jpg);
+    }
+    &:nth-child(5) {
+      background-image: url(../images/sub/@img_deduction05.jpg);
+    }
+    &:nth-child(6) {
+      background-image: url(../images/sub/@img_deduction06.jpg);
+    }
+    &:nth-child(7) {
+      background-image: url(../images/sub/@img_deduction07.jpg);
+    }
+  }
+}
