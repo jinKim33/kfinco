@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>조합소개</title>
+    <title>조합 > 오시는길</title>
     <script src="../asset/js/head.js"></script>
   </head>
   <body>
     <header class="header">
-      <div class="header-wrap">
+      <div class="header-wrap"> 
         <h1 class="logo">
           <a href="/" class="link-home" aria-label="홈"></a>
         </h1>
@@ -306,7 +306,7 @@
       </div>
     </header>
     <main class="container">
-      <div class="section-wrap pb0">
+      <div class="section-wrap">
         <div class="section-title">
           <div class="section-inner">
             <div class="title-area">
@@ -325,7 +325,7 @@
                     <a href="javascript:void(0);" class="link-bread">조합</a>
                   </li>
                   <li class="breadcrumb-item depth-3 active" aria-current="page">
-                    조합소개
+                    오시는길
                   </li>
                 </ol>
               </nav>
@@ -364,407 +364,458 @@
         </div>  
         <div class="section-sub">
           <div class="section-inner">
-            <div class="page-sub-title">
-                <h3 class="title">가까운 곳에 있는 지점</h3> 
+            <div class="map">
+              <div class="page-sub-title">
+                  <h3 class="title">가까운 곳에 있는 지점</h3> 
+              </div>
+              <div class=" tab-wrap">
+                  <div class="tabs tab-round" id="">
+                      <div class="tab active" data-tab="tab1" data-tabnumb="tab_1">중앙</div>
+                      <div class="tab" data-tab="tab2" data-tabnumb="tab_2">영등포</div>
+                      <div class="tab" data-tab="tab3" data-tabnumb="tab_3">사당</div>
+                  </div>	
+                  <div id="tab_1" class="tab-content active">
+                      <div class="map-area">
+                          <div class="page-sub-title02">
+                              <h3 class="title">중앙지점</h3>    
+                          </div>
+                          <div class="map-cont">
+                              <div class="map-cont-left">
+                                  <ul>
+                                      <li><span class="map-title">지점주소</span><div class="map-txt">서울시 종로구 종로 47<br> (공평동, 한국스탠다드차타드은행빌딩 13층)(우 03160)</div></li>
+                                      <li><span class="map-title">전화번호</span><div class="map-txt">(02)778-1170</div><span class="map-title">팩스번호</span><div class="map-txt">0502-284-6500</div></li>
+                                  </ul>
+                              </div>
+                              <div class="map-cont-right">
+                                  <div class="btn-area">
+                                      <a href="javascript:void(0);" class="btn-line medium map-search" role="button">
+                                          길 찾기
+                                      </a>
+                                      <a href="javascript:void(0);" class="btn-line medium map-search" role="button">
+                                          인쇄하기
+                                      </a>
+                                  </div>
+                              </div>                            
+                          </div>
+                          <div class="map-sec">
+                            <iframe
+                              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3163.261271564507!2d126.98263457636961!3d37.57040972338566!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca2ecf1df8fbf%3A0xf9604a5ce1e4f0e4!2z7ISc7Jq47Yq567OE7IucIOq1rOqzteybkOyKpOuhnCA0Nw!5e0!3m2!1sko!2skr!4v1725536550000!5m2!1sko!2skr"
+                              width="100%"
+                              height="580px"
+                              style="border:0;"
+                              allowfullscreen=""
+                              loading="lazy"
+                              referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                          </div>
+                      </div>
+
+                  </div>
+
+                  <div id="tab_2" class="tab-content">
+                      <h3>탭 2 내용</h3>
+                      <p>여기는 탭 2의 콘텐츠입니다.</p>
+                  </div>
+
+                  <div id="tab_3" class="tab-content">
+                      <h3>탭 3 내용</h3>
+                      <p>여기는 탭 3의 콘텐츠입니다.</p>
+                  </div>
+              </div>                 
             </div>
-            <div class=" tab-wrap">
-                <div class="tabs tab-round" id="">
-                    <div class="tab active" data-tab="tab1" data-tabnumb="tab_1">전체</div>
-                    <div class="tab" data-tab="tab2" data-tabnumb="tab_2">조합소식</div>
-                    <div class="tab" data-tab="tab3" data-tabnumb="tab_3">건설소식</div>
-                    <div class="tab" data-tab="tab4" data-tabnumb="tab_4">입찰공고</div>
-                    <div class="tab" data-tab="tab5" data-tabnumb="tab_5">채용공고</div>
-                    <div class="tab" data-tab="tab6" data-tabnumb="tab_6">상품안내</div>
-                    <div class="tab" data-tab="tab7" data-tabnumb="tab_7">시스템공지</div>
-                    <div class="tab" data-tab="tab8" data-tabnumb="tab_8">기타</div>
-                </div>	
-                <div id="tab_1" class="tab-content active">
-                    <div class="map-area">
+      
+            <div class="map">
+              <div class="page-sub-title">
+                  <h3 class="title">지역별 본/지점 안내</h3> 
+              </div>
+              <div class="tab-wrap">
+                  <div class="tabs tab-square" id="">
+                      <div class="tab active" data-tab="tab1" data-tabnumb="tab1">서울</div>
+                      <div class="tab" data-tab="tab2" data-tabnumb="tab2">경기 / 인천</div>
+                      <div class="tab" data-tab="tab3" data-tabnumb="tab3">대전 / 충청</div>
+                      <div class="tab" data-tab="tab4" data-tabnumb="tab4">대구 / 경북</div>
+                      <div class="tab" data-tab="tab5" data-tabnumb="tab5">광주 / 전라</div>
+                      <div class="tab" data-tab="tab6" data-tabnumb="tab6">부산 / 울산 / 경남</div>
+                      <div class="tab" data-tab="tab7" data-tabnumb="tab7">강원 / 제주</div>
+                  </div>	
+                  <div id="tab1" class="tab-content active">
+                      <div class="map-area">
                         <div class="page-sub-title02">
-                            <h3 class="title">중앙지점</h3>
-                            <p class="desc">
-                            K-FINCO 전문건설공제조합은 건설금융 패러다임 변화에 대응해 ‘혁신을
-                            선도하는 No.1 건설-금융 플랫폼’ 비전을 세우고, 이를 실현하기 위한 4대
-                            전략목표와 16대 전략과제를 마련하였습니다.
-                            </p>        
+                            <h3 class="title">본부</h3>    
                         </div>
                         <div class="map-cont">
                             <div class="map-cont-left">
                                 <ul>
-                                    <li><span class="map-title">지점주소</span><div class="map-txt">서울시 종로구 종로 47 (공평동, 한국스탠다드차타드은행빌딩 13층)(우 03160)</div></li>
-                                    <li><span class="map-title">전화번호</span><div class="map-txt">(02)778-1170</div><span class="map-title">팩스번호</span><div class="map-txt">0502-284-6500</div></li>
+                                    <li><span class="map-title">지점주소</span><div class="map-txt">서울시 동작구 보라매로5길 15(신대방동,전문건설회관)(우 07071)</div></li>
+                                    <li><span class="map-title">전화번호</span><div class="map-txt">02-3284-2000</div></li>                                     
                                 </ul>
                             </div>
-
-
-                            
                             <div class="map-cont-right">
                                 <div class="btn-area">
-                                    <a href="javascript:void(0);" class="btn-line medium" role="button">
-                                        빠른업무
+                                    <a href="javascript:void(0);" class="btn-line medium map-search" role="button">
+                                        길 찾기
                                     </a>
                                     <a href="javascript:void(0);" class="btn-line medium" role="button">
-                                        빠른업무
+                                        인쇄하기
                                     </a>
                                 </div>
                             </div>                            
                         </div>
+                        <div class="map-sec">
+                            <iframe
+                              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3166.639087773895!2d126.92335817636686!3d37.493437031298665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357c9ef6ecb010eb%3A0xcef06f63ff7f6c71!2z7ISc7Jq47Yq567OE7IucIOu2gOqzteybkOyKpOuhnCA15buL!5e0!3m2!1sko!2skr!4v1725537900000!5m2!1sko!2skr"
+                              width="100%"
+                              height="580px"
+                              style="border:0;"
+                              allowfullscreen=""
+                              loading="lazy"
+                              referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        <div class="map-traffic">
+                          <div class="page-sub-sub-title">
+                            <h3 class="title">교통안내</h3>        
+                          </div>
+                          <!-- table -->
+                          <div class="table-wrap">
+                            <table class="table align-left">
+                              <caption>교통안내</caption>
+                              <colgroup>
+                                <col style="width:24%">
+                                <col style="width:auto">
+                              </colgroup>		
+                              <thead class="blind"> 
+                                <tr>
+                                  <th scope="col">교통수단</th>
+                                  <th scope="col">교통편</th>
+                                </tr>
+                              <thead>
+                              <tbody>
+                                <tr>
+                                  <td>시내버스</th>
+                                  <td>
+                                    <ul>
+                                      <li> 
+                                        <span class="label color01">지선</span>
+                                        <span class="txt">5011, 5516, 5523, 5525, 5529, 5535, 5613, 5614, 5711, 6513, 6514</span>
+                                      </li>
+                                      <li> 
+                                        <span class="label color02">간선</span>
+                                        <span class="txt">152, 153, 461, 504</span>
+                                      </li>                                         
+                                    </ul>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td>지하철</th>
+                                  <td>
+                                    <ul>
+                                      <li class="flex"> 
+                                        <div class="flex">
+                                          <span class="label color03">신림선</span>
+                                          <span class="txt">보라매병원역 (2번출구 방향, 지하로 연결)</span>                                          
+                                        </div>
+                                        <div class="flex">
+                                          <span class="label color04">1호선</span>
+                                          <span class="txt">대방역 (5번출구) → 마을버스 5번이용 (20분)</span>                                              
+                                        </div>                                            
+                                      </li> 
+                                      <li> 
+                                        <div class="flex">
+                                          <span class="label color05">2호선</span>
+                                          <span class="txt">신대방역 (3번출구) → 마을버스 5번이용 (10분)<br>신림역 (7번출구) → 시내버스 5516, 5525번이용(10분)</span>                                              
+                                        </div>
+                                        <div class="flex">
+                                          <span class="label color06">7호선</span>
+                                          <span class="txt">신대방삼거리역 (2번출구) → 건너편 정류장 → 마을버스 5번이용 (7분)</span>                                              
+                                        </div>                                            
+                                      </li>                                                                                      
+                                    </ul>
+                                  </td>
+                                </tr>	
+                                <tr>
+                                  <td>승용차</th>
+                                  <td><span class="txt">대방로 > 서울공고앞 사거리 좌회전 > 장승배기 방향 > 신대방삼거리 우회전> 1Km 직진 > 보라매병원 방면 우회전 > 보라매병원 정문 맞은편 위치</span></td>
+                                </tr>	                                    												
+                              </tbody>										
+                            </table>
+                          </div>       
+                          <!-- // table --> 
+                        </div>
+                        <div class="map-spot">
+                          <div class="page-sub-sub-title">
+                            <h3 class="title">서울특별시 지점</h3>        
+                          </div> 
+                          <div class="box-flex">
+                            <div class="box-col2">
+                              <div class="page-sub-sub-title02">
+                                <h3 class="title">중앙</h3>
+                              </div>    
+                                <div class="map-sec">
+                                  <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3166.639087773895!2d126.92335817636686!3d37.493437031298665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357c9ef6ecb010eb%3A0xcef06f63ff7f6c71!2z7ISc7Jq47Yq567OE7IucIOu2gOqzteybkOyKpOuhnCA15buL!5e0!3m2!1sko!2skr!4v1725537900000!5m2!1sko!2skr"
+                                    width="600"
+                                    height="450"
+                                    style="border:0;"
+                                    allowfullscreen=""
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                  </iframe>
+                                </div>   
+                                <div class="map-cont">
+                                  <ul class="flex1">
+                                      <li><span class="map-title">지점주소</span><div class="map-txt">서울시 종로구 종로 47 <br>(공평동, 한국스탠다드차타드은행빌딩 13층)(우 03160)</div></li>
+                                      <li class="flex1">
+                                        <div>
+                                          <span class="map-title">전화번호</span><div class="map-txt">(02)778-1170</div>
+                                        </div>
+                                        <div>
+                                        <span class="map-title">팩스번호</span><div class="map-txt">0502-284-6500</div>
+                                      </li>
+                                  </ul>
+                                </div>    
+                                <div class="btn-area flex1">
+                                    <a href="javascript:void(0);" class="btn-line small map-search" role="button"> 길찾기
+                                    </a> 
+                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 교통안내
+                                    </a> 
+                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 인쇄하기
+                                    </a>                                                                                    
+                                </div>                                
+                            </div>      
+                            <div class="box-col2">
+                              <div class="page-sub-sub-title02">
+                                <h3 class="title">영등포</h3>
+                              </div>    
+                                <div class="map-sec">
+                                  <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3165.769392720719!2d126.90443847636852!3d37.51889827205686!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357c9f305d55d3f7%3A0x2bca7f8d2fc7a03a!2z7ISc7Jq47Yq567OE7IucIOqzoOyduOyKpOuPmSDshLHrj5kgMjc!5e0!3m2!1sko!2skr!4v1725539000000!5m2!1sko!2skr"
+                                    width="600"
+                                    height="450"
+                                    style="border:0;"
+                                    allowfullscreen=""
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                  </iframe>
+                                </div>   
+                                <div class="map-cont">
+                                  <ul class="flex1">
+                                      <li><span class="map-title">지점주소</span><div class="map-txt">서울시 영등포구 영중로 27<br>
+(영등포동4가,신한은행빌딩2층)(우 07301)</div></li>
+                                      <li class="flex1">
+                                        <div>
+                                          <span class="map-title">전화번호</span><div class="map-txt">(02)2672-4210</div>
+                                        </div>
+                                        <div>
+                                        <span class="map-title">팩스번호</span><div class="map-txt">0502-284-6505</div>
+                                      </li>
+                                  </ul>
+                                </div>    
+                                <div class="btn-area flex1">
+                                    <a href="javascript:void(0);" class="btn-line small map-search" role="button"> 길찾기
+                                    </a> 
+                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 교통안내
+                                    </a> 
+                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 인쇄하기
+                                    </a>                                                                              
+                                </div>                                
+                            </div>                             
+                          </div>
+                          <div class="box-flex">
+                            <div class="box-col2">
+                              <div class="page-sub-sub-title02">
+                                <h3 class="title">사당</h3>
+                              </div>    
+                                <div class="map-sec">
+                                  <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3164.075024711045!2d126.98433817637013!3d37.48726533473743!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca10ac8c4c0ed%3A0x2b59d8afdb7a1c22!2z7ISc7Jq47Yq567OE7IucIOyLoOqwleuPmeuPhOq0gCAyZ2lsIDEw!5e0!3m2!1sko!2skr!4v1725540200000!5m2!1sko!2skr"
+                                    width="600"
+                                    height="450"
+                                    style="border:0;"
+                                    allowfullscreen=""
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                  </iframe>
 
-                    </div>
+                                </div>   
+                                <div class="map-cont">
+                                  <ul class="flex1">
+                                      <li><span class="map-title">사당</span><div class="map-txt">서울시 서초구 방배천로 2길 10<br>
+(방배동 446-1번지, JBI빌딩 3층)(우 06693)</div></li>
+                                      <li class="flex1">
+                                        <div>
+                                          <span class="map-title">전화번호</span><div class="map-txt">(02)521-0741</div>
+                                        </div>
+                                        <div>
+                                        <span class="map-title">팩스번호</span><div class="map-txt">0502-284-6515</div>
+                                      </li>
+                                  </ul>
+                                </div>    
+                                <div class="btn-area flex1">
+                                    <a href="javascript:void(0);" class="btn-line small map-search" role="button"> 길찾기
+                                    </a> 
+                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 교통안내
+                                    </a> 
+                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 인쇄하기
+                                    </a>                                                                                    
+                                </div>                                
+                            </div>      
+                            <div class="box-col2">
+                              <div class="page-sub-sub-title02">
+                                <h3 class="title">잠실</h3>
+                              </div>    
+                                <div class="map-sec">
+                                  <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3162.258862895947!2d127.11936947637063!3d37.51389792764108!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca54264e75555%3A0xf44e43ac1b1a0f0d!2z7ISc7Jq47Yq567OE7IucIOqzteybkOyKpOuhnCAzNeuyiOygleyLnCDso7zsgqzrjIDtlZjsmpQ!5e0!3m2!1sko!2skr!4v1725541200000!5m2!1sko!2skr"
+                                    width="600"
+                                    height="450"
+                                    style="border:0;"
+                                    allowfullscreen=""
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                  </iframe>
+                                </div>   
+                                <div class="map-cont">
+                                  <ul class="flex1">
+                                      <li><span class="map-title">지점주소</span><div class="map-txt">서울시 송파구 올림픽로 35길 137<br>
+(신천동,한국광고문화회관8층)(우 05510)</div></li>
+                                      <li class="flex1">
+                                        <div>
+                                          <span class="map-title">전화번호</span><div class="map-txt">(02)2144-0255</div>
+                                        </div>
+                                        <div>
+                                        <span class="map-title">팩스번호</span><div class="map-txt">0502-284-6520</div>
+                                      </li>
+                                  </ul>
+                                </div>    
+                                <div class="btn-area flex1">
+                                    <a href="javascript:void(0);" class="btn-line small map-search" role="button"> 길찾기
+                                    </a> 
+                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 교통안내
+                                    </a> 
+                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 인쇄하기
+                                    </a>                                                                                
+                                </div>                                
+                            </div>                             
+                          </div> 
+                          <div class="box-flex">
+                            <div class="box-col2">
+                              <div class="page-sub-sub-title02">
+                                <h3 class="title">양재</h3>
+                              </div>    
+                                <div class="map-sec">
+                                  <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3163.8902532748475!2d127.0237724763702!3d37.49363623383771!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca1585d905a2b%3A0x8f7c6a7c0a8b5ed9!2z7ISc7Jq47Yq567OE7IucIOyLoOq1rOqzteybkOyKpOuhnCAyNTE!5e0!3m2!1sko!2skr!4v1725542100000!5m2!1sko!2skr"
+                                    width="600"
+                                    height="450"
+                                    style="border:0;"
+                                    allowfullscreen=""
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                  </iframe>
 
-                </div>
+                                </div>   
+                                <div class="map-cont">
+                                  <ul class="flex1">
+                                      <li><span class="map-title">양재</span><div class="map-txt">서울시 서초구 강남대로 251<br>
+(서초동,해동빌딩9층)(우 06735)</div></li>
+                                      <li class="flex1">
+                                        <div>
+                                          <span class="map-title">전화번호</span><div class="map-txt">(02)3471-9831</div>
+                                        </div>
+                                        <div>
+                                        <span class="map-title">팩스번호</span><div class="map-txt">0502-284-6530</div>
+                                      </li>
+                                  </ul>
+                                </div>    
+                                <div class="btn-area flex1">
+                                    <a href="javascript:void(0);" class="btn-line small map-search" role="button"> 길찾기
+                                    </a> 
+                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 교통안내
+                                    </a> 
+                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 인쇄하기
+                                    </a>                                                                                    
+                                </div>                                
+                            </div>      
+                            <div class="box-col2">
+                              <div class="page-sub-sub-title02">
+                                <h3 class="title">강남</h3>
+                              </div>    
+                                <div class="map-sec">
+                                  <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3163.2112341339284!2d127.02896467637093!3d37.508116732879315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca158e4e57a55%3A0x6e2c9f314c29df9c!2z7ISc7Jq47Yq567OE7IucIOqzoOy0jeyKpOuhnCA0NTY!5e0!3m2!1sko!2skr!4v1725543000000!5m2!1sko!2skr"
+                                    width="600"
+                                    height="450"
+                                    style="border:0;"
+                                    allowfullscreen=""
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                  </iframe>
+                                </div>   
+                                <div class="map-cont">
+                                  <ul class="flex1">
+                                      <li><span class="map-title">지점주소</span><div class="map-txt">서울시 강남구 강남대로 456<br>
+(역삼동, 한석타워 13층)(우 06123)</div></li>
+                                      <li class="flex1">
+                                        <div>
+                                          <span class="map-title">전화번호</span><div class="map-txt">(02)538-1330</div>
+                                        </div>
+                                        <div>
+                                        <span class="map-title">팩스번호</span><div class="map-txt">0502-284-6535</div>
+                                      </li>
+                                  </ul>
+                                </div>    
+                                <div class="btn-area flex1">
+                                    <a href="javascript:void(0);" class="btn-line small map-search" role="button"> 길찾기
+                                    </a> 
+                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 교통안내
+                                    </a> 
+                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 인쇄하기
+                                    </a>                                                                                
+                                </div>                                
+                            </div>                             
+                          </div>                                                     
+                        </div>
+                      </div>
+                  </div>
 
-                <div id="tab_2" class="tab-content">
-                    <h3>탭 2 내용</h3>
-                    <p>여기는 탭 2의 콘텐츠입니다.</p>
-                </div>
+                  <div id="tab2" class="tab-content">
+                      <h3>탭 2 내용</h3>
+                      <p>여기는 탭 2의 콘텐츠입니다.</p>
+                  </div>
 
-                <div id="tab_3" class="tab-content">
-                    <h3>탭 3 내용</h3>
-                    <p>여기는 탭 3의 콘텐츠입니다.</p>
-                </div>
+                  <div id="tab3" class="tab-content">
+                      <h3>탭 3 내용</h3>
+                      <p>여기는 탭 3의 콘텐츠입니다.</p>
+                  </div>
 
-                <div id="tab_4" class="tab-content">
-                    <h3>탭 3 내용</h3>
-                    <p>여기는 탭 3의 콘텐츠입니다.</p>
-                </div>
+                  <div id="tab4" class="tab-content">
+                      <h3>탭 3 내용</h3>
+                      <p>여기는 탭 3의 콘텐츠입니다.</p>
+                  </div>
 
-                <div id="tab_5" class="tab-content">
-                    <h3>탭 3 내용</h3>
-                    <p>여기는 탭 3의 콘텐츠입니다.</p>
-                </div>
+                  <div id="tab5" class="tab-content">
+                      <h3>탭 3 내용</h3>
+                      <p>여기는 탭 3의 콘텐츠입니다.</p>
+                  </div>
 
-                <div id="tab_6" class="tab-content">
-                    <h3>탭 3 내용</h3>
-                    <p>여기는 탭 3의 콘텐츠입니다.</p>
-                </div>
+                  <div id="tab6" class="tab-content">
+                      <h3>탭 3 내용</h3>
+                      <p>여기는 탭 3의 콘텐츠입니다.</p>
+                  </div>
 
-                <div id="tab_7" class="tab-content">
-                    <h3>탭 3 내용</h3>
-                    <p>여기는 탭 3의 콘텐츠입니다.</p>
-                </div>
-                <div id="tab_8" class="tab-content">
-            <h3>탭 3 내용</h3>
-            <p>여기는 탭 3의 콘텐츠입니다.</p>
+                  <div id="tab7" class="tab-content">
+                      <h3>탭 3 내용</h3>
+                      <p>여기는 탭 3의 콘텐츠입니다.</p>
+                  </div>
+                  <div id="tab8" class="tab-content">
+              <h3>탭 3 내용</h3>
+              <p>여기는 탭 3의 콘텐츠입니다.</p>
+              </div>
+              </div>                 
             </div>
-			</div>         
           </div>
         </div>   
-       
-        <div class="section-sub bg-gray">
-          <div class="section-inner">
-            <div class="page-sub-title">
-              <h3 class="title">비전 및 핵심가치</h3> 
-                <p class="desc">
-                  K-FINCO 전문건설공제조합은 건설금융 패러다임 변화에 대응해 ‘혁신을 선도하는 No.1 건설-금융 플랫폼’ 비전을 세우고, <br>
-                  이를 실현하기 위한 4대 전략목표와 16대 전략과제를 마련하였습니다.
-                </p>
-            </div> 
-            <div class="coo p-vision">
-              <ul class="list-basic-box">
-                <li class="item-basic-box vision01">
-                  <em class="accent">MISSION</em>
-                  <p class="cnt-txt">
-                    최고의 건설금융과 서비스를 제공하여 
-                    건설산업의 혁신과 
-                    고객의 지속성장에 기여함
-                  </p>
-                </li>
-                <li class="item-basic-box vision02">
-                  <em class="accent">VISION</em>
-                  <p class="cnt-txt">
-                    혁신을 선도하는 No.1 건설-금융 플랫폼
-                  </p>
-                  <span class="sub-txt">
-                    Drive Innovation, Connect Construction
-                  </span>                  
-                </li>
-                <li class="item-basic-box vision03">
-                  <em class="accent">Core Values</em>
-                  <p class="cnt-txt">
-                    <span class="list-bullet">연결 Connect</span>
-                    <span class="list-bullet">고객중심 Customer</span>
-                    <span class="list-bullet">창조적 혁신 Creativity</span>
-                  </p>
-                </li>
-              </ul>
-            </div>    
-            <div class="coop-goal">
-              <div class="page-sub-title02">
-                <h3 class="title">전략목표</h3>
-              </div>              
-              <ul>
-                <li class="goal-01">
-                  <p>지속가능경영 <br>혁신전략</p>
-                </li>
-                <li class="goal-02">
-                  <p>건설금융 경쟁력<br> 강화전략</p>
-                </li>
-                <li class="goal-03">
-                  <p>고객중심 솔루션<br> 전략</p>
-                </li>
-                <li class="goal-04">
-                  <p>미래가치 창출<br> 전략</p>
-                </li>                                
-              </ul>
-            </div> 
-            <div class="coop-task">
-              <div class="page-sub-title02">
-                <h3 class="title">전략과제</h3>
-              </div>  
-              <div class="task-wrap">
-                <div class="task-item">
-                  <ul>
-                    <li>전략기획 컨트롤타워 구축</li>
-                    <li>디지털 혁신추진 내재화</li>
-                    <li>환경대응 협업체계 구축</li>
-                    <li>사회적 가치 실현 주도</li>
-                  </ul>
-                </div>
-                <div class="task-item">
-                  <ul>
-                    <li>비대면 영업 강화</li>
-                    <li>맞춤형 상품 제공</li>
-                    <li>업무 프로세스 혁신</li>
-                    <li>고객중심 마케팅 차별화</li>
-                  </ul>
-                </div>
-                <div class="task-item">
-                  <ul>
-                    <li>건설정보 시스템 구축</li>
-                    <li>건설 Biz 솔루선 제공</li>
-                    <li>조합원 맞춤지원서비스</li>
-                    <li>생애주기 토털 서비스</li>
-                  </ul>
-                </div>
-                <div class="task-item">
-                  <ul>
-                    <li>신성장동력 육성</li>
-                    <li>자산운용체계/역량 고도화</li>
-                    <li>공제사업 역량강화</li>
-                    <li>차세대 위험관리체계 구축</li>
-                  </ul>
-                </div>   
-              </div>                                       
-            </div>
-            <div class="coop-innovation">
-              <div class="page-sub-title02">
-                <h3 class="title">혁신과제</h3>
-              </div>    
-              <div class="innovation-chart">
-                <div class="chart-item primary">
-                  디지털 기반 조직 혁신 - IT 리노베이션
-                </div>
-                <div class="chart-line"><img src="../asset/images/sub/@img_coop_line.png" alt="" class="chart-line-img" aria-hidden="true"></div>
-                <div class="chart-wrap">
-                  <div class="chart-item">고객중심 디지털 조직</div>
-                  <div class="chart-item">IT 거버넌스 확립 - 정보화 인프라 구축</div>
-                  <div class="chart-item">전략적인 인력재배치</div>
-                  <div class="chart-item">스마트 조직문화</div>
-                </div>
-
-              </div>
-            </div>
-          </div>
-        </div> 
-        
-        <div class="section-sub">
-          <div class="section-inner">
-            <!-- 연혁 -->
-            <div class="sc-history">
-              <div class="column-left">
-                <h3 class="page-sub-title">연혁</h3>
-                <div class="anchor-area">
-                  <ul class="list-year">
-                    <li class="year active" data-range="2022-9999">2022 - 현재</li>
-                    <li class="year" data-range="2014-2021">2014 - 2021</li>
-                    <li class="year" data-range="2001-2013">2001 - 2013</li>
-                    <li class="year" data-range="1987-2000">1987 - 2000</li>
-                  </ul>
-                  <div class="box-anchor-img">
-                    <img
-                      class="anchor-img"
-                      src="../asset/images/sub/@img_service.jpg"
-                      alt="" />
-                    <img class="anchor-img" src="" alt="" />
-                  </div>
-                </div>
-              </div>
-              <div class="column-right">
-                <div class="history-detail">
-                  <ul class="list-history">
-                    <li
-                      class="item-history"
-                      data-year="2025"
-                      data-img="../asset/images/sub/@img_history.png">
-                      <span class="date">2025. 06</span
-                      ><span class="text">피치 국제신용등급 'A+(Stable)' 상향</span
-                      ><i class="ico-gallery"
-                        ><span class="blind">사진 아이콘</span></i
-                      >
-                    </li>
-                    <li class="item-history" data-year="2025" data-img="">
-                      <span class="date">2025. 03</span
-                      ><span class="text"
-                        >역대 최고 당기순이익 달성(1,535억원)<br />역대 최대
-                        조합원배당 실시(1,291억원)</span
-                      >
-                    </li>
-                    <li
-                      class="item-history"
-                      data-year="2021"
-                      data-img="../asset/images/sub/@img_service.jpg">
-                      <span class="date">2021. 05</span
-                      ><span class="text">출자금 6조원 돌파</span
-                      ><i class="ico-gallery"
-                        ><span class="blind">사진 아이콘</span></i
-                      >
-                    </li>
-                    <li
-                      class="item-history"
-                      data-year="2021"
-                      data-img="../asset/images/sub/@img_history.png">
-                      <span class="date">2021. 03</span
-                      ><span class="text">新CI 'K-FINCO 전문건설공제조합' 선포</span
-                      ><i class="ico-gallery"
-                        ><span class="blind">사진 아이콘</span></i
-                      >
-                    </li>
-                    <li class="item-history" data-year="2020" data-img="">
-                      <span class="date">2020. 06</span
-                      ><span class="text">피치 국제신용등급 'A+(Stable)' 획득</span>
-                    </li>
-                    <li class="item-history" data-year="2014" data-img="">
-                      <span class="date">2014. 04</span
-                      ><span class="text">조합원 6만개사 돌파</span>
-                    </li>
-                    <li
-                      class="item-history"
-                      data-year="2010"
-                      data-img="../asset/images/sub/@img_history.png">
-                      <span class="date">2010. 11</span
-                      ><span class="text">제15대 이은재 이사장 취임</span
-                      ><i class="ico-gallery"
-                        ><span class="blind">사진 아이콘</span></i
-                      >
-                    </li>
-                    <li
-                      class="item-history"
-                      data-year="2001"
-                      data-img="../asset/images/sub/@img_service.jpg">
-                      <span class="date">2001. 11</span
-                      ><span class="text">제15대 이은재 이사장 취임</span
-                      ><i class="ico-gallery"
-                        ><span class="blind">사진 아이콘</span></i
-                      >
-                    </li>
-                    <li
-                      class="item-history"
-                      data-year="1997"
-                      data-img="../asset/images/sub/@img_history.png">
-                      <span class="date">1997. 11</span
-                      ><span class="text">제15대 이은재 이사장 취임</span
-                      ><i class="ico-gallery"
-                        ><span class="blind">사진 아이콘</span></i
-                      >
-                    </li>
-                    <li
-                      class="item-history"
-                      data-year="1997"
-                      data-img="../asset/images/sub/@img_service.jpg">
-                      <span class="date">1997. 11</span
-                      ><span class="text">제15대 이은재 이사장 취임</span
-                      ><i class="ico-gallery"
-                        ><span class="blind">사진 아이콘</span></i
-                      >
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            <!-- // 연혁 -->            
-          </div>
-        </div>
-
-        <div class="section-sub bg-gray">
-          <div class="section-inner">
-            <div class="box-title">
-              <div class="column-left">
-                <div class="page-sub-title">
-                  <h3 class="title">CI</h3>
-                </div>                
-              </div>
-              <div class="column-right">
-                <a href="javascript:void(0);" class="btn secondary large ico-download" role="button">AI 다운로드</a>
-              </div>
-            </div>
-            <div class="ci-box">
-              <div class="ci-box-item">
-                <div class="page-sub-title02">
-                  <h3 class="title">워드마크</h3>
-                </div>                
-              </div>
-              <div class="ci-box-cont">
-                <img src="../asset/images/sub/@img_ci_cont01.jpg" alt="워드마크는 KFINCO의 이미지를 형성하는 대표적인 상징 요소로  KFINCO의 아이덴티티를 구축하고 통합적인 이미지를 형성하는 가장 중요한 역할을 합니다. 건물의 형태 & 미래를 향해 열린 문 + 조합원과의 연결 +고객의 지속적인 성장">
-              </div>
-            </div>
-            <div class="ci-box">
-              <div class="ci-box-item">
-                <div class="page-sub-title02">
-                  <h3 class="title">로고타입</h3>
-                </div>                
-              </div>
-              <div class="ci-box-cont">
-                <img src="../asset/images/sub/@img_ci_cont02.jpg" alt="국문 한문 영문 로고타입">
-              </div>
-            </div>       
-            <div class="ci-box">
-              <div class="ci-box-item">
-                <div class="page-sub-title02">
-                  <h3 class="title">시그니처</h3>
-                </div>                
-              </div>
-              <div class="ci-box-cont">
-                <img src="../asset/images/sub/@img_ci_cont03.jpg" alt="국문 한문 영문 가로조합">
-                <img src="../asset/images/sub/@img_ci_cont04.jpg" alt="국문 한문 영문 세로조합" style="margin-top:1.8rem;">
-              </div>
-            </div>                    
-          </div>
-        </div>      
-        
-        <div class="section-sub headquarters">
-          <div class="section-inner">
-            <div class="box-title">
-              <div class="column-left">
-                <div class="page-sub-title">
-                  <h3 class="title">본부안내</h3>
-                </div>
-                <div class="page-sub-title02">
-                  <h3 class="title">건설 산업의 든든한 동반자로서 신뢰와 투명을 상징하며,<br>
-                  안전한 금융·보증 서비스를 제공하는 중심지 역할을 수행합니다.</h3>
-                </div> 
-                <div>
-                  <ul>
-                    <li>
-                      <dl>
-                        <dt>주소</dt>
-                        <dd>서울시 동작구 보라매로5길 15(신대방동, 전문건설회관) (우: 07071)</dd>
-                      </dl>
-                    </li>
-                    <li>
-                      <dl>
-                        <dt>대표전화</dt>
-                        <dd>02-3284-2000</dd>
-                      </dl>
-                    </li>
-                  </ul>
-                  <a href="javascript:void(0);" class="btn-line white large search" role="button">길찾기</a>
-                </div>                
-              </div>
-            </div>
-
-          </div>          
-        </div>
       </div>
     </main>
     <footer class="footer">
@@ -888,6 +939,145 @@
         </li>
       </ul>
     </nav>
+
+    <!-- 팝업 시작 -->
+    <div id="layer_popup_01" class="popup-box dimmed" tabindex="0" style="display:none;">
+        <div class="popup-container xl">
+            <div class="popup-header">
+                <strong class="popup_tit border-bottom0 ">부서별 업무 및 연락처</strong>
+            </div>
+            <div class="popup-body">
+              <div class="table-wrap">
+                <table class="table align-left">
+                  <caption>교통안내</caption>
+                  <colgroup>
+                    <col style="width:23%">
+                    <col style="width:auto">
+                  </colgroup>		
+                  <thead class="blind"> 
+                    <tr>
+                      <th scope="col">교통수단</th>
+                      <th scope="col">교통편</th>
+                    </tr>
+                  </thead><thead>
+                  </thead><tbody>
+                    <tr>
+                      <td class="text-center">시내버스
+                      </td>
+                      <td>
+                        <ul>
+                          <li> 
+                            <span class="label color01">지선</span>
+                            <span class="txt">5011, 5516, 5523, 5525, 5529, 5535, 5613, 5614, 5711, 6513, 6514</span>
+                          </li>
+                          <li> 
+                            <span class="label color02">간선</span>
+                            <span class="txt">152, 153, 461, 504</span>
+                          </li>                                         
+                        </ul>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="text-center">지하철
+                      </td>
+                      <td>
+                        <ul>
+                          <li> 
+                            <div class="">
+                              <span class="label color03">신림선</span>
+                              <span class="txt">보라매병원역 (2번출구 방향, 지하로 연결)</span>                                              
+                            </div>                                        
+                          </li> 
+                          <li>
+                            <div class="">
+                              <span class="label color04">1호선</span>
+                              <span class="txt">대방역 (5번출구) → 마을버스 5번이용 (20분)</span>                                              
+                            </div>                          
+                          </li>
+                          <li> 
+                            <div class="flex">
+                              <span class="label color05">2호선</span>
+                              <span class="txt">신대방역 (3번출구) → 마을버스 5번이용 (10분)<br>신림역 (7번출구) → 시내버스 5516, 5525번이용(10분)</span>                                              
+                            </div>                                       
+                          </li>     
+                          <li>
+                            <div class="">
+                              <span class="label color06">7호선</span>
+                              <span class="txt">신대방삼거리역 (2번출구) → 건너편 정류장 → 마을버스 5번이용 (7분)</span>                                              
+                            </div>                          
+                          </li>                                                                                 
+                        </ul>
+                      </td>
+                    </tr>	
+                    <tr>
+                      <td class="text-center">승용차
+                      </td>
+                      <td><span class="txt">대방로 &gt; 서울공고앞 사거리 좌회전 &gt; 장승배기 방향 &gt; 신대방삼거리 우회전&gt; 1Km 직진 &gt; 보라매병원 방면 우회전 &gt; 보라매병원 정문 맞은편 위치</span></td>
+                    </tr>	                                    												
+                  </tbody>										
+                </table>
+              </div>
+            </div>
+            <div class="popup_footer">
+                <a href="javascript:void(0);" class="modal_off" tabindex="-1" onclick="layerPopupFn.closeFn('layer_popup_01');"><span class="blind">닫기</span></a>        
+            </div>
+        </div><!-- popup_container 영역 종료 -->    
+    </div> 
+    <!-- 팝업  영역 END -->       
+
+
+    <!-- 지도 선택 팝업 시작 -->
+    <div id="layer_popup_02" class="popup-box dimmed" tabindex="0" style="display:none;">
+        <div class="popup-container small">
+            <div class="popup-header">
+                <strong class="popup_tit">지도선택</strong>
+            </div>
+            <div class="popup-body">
+              <div class="pop-txt text-left">
+                길찾기에 이용하실 지도를 선택해주세요.
+              </div>
+              <div class="map-list">
+                <div class="map-item">
+                  <img src="../asset/images/sub/icon_google.png" alt="구글맵">
+                  <span class="map-item-txt">구글맵</span>
+                </div>
+
+                <div class="map-item">
+                  <img src="../asset/images/sub/icon_naver.png" alt="네이버지도">
+                  <span class="map-item-txt">네이버 지도</span>
+                </div>
+                <div class="map-item">
+                  <img src="../asset/images/sub/icon_kakao.png" alt="카카오 지도">
+                  <span class="map-item-txt">카카오 지도</span>
+                </div>
+              </div>              
+            </div>
+            <div class="popup_footer">
+                <a href="javascript:void(0);" class="modal_off" tabindex="-1" onclick="layerPopupFn.closeFn('layer_popup_02');"><span class="blind">닫기</span></a>        
+            </div>
+        </div><!-- popup_container 영역 종료 -->    
+    </div> 
+    <!-- 팝업  영역 END -->           
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+    const btns = document.querySelectorAll(".map-search");
+
+    btns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const popupBody = document.querySelector(".popup_container");
+        const popup = document.getElementById("layer_popup_02");
+
+        if (popup) {
+          popup.style.display = "block"; // show()
+          const closeBtn = popupBody.querySelector(".modal_off");
+          if (closeBtn) {
+            closeBtn.focus(); // 포커스 이동
+          }
+        }
+      });
+    });
+  });
+</script>
     <!-- // Quick menu -->
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>

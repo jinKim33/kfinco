@@ -418,7 +418,7 @@
           .map-title{
             float: left;
             line-height: 1.6;
-            display: inline-block;
+            display:block;
             @include body1(700);
             margin-right: 2rem;
           }
@@ -426,7 +426,7 @@
             float: left;
             line-height: 1.6;
             &:last-child{margin-right: 0;}
-            display: inline-block;    
+            display:block;    
             margin-right: 2.4rem;        
             color:$grayscale05;
             @include body1(400);
@@ -439,9 +439,6 @@
   margin-top: 4rem;
   max-height: 58rem;
   overflow: hidden;
-   img{
-    
-   }
   }
 
   .map-traffic{
