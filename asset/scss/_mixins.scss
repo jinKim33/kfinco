@@ -89,7 +89,7 @@ mixins
 }
 @mixin button-small{
     padding:8px 16px;    
-    min-height:4.8rem;    
+    min-height:4rem;    
     @include body2(500);
 }
 @mixin button-xsmall{
