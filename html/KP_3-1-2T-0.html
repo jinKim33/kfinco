@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>공시 > 경영실적 > 사업현황 및 실적</title>
     <script src="../asset/js/head.js"></script>
-    <script src="../asset/js/chart.js"></script>
     <script src="https://uicdn.toast.com/chart/latest/toastui-chart.min.js"></script>
     <link
       rel="stylesheet"
@@ -833,6 +832,31 @@
       </ul>
     </nav>
     <!-- // Quick menu -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const el = document.getElementById('chart');
+        const data = {
+          categories: ['2020', '2021', '2022', '2023', '2024'],
+          series: [
+            {
+              name: '교육실적',
+              data: [3100, 3819, 3696, 10530, 11337],
+            },
+          ],
+        };
+
+        const options = {
+          series: {
+            dataLabels: { visible: true }, // 막대 위 값 표시
+            barWidth: 5, // 막대 두께
+            colors: ['#0066FF'], // 막대 색상 (파란색)
+          },
+          legend: { align: 'top' },
+        };
+
+        toastui.Chart.columnChart({ el: el, data: data, options: options });
+      });
+    </script>
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
   </body>

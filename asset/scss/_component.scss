@@ -167,6 +167,16 @@ component
   &.medium {
     @include button-medium();
     // &.ico-download:after{width:1.8rem;height:1.8rem}
+    &.add {
+      &::before {
+        content: '';
+        display: block;
+        width: 18px;
+        height: 18px;
+        background: url(../images/common/ico_add_black.svg) no-repeat center /
+          cover;
+      }
+    }
   }
   &.small {
     @include button-small();
@@ -208,6 +218,16 @@ component
         width: 18px;
         height: 18px;
         background: url(../images/common/ico_search_black.svg) no-repeat center /
+          cover;
+      }
+    }
+    &.add {
+      &::before {
+        content: '';
+        display: block;
+        width: 18px;
+        height: 18px;
+        background: url(../images/common/ico_add_black.svg) no-repeat center /
           cover;
       }
     }
