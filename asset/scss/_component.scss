@@ -1327,7 +1327,7 @@ component
       }
     }
     .accFaq-cont {
-      display: flex;
+      display: none;
       justify-content: start;
       align-items: start;
       padding: 4rem 6rem;
@@ -1628,14 +1628,19 @@ component
 .list-bullet {
   > li {
     position: relative;
-    padding-left: 1.6rem;
+    padding-left: 2.4rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    line-height: 1.6;
+    @include body1(400);
     & + li {
-      margin-top: 1.6rem;
+      margin-top: 1.2rem;
     }
     &::before {
       content: '';
       position: absolute;
-      left: 0.4rem;
+      left: 1.2rem;
       top: 50%;
       transform: translateY(-50%);
       display: block;
@@ -1644,7 +1649,6 @@ component
       border-radius: 50%;
       background-color: $black;
     }
-    @include body1(400);
   }
 }
 
