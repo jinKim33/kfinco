@@ -310,19 +310,19 @@
   }
 }
 
-.wrap-make-decision {
+.wrap-box-line-flex {
   display: flex;
   align-items: stretch;
   border-top: .1rem solid $black;
   border-bottom: .1rem solid $grayscale-line03;
-  .box-make-decision {
+  .box-line-flex {
     flex: 1;
     height: inherit;
     padding: 4rem;
     &:not(:last-child) {
       border-right: .1rem solid $grayscale-line03;
     }
-    .ico-make {
+    .ico-round-60 {
       display: block;
       width: 6rem;
       height: 6rem;
