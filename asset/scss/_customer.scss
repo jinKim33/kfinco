@@ -2,12 +2,12 @@
 
 고객지원
 
-************************************************************************************ */ 
+************************************************************************************ */
 
 .list-qna {
-  border-top: .2rem solid $black;
+  border-top: 0.2rem solid $black;
   > li {
-    border-bottom: .1rem solid $grayscale-line03;
+    border-bottom: 0.1rem solid $grayscale-line03;
   }
   .link-qna {
     display: flex;
@@ -98,8 +98,8 @@
     width: calc((100% - 6rem) / 4);
     min-height: 20.4rem;
     border-radius: 1.2rem;
-    border: .1rem solid $grayscale-line04;
-    transition: .1s ease-in-out;
+    border: 0.1rem solid $grayscale-line04;
+    transition: 0.1s ease-in-out;
     &:hover {
       border-radius: 1.2rem 8rem 1.2rem 1.2rem;
       border: none;
@@ -133,6 +133,88 @@
         &.print {
           background-image: url(../images/common/ico_print_white_52.svg);
         }
+      }
+    }
+  }
+}
+
+.list-cs-center {
+  @include flexDefault();
+  align-items: stretch;
+  margin-bottom: 10rem;
+  .card-cs-center {
+    flex: 1 1 calc((100% - 6rem) / 4);
+    min-width: 25rem;
+    &.counsel {
+      .square-top {
+        background-color: $primary;
+      }
+    }
+    &.law {
+      .square-top {
+        background-color: #632be9;
+      }
+    }
+    &.clean {
+      .square-top {
+        background-color: #74b914;
+      }
+    }
+    &.e-people {
+      .square-top {
+        background-color: #00b8c1;
+      }
+    }
+    .link-cs-center {
+      .square-top {
+        padding: 5.2rem 4rem;
+        .ico-60 {
+          display: block;
+          width: 60px;
+          height: 60px;
+          background-position: 50% 50%;
+          background-repeat: no-repeat;
+          background-size: cover;
+          &.counsel {
+            background-image: url(../images/common/ico_counsel_60.svg);
+          }
+          &.law {
+            background-image: url(../images/common/ico_law_60.svg);
+          }
+          &.clean {
+            background-image: url(../images/common/ico_clean_60.svg);
+          }
+          &.e-people {
+            background-image: url(../images/common/ico-e-people_60.svg);
+          }
+        }
+        .direct {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 3.2rem;
+          &::after {
+            content: '';
+            display: block;
+            width: 3.2rem;
+            height: 3.2rem;
+            background: url(../images/common/ico_diagonal_32.svg) no-repeat
+              center / cover;
+          }
+          .link-tit {
+            @include page-sub-title02(700);
+            color: $white;
+          }
+        }
+      }
+      .square-info {
+        min-height: 15.1rem;
+        padding: 2.4rem 4rem;
+        border: 0.1rem solid $grayscale-line04;
+        border-width: 0 0.1rem 0.1rem 0.1rem;
+        color: $grayscale05;
+        @include body1(400);
+        line-height: 1.6;
       }
     }
   }
