@@ -4,39 +4,39 @@ mixins
 
 ************************************************************************************ */
 
-/*fonts*/ 
+/*fonts*/
 
-@mixin main-visual-title($font-weight:700) {
-  font-size: 7rem; 
+@mixin main-visual-title($font-weight: 700) {
+  font-size: 7rem;
   font-weight: $font-weight; // 70px
 }
 
-@mixin sub-visual-title($font-weight:700) {
-  font-size: 6rem; 
+@mixin sub-visual-title($font-weight: 700) {
+  font-size: 6rem;
   font-weight: $font-weight; // 60px
 }
 
-@mixin page-title($font-weight:700) {
-  font-size: 6.4rem; 
+@mixin page-title($font-weight: 700) {
+  font-size: 6.4rem;
   font-weight: $font-weight; // 64px
 }
 
-@mixin page-main-title ($font-weight:800){
+@mixin page-main-title($font-weight: 800) {
   font-size: 4.8rem; // 48px
   font-weight: $font-weight;
 }
 
-@mixin page-sub-title01 ($font-weight:700){
+@mixin page-sub-title01($font-weight: 700) {
   font-size: 4.4rem; // 44px
   font-weight: $font-weight;
 }
 
-@mixin title ($font-weight:700){
+@mixin title($font-weight: 700) {
   font-size: 4rem; // 40px
   font-weight: $font-weight;
 }
 
-@mixin page-sub-title02 ($font-weight:700){
+@mixin page-sub-title02($font-weight: 700) {
   font-size: 3.2rem; // 32px
   font-weight: $font-weight;
 }
@@ -71,41 +71,41 @@ mixins
   font-weight: $font-weight;
 }
 
-@mixin button-radius($border-radius:0.4rem){
-  border-radius:$border-radius ;
+@mixin button-radius($border-radius: 0.4rem) {
+  border-radius: $border-radius;
 }
-@mixin button-round-radius($border-radius:5rem){
-  border-radius:$border-radius ;
+@mixin button-round-radius($border-radius: 5rem) {
+  border-radius: $border-radius;
 }
-@mixin button-large{
-    padding:1.6rem 4rem;
-    min-height: 6rem;
-    @include label(600);
+@mixin button-large {
+  padding: 1.6rem 4rem;
+  min-height: 6rem;
+  @include label(600);
 }
-@mixin button-medium{
-    padding:12px 32px;    
-    min-height:4.8rem;
-    @include body1(500);
+@mixin button-medium {
+  padding: 12px 32px;
+  min-height: 4.8rem;
+  @include body1(500);
 }
-@mixin button-small{
-    padding:8px 16px;    
-    min-height:4rem;    
-    @include body2(500);
+@mixin button-small {
+  padding: 8px 16px;
+  min-height: 4rem;
+  @include body2(500);
 }
-@mixin button-xsmall{
-    padding:6px 16px;    
-    min-height:3.2rem;    
-    line-height:1.1;
-    @include body2(500);
+@mixin button-xsmall {
+  padding: 6px 16px;
+  min-height: 3.2rem;
+  line-height: 1.1;
+  @include body2(500);
 }
-@mixin button{
-  display:inline-flex;
-  align-items:center;
-  width:fit-content;
-  color:$black;
-  padding:1.6rem 4rem;
-  border-radius:0.4rem;
-  line-height:1.2;
+@mixin button {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  color: $black;
+  padding: 1.6rem 4rem;
+  border-radius: 0.4rem;
+  line-height: 1.2;
 }
 // @mixin ico-after{
 //   display: block;
@@ -128,25 +128,25 @@ mixins
 /* responsive */
 $mobile: 767px; //320 최소
 $tablet: 1023px; // 768 최소
-$desktop: 1400px; //1401 최소 
+$desktop: 1400px; //1401 최소
 
 /*767px 이하*/
-@mixin mobile{
-  @media (max-width: $mobile){
+@mixin mobile {
+  @media (max-width: $mobile) {
     @content;
   }
 }
 
 /*1023px 이하*/
-@mixin tablet{
-  @media (max-width: $tablet){
+@mixin tablet {
+  @media (max-width: $tablet) {
     @content;
   }
 }
 
 /*1400px 이하*/
-@mixin desktop{
-  @media (max-width: $desktop){
+@mixin desktop {
+  @media (max-width: $desktop) {
     @content;
   }
 }

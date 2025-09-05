@@ -3,3 +3,53 @@
 공시
 
 ************************************************************************************ */
+
+.box-file-tool {
+  display: flex;
+  align-items: center;
+  padding: 2.4rem;
+  border: 0.4rem solid $grayscale11;
+  border-radius: 1.2rem;
+  width: fit-content;
+  margin-top: 4rem;
+  .ico-document {
+    display: block;
+    width: 1.8rem;
+    height: 1.8rem;
+    background: url(../images/common/ico_document_18.svg) no-repeat center /
+      cover;
+  }
+  .name {
+    margin-left: 1.2rem;
+    @include body1(500);
+  }
+  .btn-area {
+    margin-left: 4rem;
+  }
+}
+
+.wrap-business-regulation {
+  @include flexDefault;
+  align-items: flex-start;
+  .box-business-regulation {
+    flex: 1 1 40rem;
+    padding: 4rem;
+    background-color: $bluesky01;
+    .tit {
+      @include label(600);
+    }
+    .ratio-present {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 4rem 0;
+    }
+    .year {
+      @include page-sub-title02(700);
+      color: $grayscale08;
+    }
+    .percentage {
+      @include page-main-title(700);
+    }
+  }
+}
