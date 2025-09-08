@@ -10,9 +10,21 @@ main
   overflow: hidden;
   .main-visual-item {
     .item-inner {
+      position: relative;
       .item-bg {
         height: calc(100vh - 3rem * 2 - 9.8rem);
+        &::after {
+          position: absolute;
+          left: 0;
+          top: 0;
+          display: block;
+          content: '';
+          background: rgba($color: $black, $alpha: 0.3);
+          width: 100%;
+          height: 100%;
+        }
         .bg-inner {
+          position: relative;
           height: 100%;
           img {
             width: 100%;
@@ -33,6 +45,7 @@ main
         font-size: 3rem;
       }
       h2 {
+        margin-top: 1.6rem;
         @include main-visual-title();
       }
       .desc {

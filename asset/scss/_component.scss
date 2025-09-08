@@ -1416,6 +1416,7 @@ component
         display: inline-block;
         width: 2.4rem;
         height: 2.4rem;
+        vertical-align: top;
         background: url('../images/sub/ico_answer.svg') no-repeat center/ 2.4rem
           auto;
       }
@@ -1427,6 +1428,33 @@ component
   }
 }
 
+.attach {
+  padding-top: 4rem;
+  margin-top: 6rem;
+  border-top: 1px solid $grayscale-line04;
+  ul {
+    li {
+      color: $black;
+      &:first-child {
+        margin-top: 0;
+      }
+      margin-top: 1.6rem;
+      .txt {
+        margin-right: 4rem;
+      }
+      .attach-icon {
+        display: inline-block;
+        width: 1.8rem;
+        height: 1.8rem;
+        margin-right: 1.2rem;
+        vertical-align: text-bottom;
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
 /* form */
 
 .form-box {

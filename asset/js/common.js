@@ -453,12 +453,8 @@ const directSwiper = function () {
       slidesPerView: 1,
       spaceBetween: 20,
       pagination: {
-        el: el.querySelector('.swiper-pagination'),
+        el: el.querySelector('.swiper-pagination02'),
         clickable: true,
-      },
-      navigation: {
-        nextEl: el.querySelector('.swiper-button-next'),
-        prevEl: el.querySelector('.swiper-button-prev'),
       },
     });
   });
