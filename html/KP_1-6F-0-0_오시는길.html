@@ -336,7 +336,7 @@
           <div class="section-inner">
             <div class="wrap-visual-sub">
               <div class="visual-sub-bg">
-                <img src="../asset/images/sub/@img_sub_visual.jpg" alt="" class="img-bg">
+                <img src="../asset/images/sub/@img_sub_visual_map.jpg" alt="" class="img-bg">
                 <div class="visual-sub-txt">
                 <strong class="title">전문건설인의 편의를 위해 업무를 지원하고,<br>소중한 의견에 귀
                   기울이는 소통의 창구입니다.</strong>
@@ -575,7 +575,7 @@
                                   </ul>
                                 </div>    
                                 <div class="btn-area flex1">
-                                    <a href="javascript:void(0);" class="btn-line small map-search" role="button"> 길찾기
+                                    <a href="javascript:void(0);" class="btn-line small preview" role="button"> 길찾기
                                     </a> 
                                     <a href="javascript:void(0);" class="btn-line small" role="button"> 교통안내
                                     </a> 
@@ -1058,26 +1058,26 @@
         </div><!-- popup_container 영역 종료 -->    
     </div> 
     <!-- 팝업  영역 END -->           
-<script>
-    document.addEventListener("DOMContentLoaded", function () {
-    const btns = document.querySelectorAll(".map-search");
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+        const btns = document.querySelectorAll(".map-search");
 
-    btns.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        const popupBody = document.querySelector(".popup_container");
-        const popup = document.getElementById("layer_popup_02");
+        btns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const popupBody = document.querySelector(".popup_container");
+            const popup = document.getElementById("layer_popup_02");
 
-        if (popup) {
-          popup.style.display = "block"; // show()
-          const closeBtn = popupBody.querySelector(".modal_off");
-          if (closeBtn) {
-            closeBtn.focus(); // 포커스 이동
-          }
-        }
+            if (popup) {
+              popup.style.display = "block"; // show()
+              const closeBtn = popupBody.querySelector(".modal_off");
+              if (closeBtn) {
+                closeBtn.focus(); // 포커스 이동
+              }
+            }
+          });
+        });
       });
-    });
-  });
-</script>
+    </script>
     <!-- // Quick menu -->
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>

@@ -9,20 +9,23 @@
         display: flex;
         justify-content: space-between;
         align-items:center;
+        gap:2rem;
         li{
-            width:25%;
-            .img{
-                display:block;
-                width:16.4rem;
-                margin: 0 auto;
-            }
-            .coop-txt{
-                text-align:center;
-                display: block;
-                margin-top:4rem;
-                @include sub-title02(600);
-                letter-spacing:1.4px;
-            }
+          padding: 4rem 0;
+          width:calc(25% - 2rem);
+          border:1px solid $grayscale-line04;
+          .img{
+              display:block;
+              width:16.4rem;
+              margin: 0 auto;
+          }
+          .coop-txt{
+              text-align:center;
+              display: block;
+              margin-top:4rem;
+              @include sub-title02(600);
+              letter-spacing:1.4px;
+          }
         }
     }
 }
@@ -34,7 +37,6 @@
 .coop-goal{
   margin-top: 10rem;
   ul{
-    margin-top: 3.2rem;
     display: flex;
     gap: 2rem;
 
@@ -79,7 +81,6 @@
 .coop-task{
   margin-top: 10rem;
   .task-wrap{
-    margin-top: 3.2rem;
     display: flex;
     gap:2rem;
     align-items: center;
@@ -88,6 +89,7 @@
       padding:4rem;
       background:$navy02;
       border-radius: 0 6rem 0 0;
+      @include  body1(600);
       &:nth-child(2){
         border-radius: 0 0 0 6rem;
       }
@@ -129,6 +131,7 @@
   margin-top: 3.2rem;
   .chart-line{
     text-align:center;
+    font-size: 0;
     img{display:inline-block;}
   }
   .chart-wrap{
@@ -167,7 +170,7 @@
 
 .headquarters{
   position: relative;
-  background: linear-gradient(70deg,#6EA3F2, #81B7FF);
+  background: linear-gradient(70deg, rgba(0,69,166, .4)), url('../images/sub/@img-headquarters-bottom.png') no-repeat center / cover;
   padding-bottom:22rem;
   //  &:after{
   //   position: absolute;
@@ -180,8 +183,12 @@
   //  }
   .page-sub-title .title{color:$white}
   .page-sub-title02 .title{color:$white}
+  .page-sub-title + .page-sub-title02{margin: 4rem 0 0 0;}
   ul{
-    padding:6rem 0;
+    margin: 6rem 0;
+    border-top:1px solid rgba(255,255,255,.3);
+    border-bottom:1px solid rgba(255,255,255,.3);
+    padding:4rem 0;
     li{
       margin-top:2rem;
       &:first-child{margin-top: 0;}
@@ -470,3 +477,15 @@
 }
 }
 
+
+/*설립목적*/
+.purpose{
+  .box-title{
+    align-items: start;
+    .column-right{
+      .download{
+        margin-top: 3.6rem;
+      }
+    }
+  }
+}

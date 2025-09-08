@@ -96,6 +96,7 @@ mixins
   padding: 6px 16px;
   min-height: 3.2rem;
   line-height: 1.1;
+
   @include body2(500);
 }
 @mixin button {
@@ -106,6 +107,7 @@ mixins
   padding: 1.6rem 4rem;
   border-radius: 0.4rem;
   line-height: 1.2;
+  vertical-align: sub;
 }
 // @mixin ico-after{
 //   display: block;

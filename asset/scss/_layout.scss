@@ -403,7 +403,7 @@ footer {
     margin:0 auto;
   }
   &.type01{
-    background-color:$blue01;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.5)), url('../images/main/@img-main-motionbg.png')no-repeat center/ cover;
   }
 }
 .section-wrap{

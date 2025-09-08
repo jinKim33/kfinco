@@ -102,6 +102,7 @@
   padding: 6rem;
   background: $bluesky01;
   &.summary {
+    margin-top: 6rem;
     ul {
       display: flex;
       gap: 4rem;
@@ -247,6 +248,7 @@
 
 /*출자 계산*/
 .calculater {
+  margin-top: 6rem;
   text-align: center;
   .calc-wrap {
     display: flex;
@@ -254,7 +256,10 @@
     justify-content: center;
     gap: 12px; // 요소 사이 간격
     font-family: 'Noto Sans KR', sans-serif;
-
+    padding-top:4rem;
+    margin-top:4rem;
+    border-top:1px dashed $grayscale-line06;
+    border-width:0.2rem;
     .calc-item {
       flex: 1;
       display: flex;
