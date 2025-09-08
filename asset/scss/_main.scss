@@ -8,11 +8,11 @@ main
   margin: 3rem;
   border-radius: 2.4rem;
   overflow: hidden;
+  height: calc(100vh - 3rem * 2 - 9.8rem);
   .main-visual-item {
     .item-inner {
       position: relative;
       .item-bg {
-        height: calc(100vh - 3rem * 2 - 9.8rem);
         &::after {
           position: absolute;
           left: 0;
@@ -35,6 +35,7 @@ main
       }
     }
     .item-txt {
+      opacity: 1;
       position: absolute;
       left: 50%;
       top: 50%;
@@ -500,7 +501,7 @@ main
 
 .section-main.our-service {
   position: relative;
-
+  overflow: hidden;
   .gray-background {
     position: absolute;
     top: 0;
@@ -631,6 +632,64 @@ main
           }
         }
       }
+    }
+  }
+}
+
+/* 상단 띠배너 */
+#topBanner {
+  background-color: #333;
+  color: #fff;
+  height: 80px;
+  position: relative;
+
+  .top-banner-wrap {
+    position: relative;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 0;
+    height: 100%;
+
+    .top-banner-slide {
+      height: 100%;
+    }
+
+    .swiper-indicator {
+      position: absolute;
+      right: 200px;
+      top: 50%;
+      transform: translateX(-50%);
+      z-index: 1;
+      padding: 0 40px;
+
+      .swiper-button-prev,
+      .swiper-button-next {
+        color: #fff;
+
+        &::after {
+          font-size: 14px;
+        }
+      }
+
+      .swiper-button-prev {
+        left: 0;
+      }
+
+      .swiper-button-next {
+        right: 0;
+      }
+    }
+
+    .today-check {
+      position: absolute;
+      right: 0;
+      bottom: 10px;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 0;
+      right: 10px;
     }
   }
 }

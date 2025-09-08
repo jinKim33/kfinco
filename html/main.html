@@ -7,6 +7,55 @@
     <script src="../asset/js/head.js"></script>
   </head>
   <body>
+    <div id="topBanner" class="top-banner">
+      <div class="top-banner-wrap">
+        <div class="swiper top-banner-slide">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <a href="#">
+                대한민국 No.1 건설금융 파트너와 함께할 도전적이고 혁신적인
+                인재를 기다립니다.
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#">
+                대한민국 No.1 건설금융 파트너와 함께할 도전적이고 혁신적인
+                인재를 기다립니다.
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#">
+                대한민국 No.1 건설금융 파트너와 함께할 도전적이고 혁신적인
+                인재를 기다립니다.
+              </a>
+            </div>
+          </div>
+          <div class="swiper-indicator">
+            <div class="fraction"></div>
+            <button
+              class="swiper-button-prev"
+              tabindex="0"
+              role="button"></button>
+            <button
+              class="swiper-button-next"
+              tabindex="0"
+              role="button"></button>
+          </div>
+        </div>
+        <div class="today-check">
+          <input type="checkbox" id="todayClose" name="" value="" />
+          <label for="todayClose">오늘 하루 열지 않기</label>
+        </div>
+        <div class="close-btn">
+          <button
+            type="button"
+            class="banner-close"
+            aria-label="상단 배너 닫기">
+            팝업 닫기
+          </button>
+        </div>
+      </div>
+    </div>
     <header class="header">
       <div class="header-wrap">
         <h1 class="logo">
@@ -492,7 +541,7 @@
         </div>
       </div>
 
-      <div class="section-main our-service">
+      <div class="section-main our-service box">
         <div class="gray-background"></div>
         <div class="section_inner">
           <div class="box-title">
@@ -591,7 +640,7 @@
         </div>
       </div>
 
-      <div class="section-main bg-gray infomative">
+      <div class="section-main bg-gray infomative box">
         <div class="section_inner">
           <div class="box-title">
             <div class="column-left">
@@ -672,7 +721,7 @@
         </div>
       </div>
 
-      <div class="section-main notice">
+      <div class="section-main notice box">
         <div class="section_inner">
           <div class="box-title">
             <div class="column-left">
@@ -1000,6 +1049,142 @@
 
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
-    <script></script>
+    <script>
+      // 플러그인 등록
+      gsap.registerPlugin(ScrollTrigger);
+
+      // item-bg, item-txt 스크롤 애니메이션
+      gsap.from('.item-bg', {
+        opacity: 0,
+        height: 0,
+        duration: 2,
+        scrollTrigger: {
+          trigger: '.item-bg',
+          start: 'top 80%', // 뷰포트 80% 지점에서 시작
+          toggleActions: 'play none none none',
+          markers: true,
+        },
+      });
+
+      gsap.from('.item-txt', {
+        height: 0,
+        opacity: 0,
+        y: -150,
+        duration: 1,
+        delay: 2,
+        scrollTrigger: {
+          trigger: '.item-txt',
+          start: 'top 70%',
+          toggleActions: 'play none none none',
+        },
+      });
+
+      // our-service 섹션
+      const tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: '.our-service',
+          start: 'top 50%',
+          toggleActions: 'play none none none',
+          // markers: true, // 디버깅용
+        },
+      });
+      tl.from('.our-service .box-title', { y: -200, duration: 0.5, opacity: 0 })
+        .from('.our-service .desc', { y: -50, duration: 0.5, opacity: 0 })
+        .from('.our-service .gray-background', {
+          x: 200,
+          duration: 1,
+          opacity: 0,
+        })
+        .from('.our-service .box-service', {
+          y: -50,
+          duration: 0.5,
+          opacity: 0,
+        });
+
+      // infomative 섹션
+      const tl02 = gsap.timeline({
+        scrollTrigger: {
+          trigger: '.infomative',
+          start: 'top 50%',
+          toggleActions: 'play none none none',
+        },
+      });
+      tl02
+        .from('.infomative .box-title', { y: -200, duration: 0.5, opacity: 0 })
+        .from('.infomative .info_cont', { y: -50, duration: 0.7, opacity: 0 });
+
+      // notice 섹션
+      const tl03 = gsap.timeline({
+        scrollTrigger: {
+          trigger: '.notice',
+          start: 'top 50%',
+          toggleActions: 'play none none none',
+        },
+      });
+      tl03
+        .from('.notice .box-title', { y: -200, duration: 0.5, opacity: 0 })
+        .from('.notice .wrap-ceo-swiper', {
+          y: -50,
+          duration: 0.7,
+          opacity: 0,
+        });
+
+      // gsap.from('.item-bg', {
+      //   // 타겟
+      //   opacity: 0,
+      //   height: 0,
+      //   // 속성
+      //   duration: 2, // 속성 값(선택)
+      // });
+      // gsap.from('.item-txt', {
+      //   // 타겟
+      //   height: 0,
+      //   opacity: 0,
+      //   y: -150, // 속성
+      //   duration: 1, // 속성 값(선택)
+      //   delay: 2,
+      // });
+
+      // const tl = gsap.timeline();
+      // const tl02 = gsap.timeline();
+      // const tl03 = gsap.timeline();
+
+      // tl.from('.our-service .box-title', { y: -200, duration: 0.5, opacity: 0 })
+      //   .from('.our-service .desc', { y: -50, duration: 0.5, opacity: 0 })
+      //   .from('.our-service .gray-background', {
+      //     x: 200,
+      //     duration: 1,
+      //     opacity: 0,
+      //   })
+      //   .from('.our-service .box-service', {
+      //     y: -50,
+      //     duration: 0.5,
+      //     opacity: 0,
+      //   });
+
+      // tl02
+      //   .from('.infomative .box-title', { y: -200, duration: 0.5, opacity: 0 })
+      //   .from('.infomative .info_cont', { y: -50, duration: 0.7, opacity: 0 });
+
+      // tl03
+      //   .from('.notice .box-title', { y: -200, duration: 0.5, opacity: 0 })
+      //   .from('.notice .wrap-ceo-swiper', {
+      //     y: -50,
+      //     duration: 0.7,
+      //     opacity: 0,
+      //   });
+
+      // 닫기 버튼 이벤트
+      const topBanner = document.querySelector('#topBanner');
+      const closeButton = document.querySelector('.banner-close');
+      closeButton.addEventListener('click', () => {
+        topBanner.style.display = 'none';
+      });
+
+      const topSlider = new Swiper('.top-banner-slide', {
+        ...slideDefaultOptions,
+      });
+      /* 상단 띠배너 슬라이드 END*/
+    </script>
   </body>
 </html>
