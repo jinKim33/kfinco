@@ -416,8 +416,13 @@
 
 .list-deduction-prd {
   .card-deduction-prd {
+    display: flex;
+    align-items: center;
+    height: 8rem;
     position: relative;
-    padding: 2.55rem 8rem;
+    // padding: 2.55rem 8rem;
+    border-radius: 2rem;
+    overflow: hidden;
     color: $white;
     background-position: 50% 50%;
     background-repeat: no-repeat;
@@ -425,7 +430,7 @@
     transition: all 1s cubic-bezier(0.25, 1, 0.5, 1);
     cursor: pointer;
     &:hover {
-      padding: 8rem;
+      height: 38.9rem;
       .tit {
         @include page-sub-title01(700);
       }
@@ -448,9 +453,12 @@
     //     display: flex;
     //   }
     // }
+    .wrap-txt-info {
+      position: absolute;
+      left: 8rem;
+    }
     .tit {
       position: relative;
-
       @include sub-title02(700);
     }
     .desc {
