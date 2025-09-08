@@ -1,140 +1,288 @@
-<!doctype html>
 <html lang="ko">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      * {
+        font-size: 13px;
+      }
+      .table-list {
+        border: 1px solid #9d9d9d;
+        margin-top: -1px;
+        margin-left: -1px;
+      }
+      .table-list th {
+        height: 36px;
+        padding: 2px 8px;
+        font-size: 13px;
+        text-align: center;
+        border-right: 1px solid#9D9D9D;
+        border-bottom: 1px solid #9d9d9d;
+        background: #f1f3f6;
+        color: black;
+      }
+      .table-list th:nth-last-child(1) {
+        border-right: 0px;
+      }
+      .table-list td {
+        font-weight: normal;
+        overflow: hidden;
+        height: 36px;
+        padding: 2px 8px;
+        border-right: 1px solid #9d9d9d;
+        border-bottom-width: 1px;
+        border-bottom-color: var(--bs-border-color);
+        border-bottom-style: solid;
+        color: #131313;
+      }
+      .table-list td:nth-last-child(1) {
+        border-right: 0px;
+      }
+      .table-list tr:nth-last-child(1) td {
+        border-bottom-width: 0px;
+      }
+    </style>
   </head>
-  <style>
-    *{font-size:13px;}
-.table-list {border:1px solid #9D9D9D; margin-top: -1px;margin-left: -1px;}
-.table-list th {height: 36px;padding: 2px 8px; font-size: 13px; text-align: center; border-right: 1px solid#9D9D9D; border-bottom: 1px solid #9D9D9D;background: #F1F3F6;color:black}
-.table-list th:nth-last-child(1) {border-right: 0px}
-.table-list td {font-weight: normal; overflow: hidden; height: 36px; padding: 2px 8px; border-right: 1px solid #9D9D9D; border-bottom-width: 1px; border-bottom-color: var(--bs-border-color); border-bottom-style: solid;color:#131313;;}
-.table-list td:nth-last-child(1) {border-right: 0px}
-.table-list tr:nth-last-child(1) td {border-bottom-width: 0px;}
-  </style>
 
   <body>
     <!-- 콘테이너 start -->
     <div class="container">
-      <div
-        style="height: 80px; position: fixed; top: 0;left:0; width:100%; background-color: #fff; min-width: 1220px">
-        <!-- 타이틀 start -->
-        <div class="title">
-          <h2>건설공제회 HTML</h2>
-        </div>
-        <!-- // 타이틀 end -->
-        <!-- list start -->
-        <section style=" margin: 0 auto">
-          <div class="table-list">
-            <table style="width:100%">
-              <thead>
-                <tr>
-                  <th scope="col" style="border-right: 0" width="200px">SRC ID</th>
-                  <th scope="col" style="border-right: 0" width="*">1Depth</th>
-                  <th scope="col" style="border-right: 0" width="12%">2Depth</th>
-                  <th scope="col" style="border-right: 0" width="15%">Menu Name</th>
-                  <th scope="col" style="border-right: 0" width="7.6%">수정일</th>
-                  <th scope="col" style="border-right: 0" width="7.6%">상태</th>
-                  <th scope="col" width="*">비고</th> 
-                </tr>
-              </thead>
-            </table>
-          </div>
-        </section>
-      </div>
       <section style="margin-top: 50px">
         <div class="table-list">
           <table>
             <thead>
               <tr>
-                <th scope="col" style="border-right: 0" width="200px">SRC ID</th>
+                <th scope="col" style="border-right: 0" width="200px">
+                  SRC ID
+                </th>
                 <th scope="col" style="border-right: 0" width="*">1Depth</th>
                 <th scope="col" style="border-right: 0" width="12%">2Depth</th>
-                <th scope="col" style="border-right: 0" width="15%">Menu Name</th>
+                <th scope="col" style="border-right: 0" width="15%">
+                  Menu Name
+                </th>
                 <th scope="col" style="border-right: 0" width="7.6%">수정일</th>
                 <th scope="col" style="border-right: 0" width="7.6%">상태</th>
                 <th scope="col" width="*">비고</th>
               </tr>
             </thead>
             <tbody>
- <tr>
-                <td colspan="7" class="completed"><span>GIP 관리자</span></td>
+              <tr>
+                <td colspan="7" class="completed"><span>건설공제조합</span></td>
               </tr>
               <tr>
-                <td><a href="../../gip/html/SRC-WEB-01-001.html" target="_blank">SRC-WEB-01-001</a></td>
-                <td>Login</td>
+                <td>
+                  <a href="main.html" target="_blank">KP_0-0-0-0_main.html</a>
+                </td>
+                <td>메인</td>
                 <td></td>
-                <td>Login</td>
+                <td>main</td>
                 <td class="date center"></td>
-                <td class="stat center completed"><span>완료</span></td>
+                <td class="stat center completed">
+                  <span>작업중</span>
+                </td>
                 <td></td>
               </tr>
               <tr>
-                <td><a href="../../gip/html/SRC-WEB-01-002.html" target="_blank">SRC-WEB-01-002</a></td>
-                <td>Login</td>
+                <td>
+                  <a href="../../gip/html/SRC-WEB-01-002.html" target="_blank"
+                    >1-1F-0-0.html</a
+                  >
+                </td>
+                <td>조합</td>
+                <td>조합소개</td>
                 <td></td>
-                <td>Find Password</td>
-                <td class="date center"></td>
-                <td class="stat center completed"><span>완료</span></td>
-                <td>1/14 셀렉트 정렬 맞춤</td>
-              </tr>
-              <tr>
-                <td><a href="../../gip/html/SRC-WEB-10-001.html" target="_blank">SRC-WEB-10-001</a></td>
-                <td>MASTER</td>
-                <td>ASC</td>
-                <td>ASC Master</td>
-                <td class="date center"></td>
-                <td class="stat center completed"><span>완료</span></td>
-                <td>25/01/22 올메뉴 적용, 25/01/08 district 검색형 변경, 인풋 Clear Button 추가, 01/11전체수정-리스트 기본베이스, 모달 2개</td>
-              </tr>
-              <tr>
-                <td><a href="../../gip/html/SRC-WEB-10-003.html" target="_blank">SRC-WEB-10-003</a></td>
-                <td>MASTER</td>
-                <td>ASC</td>
-                <td>Work Area Mgmt.</td>
                 <td class="date center"></td>
                 <td class="stat center completed"><span>완료</span></td>
                 <td></td>
               </tr>
               <tr>
-                <td><a href="../../gip/html/SRC-WEB-10-004.html" target="_blank">SRC-WEB-10-004</a></td>
-                <td>MASTER</td>
-                <td>ASC</td>
-                <td>Work Area Create</td>
-                <td class="date center"></td>
-                <td class="stat center completed"><span>완료</span></td>
-                <td>1/14 버튼wrap 수정, 25/01/16 Excel Upload 모달</td>
-              </tr>
-              <tr>
-                <td><a href="../../gip/html/SRC-WEB-10-004-detail.html" target="_blank">SRC-WEB-10-004-detail</a></td>
-                <td>MASTER</td>
-                <td>ASC</td>
-                <td>Work Area Create Detail</td>
+                <td>
+                  <a href="../../gip/html/KP_1-2-1T-#.html" target="_blank"
+                    >KP_1-2-1T-#</a
+                  >
+                </td>
+                <td>조직소개</td>
+                <td>일반현황</td>
+                <td></td>
                 <td class="date center"></td>
                 <td class="stat center completed"><span>완료</span></td>
                 <td></td>
               </tr>
               <tr>
-                <td><a href="../../gip/html/SRC-WEB-10-005.html" target="_blank">SRC-WEB-10-005</a></td>
-                <td>MASTER</td>
-                <td>ASC</td>
-                <td>Work Area by ASC</td>
+                <td>
+                  <a href="../../gip/html/SRC-WEB-10-003.html" target="_blank"
+                    >KP_1-3F-0-0</a
+                  >
+                </td>
+                <td>ceo 소개</td>
+                <td></td>
+                <td></td>
                 <td class="date center"></td>
                 <td class="stat center completed"><span>완료</span></td>
-                <td>1/18 히스토리백 01/14 버튼wrap 수정,그리드,팝업그리드 사이즈 적용 / Find District,Find ASC 공통 이동 </td>
+                <td></td>
               </tr>
               <tr>
-                <td><a href="../../gip/html/SRC-WEB-11-001.html" target="_blank">SRC-WEB-11-001</a></td>
-                <td>MASTER</td>
-                <td>System</td>
-                <td>Product Master</td>
+                <td>
+                  <a href="../../gip/html/SRC-WEB-10-004.html" target="_blank"
+                    >KP_1-4F-#-#</a
+                  >
+                </td>
+                <td>K-FINCO's Way</td>
+                <td></td>
+                <td></td>
                 <td class="date center"></td>
                 <td class="stat center completed"><span>완료</span></td>
-                <td>01/18 수정, 01/14 그리드 내용 수정,검색 수정 / 01/08 인풋 Clear Button 추가</td>
+                <td></td>
               </tr>
               <tr>
+                <td>
+                  <a
+                    href="../../gip/html/SRC-WEB-10-004-detail.html"
+                    target="_blank"
+                    >KP_1-6F-0-0</a
+                  >
+                </td>
+                <td>오시는길</td>
+                <td></td>
+                <td></td>
+                <td class="date center"></td>
+                <td class="stat center completed"><span>완료</span></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="../../gip/html/SRC-WEB-10-005.html" target="_blank"
+                    >1-6F-1P-0</a
+                  >
+                </td>
+                <td></td>
+                <td>길찾기 팝업</td>
+                <td></td>
+                <td class="date center"></td>
+                <td class="stat center completed"><span>완료</span></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="../../gip/html/SRC-WEB-11-001.html" target="_blank"
+                    >KP_2-1-#-#</a
+                  >
+                </td>
+                <td>사업</td>
+                <td>가입 및 출자</td>
+                <td></td>
+                <td class="date center"></td>
+                <td class="stat center completed"><span>완료</span></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="../../gip/html/KP_2-1-1P-0.html" target="_blank"
+                    >KP_2-1-1P-#</a
+                  >
+                </td>
+                <td>사업</td>
+                <td></td>
+                <td>출자금 예치표</td>
+                <td class="date center"></td>
+                <td class="stat center completed"><span>완료</span></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="../../gip/html/KP_2-1-1P-0.html" target="_blank"
+                    >KP_2-1-1P-#</a
+                  >
+                </td>
+                <td>사업</td>
+                <td></td>
+                <td>출자금 예치표</td>
+                <td class="date center"></td>
+                <td class="stat center completed"><span>완료</span></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="../../gip/html/KP_2-1-1P-0.html" target="_blank"
+                    >KP_2-2-1T-#</a
+                  >
+                </td>
+                <td>보증</td>
+                <td>보증소개</td>
+                <td></td>
+                <td class="date center"></td>
+                <td class="stat center completed"><span>완료</span></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="../../gip/html/KP_2-2-2T-0.html" target="_blank"
+                    >KP_2-2-2T-0</a
+                  >
+                </td>
+                <td>보증</td>
+                <td>보증상품</td>
+                <td></td>
+                <td class="date center"></td>
+                <td class="stat center completed"><span>완료</span></td>
+                <td></td>
+              </tr>
             </tbody>
           </table>
         </div>
       </section>
+    </div>
+    <!-- Code injected by live-server -->
+    <script>
+      // <![CDATA[  <-- For SVG support
+      if ('WebSocket' in window) {
+        (function () {
+          function refreshCSS() {
+            var sheets = [].slice.call(document.getElementsByTagName('link'));
+            var head = document.getElementsByTagName('head')[0];
+            for (var i = 0; i < sheets.length; ++i) {
+              var elem = sheets[i];
+              var parent = elem.parentElement || head;
+              parent.removeChild(elem);
+              var rel = elem.rel;
+              if (
+                (elem.href && typeof rel != 'string') ||
+                rel.length == 0 ||
+                rel.toLowerCase() == 'stylesheet'
+              ) {
+                var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+                elem.href =
+                  url +
+                  (url.indexOf('?') >= 0 ? '&' : '?') +
+                  '_cacheOverride=' +
+                  new Date().valueOf();
+              }
+              parent.appendChild(elem);
+            }
+          }
+          var protocol =
+            window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+          var address =
+            protocol + window.location.host + window.location.pathname + '/ws';
+          var socket = new WebSocket(address);
+          socket.onmessage = function (msg) {
+            if (msg.data == 'reload') window.location.reload();
+            else if (msg.data == 'refreshcss') refreshCSS();
+          };
+          if (
+            sessionStorage &&
+            !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')
+          ) {
+            console.log('Live reload enabled.');
+            sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+          }
+        })();
+      } else {
+        console.error(
+          'Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.'
+        );
+      }
+      // ]]>
+    </script>
+  </body>
+</html>

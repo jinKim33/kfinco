@@ -548,19 +548,13 @@ component
 // 페이지 서브 타이틀
 
 .page-sub-title {
-  & + div,
-  & + ul {
+  & + * {
     margin-top: 4rem;
   }
   & + .page-sub-title02 {
-    margin-top: 10rem;
-  }
-  & + .tab-wrap {
     margin-top: 6rem;
   }
-  & + .page-sub-sub-title {
-    margin-top: 10rem;
-  }
+
   .title {
     @include page-sub-title01();
   }
@@ -573,7 +567,12 @@ component
 
 // 페이지 서브 - 서브 타이틀
 .page-sub-title02 {
-  margin-bottom: 3.2rem;
+  & + * {
+    margin-top: 3.2rem;
+  }
+  & + .page-sub-sub-title {
+    margin-top: 4rem;
+  }
   .title {
     @include page-sub-title02(700);
     line-height: 1.5;
@@ -587,10 +586,7 @@ component
 
 //페이지 서브 - 서브 - 서브 타이틀
 .page-sub-sub-title {
-  & + .table-wrap {
-    margin-top: 2.4rem;
-  }
-  & + div {
+  & + * {
     margin-top: 2.4rem;
   }
   .title {
@@ -1169,6 +1165,10 @@ component
   .accordion-box {
     overflow: hidden;
     border-radius: 1.2rem;
+    margin-top: 2rem;
+    &:first-child {
+      margin-top: 0;
+    }
     &.active {
       .accordion-title {
         background: $grayscale03;

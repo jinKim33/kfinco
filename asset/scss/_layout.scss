@@ -415,7 +415,7 @@ footer {
 .section-wrap {
   padding: 12rem 0 20rem;
   > div[class^='section-']:last-of-type {
-    .section-inner {
+    > .section-inner {
       padding-bottom: 0;
     }
   }
@@ -425,7 +425,7 @@ footer {
 .section-sub,
 .section-sub02 {
   &.pd0 {
-    .section-inner {
+    > .section-inner {
       padding: 0;
     }
   }

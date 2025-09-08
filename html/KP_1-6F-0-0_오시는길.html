@@ -348,20 +348,6 @@
             </div>
           </div>
         </div>
-        <div class="anc-wrap">
-          <div class="anc-inner">
-            <div class="anc-box" id="">
-              <div class="anc-item active">전체</div>
-              <div class="anc-item">건설소식</div>
-              <div class="anc-item">입찰공고</div>
-              <div class="anc-item">채용공고</div>
-              <div class="anc-item">상품안내</div>
-              <div class="anc-item">시스템공지</div>
-              <div class="anc-item">기타</div>
-              <div class="anc-item">조합소식</div>
-            </div>
-          </div>	
-        </div>  
         <div class="section-sub">
           <div class="section-inner">
             <div class="map">
@@ -391,7 +377,7 @@
                                       <a href="javascript:void(0);" class="btn-line medium map-search" role="button">
                                           길 찾기
                                       </a>
-                                      <a href="javascript:void(0);" class="btn-line medium map-search" role="button">
+                                      <a href="javascript:void(0);" class="btn-line medium map-search openBtn openBtn" role="button">
                                           인쇄하기
                                       </a>
                                   </div>
@@ -455,7 +441,7 @@
                                     <a href="javascript:void(0);" class="btn-line medium map-search" role="button">
                                         길 찾기
                                     </a>
-                                    <a href="javascript:void(0);" class="btn-line medium" role="button">
+                                    <a href="javascript:void(0);" class="btn-line medium openBtn" role="button">
                                         인쇄하기
                                     </a>
                                 </div>
@@ -579,7 +565,7 @@
                                     </a> 
                                     <a href="javascript:void(0);" class="btn-line small" role="button"> 교통안내
                                     </a> 
-                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 인쇄하기
+                                    <a href="javascript:void(0);" class="btn-line small openBtn" role="button"> 인쇄하기
                                     </a>                                                                                    
                                 </div>                                
                             </div>      
@@ -616,7 +602,7 @@
                                     </a> 
                                     <a href="javascript:void(0);" class="btn-line small" role="button"> 교통안내
                                     </a> 
-                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 인쇄하기
+                                    <a href="javascript:void(0);" class="btn-line small openBtn" role="button"> 인쇄하기
                                     </a>                                                                              
                                 </div>                                
                             </div>                             
@@ -656,7 +642,7 @@
                                     </a> 
                                     <a href="javascript:void(0);" class="btn-line small" role="button"> 교통안내
                                     </a> 
-                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 인쇄하기
+                                    <a href="javascript:void(0);" class="btn-line small openBtn" role="button"> 인쇄하기
                                     </a>                                                                                    
                                 </div>                                
                             </div>      
@@ -693,7 +679,7 @@
                                     </a> 
                                     <a href="javascript:void(0);" class="btn-line small" role="button"> 교통안내
                                     </a> 
-                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 인쇄하기
+                                    <a href="javascript:void(0);" class="btn-line small openBtn" role="button"> 인쇄하기
                                     </a>                                                                                
                                 </div>                                
                             </div>                             
@@ -733,7 +719,7 @@
                                     </a> 
                                     <a href="javascript:void(0);" class="btn-line small" role="button"> 교통안내
                                     </a> 
-                                    <a href="javascript:void(0);" class="btn-line small" role="button"> 인쇄하기
+                                    <a href="javascript:void(0);" class="btn-line small openBtn" role="button"> 인쇄하기
                                     </a>                                                                                    
                                 </div>                                
                             </div>      
@@ -1077,6 +1063,18 @@
           });
         });
       });
+const buttons = document.getElementsByClassName("openBtn");
+
+for (let i = 0; i < buttons.length; i++) {
+  buttons[i].addEventListener("click", function() {
+    window.open(
+      "KP_1-6F-0-0.html",
+      "popupWindow",
+      "width=1300,height=900,top=100,left=0,scrollbars=yes,resizable=yes"
+    );
+  });
+}
+
     </script>
     <!-- // Quick menu -->
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
