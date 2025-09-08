@@ -21,6 +21,7 @@ window.addEventListener('load', function () {
   faq();
   historyScroll();
   anchor();
+  initAncWrapSticky();
   defaultSwiper();
 });
 
@@ -414,17 +415,112 @@ function historyScroll() {
   });
 }
 
+// function anchor() {
+//   const items = document.querySelectorAll('.anc-item');
+
+//   items.forEach((item) => {
+//     item.addEventListener('click', function () {
+//       // 기존에 active 클래스가 있는 항목에서 제거
+//       items.forEach((i) => i.classList.remove('active'));
+
+//       // 클릭한 항목에 active 클래스 추가
+//       this.classList.add('active');
+//     });
+//   });
+// }
+
 function anchor() {
-  const items = document.querySelectorAll('.anc-item');
+  const ancWraps = document.querySelectorAll('.anc-wrap');
 
-  items.forEach((item) => {
-    item.addEventListener('click', function () {
-      // 기존에 active 클래스가 있는 항목에서 제거
-      items.forEach((i) => i.classList.remove('active'));
+  ancWraps.forEach((anc) => {
+    const ancItems = anc.querySelectorAll('.anc-item');
+    const sections = [];
+    let next = anc.nextElementSibling;
+    while (next) {
+      if (
+        next.classList.contains('section-sub') ||
+        next.classList.contains('section-sub02')
+      ) {
+        sections.push(next);
+      }
+      next = next.nextElementSibling;
+    }
 
-      // 클릭한 항목에 active 클래스 추가
-      this.classList.add('active');
+    const ancHeight = anc.offsetHeight; // 앵커 높이값
+    let isClickScrolling = false;
+
+    ancItems.forEach((item, idx) => {
+      const targetSection = sections[idx];
+      if (!targetSection) return;
+
+      // 클릭 시 active 토글
+      item.addEventListener('click', (e) => {
+        e.preventDefault();
+        const sectionTop = targetSection.offsetTop;
+
+        ancItems.forEach((i) => i.classList.remove('active'));
+        item.classList.add('active');
+
+        isClickScrolling = true;
+
+        window.scrollTo({
+          top: sectionTop - ancHeight,
+          behavior: 'smooth',
+        });
+
+        setTimeout(() => {
+          isClickScrolling = false;
+        }, 500);
+      });
     });
+
+    // 스크롤 시 active 토글
+    function updateActive() {
+      if (isClickScrolling) return;
+
+      const vh5 = window.innerHeight * 0.05;
+      const scrollY = window.scrollY + ancHeight + vh5;
+
+      let foundActive = false;
+
+      sections.forEach((section, idx) => {
+        const sectionTop = section.offsetTop;
+        const sectionBottom = sectionTop + section.offsetHeight;
+
+        if (scrollY >= sectionTop && scrollY < sectionBottom) {
+          ancItems.forEach((i) => i.classList.remove('active'));
+          ancItems[idx].classList.add('active');
+          foundActive = true;
+        }
+      });
+    }
+    window.addEventListener('scroll', () =>
+      requestAnimationFrame(updateActive)
+    );
+
+    /* 페이지 리로드 시 현재 스크롤 위치 기준으로 active 초기화 */
+    window.addEventListener('load', updateActive);
+    updateActive();
+  });
+}
+
+function initAncWrapSticky() {
+  const ancWraps = document.querySelectorAll('.anc-wrap');
+
+  ancWraps.forEach((anc) => {
+    const ancOffsetTop = anc.offsetTop;
+
+    function onScroll() {
+      const scrollY = window.scrollY;
+
+      if (scrollY >= ancOffsetTop) {
+        anc.classList.add('is-sticky');
+      } else {
+        anc.classList.remove('is-sticky');
+      }
+    }
+    window.addEventListener('scroll', () => requestAnimationFrame(onScroll));
+    onScroll();
   });
 }
 
