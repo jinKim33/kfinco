@@ -497,6 +497,10 @@
         display: flex;
         gap: 2rem;
         flex-wrap: wrap;
+        margin-top: 2rem;
+        &:first-child {
+          margin-top: 0;
+        }
         .box-col2 {
           width: calc(50% - 2rem);
           padding: 4rem;

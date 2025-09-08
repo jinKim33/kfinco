@@ -7,6 +7,7 @@
 .wrap-building-info {
   display: flex;
   align-items: stretch;
+  margin-top: 3.2rem;
   .box-fin-building {
     height: 60rem;
     overflow: hidden;
@@ -256,10 +257,10 @@
     justify-content: center;
     gap: 12px; // 요소 사이 간격
     font-family: 'Noto Sans KR', sans-serif;
-    padding-top:4rem;
-    margin-top:4rem;
-    border-top:1px dashed $grayscale-line06;
-    border-width:0.2rem;
+    padding-top: 4rem;
+    margin-top: 4rem;
+    border-top: 1px dashed $grayscale-line06;
+    border-width: 0.2rem;
     .calc-item {
       flex: 1;
       display: flex;
