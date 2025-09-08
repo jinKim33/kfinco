@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>전문건설공제조합</title>
     <script src="../asset/js/head.js"></script>
+    <!-- <script src="https://unpkg.com/@studio-freight/lenis@1.0.32/dist/lenis.min.js"></script> -->
   </head>
   <body>
     <header class="header">
@@ -1011,7 +1012,24 @@
     <script>
       window.addEventListener('load', () => {
         counterNum();
+        mainVisual();
+        lenis();
       });
+
+      function lenis() {
+        const lenis = new Lenis({
+          duration: 1.5,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          smooth: true,
+        });
+
+        function raf(time) {
+          lenis.raf(time);
+          requestAnimationFrame(raf);
+        }
+
+        requestAnimationFrame(raf);
+      }
 
       function counterNum() {
         function sleep(ms) {
@@ -1095,44 +1113,56 @@
 
       // main-visual 애니메이션
 
-      const mainVisualTL = gsap.timeline({
-        scrollTrigger: {
-          trigger: '.main-visual',
-          start: 'top 80%',
-          toggleActions: 'play none none none',
-        },
-      });
-
-      mainVisualTL
-        .fromTo(
-          '.main-visual .main-visual-item',
-          { height: 0 },
-          { height: '100%', duration: 1.5, ease: 'power2.out' }
-        )
-        .fromTo(
-          '.main-visual .item-txt .shell > *',
-          { yPercent: 100 },
-          {
-            yPercent: 0,
-            duration: 1.5,
-            ease: 'power2.out',
-            stagger: 0.1,
+      function mainVisual() {
+        const mainVisualTL = gsap.timeline({
+          scrollTrigger: {
+            trigger: '.main-visual',
+            start: 'top 80%',
+            toggleActions: 'play none none none',
           },
-          '-=0.8'
-        );
+        });
 
-      gsap.to('.main-visual', {
-        scrollTrigger: {
-          trigger: '.main-visual',
-          start: 'top 10%',
-          end: 'bottom 70%',
-          scrub: true,
-          markers: true,
-        },
-        width: '100%',
-        borderRadius: 0,
-        ease: 'none',
-      });
+        mainVisualTL
+          .fromTo(
+            '.main-visual .main-visual-item',
+            { height: 0 },
+            { height: '100%', duration: 1.5, ease: 'power2.out' }
+          )
+          .fromTo(
+            '.main-visual .item-txt .shell > *',
+            { yPercent: 100 },
+            {
+              yPercent: 0,
+              duration: 1.5,
+              ease: 'power2.out',
+              stagger: 0.1,
+            },
+            '-=0.8'
+          );
+
+        gsap.to('.main-visual', {
+          scrollTrigger: {
+            trigger: '.main-visual',
+            start: 'top 10%',
+            end: 'bottom 70%',
+            scrub: true,
+            // markers: true,
+          },
+          width: '100%',
+          borderRadius: 0,
+        });
+
+        gsap.to('.main-visual .item-txt', {
+          scrollTrigger: {
+            trigger: '.main-visual',
+            start: 'top top',
+            end: 'bottom 50%',
+            scrub: true,
+            markers: true,
+          },
+          opacity: 0,
+        });
+      }
     </script>
   </body>
 </html>
