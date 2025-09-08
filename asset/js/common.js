@@ -22,7 +22,6 @@ window.addEventListener('load', function () {
   historyScroll();
   anchor();
   defaultSwiper();
-  directSwiper();
 });
 
 /**
@@ -447,15 +446,18 @@ const defaultSwiper = function () {
     });
   });
 };
-const directSwiper = function () {
-  document.querySelectorAll('.direct-swiper').forEach((el) => {
-    new Swiper(el, {
-      slidesPerView: 1,
-      spaceBetween: 20,
-      pagination: {
-        el: el.querySelector('.swiper-pagination02'),
-        clickable: true,
-      },
-    });
-  });
-};
+const swiper = new Swiper('.direct-swiper', {
+  loop: true, // 슬라이드 무한 반복
+  pagination: {
+    el: '.swiper-pagination',
+    dynamicBullets: true,
+  },
+  navigation: {
+    nextEl: '.swiper-button-next', // 선택 사항
+    prevEl: '.swiper-button-prev',
+  },
+  autoplay: {
+    delay: 3000,
+    disableOnInteraction: true,
+  },
+});
