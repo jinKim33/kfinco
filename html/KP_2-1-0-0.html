@@ -366,12 +366,12 @@
         <div class="section-sub02">
             <div class="section-inner">
                 <div class="page-sub-title">
-                    <h4 class="title">조합원 자격</h3>
-                        <div class="desc">
-                            조합원은 전문건설업(기계설비공사업 제외)을 등록하고 조합에 업종별 자본금 기준금액의 20% 이상을 출자한 자이어야 합니다.<br>
-                            전문건설업 신규 등록을 위한 보증가능금액확인서를 발급받기 위해서는 업종별 최소 출자좌수에 해당하는 금액 이상을 예치하여야 하며, <br>
-                            예치금은 건설업 취득 후 청약절차에 의하여 조합출자금으로 전환됩니다.
-                        </div>
+                    <h4 class="title">조합원 자격</h4>
+                    <div class="desc">
+                        조합원은 전문건설업(기계설비공사업 제외)을 등록하고 조합에 업종별 자본금 기준금액의 20% 이상을 출자한 자이어야 합니다.<br>
+                        전문건설업 신규 등록을 위한 보증가능금액확인서를 발급받기 위해서는 업종별 최소 출자좌수에 해당하는 금액 이상을 예치하여야 하며, <br>
+                        예치금은 건설업 취득 후 청약절차에 의하여 조합출자금으로 전환됩니다.
+                    </div>
                 </div>
                 <div class="num-list">
                     <ul>
@@ -398,10 +398,10 @@
         <div class="section-sub02">
             <div class="section-inner">
                 <div class="page-sub-title">
-                    <h4 class="title">신용 평가</h3>
-                        <div class="desc">
-                            건설업종 등록을 위해 보증가능금액확인서를 발급하려는 자는 건설산업기본법과 조합 규정에 따라 신용평가를 받아야 합니다.
-                        </div>
+                    <h4 class="title">신용 평가</h4>
+                    <div class="desc">
+                        건설업종 등록을 위해 보증가능금액확인서를 발급하려는 자는 건설산업기본법과 조합 규정에 따라 신용평가를 받아야 합니다.
+                    </div>
                 </div>
                 <div class="page-sub-title02">
                     <h3 class="title">신용평가 신청 시 필요서류</h3>
@@ -503,15 +503,15 @@
                         </div>
                         <div class="form-item">
                             <label for="">사업자</label>
-                            <select name="" id="" v-model="subscription.corporationSelect" @change="getRating()">
+                            <select name="" id="" ref="corporationSelect" v-model="subscription.corporationSelect" @change="getRating()">
                                 <option value="">선택</option>
-                                <option v-for="corporation in subscription.corporationList" :value="corporation" >{{corporation.name}}</option>
+                                <option v-for="corporation in subscription.corporationList" :value="corporation">{{corporation.name}}</option>
 
                             </select>
                         </div>
                         <div class="form-item">
                             <label for="">신용등급</label>
-                            <select name="" id="" v-model="subscription.ratingSelect" @change="getResult()">
+                            <select name="" id="" ref="ratingSelect" v-model="subscription.ratingSelect" @change="getResult()">
                                 <option value="">선택</option>
                                 <option v-for="rating in subscription.ratingList" :value="rating" >{{rating.name}}</option>
                             </select>
@@ -520,21 +520,23 @@
                     <div class="calc-wrap">
                         <div class="calc-item">
                             <div class="label">필요한 좌 수</div>
-                            <div class="calc-box">{{subscription.resultSelect.needCount}} 좌</div>
+                            <div class="calc-box" v-if="subscription.resultSelect.needCount">{{subscription.resultSelect.needCount}} 좌</div>
+                            <div class="calc-box" v-else>자동입력</div>
                         </div>
 
                         <div class="calc-sign"><span class="blind">곱하기</span>×</div>
 
                         <div class="calc-item">
                             <div class="label">좌당 출자지분액</div>
-                            <div class="calc-box">{{subscription.resultSelect.eachPrice}} 원</div>
+                            <div class="calc-box"> 951,294 원</div>
                         </div>
 
                         <div class="calc-sign"><span class="blind">합계</span>=</div>
 
                         <div class="calc-item">
                             <div class="label">출자예치 최소 금액</div>
-                            <div class="calc-box result">{{addCommas(subscription.resultSelect.deposit)}} 원</div>
+                            <div class="calc-box result" v-if="subscription.resultSelect.deposit">{{addCommas(subscription.resultSelect.deposit)}} 원</div>
+                            <div class="calc-box result" v-else>자동입력</div>
                         </div>
                     </div>
                     <button type="button" class="btn-line-round medium add" @click="stackAdd">
@@ -542,7 +544,7 @@
                     </button>
                 </div>
 
-                <div class="box-blue summary">
+                <div class="box-blue summary" v-if="resultList != null && resultList.length > 0">
                     <ul>
                         <li v-for="item in resultList">
                             <div class="summary-tit">
@@ -915,14 +917,14 @@
                             <th scope="col">약정기간</th>
                             <th scope="col">인터넷약정 가능 조합원</th>
                         </tr>
-                        <thead>
+                        </thead>
                         <tbody>
                         <tr>
                             <td>업무거래를 위해서는 반드시 약정을 체결하여야 하며, <br>
                                 약정기간은 약정일로부터 3년 까지입니다.
                                 <p class="txt small">※ 약정기간이 남아 있어도 신용평가 유효기간이 끝나면 보증업무 거래가 중지되며, <br>
                                     조합원이 새로 신용평가를 받아 등급이 나오면 거래가 가능합니다.</p>
-                                </th>
+                            </td>
                             <td>연대보증인 면제대상 조합원, 제3자 연대보증인 없이 약정하는 개인사업자 조합원</td>
                         </tr>
                         </tbody>
@@ -1121,18 +1123,10 @@
                     </ul>
                 </div>
                 <div class="group-mark">
-              <span class="mark wa"
-              ><img src="../asset/images/common/@img_web_access.png" alt=""
-              /></span>
-                    <span class="mark isms"
-                    ><img src="../asset/images/common/@img_isms.png" alt=""
-                    /></span>
-                    <span class="mark fitch"
-                    ><img src="../asset/images/common/@img_fitch.png" alt=""
-                    /></span>
-                    <span class="mark moodys"
-                    ><img src="../asset/images/common/@img_moodys.png" alt=""
-                    /></span>
+                    <span class="mark wa"><img src="../asset/images/common/@img_web_access.png" alt=""/></span>
+                    <span class="mark isms"><img src="../asset/images/common/@img_isms.png" alt=""/></span>
+                    <span class="mark fitch"><img src="../asset/images/common/@img_fitch.png" alt=""/></span>
+                    <span class="mark moodys"><img src="../asset/images/common/@img_moodys.png" alt=""/></span>
                 </div>
             </div>
         </div>
@@ -1489,12 +1483,17 @@
                 });
 
             },
+            resetBusinessType : function(){
+                const $this = this;
+
+                $this.subscription.businessSelect = '';
+
+                $this.resetCorporation();
+            },
             getCorporationList: function () {
                 const $this = this;
 
-                $this.subscription.corporationSelect = '';
-                $this.subscription.corporationList = [];
-                $this.resetRating();
+                $this.resetCorporation();
 
                 if(!$this.subscription.businessSelect){
                     return;
@@ -1508,7 +1507,6 @@
                             name : '법인/개인',
                         }
                     ];
-                    return;
                 }else if($this.subscription.businessSelect.code == '1'){
                     //철도, 강구조
                     $this.subscription.corporationList = [
@@ -1521,7 +1519,6 @@
                             name : '법인',
                         }
                     ];
-                    return;
                 }else if($this.subscription.businessSelect.code == '2'){
                     //시설물
                     $this.subscription.corporationList = [
@@ -1530,7 +1527,6 @@
                             name : '법인/개인',
                         }
                     ];
-                    return;
                 }else if($this.subscription.businessSelect.code == '3'){
                     //가스난방
                     $this.subscription.corporationList = [
@@ -1539,8 +1535,22 @@
                             name : '법인/개인',
                         }
                     ];
-                    return;
                 }
+
+                if($this.subscription.corporationList.length == 1){
+                    $this.subscription.corporationSelect = $this.subscription.corporationList[0];
+                    //한개 밖에 없는것은 자동 선택
+                    this.$nextTick(function() {
+                        this.$refs.corporationSelect.dispatchEvent(new Event('change'));
+                    });
+                }
+            },
+            resetCorporation : function(){
+                const $this = this;
+
+                $this.subscription.corporationSelect = '';
+                $this.subscription.corporationList = [];
+                $this.resetRating();
             },
             getRating : function(){
                 const $this = this;
@@ -1553,7 +1563,7 @@
                         $this.subscription.ratingList = [
                             {
                                 code : '17',
-                                name : 'CC이상'
+                                name : 'CC 이상'
                             },
                             {
                                 code : '18',
@@ -1568,7 +1578,7 @@
                         $this.subscription.ratingList = [
                             {
                                 code : '17',
-                                name : 'CC이상'
+                                name : 'CC 이상'
                             },
                             {
                                 code : '18',
@@ -1580,7 +1590,7 @@
                         $this.subscription.ratingList = [
                             {
                                 code : '17',
-                                name : 'CC이상'
+                                name : 'CC 이상'
                             },
                             {
                                 code : '18',
@@ -1588,20 +1598,18 @@
                             },
                         ];
                     }
-                    return;
                 }else if($this.subscription.businessSelect.code == '2'){
                     //시설물
                     $this.subscription.ratingList = [
                         {
                             code : '17',
-                            name : 'CC이상'
+                            name : 'CC 이상'
                         },
                         {
                             code : '18',
                             name : 'C'
                         },
                     ];
-                    return;
                 }else if($this.subscription.businessSelect.code == '3'){
                     //가스난방
                     $this.subscription.ratingList = [
@@ -1610,7 +1618,15 @@
                             name : '-'
                         },
                     ];
-                    return;
+                }
+
+                if($this.subscription.ratingList.length == 1){
+                    $this.subscription.ratingSelect = $this.subscription.ratingList[0];
+
+                    //한개 밖에 없는것은 자동 선택
+                    this.$nextTick(function() {
+                        this.$refs.ratingSelect.dispatchEvent(new Event('change'));
+                    });
                 }
             },
             resetRating : function(){
@@ -1655,6 +1671,7 @@
                 $this.evaluateSum();
 
                 $this.resetResult();
+                $this.resetBusinessType();
             },
             evaluateSum : function(){
                 const $this = this;
