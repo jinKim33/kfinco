@@ -593,20 +593,4 @@ function subVisual() {
       pin: true,
     },
   });
-
-  subVisualTL
-    .to(subVisual, {
-      width: '100%',
-      height: '100vh',
-      borderRadius: 0,
-      ease: 'power2.out',
-    })
-    .to(
-      '.visual-sub-bg .overlay',
-      {
-        opacity: 1,
-      },
-      '<'
-    )
-    .to('.visual-sub-txt', { top: '50%', opacity: 1 });
 }
