@@ -677,25 +677,20 @@ div:not([class^='page']) + .page-sub-title {
       justify-content: center;
       flex-direction: column;
       gap: 8rem;
-      position: absolute;
-      transform: translate(-50%, -50%);
-      top: 50%;
-      left: 50%;
-      opacity: 0;
     }
   }
   .visual-sub-bg {
     position: relative;
-    &:after {
-      position: absolute;
-      left: 0;
-      top: 0;
-      display: block;
-      content: '';
-      width: 100%;
-      height: 100%;
-      background: rgba($color: #000000, $alpha: 0.3);
-    }
+    // &:after {
+    //   position: absolute;
+    //   left: 0;
+    //   top: 0;
+    //   display: block;
+    //   content: '';
+    //   width: 100%;
+    //   height: 100%;
+    //   background: rgba($color: #000000, $alpha: 0.3);
+    // }
     img {
       width: 100%;
       height: auto;
