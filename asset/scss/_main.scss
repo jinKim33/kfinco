@@ -10,9 +10,13 @@ main
   overflow: hidden;
   height: calc(100vh - 3rem * 2 - 9.8rem);
   .main-visual-item {
+    height: 100%;
     .item-inner {
       position: relative;
       .item-bg {
+        video {
+          width: 100%;
+        }
         &::after {
           position: absolute;
           left: 0;
@@ -436,7 +440,7 @@ main
 }
 .section-main.type02 {
   .section_inner {
-    padding: 21rem 0;
+    padding: 0 0 20rem;
     color: $white;
     .credit-stats {
       ul {
@@ -487,6 +491,10 @@ main
             flex: 1;
             padding-bottom: 2rem;
             border-right: 0.1rem solid $grayscale-line04;
+
+            &:last-child {
+              border-right: 0;
+            }
             dl {
               dt {
                 display: flex;
@@ -506,7 +514,7 @@ main
                 .comment {
                   margin-top: 3.2rem;
                   display: block;
-                  color: $grayscale05;
+                  color: rgba($color: $white, $alpha: 0.8);
                 }
               }
             }
@@ -709,5 +717,20 @@ main
       top: 0;
       right: 10px;
     }
+  }
+}
+
+.default-swiper02 {
+  overflow: hidden;
+  .thumb-img {
+    height: 23.7rem;
+    img {
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+  .swiper-button-next,
+  .swiper-button-prev {
+    display: none;
   }
 }

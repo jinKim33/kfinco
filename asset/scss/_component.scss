@@ -45,6 +45,7 @@ component
   padding: 1rem 0;
   border-radius: 1.2rem;
   z-index: 10;
+  border: 1px solid #ddd;
   .quick-list {
     > li {
       @include body2(500);

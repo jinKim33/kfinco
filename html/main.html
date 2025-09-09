@@ -360,18 +360,23 @@
           <div class="item-inner">
             <div class="item-bg">
               <div class="bg-inner">
-                <img
-                  src="../asset/images/main/@img-main-visual.png"
-                  alt="메인 이미지" />
+                  <video src="../asset/mv/Adobe Express - AdobeStock_1661708986.mp4" preload="auto" playsinline muted loop poster="" autoplay="auto"> </video>
+              </div>
               </div>
             </div>
             <div class="item-txt">
-              <p>대한민국 대표 건설금융 파트너</p>
-              <h2>K-FINCO 전문건설공제조합</h2>
-              <p class="desc">
-                고객의 성공과 희망을 위해 건설금융의 내일을 생각하고,
-                <br />고객의 믿음을 바탕으로 상생의 시너지를 만들어갑니다.
-              </p>
+              <div class="shell">
+                <p>대한민국 대표 건설금융 파트너</p>
+              </div>
+              <div class="shell">
+                <h2>K-FINCO 전문건설공제조합</h2>
+              </div>
+              <div class="shell">
+                <p class="desc">
+                  고객의 성공과 희망을 위해 건설금융의 내일을 생각하고,
+                  <br />고객의 믿음을 바탕으로 상생의 시너지를 만들어갑니다.
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -751,13 +756,13 @@
             </div>
           </div>
           <div class="wrap-ceo-swiper">
-            <div class="default-swiper">
+            <div class="default-swiper02">
               <div class="list-ceo-act swiper-wrapper">
                 <div class="item-ceo-act swiper-slide">
                   <a href="javascript:void(0);" class="link-detail">
                     <figure class="thumb-img">
                       <img
-                        src="../asset/images/main/@img_ceo_cnt01.png"
+                        src="../asset/images/main/@img_ceo_cnt05.jpg"
                         alt="" />
                     </figure>
                     <div class="wrap-info-txt">
@@ -772,7 +777,7 @@
                   <a href="javascript:void(0);" class="link-detail">
                     <figure class="thumb-img">
                       <img
-                        src="../asset/images/main/@img_ceo_cnt02.png"
+                        src="../asset/images/main/@img_ceo_cnt06.png"
                         alt="" />
                     </figure>
                     <div class="wrap-info-txt">
@@ -787,7 +792,7 @@
                   <a href="javascript:void(0);" class="link-detail">
                     <figure class="thumb-img">
                       <img
-                        src="../asset/images/main/@img_ceo_cnt03.png"
+                        src="../asset/images/main/@img_ceo_cnt07.png"
                         alt="" />
                     </figure>
                     <div class="wrap-info-txt">
@@ -802,7 +807,7 @@
                   <a href="javascript:void(0);" class="link-detail">
                     <figure class="thumb-img">
                       <img
-                        src="../asset/images/main/@img_ceo_cnt01.png"
+                        src="../asset/images/main/@img_ceo_cnt07.png"
                         alt="" />
                     </figure>
                     <div class="wrap-info-txt">
@@ -817,7 +822,7 @@
                   <a href="javascript:void(0);" class="link-detail">
                     <figure class="thumb-img">
                       <img
-                        src="../asset/images/main/@img_ceo_cnt03.png"
+                        src="../asset/images/main/@img_ceo_cnt09.png"
                         alt="" />
                     </figure>
                     <div class="wrap-info-txt">
@@ -1101,14 +1106,9 @@
       // item-bg, item-txt 스크롤 애니메이션
       gsap.from('.item-bg', {
         opacity: 0,
-        height: 0,
+        // height: 0,
         duration: 2,
-        scrollTrigger: {
-          trigger: '.item-bg',
-          start: 'top 80%', // 뷰포트 80% 지점에서 시작
-          toggleActions: 'play none none none',
-          markers: true,
-        },
+        y:-200,
       });
 
       gsap.from('.item-txt', {
@@ -1117,11 +1117,6 @@
         y: -150,
         duration: 1,
         delay: 2,
-        scrollTrigger: {
-          trigger: '.item-txt',
-          start: 'top 70%',
-          toggleActions: 'play none none none',
-        },
       });
 
       // our-service 섹션
@@ -1233,12 +1228,81 @@
 
       // main-visual 애니메이션
 
+      // function mainVisual() {
+      //   const mainVisualTL = gsap.timeline({
+      //     scrollTrigger: {
+      //       trigger: '.main-visual',
+      //       start: 'top 80%',
+      //       toggleActions: 'play none none none',
+      //     },
+      //   });
+
+      //   mainVisualTL
+      //     .fromTo(
+      //       '.main-visual .main-visual-item',
+      //       { height: 0 },
+      //       { height: '100%', duration: 1.5, ease: 'power2.out' }
+      //     )
+      //     .fromTo(
+      //       '.main-visual .item-txt .shell > *',
+      //       { yPercent: 100 },
+      //       {
+      //         yPercent: 0,
+      //         duration: 1.5,
+      //         ease: 'power2.out',
+      //         stagger: 0.1,
+      //       },
+      //       '-=0.8'
+      //     );
+
+      //   gsap.to('.main-visual', {
+      //     scrollTrigger: {
+      //       trigger: '.main-visual',
+      //       start: 'top 10%',
+      //       end: 'bottom 70%',
+      //       scrub: true,
+      //       // markers: true,
+      //     },
+      //     width: '100%',
+      //     borderRadius: 0,
+      //   });
+
+      //   gsap.to('.main-visual .item-txt', {
+      //     scrollTrigger: {
+      //       trigger: '.main-visual',
+      //       start: 'top top',
+      //       end: 'bottom 50%',
+      //       scrub: true,
+      //       markers: true,
+      //     },
+      //     opacity: 0,
+      //   });
+      // }
+      // main-visual 애니메이션
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          gsap.to('.main-visual', {
+            margin: 0,
+            width: '100%',
+            duration: 0.3,
+            borderRadius: 0,
+          });
+        } else {
+          gsap.to('.main-visual', {
+            margin: '2.4rem auto',
+            width: 'calc(100% - 4.8rem)',
+            duration: 0.3,
+            borderRadius: '2.4rem',
+          }); // 다시 줄이기
+        }
+      });
       function mainVisual() {
         const mainVisualTL = gsap.timeline({
           scrollTrigger: {
             trigger: '.main-visual',
             start: 'top 80%',
             toggleActions: 'play none none none',
+            markers: true,
           },
         });
 
@@ -1278,7 +1342,7 @@
             start: 'top top',
             end: 'bottom 50%',
             scrub: true,
-            markers: true,
+            // markers: true,
           },
           opacity: 0,
         });

@@ -889,5 +889,34 @@
     <!-- // Quick menu -->
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+      const tl02 = gsap.timeline({
+        scrollTrigger: {
+          trigger: '.purpose',
+          start: 'top -10%',
+          toggleActions: 'play none none none',
+        },
+      });
+      tl02
+        .from('.purpose .box-title', { y: -200, duration: 0.5, opacity: 0 })
+        .from('.purpose .coop-service', { y: -50, duration: 0.7, opacity: 0 });
+
+      // notice 섹션
+      const tl03 = gsap.timeline({
+        scrollTrigger: {
+          trigger: '.bg-gray',
+          start: 'top -10%',
+          toggleActions: 'play none none none',
+        },
+      });
+      tl03
+        .from('.bg-gray .page-sub-title', { y: -200, duration: 0.5, opacity: 0 })
+        .from('.bg-gray .coop-vision', {
+          y: -50,
+          duration: 0.7,
+          opacity: 0,
+        });
+    </script>
   </body>
 </html>
