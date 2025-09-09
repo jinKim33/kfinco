@@ -372,7 +372,7 @@ function historyScroll() {
       const distance = Math.abs(itemCenter - anchorTop);
 
       // 디버깅: 현재 active 되는 item 마킹
-      item.style.border = distance < rect.height / 2 ? '2px solid red' : 'none';
+      // item.style.border = distance < rect.height / 2 ? '2px solid red' : 'none';
 
       if (distance < minDistance) {
         minDistance = distance;

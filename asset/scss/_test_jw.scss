@@ -141,7 +141,7 @@
         color: #bbb;
         &.active {
           @include title;
-          color: $black;
+          color: #1a39bf;
         }
         & + .year {
           margin-top: 2.4rem;
