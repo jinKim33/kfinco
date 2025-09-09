@@ -1098,26 +1098,25 @@
     <!-- // Quick menu -->
 
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
-    <script src="../asset/js/common.js"></script>
+
     <script>
       // 플러그인 등록
       gsap.registerPlugin(ScrollTrigger);
 
-      // item-bg, item-txt 스크롤 애니메이션
-      // gsap.from('.item-bg', {
-      //   opacity: 0,
-      //   // height: 0,
-      //   duration: 2,
-      //   y:-200,
-      // });
+      gsap.from('.item-bg', {
+        opacity: 0,
+        // height: 0,
+        duration: 2,
+        y:-200,
+      });
 
-      // gsap.from('.item-txt', {
-      //   height: 0,
-      //   opacity: 0,
-      //   y: -150,
-      //   duration: 1,
-      //   delay: 2,
-      // });
+      gsap.from('.item-txt', {
+        height: 0,
+        opacity: 0,
+        y: -150,
+        duration: 1,
+        delay: 2,
+      });
 
       // our-service 섹션
       const tl = gsap.timeline({
@@ -1168,7 +1167,23 @@
           duration: 0.7,
           opacity: 0,
         });
-
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          gsap.to('.main-visual', {
+            margin: 0,
+            width: '100%',
+            duration: 0.3,
+            borderRadius: 0,
+          });
+        } else {
+          gsap.to('.main-visual', {
+            margin: '2.4rem auto',
+            width: 'calc(100% - 4.8rem)',
+            duration: 0.3,
+            borderRadius: '2.4rem',
+          }); // 다시 줄이기
+        }
+      });
       // gsap.from('.item-bg', {
       //   // 타겟
       //   opacity: 0,

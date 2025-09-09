@@ -23,6 +23,7 @@ window.addEventListener('load', function () {
   anchor();
   initAncWrapSticky();
   defaultSwiper();
+  defaultSwiper02();
   subVisual();
   lenis();
 });
@@ -541,6 +542,15 @@ const defaultSwiper = function () {
         nextEl: el.querySelector('.swiper-button-next'),
         prevEl: el.querySelector('.swiper-button-prev'),
       },
+    });
+  });
+};
+
+const defaultSwiper02 = function () {
+  document.querySelectorAll('.default-swiper02').forEach((el) => {
+    new Swiper(el, {
+      slidesPerView: 4,
+      spaceBetween: 24,
     });
   });
 };
