@@ -711,6 +711,7 @@ div:not([class^='page']) + .page-sub-title {
 .anc-wrap {
   .anc-inner {
     border-bottom: 0.1rem solid $grayscale-line03;
+    background: $white;
   }
   .anc-box {
     max-width: $desktop;
@@ -720,6 +721,7 @@ div:not([class^='page']) + .page-sub-title {
     justify-content: start;
     align-items: center;
     cursor: pointer;
+
     @include sub-title02();
     .anc-item {
       flex: 1;

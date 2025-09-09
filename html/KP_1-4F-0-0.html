@@ -814,5 +814,42 @@
     <!-- // Quick menu -->
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+    <script>
+      AOS.init({
+        once: true,
+        startEvent: 'DOMContentLoaded',
+      });
+
+      const lenis = new Lenis({
+        duration: 1.5,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        smooth: true,
+      });
+
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+
+      requestAnimationFrame(raf);
+
+      gsap.registerPlugin(ScrollTrigger);
+      const tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: '.wrap-visual-sub',
+          start: 'top-=100 top',
+          end: '+=900',
+          scrub: 1.2,
+          pin: true,
+          // markers: true
+        },
+      });
+
+      tl.to('.wrap-visual-sub', {
+        scale: 1.6,
+        ease: 'none',
+        duration: 0.7,
+      });
+    </script>
   </body>
 </html>
