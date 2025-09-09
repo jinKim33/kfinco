@@ -573,14 +573,15 @@
 
 /* 2025.09.09 서브페이지 gsap */
 
-.wrap-visual-sub {
+.wrap-visual-sub:not(.small) {
   overflow: hidden;
   position: absolute;
+  // top: 50%;
   top: 50%;
   left: 50%;
+  // transform: translateX(-50%);
   transform: translate(-50%, -50%);
   width: calc(100% - 520px);
-  height: 60rem;
   margin: 0;
 
   .visual-sub-bg {
@@ -607,30 +608,33 @@
     z-index: 10;
     opacity: 0;
     .title {
-      min-width: 98rem;
+      min-width: 120rem;
       text-align: center;
       @include sub-visual-title;
       color: $white;
       z-index: 1;
+      line-height: 1.4;
     }
   }
+}
+
+.wrap-visual-sub {
 }
 .visual-pin {
   position: relative;
   width: 100%;
   height: 100vh;
-  // min-height: 100vh;
+  // display: flex;
+  // justify-content: center;
 }
 
-// .section-sub02:has(.pin-spacer) {
-//   margin-top: calc(10rem - ((100vh - 60rem) / 2));
-// }
 .section-inner {
+  max-width: 100%;
   &.m0 {
-    margin: 0;
     max-width: 100%;
-    // overflow: hidden;
-    // height: 160vh;
-    // height: calc(100vh + 100% of subVisual animation height);
   }
+}
+
+.mb0 {
+  margin-bottom: 0 !important;
 }

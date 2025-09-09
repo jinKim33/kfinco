@@ -23,6 +23,8 @@ window.addEventListener('load', function () {
   anchor();
   initAncWrapSticky();
   defaultSwiper();
+  subVisual();
+  lenis();
 });
 
 /**
@@ -557,3 +559,54 @@ const swiper = new Swiper('.direct-swiper', {
     disableOnInteraction: true,
   },
 });
+
+function lenis() {
+  const lenis = new Lenis({
+    duration: 1.5,
+    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    smooth: true,
+  });
+
+  function raf(time) {
+    lenis.raf(time);
+    requestAnimationFrame(raf);
+  }
+
+  requestAnimationFrame(raf);
+}
+
+function subVisual() {
+  gsap.registerPlugin(ScrollTrigger);
+  const subVisual = document.querySelector('.wrap-visual-sub:not(.small)');
+  const subVisualPin = document.querySelector('.visual-pin');
+
+  if (!subVisual) return;
+
+  const subVisualTL = gsap.timeline({
+    scrollTrigger: {
+      trigger: subVisualPin,
+      start: 'top top',
+      end: '+=1000',
+      toggleActions: 'play none none none',
+      markers: true,
+      scrub: true,
+      pin: true,
+    },
+  });
+
+  subVisualTL
+    .to(subVisual, {
+      width: '100%',
+      height: '100vh',
+      borderRadius: 0,
+      ease: 'power2.out',
+    })
+    .to(
+      '.visual-sub-bg .overlay',
+      {
+        opacity: 1,
+      },
+      '<'
+    )
+    .to('.visual-sub-txt', { top: '50%', opacity: 1 });
+}

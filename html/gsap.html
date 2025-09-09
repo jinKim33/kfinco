@@ -333,21 +333,16 @@
           </div>
         </div>
         <div class="section-sub02 pd0">
-          <div class="section-inner m0">
-            <div class="visual-pin">
-              <div class="wrap-visual-sub">
-                <div class="visual-sub-bg">
-                  <div class="overlay"></div>
-                  <img src="../asset/images/sub/@img_sub_visual_coop.jpg" alt="" class="img-bg">
-                  <div class="visual-sub-txt">
-                    <strong class="title">
-                      KFINCO 전문건설공제조합<br>
-                      건설을 위한 더 나은 금융을 만들어갑니다.
-                    </strong>
-                    <button class="btn-file-download">
-              
-                    </button>
-                  </div>
+          <div class="section-inner">
+            <div class="wrap-visual-sub">
+              <div class="visual-sub-bg">
+                <img src="../asset/images/sub/@img_sub_visual_coop.jpg" alt="" class="img-bg">
+                <div class="visual-sub-txt">
+                <strong class="title">전문건설인의 편의를 위해 업무를 지원하고,<br>소중한 의견에 귀
+                  기울이는 소통의 창구입니다.</strong>
+                <button class="btn-file-download">
+                  
+                </button>
                 </div>
               </div>
             </div>
@@ -894,65 +889,5 @@
     <!-- // Quick menu -->
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
-
-    <script>
-      window.addEventListener('load', function() {
-        subVisual ();
-        lenis();
-      });
-
-
-      function lenis() {
-        const lenis = new Lenis({
-          duration: 1.5,
-          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-          smooth: true,
-        });
-
-        function raf(time) {
-          lenis.raf(time);
-          requestAnimationFrame(raf);
-        }
-
-        requestAnimationFrame(raf);
-      }
-
-      function subVisual () {
-
-        gsap.registerPlugin(ScrollTrigger);
-        const subVisual = document.querySelector('.wrap-visual-sub:not(.small)');
-        const subVisualPin = document.querySelector('.visual-pin');
-        
-        if(!subVisual) return;
-        
-        const subVisualTL = gsap.timeline({
-          scrollTrigger: {
-            trigger: subVisualPin,
-            start: 'top top',
-            end: '+=1000',
-            toggleActions: 'play none none none',
-            markers: true,
-            scrub: true,
-            pin: true,
-          }
-        });
-
-        subVisualTL 
-        .to(subVisual, {
-          width:"100%", 
-          height:"100vh",
-          borderRadius: 0,
-          ease: 'power2.out'
-        })
-        .to(('.visual-sub-bg .overlay'), {
-          opacity: 1,
-        }, "<")
-        .to(('.visual-sub-txt'),  
-        { top:"50%", opacity: 1 }, 
-      )
-
-
-      }
-    </script>
   </body>
 </html>
