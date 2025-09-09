@@ -620,3 +620,17 @@ function subVisual() {
     )
     .to('.visual-sub-txt', { top: '50%', opacity: 1 });
 }
+const topBtn = document.querySelector('.btn-top');
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 300) {
+    topBtn.classList.add('show');
+  } else {
+    topBtn.classList.remove('show');
+  }
+});
+
+topBtn.addEventListener('click', (e) => {
+  e.preventDefault();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
