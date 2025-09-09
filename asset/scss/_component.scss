@@ -495,6 +495,8 @@ component
     .label {
       @include body1(700);
       color: $primary;
+      margin-bottom: 1.6rem;
+      display: block;
     }
     .title01 {
       @include title(700);
@@ -521,13 +523,15 @@ component
   }
 }
 
-div:not([class^='page']) + .box-title:has(.page-sub-title02) {
+*:not([class^='page']) + .box-title:has(.page-sub-title02),
+*:not([class^='page']) + .page-sub-title02 {
   margin-top: 10rem;
 }
-div:not([class^='page']) + .box-title:has(.page-sub-title),
-div:not([class^='page']) + .page-sub-title {
+*:not([class^='page']) + .box-title:has(.page-sub-title),
+*:not([class^='page']) + .page-sub-title {
   margin-top: 10rem;
 }
+
 .box-title:has(.page-sub-title02) + * {
   margin-top: 3.2rem;
 }
@@ -536,6 +540,9 @@ div:not([class^='page']) + .page-sub-title {
 }
 .box-title:has(.page-sub-sub-title) + * {
   margin-top: 2.4rem;
+}
+*:not([class^='page']) + .page-sub-sub-title {
+  margin-top: 6rem;
 }
 
 // 페이지 타이틀
@@ -1536,6 +1543,7 @@ div:not([class^='page']) + .page-sub-title {
   .popup-container {
     &.xl {
       width: 100rem;
+      min-height: 55.9rem;
     }
     &.small {
       width: 48rem;
@@ -1990,6 +1998,28 @@ div:not([class^='page']) + .page-sub-title {
 
     &:hover {
       transform: scale(1.05);
+    }
+  }
+}
+
+.section {
+  height: 100vh;
+  overflow-x: hidden;
+  perspective: 1px; /* Adjust perspective value */
+  position: relative;
+  transform-style: preserve-3d;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('../images/main/@img-main-motionbg.png') no-repeat center / cover;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  .parallax {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    transform-style: preserve-3d;
+    &.type02 {
+      top: 100vh;
     }
   }
 }
