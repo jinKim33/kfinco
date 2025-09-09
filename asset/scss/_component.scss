@@ -2004,23 +2004,24 @@ component
 }
 
 .section {
-  height: 100vh;
-  overflow-x: hidden;
-  perspective: 1px; /* Adjust perspective value */
+  // height: 100vh;
   position: relative;
-  transform-style: preserve-3d;
+  // overflow-x: hidden;
+  // perspective: 1px; /* Adjust perspective value */
+
+  // transform-style: preserve-3d;
   background: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
     url('../images/main/@img-main-motionbg.png') no-repeat center / cover;
   -ms-overflow-style: none;
   scrollbar-width: none;
-  .parallax {
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    transform-style: preserve-3d;
-    &.type02 {
-      top: 100vh;
-    }
-  }
+  // .parallax {
+  //   position: absolute;
+  //   top: 0;
+  //   left: 0;
+  //   right: 0;
+  //   transform-style: preserve-3d;
+  //   &.type02 {
+  //     top: 100vh;
+  //   }
+  // }
 }
