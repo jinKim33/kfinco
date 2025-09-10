@@ -215,6 +215,9 @@
         @include body1(400);
         line-height: 1.6;
       }
+      .desc {
+        word-break: keep-all;
+      }
     }
   }
 }

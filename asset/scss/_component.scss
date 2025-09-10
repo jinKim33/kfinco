@@ -1812,7 +1812,7 @@ component
     position: relative;
     padding-left: 2.4rem;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 2rem;
     line-height: 1.6;
     @include body1(400);
@@ -1823,13 +1823,14 @@ component
       content: '';
       position: absolute;
       left: 1.2rem;
-      top: 50%;
-      transform: translateY(-50%);
+      /* top: 50%; */
+      /* transform: translateY(-50%); */
       display: block;
       width: 0.4rem;
       height: 0.4rem;
       border-radius: 50%;
-      background-color: $black;
+      background-color: #000;
+      top: 1.2rem;
     }
   }
 }

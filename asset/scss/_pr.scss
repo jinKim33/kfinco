@@ -2,10 +2,11 @@
 
 홍보센터
 
-************************************************************************************ */ 
+************************************************************************************ */
 
 .list-video {
   @include flexDefault;
+  gap: 6rem 2rem;
   align-items: flex-start;
   .item-video {
     width: calc((100% - 4rem) / 3);
@@ -17,11 +18,14 @@
       overflow: hidden;
     }
     .wrap-txt-info {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
       margin-top: 2rem;
+      min-height: 10.7rem;
       .date {
         display: block;
-        margin-top: 2rem;
-        color: $grayscale05; 
+        color: $grayscale05;
       }
       .title-video {
         @include sub-title02(600);
@@ -33,6 +37,5 @@
         word-break: break-word;
       }
     }
-    
   }
 }
