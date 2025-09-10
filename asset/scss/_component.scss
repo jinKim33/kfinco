@@ -1565,6 +1565,11 @@ component
     &.xl {
       width: 100rem;
       min-height: 55.9rem;
+      .popup_footer {
+        .btn-area {
+          margin: 4rem 4rem;
+        }
+      }
     }
     &.small {
       width: 48rem;

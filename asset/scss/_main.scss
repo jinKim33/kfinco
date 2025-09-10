@@ -687,6 +687,7 @@ main
   background-color: #333;
   color: #fff;
   position: relative;
+  vertical-align: baseline;
   &.hidden {
     display: none;
   }
@@ -757,9 +758,12 @@ main
       position: absolute;
       right: 4rem;
       top: 53%;
+      vertical-align: baseline;
+
       transform: translateY(-50%);
       input[type='checkbox'] {
         position: relative;
+        margin-bottom: 0.2rem;
         width: 1.4rem;
         height: 1.4rem;
         background-color: $white;
