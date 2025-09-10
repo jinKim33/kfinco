@@ -7,7 +7,31 @@
     <script src="../asset/js/head.js"></script>
     <!-- <script src="https://unpkg.com/@studio-freight/lenis@1.0.32/dist/lenis.min.js"></script> -->
   </head>
-  <body>
+  <body class="main">
+    <div id="topBanner" class="top-banner">
+      <div class="top-banner-wrap">
+        <div>
+          <div id="">
+            <div class="top-bnr">
+              <a href="#">
+                <span class="title">채용공고</span>대한민국 No.1 건설금융
+                파트너와 함께할 도전적이고 혁신적인 인재를 기다립니다.
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="today-check">
+          <input type="checkbox" id="todayClose" name="" value="" />
+          <label for="todayClose">오늘 그만 보기</label>
+        </div>
+        <a class="close-btn">
+          <button
+            type="button"
+            class="banner-close"
+            aria-label="상단 배너 닫기"></button>
+        </a>
+      </div>
+    </div>
     <script src="../asset/js/header.js"></script>
     <main class="container">
       <div class="main-visual">
@@ -371,7 +395,7 @@
                         alt="S&P Global" />
                     </dt>
                     <dd>
-                      <span class="num">AAA</span>
+                      <span class="num">A+</span>
                       Stable(안정적)
                       <span class="comment">최종평가일 2025. 09. 04</span>
                     </dd>
@@ -417,7 +441,10 @@
               <ul class="list-service">
                 <li class="item-service">
                   <a href="javascript:void(0);" class="link-service"
-                    ><strong class="title">건설기술교육</strong></a
+                    ><strong class="title">건설기술교육</strong
+                    ><button type="button" class="btn-more-white">
+                      자세히보기
+                    </button></a
                   >
                 </li>
               </ul>
@@ -439,17 +466,26 @@
                 </li>
                 <li class="item-service">
                   <a href="javascript:void(0);" class="link-service"
-                    ><strong class="title">융자</strong></a
+                    ><strong class="title">융자</strong
+                    ><button type="button" class="btn-more-white">
+                      자세히보기
+                    </button></a
                   >
                 </li>
                 <li class="item-service">
                   <a href="javascript:void(0);" class="link-service"
-                    ><strong class="title">공제</strong></a
+                    ><strong class="title">공제</strong
+                    ><button type="button" class="btn-more-white">
+                      자세히보기
+                    </button></a
                   >
                 </li>
                 <li class="item-service">
                   <a href="javascript:void(0);" class="link-service"
-                    ><strong class="title">신용평가</strong></a
+                    ><strong class="title">신용평가</strong
+                    ><button type="button" class="btn-more-white">
+                      자세히보기
+                    </button></a
                   >
                 </li>
               </ul>
@@ -463,17 +499,26 @@
               <ul class="list-service">
                 <li class="item-service">
                   <a href="javascript:void(0);" class="link-service"
-                    ><strong class="title">융자</strong></a
+                    ><strong class="title">융자</strong
+                    ><button type="button" class="btn-more-white">
+                      자세히보기
+                    </button></a
                   >
                 </li>
                 <li class="item-service">
                   <a href="javascript:void(0);" class="link-service"
-                    ><strong class="title">공제</strong></a
+                    ><strong class="title">공제</strong
+                    ><button type="button" class="btn-more-white">
+                      자세히보기
+                    </button></a
                   >
                 </li>
                 <li class="item-service">
                   <a href="javascript:void(0);" class="link-service"
-                    ><strong class="title">신용평가</strong></a
+                    ><strong class="title">신용평가</strong
+                    ><button type="button" class="btn-more-white">
+                      자세히보기
+                    </button></a
                   >
                 </li>
               </ul>
@@ -1155,6 +1200,10 @@
           video.pause();
         }
         btn.classList.toggle('play', !video.paused);
+      });
+
+      document.querySelector('.close-btn').addEventListener('click', () => {
+        document.querySelector('.top-banner').classList.add('hidden');
       });
     </script>
   </body>

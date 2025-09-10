@@ -7,12 +7,12 @@ window.addEventListener('load', function () {
   });
 
   // language 드롭다운
-  initDropdown({
-    buttonSelector: '.btn-lang',
-    listSelector: '#langList',
-    outsideSelector: '.lang-switch-drop-down',
-    swapText: true,
-  });
+  // initDropdown({
+  //   buttonSelector: '.btn-lang',
+  //   listSelector: '#langList',
+  //   outsideSelector: '.lang-switch-drop-down',
+  //   swapText: true,
+  // });
 
   searchToggle(); // 검색 버튼 토글
   headerMenu(); // lnb 노출
