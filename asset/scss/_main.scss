@@ -74,7 +74,7 @@ main
   margin-top: 9.2rem;
   border-radius: 1.2rem;
   overflow: hidden;
-  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.12)),
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.12)),
     url(../images/sub/@img_service.jpg) center / cover no-repeat;
 
   &.change {
@@ -365,6 +365,11 @@ main
       }
     }
   }
+  .default-swiper02 {
+    .ctn-title {
+      min-height: 5.7rem;
+    }
+  }
 }
 .section-main.type01 {
   .section_inner {
@@ -594,7 +599,7 @@ main
             background-image: url('../images/main/ico_direct.png');
           }
           &.ocg::after {
-            background-image: url('../images/main/ocg.svg');
+            background-image: url('../images/main/ico_ocg.svg');
           }
           &.certificate::after {
             background-image: url('../images/main/ico_certificate.svg');

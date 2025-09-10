@@ -46,10 +46,6 @@
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="/html/KP_2-1-0-0.html">가입 및 출자</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="/html/KP_2-1-1P-0.html">출자금 예치표</a></li>';
-  txt += '              </ul>';
   txt += '            </li>';
   txt += '            <li>';
   txt +=
@@ -217,30 +213,7 @@
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="/html/KP_5-6-0-0.html">발급사실/진행현황 조회</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="/html/KP_5-6-1P-0.html">보증서발급사실</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="javascript:void(0);">기계보증 발급현황</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="javascript:void(0);">현장별 하도급대금지급보증 현장조회</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="javascript:void(0);">공제증권 발급사실</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="javascript:void(0);">보증가능금액확인서 발급사실</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="javascript:void(0);">보증금청구 진행상황</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="javascript:void(0);">365 보증서 출력센터</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="javascript:void(0);">입찰정보 조회</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="javascript:void(0);">현장별 기계보증(미확정 채권자)</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="javascript:void(0);">현장별 기계보증(계약등록 제한)</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="javascript:void(0);">공제보상 진행현황 조회</a></li>';
-  txt += '              </ul>';
+
   txt += '            </li>';
   txt += '          </ul>';
   txt += '        </li>';
