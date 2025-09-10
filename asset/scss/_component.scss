@@ -621,6 +621,11 @@ component
   & + * {
     margin-top: 2.4rem;
   }
+
+  &:has(.desc) + .page-sub-sub-title {
+    margin-top: 6rem;
+  }
+
   .title {
     @include sub-title02(700);
   }
