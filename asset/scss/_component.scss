@@ -522,6 +522,9 @@ component
     //   gap: 1.6rem;
     // }
   }
+  &.al-start {
+    align-items: flex-start;
+  }
 }
 
 *:not([class^='page']) + .box-title:has(.page-sub-title02),

@@ -72,6 +72,10 @@
       display: block;
     }
     .wrap-info-txt {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 10.7rem;
       margin-top: 2rem;
       .ctn-title {
         @include sub-title02(600);
@@ -83,9 +87,9 @@
       }
       .date {
         display: block;
-        margin-top: 2rem;
         @include body2(400);
         color: $grayscale02;
+        margin-left: 0.2rem;
       }
     }
     .more-cnt {
@@ -288,16 +292,16 @@
       background-repeat: no-repeat;
       background-size: cover;
       &.chat {
-        background-image: url(../images/common/ico_chat_60.svg);
+        background-image: url(../images/common/ico_chat_60.png);
       }
       &.awards {
-        background-image: url(../images/common/ico_awards_60.svg);
+        background-image: url(../images/common/ico_awards_60.png);
       }
       &.hand {
-        background-image: url(../images/common/ico_hand_60.svg);
+        background-image: url(../images/common/ico_hand_60.png);
       }
       &.contact {
-        background-image: url(../images/common/ico_contact_60.svg);
+        background-image: url(../images/common/ico_contact_60.png);
       }
     }
     .title {
