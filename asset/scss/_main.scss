@@ -744,3 +744,27 @@ main
     display: none;
   }
 }
+
+/*video 재생버튼*/
+
+.video-controls {
+}
+
+.video-controls button {
+  margin-top: 4rem;
+  border: 1px solid $white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+  border: 1px solid $white;
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50%;
+  background: url('../images/main/ico_pause.svg') no-repeat center / 1.5rem auto;
+  &.play {
+    background: url('../images/main/ico_play.svg') no-repeat center / 1.5rem
+      auto;
+  }
+}

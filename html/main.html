@@ -22,7 +22,8 @@
                   muted
                   loop
                   poster=""
-                  autoplay="auto"></video>
+                  autoplay="auto"
+                  id="mainVideo"></video>
               </div>
             </div>
             <div class="item-txt">
@@ -37,6 +38,11 @@
                   고객의 성공과 희망을 위해 건설금융의 내일을 생각하고,
                   <br />고객의 믿음을 바탕으로 상생의 시너지를 만들어갑니다.
                 </p>
+              </div>
+              <div class="video-controls">
+                <button id="playPauseBtn">
+                  <span class="blind">멈춤</span>
+                </button>
               </div>
             </div>
           </div>
@@ -1139,6 +1145,17 @@
           });
         tl03.from('.direct-swiper', { y: 100, duration: 0.8, opacity: 0 });
       }
+      const video = document.getElementById('mainVideo');
+      const btn = document.getElementById('playPauseBtn');
+
+      btn.addEventListener('click', () => {
+        if (video.paused) {
+          video.play();
+        } else {
+          video.pause();
+        }
+        btn.classList.toggle('play', !video.paused);
+      });
     </script>
   </body>
 </html>
