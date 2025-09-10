@@ -4,7 +4,7 @@
 
 ************************************************************************************ */
 .coop-service {
-  margin-top: 10rem;
+  margin-top: 10rem !important;
   ul {
     display: flex;
     justify-content: space-between;
@@ -31,7 +31,7 @@
 }
 
 .coop-vision {
-  margin-top: 10rem;
+  margin-top: 10rem !important;
 }
 
 .coop-goal {
@@ -59,16 +59,16 @@
         background-size: 6rem auto;
       }
       &.goal-01::after {
-        background-image: url('../images/sub/ico_coop_goal01.svg');
+        background-image: url('../images/sub/ico_coop_goal01.png');
       }
       &.goal-02::after {
-        background-image: url('../images/sub/ico_coop_goal02.svg');
+        background-image: url('../images/sub/ico_coop_goal02.png');
       }
       &.goal-03::after {
-        background-image: url('../images/sub/ico_coop_goal03.svg');
+        background-image: url('../images/sub/ico_coop_goal03.png');
       }
       &.goal-04::after {
-        background-image: url('../images/sub/ico_coop_goal04.svg');
+        background-image: url('../images/sub/ico_coop_goal04.png');
       }
       p {
         @include sub-title02(500);
@@ -145,12 +145,12 @@
       display: inline-block;
       padding: 4rem 6rem;
       border-radius: 6rem;
-      color: $secondary02;
+      color: $primary;
       background: $white;
-      border: 2px solid $secondary02;
+      border: 2px solid $primary;
       @include label(600);
       &.primary {
-        background: $secondary02;
+        background: $primary;
         color: $white;
       }
     }
@@ -173,7 +173,7 @@
         gap: 2rem;
         flex-wrap: wrap;
         div {
-          width: calc(50% - 1.5rem);
+          width: calc(50% - 1rem);
         }
       }
       .col3 {
