@@ -1306,12 +1306,13 @@
             start: 'top 5%',
             end: 'bottom 70%',
             scrub: true,
-            markers: true,
+            // markers: true,
             // pin: true,
           },
           width: '100%',
-          // height: '100vh',
+          height: '100vh',
           borderRadius: 0,
+          margin: 0,
         });
 
         gsap.to('.main-visual .item-txt', {
@@ -1376,7 +1377,7 @@
         });
         tl.from('.our-service .box-title', {
           y: 100,
-          duration: 1,
+          duration: 0.8,
           opacity: 0,
         })
           .from(
@@ -1391,8 +1392,8 @@
           .from(
             '.our-service .box-service',
             {
-              y: 50,
-              duration: 1,
+              y: 100,
+              duration: 0.8,
               opacity: 0,
             },
             '-=0.6'
@@ -1409,12 +1410,12 @@
         tl02
           .from('.infomative .box-title', {
             y: 100,
-            duration: 1,
+            duration: 0.8,
             opacity: 0,
           })
           .from('.infomative .info_cont', {
-            y: 50,
-            duration: 1,
+            y: 10,
+            duration: 0.8,
             opacity: 0,
           });
 
@@ -1427,12 +1428,13 @@
           },
         });
         tl03
-          .from('.notice .box-title', { y: 200, duration: 0.5, opacity: 0 })
+          .from('.notice .box-title', { y: 100, duration: 0.8, opacity: 0 })
           .from('.notice .wrap-ceo-swiper', {
             y: 50,
             duration: 1,
             opacity: 0,
           });
+        tl03.from('.direct-swiper', { y: 100, duration: 0.8, opacity: 0 });
       }
     </script>
   </body>
