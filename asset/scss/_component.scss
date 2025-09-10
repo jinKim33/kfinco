@@ -1021,6 +1021,9 @@ component
         }
       }
     }
+    td[rowspan]:last-child {
+      border-left: 1px solid #e5e5e5;
+    }
     .tb_label {
       display: inline-block;
       padding: 1.2rem 2.4rem;
