@@ -1899,8 +1899,9 @@ component
   display: flex;
   justify-content: start;
   align-items: center;
-  padding: 4.2rem 6rem;
+  padding: 4rem 6rem;
   border: 6px solid $grayscale11;
+  border-radius: 1.2rem;
   .box-line-img {
     width: 6.4rem;
     height: 6.4rem;

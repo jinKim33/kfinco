@@ -297,3 +297,24 @@
     margin: 4rem auto 0;
   }
 }
+
+.gray-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  .gray-item {
+    padding: 4rem;
+    width: calc(50% - 1rem);
+    background: $grayscale06;
+    strong {
+      color: $black;
+      @include sub-title02(700);
+    }
+    .gray-txt {
+      margin-top: 1.6rem;
+    }
+    .small-txt {
+      margin-top: 1.6rem;
+    }
+  }
+}
