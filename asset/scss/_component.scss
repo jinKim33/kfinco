@@ -1939,8 +1939,9 @@ component
 
   .close-btn {
     position: absolute;
-    top: 20px;
-    right: 30px;
+    top: calc(50% - 340px);
+    right: calc(50% - 450px);
+
     font-size: 30px;
     color: #fff;
     cursor: pointer;
