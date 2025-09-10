@@ -1346,6 +1346,7 @@ component
     border-top: 0.1rem solid $black;
     border-width: 0.1rem 0;
     .accordion-box {
+      margin-top: 0rem;
       border-radius: 0;
       border-bottom: 0.1rem solid $grayscale-line04;
       .accordion-title {
@@ -1947,6 +1948,7 @@ component
 
 // 모달
 .modal {
+  display: none;
   position: fixed;
   inset: 0;
   background: rgba(0, 0, 0, 0.9);

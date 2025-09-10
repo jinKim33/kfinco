@@ -62,7 +62,6 @@
                         >전문건설인의 편의를 위해 업무를 지원하고,<br />소중한
                         의견에 귀 기울이는 소통의 창구입니다.</strong
                       >
-                      <button class="btn-file-download"></button>
                     </div>
                   </div>
                 </div>
@@ -144,11 +143,14 @@
                         </div>
                       </div>
                       <div class="wrap-building-info">
-                        <figure class="box-fin-building">
+                        <div class="box-fin-building">
                           <img
                             src="../asset/images/sub/@img_building02.jpg"
-                            alt="건물건설공제조합빌딩 이미지" />
-                        </figure>
+                            alt="" />
+                          <button
+                            class="btn-scale open-modal"
+                            aria-label="이미지 슬라이더"></button>
+                        </div>
                         <div class="table-wrap">
                           <table class="table">
                             <caption>
@@ -644,7 +646,96 @@
       </ul>
     </nav>
     <!-- // Quick menu -->
+
+    <!-- 모달 -->
+    <div class="modal" id="modal">
+      <span class="close-btn">&times;</span>
+      <div
+        style="
+          position: absolute;
+          left: 50%;
+          top: 50%;
+          transform: translate(-50%, -50%);
+        ">
+        <!-- 메인 슬라이드 -->
+        <div class="swiper mainSwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+          </div>
+          <!-- 네비게이션 -->
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+
+        <!-- 썸네일 슬라이드 -->
+        <div class="swiper thumbs">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        // 썸네일 Swiper
+        const thumbsSwiper = new Swiper('.thumbs', {
+          spaceBetween: 10,
+          slidesPerView: 8,
+          freeMode: true,
+          watchSlidesProgress: true,
+        });
+
+        // 메인 Swiper
+        const mainSwiper = new Swiper('.mainSwiper', {
+          spaceBetween: 10,
+          navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+          },
+          thumbs: {
+            swiper: thumbsSwiper,
+          },
+        });
+
+        // 모달 열기
+        document.querySelectorAll('.open-modal').forEach((el, index) => {
+          el.addEventListener('click', () => {
+            document.getElementById('modal').classList.add('active');
+            mainSwiper.slideTo(index, 0); // 해당 인덱스로 이동
+          });
+        });
+
+        // 모달 닫기
+        document.querySelector('.close-btn').addEventListener('click', () => {
+          document.getElementById('modal').classList.remove('active');
+        });
+      });
+    </script>
   </body>
 </html>
