@@ -902,6 +902,9 @@ component
           }
         }
       }
+      & ~ .tab-content {
+        flex: 1 1 104.5rem;
+      }
     }
     .tab-content {
       margin: 0;
@@ -919,7 +922,7 @@ component
         padding-left: 4.4rem;
       }
     }
-    border-top: 0.1rem solid $black;
+    border-top: 0.2rem solid $black;
     caption {
       position: absolute;
       width: 0.1rem;

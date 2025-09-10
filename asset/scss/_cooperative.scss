@@ -330,16 +330,16 @@
     background-repeat: no-repeat;
     background-size: cover;
     &.window {
-      background-image: url(../images/common/ico_window_60.svg);
+      background-image: url(../images/common/ico_window_60.png);
     }
     &.wallet {
-      background-image: url(../images/common/ico_wallet_60.svg);
+      background-image: url(../images/common/ico_wallet_60.png);
     }
     &.avatar {
-      background-image: url(../images/common/ico_avatar_60.svg);
+      background-image: url(../images/common/ico_avatar_60.png);
     }
     &.home {
-      background-image: url(../images/common/ico_home_60.svg);
+      background-image: url(../images/common/ico_home_60.png);
     }
   }
 }
