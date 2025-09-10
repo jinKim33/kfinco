@@ -647,7 +647,34 @@ footer .footer-link-area .list-footer-link {
   padding: 8rem 0;
 }
 
-/**/
+/*탑메뉴 */
+.btn-top {
+  position: fixed;
+  right: 20px;
+  bottom: 40px;
+  width: 45px;
+  height: 45px;
+  line-height: 45px;
+  text-align: center;
+  border-radius: 50%;
+  background: url("../images/common/btn-top.png") no-repeat;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  text-decoration: none;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+.btn-top:hover {
+  background: #007bff;
+}
+.btn-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
 /* ************************************************************************************
 
 main
@@ -660,10 +687,11 @@ main
   overflow: hidden;
   height: calc(100vh - 6rem - 9.8rem);
 }
-.main-visual .main-visual-item .item-inner {
+.main-visual .main-visual-item {
   position: relative;
+  height: 100%;
 }
-.main-visual .main-visual-item .item-inner .item-bg::after {
+.main-visual .main-visual-item::after {
   position: absolute;
   left: 0;
   top: 0;
@@ -672,6 +700,13 @@ main
   background: rgba(0, 0, 0, 0.3);
   width: 100%;
   height: 100%;
+  z-index: 0;
+}
+.main-visual .main-visual-item .item-inner {
+  position: relative;
+}
+.main-visual .main-visual-item .item-inner .item-bg video {
+  width: 100%;
 }
 .main-visual .main-visual-item .item-inner .item-bg .bg-inner {
   position: relative;
@@ -690,6 +725,7 @@ main
   transform: translate(-50%, -50%);
   color: #fff;
   text-align: center;
+  z-index: 2;
 }
 .main-visual .main-visual-item .item-txt p {
   font-size: 3rem;
@@ -1098,7 +1134,7 @@ main
 }
 
 .section-main.type02 .section_inner {
-  padding: 21rem 0;
+  padding: 0 0 20rem;
   color: #fff;
 }
 .section-main.type02 .section_inner .credit-stats ul {
@@ -1153,6 +1189,9 @@ main
   padding-bottom: 2rem;
   border-right: 0.1rem solid #ddd;
 }
+.section-main.type02 .section_inner .credit-stats ul li:not(.first):last-child {
+  border-right: 0;
+}
 .section-main.type02 .section_inner .credit-stats ul li:not(.first) dl dt {
   display: flex;
   align-items: center;
@@ -1174,7 +1213,7 @@ main
 .section-main.type02 .section_inner .credit-stats ul li:not(.first) dl dd .comment {
   margin-top: 3.2rem;
   display: block;
-  color: #666;
+  color: #fff;
 }
 
 .section-main.our-service {
@@ -1361,6 +1400,21 @@ main
   position: absolute;
   top: 0;
   right: 10px;
+}
+
+.default-swiper02 {
+  overflow: hidden;
+}
+.default-swiper02 .thumb-img {
+  height: 23.7rem;
+}
+.default-swiper02 .thumb-img img {
+  height: 100%;
+  object-fit: contain;
+}
+.default-swiper02 .swiper-button-next,
+.default-swiper02 .swiper-button-prev {
+  display: none;
 }
 
 /* ************************************************************************************
@@ -2557,6 +2611,7 @@ component
   padding: 1rem 0;
   border-radius: 1.2rem;
   z-index: 10;
+  border: 1px solid #ddd;
 }
 .quick-menu .quick-list > li {
   font-size: 1.6rem;
@@ -4263,8 +4318,8 @@ component
 }
 .modal .close-btn {
   position: absolute;
-  top: 20px;
-  right: 30px;
+  top: calc(50% - 340px);
+  right: calc(50% - 450px);
   font-size: 30px;
   color: #fff;
   cursor: pointer;
@@ -4318,24 +4373,10 @@ component
 }
 
 .section {
-  height: 100vh;
-  overflow-x: hidden;
-  perspective: 1px; /* Adjust perspective value */
   position: relative;
-  transform-style: preserve-3d;
   background: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/main/@img-main-motionbg.png") no-repeat center/cover;
   -ms-overflow-style: none;
   scrollbar-width: none;
-}
-.section .parallax {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  transform-style: preserve-3d;
-}
-.section .parallax.type02 {
-  top: 100vh;
 }
 
 .wrap-ceo-swiper {
@@ -4482,7 +4523,7 @@ component
 .sc-history .column-left .list-year .year.active {
   font-size: 4rem;
   font-weight: 700;
-  color: #000;
+  color: #1a39bf;
 }
 .sc-history .column-left .list-year .year + .year {
   margin-top: 2.4rem;
@@ -4873,9 +4914,8 @@ component
   position: relative;
   border-radius: 2.4rem;
   overflow: hidden;
-  height: calc(100vh - 6rem - 9.8rem);
   width: calc(100% - 4.8rem);
-  margin: 2.4rem auto;
+  margin: 3rem auto;
 }
 .main-visual .main-visual-item {
   position: absolute;
@@ -4956,4 +4996,9 @@ component
 
 .mb0 {
   margin-bottom: 0 !important;
+}
+
+.section.pin {
+  height: 100vh;
+  overflow: hidden;
 }
