@@ -386,6 +386,7 @@
         @include page-sub-title02(700);
       }
       .desc {
+        @include body1(400);
         line-height: 1.6;
         margin-top: 2rem;
       }
@@ -397,7 +398,7 @@
         span {
           display: block;
           text-align: right;
-          @include body2;
+
           color: $grayscale05;
         }
         .date {

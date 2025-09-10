@@ -1265,6 +1265,7 @@ component
       background: $grayscale09;
       ul {
         li {
+          @include body1(400);
           margin-bottom: 1.4rem;
           &:last-child {
             margin-bottom: 0;
@@ -1839,6 +1840,7 @@ component
     counter-increment: num;
     position: relative;
     padding-left: 2rem;
+    @include body1(400);
     & + li {
       margin-top: 1.6rem;
     }
