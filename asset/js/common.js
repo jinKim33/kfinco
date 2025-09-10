@@ -554,21 +554,21 @@ const defaultSwiper02 = function () {
     });
   });
 };
-const swiper = new Swiper('.direct-swiper', {
-  loop: true, // 슬라이드 무한 반복
-  pagination: {
-    el: '.swiper-pagination',
-    dynamicBullets: true,
-  },
-  navigation: {
-    nextEl: '.swiper-button-next', // 선택 사항
-    prevEl: '.swiper-button-prev',
-  },
-  autoplay: {
-    delay: 3000,
-    disableOnInteraction: true,
-  },
-});
+// const swiper = new Swiper('.direct-swiper', {
+//   loop: true, // 슬라이드 무한 반복
+//   pagination: {
+//     el: '.swiper-pagination',
+//     dynamicBullets: true,
+//   },
+//   navigation: {
+//     nextEl: '.swiper-button-next', // 선택 사항
+//     prevEl: '.swiper-button-prev',
+//   },
+//   // autoplay: {
+//   //   delay: 3000,
+//   //   disableOnInteraction: true,
+//   // },
+// });
 
 function lenis() {
   const lenis = new Lenis({

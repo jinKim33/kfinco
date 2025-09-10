@@ -806,6 +806,101 @@
                     alt="노트북 이미지" />
                 </div>
               </div>
+              <div class="main-banner swiper-slide">
+                <div class="banner-content">
+                  <h2 class="banner-title">다이렉트 보증서비스 도입</h2>
+                  <p class="banner-text">
+                    G2B(나라장터) 시스템을 통해 전자 전송된 계약 정보 등을
+                    활용하여,<br />
+                    보증 설계부터 결제까지 간편하게 보증서를 발급 받을 수
+                    있습니다.
+                  </p>
+                  <div class="btn-area">
+                    <a
+                      href="javascript:void(0);"
+                      class="btn-line small white download"
+                      role="button">
+                      업무메뉴얼 다운로드
+                    </a>
+                    <a
+                      href="javascript:void(0);"
+                      class="btn-line small white youtube"
+                      role="button">
+                      입찰보증
+                    </a>
+                    <a
+                      href="javascript:void(0);"
+                      class="btn-line small white youtube"
+                      role="button">
+                      계약보증
+                    </a>
+                    <a
+                      href="javascript:void(0);"
+                      class="btn-line small white youtube"
+                      role="button">
+                      하자보수보증
+                    </a>
+                  </div>
+                </div>
+                <div class="banner-img">
+                  <img
+                    src="../asset/images/main/@img_banner-slide01.jpg"
+                    alt="노트북 이미지" />
+                </div>
+              </div>
+              <div class="main-banner swiper-slide">
+                <div class="banner-content">
+                  <h2 class="banner-title">다이렉트 보증서비스 도입</h2>
+                  <p class="banner-text">
+                    G2B(나라장터) 시스템을 통해 전자 전송된 계약 정보 등을
+                    활용하여,<br />
+                    보증 설계부터 결제까지 간편하게 보증서를 발급 받을 수
+                    있습니다.
+                  </p>
+                  <div class="btn-area">
+                    <a
+                      href="javascript:void(0);"
+                      class="btn-line small white download"
+                      role="button">
+                      업무메뉴얼 다운로드
+                    </a>
+                    <a
+                      href="javascript:void(0);"
+                      class="btn-line small white youtube"
+                      role="button">
+                      입찰보증
+                    </a>
+                    <a
+                      href="javascript:void(0);"
+                      class="btn-line small white youtube"
+                      role="button">
+                      계약보증
+                    </a>
+                    <a
+                      href="javascript:void(0);"
+                      class="btn-line small white youtube"
+                      role="button">
+                      하자보수보증
+                    </a>
+                  </div>
+                </div>
+                <div class="banner-img">
+                  <img
+                    src="../asset/images/main/@img_banner-slide01.jpg"
+                    alt="노트북 이미지" />
+                </div>
+              </div>
+            </div>
+            <!-- <div class="swiper-indicator">
+              <div class="progress-bar">
+                <div class="progress-fill"></div>
+              </div>
+              <div class="dots"></div>
+              <button class="btn-pause" aria-label="일시정지"></button>
+            </div> -->
+            <div class="swiper-indicator">
+              <div class="swiper-pagination"></div>
+              <button class="btn-pause" aria-label="일시정지"></button>
             </div>
           </div>
         </div>
@@ -942,6 +1037,7 @@
         mainVisual();
         fixedParallex();
         slideUp();
+        directSwiper();
       });
 
       function counterNum() {
@@ -1242,6 +1338,31 @@
       document.querySelector('.close-btn').addEventListener('click', () => {
         document.querySelector('.top-banner').classList.add('hidden');
       });
+
+      function directSwiper() {
+        const swiper = new Swiper('.direct-swiper', {
+          loop: true,
+          autoplay: { delay: 4000 },
+          pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+          },
+        });
+
+        // 일시정지/재생 버튼
+        const btnPause = document.querySelector('.btn-pause');
+        let autoPlay = true;
+        btnPause.addEventListener('click', function () {
+          if (autoPlay) {
+            swiper.autoplay.stop();
+            this.classList.add('in-active');
+          } else {
+            swiper.autoplay.start();
+            this.classList.remove('in-active');
+          }
+          autoPlay = !autoPlay;
+        });
+      }
     </script>
   </body>
 </html>
