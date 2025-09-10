@@ -241,7 +241,7 @@
         </div>
       </div> -->
 
-      <div class="section pin">
+      <div class="section pin pride">
         <div class="section-main type01">
           <div class="section_inner">
             <div class="box-title">
@@ -1153,6 +1153,43 @@
             '-=0.6'
           );
 
+        const tl01 = gsap.timeline({
+          scrollTrigger: {
+            trigger: '.pride',
+            start: 'top 50%',
+            toggleActions: 'play none none none',
+            // markers: true, // 디버깅용
+          },
+        });
+        tl01
+          .from('.pride .type01 .box-title', {
+            y: 100,
+            duration: 0.8,
+            opacity: 0,
+          })
+          .from(
+            '.pride .summary-stats',
+            {
+              y: 100,
+              duration: 0.8,
+              opacity: 0,
+            },
+            '-=0.4'
+          )
+          .from('.pride .type02 .box-title', {
+            y: 100,
+            duration: 0.8,
+            opacity: 0,
+          })
+          .from(
+            '.pride .credit-stats',
+            {
+              y: 100,
+              duration: 0.8,
+              opacity: 0,
+            },
+            '-=0.4'
+          );
         // infomative 섹션
         const tl02 = gsap.timeline({
           scrollTrigger: {
