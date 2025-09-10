@@ -456,15 +456,16 @@ main
         display: flex;
         justify-content: start;
         align-items: end;
-        border-left: 0.1rem solid $grayscale-line04;
-        border-right: 0.1rem solid $grayscale-line04;
+        border-left: 0.1rem solid rgba($color: $grayscale-line04, $alpha: 0.3);
+        border-right: 0.1rem solid rgba($color: $grayscale-line04, $alpha: 0.3);
         li {
           color: $white;
           text-align: center;
           &.first {
             width: 46rem;
             padding: 0 6rem;
-            border-right: 0.1rem solid $grayscale-line04;
+            border-right: 0.1rem solid
+              rgba($color: $grayscale-line04, $alpha: 0.3);
             dl {
               dt {
                 padding: 2.4rem 0 4rem 0;
@@ -499,7 +500,8 @@ main
           &:not(.first) {
             flex: 1;
             padding-bottom: 2rem;
-            border-right: 0.1rem solid $grayscale-line04;
+            border-right: 0.1rem solid
+              rgba($color: $grayscale-line04, $alpha: 0.3);
 
             &:last-child {
               border-right: 0;

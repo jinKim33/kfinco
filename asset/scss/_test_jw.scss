@@ -172,25 +172,25 @@
     }
   }
   .column-right {
+    position: relative;
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: block;
+      width: 0.1rem;
+      height: 100%;
+      background-color: #ddd;
+    }
     .history-detail {
       display: flex;
       align-items: flex-start;
       padding-top: 11.3rem;
-      padding-bottom: 16rem;
       .list-history {
         position: relative;
         padding-left: 14rem;
-        padding-bottom: 41.6rem;
-        &::before {
-          content: '';
-          position: absolute;
-          top: 0;
-          left: 0;
-          display: block;
-          width: 0.1rem;
-          height: 100%;
-          background-color: #ddd;
-        }
+        padding-bottom: 0;
         .item-history {
           display: flex;
           gap: 6rem;

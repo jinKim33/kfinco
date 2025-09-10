@@ -1144,8 +1144,8 @@ main
   display: flex;
   justify-content: start;
   align-items: end;
-  border-left: 0.1rem solid #ddd;
-  border-right: 0.1rem solid #ddd;
+  border-left: 0.1rem solid rgba(221, 221, 221, 0.3);
+  border-right: 0.1rem solid rgba(221, 221, 221, 0.3);
 }
 .section-main.type02 .section_inner .credit-stats ul li {
   color: #fff;
@@ -1154,7 +1154,7 @@ main
 .section-main.type02 .section_inner .credit-stats ul li.first {
   width: 46rem;
   padding: 0 6rem;
-  border-right: 0.1rem solid #ddd;
+  border-right: 0.1rem solid rgba(221, 221, 221, 0.3);
 }
 .section-main.type02 .section_inner .credit-stats ul li.first dl dt {
   padding: 2.4rem 0 4rem 0;
@@ -1190,7 +1190,7 @@ main
 .section-main.type02 .section_inner .credit-stats ul li:not(.first) {
   flex: 1;
   padding-bottom: 2rem;
-  border-right: 0.1rem solid #ddd;
+  border-right: 0.1rem solid rgba(221, 221, 221, 0.3);
 }
 .section-main.type02 .section_inner .credit-stats ul li:not(.first):last-child {
   border-right: 0;
@@ -1743,7 +1743,7 @@ main
 
 ************************************************************************************ */
 .coop-service {
-  margin-top: 10rem;
+  margin-top: 10rem !important;
 }
 .coop-service ul {
   display: flex;
@@ -1771,7 +1771,7 @@ main
 }
 
 .coop-vision {
-  margin-top: 10rem;
+  margin-top: 10rem !important;
 }
 
 .coop-goal {
@@ -1801,16 +1801,16 @@ main
   background-size: 6rem auto;
 }
 .coop-goal ul li.goal-01::after {
-  background-image: url("../images/sub/ico_coop_goal01.svg");
+  background-image: url("../images/sub/ico_coop_goal01.png");
 }
 .coop-goal ul li.goal-02::after {
-  background-image: url("../images/sub/ico_coop_goal02.svg");
+  background-image: url("../images/sub/ico_coop_goal02.png");
 }
 .coop-goal ul li.goal-03::after {
-  background-image: url("../images/sub/ico_coop_goal03.svg");
+  background-image: url("../images/sub/ico_coop_goal03.png");
 }
 .coop-goal ul li.goal-04::after {
-  background-image: url("../images/sub/ico_coop_goal04.svg");
+  background-image: url("../images/sub/ico_coop_goal04.png");
 }
 .coop-goal ul li p {
   font-size: 2.4rem;
@@ -1886,14 +1886,14 @@ main
   display: inline-block;
   padding: 4rem 6rem;
   border-radius: 6rem;
-  color: #00b8c1;
+  color: #1065ff;
   background: #fff;
-  border: 2px solid #00b8c1;
+  border: 2px solid #1065ff;
   font-size: 2rem;
   font-weight: 600;
 }
 .coop-innovation .innovation-chart .chart-item.primary {
-  background: #00b8c1;
+  background: #1065ff;
   color: #fff;
 }
 
@@ -1915,7 +1915,7 @@ main
   flex-wrap: wrap;
 }
 .ci .ci-box .ci-box-cont .col2 div {
-  width: calc(50% - 1.5rem);
+  width: calc(50% - 1rem);
 }
 .ci .ci-box .ci-box-cont .col3 {
   margin-top: 2rem;
@@ -2066,16 +2066,16 @@ main
   background-size: cover;
 }
 .list-organization .ico-organization.window {
-  background-image: url(../images/common/ico_window_60.svg);
+  background-image: url(../images/common/ico_window_60.png);
 }
 .list-organization .ico-organization.wallet {
-  background-image: url(../images/common/ico_wallet_60.svg);
+  background-image: url(../images/common/ico_wallet_60.png);
 }
 .list-organization .ico-organization.avatar {
-  background-image: url(../images/common/ico_avatar_60.svg);
+  background-image: url(../images/common/ico_avatar_60.png);
 }
 .list-organization .ico-organization.home {
-  background-image: url(../images/common/ico_home_60.svg);
+  background-image: url(../images/common/ico_home_60.png);
 }
 
 .list-basic-box {
@@ -3098,6 +3098,9 @@ component
 .page-sub-title + * {
   margin-top: 4rem;
 }
+.page-sub-title:has(.desc) + .page-sub-sub-title {
+  margin-top: 10rem;
+}
 .page-sub-title + .page-sub-title02 {
   margin-top: 6rem;
 }
@@ -3385,13 +3388,16 @@ component
 .tab-wrap.type02 .tabs.tab-text .tab + .tab {
   margin-top: 2.4rem;
 }
+.tab-wrap.type02 .tabs ~ .tab-content {
+  flex: 1 1 104.5rem;
+}
 .tab-wrap.type02 .tab-content {
   margin: 0;
   padding: 0;
 }
 
 .table-wrap .table {
-  border-top: 0.1rem solid #000;
+  border-top: 0.2rem solid #000;
   width: 100%;
 }
 .table-wrap .table.align-left th,
@@ -3428,6 +3434,9 @@ component
 }
 .table-wrap .table td:last-child {
   border-right: 0;
+}
+.table-wrap .table td.bold {
+  font-weight: 700;
 }
 .table-wrap .table td .label {
   display: inline-block;
@@ -4606,18 +4615,10 @@ component
   opacity: 1;
   z-index: 1;
 }
-.sc-history .column-right .history-detail {
-  display: flex;
-  align-items: flex-start;
-  padding-top: 11.3rem;
-  padding-bottom: 16rem;
-}
-.sc-history .column-right .history-detail .list-history {
+.sc-history .column-right {
   position: relative;
-  padding-left: 14rem;
-  padding-bottom: 41.6rem;
 }
-.sc-history .column-right .history-detail .list-history::before {
+.sc-history .column-right::before {
   content: "";
   position: absolute;
   top: 0;
@@ -4626,6 +4627,16 @@ component
   width: 0.1rem;
   height: 100%;
   background-color: #ddd;
+}
+.sc-history .column-right .history-detail {
+  display: flex;
+  align-items: flex-start;
+  padding-top: 11.3rem;
+}
+.sc-history .column-right .history-detail .list-history {
+  position: relative;
+  padding-left: 14rem;
+  padding-bottom: 0;
 }
 .sc-history .column-right .history-detail .list-history .item-history {
   display: flex;

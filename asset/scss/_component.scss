@@ -576,6 +576,10 @@ component
   & + * {
     margin-top: 4rem;
   }
+  &:has(.desc) + .page-sub-sub-title {
+    margin-top: 10rem;
+  }
+
   & + .page-sub-title02 {
     margin-top: 6rem;
   }
