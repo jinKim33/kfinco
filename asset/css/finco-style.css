@@ -938,7 +938,7 @@ main
   height: 100%;
   top: 0;
   left: 0;
-  background-color: rgba(0, 0, 0, 0.6);
+  background-color: rgba(0, 0, 0, 0.4);
 }
 
 .section-main .section_inner {
@@ -1437,10 +1437,10 @@ main
   width: 6rem;
   height: 6rem;
   border-radius: 50%;
-  background: url("../images/main/ico_pause.svg") no-repeat center/1.5rem auto;
+  background: url("../images/main/ico_play.svg") no-repeat center/1.5rem auto;
 }
 .video-controls button.play {
-  background: url("../images/main/ico_play.svg") no-repeat center/1.5rem auto;
+  background: url("../images/main/ico_pause.svg") no-repeat center/1.5rem auto;
 }
 
 /* ************************************************************************************
@@ -3169,6 +3169,9 @@ component
 
 .page-sub-sub-title + * {
   margin-top: 2.4rem;
+}
+.page-sub-sub-title:has(.desc) + .page-sub-sub-title {
+  margin-top: 6rem;
 }
 .page-sub-sub-title .title {
   font-size: 2.4rem;
