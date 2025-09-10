@@ -951,6 +951,9 @@ component
       &:last-child {
         border-right: 0;
       }
+      &.bold {
+        font-weight: 700;
+      }
       .label {
         display: inline-block;
         padding: 0.4rem 0.6rem;
