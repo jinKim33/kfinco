@@ -315,6 +315,7 @@ header .gnb .menu .link-menu:hover::after {
 header .gnb .menu .menu-depth2 {
   display: flex;
   align-items: flex-start;
+  justify-content: center;
   gap: 8rem;
   position: absolute;
   top: 9.8rem;
@@ -331,26 +332,6 @@ header .gnb .menu .menu-depth2.active {
   height: 28.5rem;
   padding: 4rem 40rem 8rem;
   border-bottom: 0.1rem solid #eee;
-}
-header .gnb .menu .menu-depth2::before {
-  content: "";
-  display: block;
-  width: 11.6rem;
-  height: 11.6rem;
-  background: url(../images/common/@img_menu_deco.png) no-repeat center/cover;
-}
-header .gnb .menu .menu-depth2 > li:first-child {
-  position: relative;
-  padding-left: 8rem;
-}
-header .gnb .menu .menu-depth2 > li:first-child::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 0.1rem;
-  height: 16.5rem;
-  background-color: #eee;
 }
 header .gnb .menu .menu-depth2 .sub-menu-title:hover {
   color: #1065ff;
