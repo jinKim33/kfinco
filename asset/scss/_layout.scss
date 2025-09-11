@@ -57,7 +57,7 @@ header {
           content: '';
           position: absolute;
           bottom: -3.8rem;
-          left: 50%;
+          left: 52%;
           transform: translateX(-50%);
           display: block;
           width: 0;
@@ -66,7 +66,7 @@ header {
           transition: width 0.3s ease;
         }
         &:hover::after {
-          width: 100%;
+          width: 130%;
         }
       }
       .menu-depth2 {
