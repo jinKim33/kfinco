@@ -163,6 +163,7 @@ main
         position: relative;
         min-height: inherit;
         text-align: center;
+        flex: 1;
         &:not(:last-child)::after {
           content: '';
           position: absolute;
@@ -173,7 +174,6 @@ main
           height: 100%;
           background-color: rgba($color: $white, $alpha: 0.3);
         }
-        flex: 1;
         .btn-more-white {
           display: none;
           margin-top: 1.8rem;
@@ -185,10 +185,13 @@ main
         }
       }
       .link-service {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
         transition: all 1s ease;
         .title {
           color: $white;
-          font-size: 2.25rem;
+          font-size: 3.6rem;
         }
         &:hover {
           .btn-more-white {
@@ -205,6 +208,11 @@ main
       }
       .ico-plus {
         display: none;
+      }
+      .item-service {
+        &.max {
+          flex: 1.4;
+        }
       }
     }
     &.inactive-hover {

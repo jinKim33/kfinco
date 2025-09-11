@@ -904,13 +904,16 @@ main
 .box-service .public-service .list-service .link-service,
 .box-service .finance-service .list-service .link-service,
 .box-service .profitable-service .list-service .link-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   transition: all 1s ease;
 }
 .box-service .public-service .list-service .link-service .title,
 .box-service .finance-service .list-service .link-service .title,
 .box-service .profitable-service .list-service .link-service .title {
   color: #fff;
-  font-size: 2.25rem;
+  font-size: 3.6rem;
 }
 .box-service .public-service .list-service .link-service:hover .btn-more-white,
 .box-service .finance-service .list-service .link-service:hover .btn-more-white,
@@ -932,6 +935,11 @@ main
 .box-service .finance-service.active .ico-plus,
 .box-service .profitable-service.active .ico-plus {
   display: none;
+}
+.box-service .public-service.active .item-service.max,
+.box-service .finance-service.active .item-service.max,
+.box-service .profitable-service.active .item-service.max {
+  flex: 1.4;
 }
 .box-service .public-service.inactive-hover,
 .box-service .finance-service.inactive-hover,
