@@ -29,8 +29,6 @@
   txt += '              </ul>';
   txt += '            </li>';
   txt +=
-    '            <li><strong class="sub-menu-title"><a href="../html/KP_1-3F-0-0.html">CEO소개</a></strong></li>';
-  txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/KP_1-4F-0-0.html">K-FINCO\'s Way</a></strong></li>';
   txt += '            <li>';
   txt +=
@@ -65,11 +63,8 @@
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">보증</a></strong>';
   txt += '              <ul class="sub-menu-list">';
   txt +=
-    '                <li class="sub-menu"><a href="../html/KP_2-2-1T-0.html">보증소개</a></li>';
-  txt +=
     '                <li class="sub-menu"><a href="../html/KP_2-2-2T-0.html">보증상품</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_2-2-3T-0.html">보증금 청구</a></li>';
+
   txt += '              </ul>';
   txt += '            </li>';
   txt += '            <li>';
@@ -131,7 +126,7 @@
   txt += '              </ul>';
   txt += '            </li>';
   txt +=
-    '            <li><strong class="sub-menu-title"><a href="../html/KP_2-5-1T-0.html">신용평가등급</a></strong></li>';
+    '            <li><strong class="sub-menu-title"><a href="../html/KP_3-2-0-.html">신용평가등급</a></strong></li>';
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/temp/KP_3-3-0-0.html">기관장 업무추진비</a></strong></li>';
   txt +=
@@ -207,14 +202,6 @@
   txt += '              <ul class="sub-menu-list">';
   txt +=
     '                <li class="sub-menu"><a href="../html/temp/KP_5-5-2T-0.html">서식</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_5-5-4T-0.html">약관</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_5-5-3T-0.html">업무안내 동영상</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_5-5-3T-0.html">업무안내서</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/temp/KP_5-5-1T-0.html">기타 자료</a></li>';
   txt += '              </ul>';
   txt += '            </li>';
   txt += '            <li>';
