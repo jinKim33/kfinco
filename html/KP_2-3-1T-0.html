@@ -46,11 +46,19 @@
             <div class="tab-wrap">
               <div class="tab-inner">
                 <div class="tabs tab-underline" id="">
-                  <div class="tab active" data-tab="tab1" data-tabnumb="tab01">
+                  <div
+                    class="tab active"
+                    data-tab="tab1"
+                    data-tabnumb="tab01"
+                    data-url="KP_2-3-1T-0.html">
                     융자 소개
                   </div>
-                  <div class="tab" data-tab="tab2" data-tabnumb="tab02">
-                    융자상품
+                  <div
+                    class="tab"
+                    data-tab="tab2"
+                    data-tabnumb="tab02"
+                    data-url="KP_2-3-2T-0.html">
+                    융자 상품
                   </div>
                 </div>
               </div>
@@ -81,7 +89,6 @@
               </div>
 
               <div id="tab02" class="tab-content mx-100p text-center">
-                융자상품
                 <!-- 융자상품
                 <img
                   src="../asset/images/sub/bojeong-temp5.png"
@@ -366,21 +373,16 @@
     <!-- 팝업  영역 END -->
     <script>
       document.addEventListener('DOMContentLoaded', function () {
-        const btn = document.querySelector('#btn');
+        const tabs = document.querySelectorAll('.tab');
 
-        btn.addEventListener('click', function () {
-          const popupBody = document.querySelector('.popup_container');
-          const popup = document.getElementById('layer_popup_01');
-
-          if (popup) {
-            popup.style.display = 'block'; // show()
-            document.body.style.overflow = 'hidden';
-            const closeBtn = popupBody.querySelector('.modal_off');
-            if (closeBtn) {
-              closeBtn.focus(); // 포커스 이동
-              document.body.style.overflow = 'visible';
+        tabs.forEach((tab) => {
+          tab.addEventListener('click', () => {
+            const url = tab.dataset.url;
+            if (url) {
+              // 실제 페이지 이동
+              window.location.href = url;
             }
-          }
+          });
         });
       });
     </script>
