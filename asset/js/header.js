@@ -179,7 +179,7 @@
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">고객센터</a></strong>';
   txt += '              <ul class="sub-menu-list">';
   txt +=
-    '                <li class="sub-menu"><a href="../html/temp/KP_5-1-1-0.html">상담/문의</a></li>';
+    '                <li class="sub-menu"><a href="../html/temp/5-1-1-1.html">상담/문의</a></li>';
   txt +=
     '                <li class="sub-menu"><a href="../html/KP_5-1-2-0.html">클린센터</a></li>';
   txt +=
