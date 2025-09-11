@@ -554,7 +554,7 @@ const defaultSwiper02 = function () {
     });
   });
 };
-<<<<<<< Updated upstream
+
 // const swiper = new Swiper('.direct-swiper', {
 //   loop: true, // 슬라이드 무한 반복
 //   pagination: {
@@ -570,23 +570,6 @@ const defaultSwiper02 = function () {
 //   //   disableOnInteraction: true,
 //   // },
 // });
-=======
-const swiper = new Swiper('.direct-swiper', {
-  loop: true, // 슬라이드 무한 반복
-  pagination: {
-    el: '.swiper-pagination',
-    dynamicBullets: true,
-  },
-  navigation: {
-    nextEl: '.swiper-button-next', // 선택 사항
-    prevEl: '.swiper-button-prev',
-  },
-  autoplay: {
-    delay: 3000,
-    disableOnInteraction: false,
-  },
-});
->>>>>>> Stashed changes
 
 function lenis() {
   const lenis = new Lenis({
