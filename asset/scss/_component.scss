@@ -1927,7 +1927,7 @@ component
   }
   .box-line-txt {
     .tit {
-      color: &black;
+      color: $black;
       @include sub-title02(600);
       line-height: 1.4;
     }
