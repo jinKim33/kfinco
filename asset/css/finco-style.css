@@ -5259,7 +5259,7 @@ component
   opacity: 0;
 }
 .wrap-visual-sub:not(.small) .visual-sub-txt .title {
-  min-width: 120rem;
+  min-width: 130rem;
   text-align: center;
   font-size: 6rem;
   font-weight: 700;
