@@ -74,175 +74,6 @@
           </div>
         </div>
       </div>
-      <!-- <div class="section">
-        <div class="section-main type01">
-          <div class="section_inner">
-            <div class="box-title">
-              <div class="column-left">
-                <h3 class="title02">
-                  6만여 조합원이 선택한<br />
-                  전문건설공제조합이 업계 신뢰를 이끌어갑니다.
-                </h3>
-              </div>
-              <div class="column-right">
-                <a
-                  href="javascript:void(0);"
-                  class="btn-line-round secondary medium white"
-                  role="button">
-                  자세히보기
-                </a>
-              </div>
-            </div>
-
-            <div class="summary-stats">
-              <span class="comment pos">2024. 12월 기준</span>
-              <ul>
-                <li class="first">
-                  <dl>
-                    <dt>조합원수</dt>
-                    <dd>
-                      <span class="ranking">1위</span>
-                      <span class="comment"
-                        >건설관련 공제조합 중<br />
-                        2025. 06월 기준</span
-                      >
-                    </dd>
-                  </dl>
-                </li>
-                <li>
-                  <dl>
-                    <dt>조합원수</dt>
-                    <dd>
-                      <span class="num">62,994</span>
-                      개사
-                    </dd>
-                  </dl>
-                </li>
-                <li>
-                  <dl>
-                    <dt>조합원수</dt>
-                    <dd>
-                      <span class="num"> 25조 7,509 </span>
-                      억원
-                    </dd>
-                  </dl>
-                </li>
-                <li>
-                  <dl>
-                    <dt>조합원수</dt>
-                    <dd>
-                      <span class="num">691</span>
-                      억원
-                    </dd>
-                  </dl>
-                </li>
-                <li>
-                  <dl>
-                    <dt>융자실적</dt>
-                    <dd>
-                      <span class="num"> 1조 8,200 </span>
-                      억원
-                    </dd>
-                  </dl>
-                </li>
-              </ul>
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-      <div class="section">
-        <div class="section-main type02">
-          <div class="section_inner">
-            <div class="box-title">
-              <div class="column-left">
-                <h3 class="title02">
-                  전문건설공제조합은 글로벌 신용평가사를 통해 <br />
-                  재무 건전성을 인정받은 건설전문 금융기관입니다.
-                </h3>
-              </div>
-              <div class="column-right">
-                <a
-                  href="javascript:void(0);"
-                  class="btn-line-round secondary medium white"
-                  role="button">
-                  자세히보기
-                </a>
-              </div>
-            </div>
-
-            <div class="credit-stats">
-              <ul>
-                <li class="first">
-                  <dl>
-                    <dt>
-                      건설관련 공제조합 중 <strong>최고 신용등급</strong>
-                      <span class="comment"
-                        >(2025. 06월 Fitch Ratings사 기준)</span
-                      >
-                    </dt>
-                    <dd>
-                      <p>
-                        <span class="comment">리스크기준 자본비율 </span>
-                        <span class="num">485%</span>
-                      </p>
-                      <p>
-                        <span class="comment">유동성 비율</span>
-                        <span class="num">2,053%</span>
-                      </p>
-                    </dd>
-                  </dl>
-                </li>
-                <li>
-                  <dl>
-                    <dt>
-                      <img
-                        src="../asset/images/main/@logo_fitchRatings.svg"
-                        alt="FitchRationgs" />
-                    </dt>
-                    <dd>
-                      <span class="spell">A+</span>
-                      Stable(안정적)
-                      <span class="comment">최종평가일 2025. 06. 10</span>
-                    </dd>
-                  </dl>
-                </li>
-                <li>
-                  <dl>
-                    <dt>
-                      <img
-                        src="../asset/images/main/@logo_moodys.svg"
-                        alt="Moody's" />
-                    </dt>
-                    <dd>
-                      <span class="spell">A3</span>
-                      Stable(안정적)
-                      <span class="comment">최종평가일 2025. 06. 10</span>
-                    </dd>
-                  </dl>
-                </li>
-                <li>
-                  <dl>
-                    <dt>
-                      <img
-                        src="../asset/images/main/@logo_snpGlobal.svg"
-                        alt="S&P Global" />
-                    </dt>
-                    <dd>
-                      <span class="spell">AAA</span>
-                      Stable(안정적)
-                      <span class="comment">최종평가일 2025. 06. 10</span>
-                    </dd>
-                  </dl>
-                </li>
-              </ul>
-            </div>
-
-          </div>
-        </div>
-      </div> -->
-
       <div class="section pin pride">
         <div class="section-main type01">
           <div class="section_inner">
@@ -1231,7 +1062,11 @@
           scrollTrigger: {
             trigger: pinSection,
             start: 'top top',
-            end: () => `+=${sectionMains[0].offsetHeight * 1.1}`,
+            // end: () => `+=${sectionMains[0].offsetHeight * 1.1}`,
+            end: () =>
+              `+=${
+                sectionMains[0].offsetHeight + sectionMains[1].offsetHeight
+              }`,
             scrub: true,
           },
         });
