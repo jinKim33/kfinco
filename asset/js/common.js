@@ -601,7 +601,7 @@ function subVisual() {
       start: 'top top',
       end: '+=1000',
       toggleActions: 'play none none none',
-      markers: true,
+      // markers: true,
       scrub: true,
       pin: true,
     },
