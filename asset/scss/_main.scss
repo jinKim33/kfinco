@@ -847,9 +847,12 @@ main
 
   .thumb-img {
     height: 23.7rem;
+    overflow: hidden;
+    border-radius: 1.2rem;
     img {
+      width: 100%;
       height: 100%;
-      object-fit: contain;
+      object-fit: cover;
     }
   }
   .swiper-button-next,
