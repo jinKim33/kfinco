@@ -131,7 +131,10 @@
                         </div>
                         <div class="column-right">
                           <div class="btn-area">
-                            <button type="button" class="search btn-line small">
+                            <button
+                              type="button"
+                              class="search btn-line small"
+                              onclick="document.querySelector('.modal').style.display='block'">
                               길 찾기
                             </button>
                             <button
@@ -650,8 +653,12 @@
     <a href="#top" class="btn-top"></a>
     <!-- // top 메뉴 -->
     <!-- 모달 -->
-    <div class="modal" id="modal">
-      <span class="close-btn">&times;</span>
+    <div class="modal" id="modal" style="display: none">
+      <span
+        class="close-btn"
+        onclick="document.querySelector('.modal').style.display='none'"
+        >&times;</span
+      >
       <div
         style="
           position: absolute;
