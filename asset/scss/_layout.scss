@@ -88,14 +88,14 @@ header {
           padding: 4rem 40rem 8rem;
           border-bottom: 0.1rem solid $grayscale-line02;
         }
-        &::before {
-          content: '';
-          display: block;
-          width: 11.6rem;
-          height: 11.6rem;
-          background: url(../images/common/@img_menu_deco.png) no-repeat center /
-            cover;
-        }
+        // &::before {
+        //   content: '';
+        //   display: block;
+        //   width: 11.6rem;
+        //   height: 11.6rem;
+        //   background: url(../images/common/@img_menu_deco.png) no-repeat center /
+        //     cover;
+        // }
         > li {
           &:first-child {
             position: relative;
