@@ -306,14 +306,11 @@ main
   .direct-swiper {
     position: relative;
     overflow: hidden;
-
     .swiper-pagination {
       position: absolute;
       left: initial;
       right: 4.6rem;
       bottom: 6rem;
-      padding: 0.9rem 1.6rem;
-      background-color: rgba($color: $black, $alpha: 0.5);
       border-radius: 2rem;
       width: 10rem !important;
       .swiper-pagination-bullet {
