@@ -17,23 +17,23 @@
   txt += '          <a href="javascript:void(0);" class="link-menu">조합</a>';
   txt += '          <ul class="menu-depth2">';
   txt +=
-    '            <li><strong class="sub-menu-title"><a href="/html/KP_1-1F-0-0.html">조합소개</a></strong></li>';
+    '            <li><strong class="sub-menu-title"><a href="/kfinco_user_publish/html/KP_1-1F-0-0.html">조합소개</a></strong></li>';
   txt += '            <li>';
   txt +=
-    '              <strong class="sub-menu-title"><a href="/html/KP_1-2-1T-0.html">조직소개</a></strong>';
+    '              <strong class="sub-menu-title"><a href="/kfinco_user_publish/html/KP_1-2-1T-0.html">조직소개</a></strong>';
   txt += '              <ul class="sub-menu-list">';
   txt +=
-    '                <li class="sub-menu"><a href="/html/KP_1-2-1T-0.html">일반현황</a></li>';
+    '                <li class="sub-menu"><a href="/kfinco_user_publish/html/KP_1-2-1T-0.html">일반현황</a></li>';
   txt +=
     '                <li class="sub-menu"><a href="javascript:void(0);">조직구성도</a></li>';
   txt += '              </ul>';
   txt += '            </li>';
   txt +=
-    '            <li><strong class="sub-menu-title"><a href="/html/KP_1-3F-0-0.html">CEO소개</a></strong></li>';
+    '            <li><strong class="sub-menu-title"><a href="/kfinco_user_publish/html/KP_1-3F-0-0.html">CEO소개</a></strong></li>';
   txt +=
-    '            <li><strong class="sub-menu-title"><a href="/html/KP_1-4F-0-0.html">K-FINCO\'s Way</a></strong></li>';
+    '            <li><strong class="sub-menu-title"><a href="/kfinco_user_publish/html/KP_1-4F-0-0.html">K-FINCO\'s Way</a></strong></li>';
   txt +=
-    '            <li><strong class="sub-menu-title"><a href="/html/KP_1-6F-0-0.html">오시는길</a></strong></li>';
+    '            <li><strong class="sub-menu-title"><a href="/kfinco_user_publish/html/KP_1-6F-0-0.html">오시는길</a></strong></li>';
   txt += '          </ul>';
   txt += '        </li>';
 
