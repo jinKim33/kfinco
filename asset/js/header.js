@@ -55,7 +55,7 @@
   txt +=
     '                <li class="sub-menu"><a href="../html/KP_2-2-2T-0.html">보증상품</a></li>';
   txt +=
-    '                <li class="sub-menu"><a href="../html/2-2-3T-0.html">보증금 청구</a></li>';
+    '                <li class="sub-menu"><a href="../html/KP_2-2-3T-0.html">보증금 청구</a></li>';
   txt += '              </ul>';
   txt += '            </li>';
   txt += '            <li>';
@@ -73,8 +73,6 @@
     '              <strong class="sub-menu-title"><a href="/html/">공제</a></strong>';
   txt += '              <ul class="sub-menu-list">';
   txt +=
-    '                <li class="sub-menu"><a href="../html/KP_2-4-2T-0.html">공제소개</a></li>';
-  txt +=
     '                <li class="sub-menu"><a href="../html/KP_2-4-2T-0.html">공제상품</a></li>';
   txt +=
     '                <li class="sub-menu"><a href="../html/">공제보상</a></li>';
@@ -87,7 +85,7 @@
   txt +=
     '                <li class="sub-menu"><a href="../html/KP_2-5-1T-0.html">신용평가 개요</a></li>';
   txt +=
-    '                <li class="sub-menu"><a href="../html/KP_2-5-1T-0.html">신용평가체계</a></li>';
+    '                <li class="sub-menu"><a href="../html/KP_3-2-0-0.html">신용평가체계</a></li>';
   txt += '              </ul>';
   txt += '            </li>';
   txt += '            <li>';
@@ -97,7 +95,7 @@
   txt +=
     '                <li class="sub-menu"><a href="../html/KP_2-6-1T-0.html">임대</a></li>';
   txt +=
-    '                <li class="sub-menu"><a href="../html/temp/2-6-2T-0.html">대관</a></li>';
+    '                <li class="sub-menu"><a href="../html/temp/KP_2-6-2T-0.html">대관</a></li>';
   txt += '              </ul>';
   txt += '            </li>';
   txt += '          </ul>';
