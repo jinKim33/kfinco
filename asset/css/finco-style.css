@@ -2954,9 +2954,17 @@ component
 .btn-line.large.download,
 .btn-round.large.download,
 .btn-line-round.large.download {
+  gap: 1.2rem;
+}
+.btn.large.download::before,
+.btn-line.large.download::before,
+.btn-round.large.download::before,
+.btn-line-round.large.download::before {
+  content: "";
   display: block;
-  height: 100%;
-  width: 2rem;
+  width: 2.4rem;
+  height: 2.4rem;
+  background: url(../images/common/ico_download_24\.svg) no-repeat center/cover;
 }
 .btn.medium,
 .btn-line.medium,
@@ -2973,8 +2981,8 @@ component
 .btn-line-round.medium.add::before {
   content: "";
   display: block;
-  width: 18px;
-  height: 18px;
+  width: 1.8rem;
+  height: 1.8rem;
   background: url(../images/common/ico_add_black.svg) no-repeat center/cover;
 }
 .btn.small,
@@ -2993,8 +3001,8 @@ component
 .btn-line-round.small.download::before {
   content: "";
   display: block;
-  width: 18px;
-  height: 18px;
+  width: 1.8rem;
+  height: 1.8rem;
   background: url(../images/common/ico_download_14.svg) no-repeat center/cover;
 }
 .btn.small.share::before,
@@ -3003,8 +3011,8 @@ component
 .btn-line-round.small.share::before {
   content: "";
   display: block;
-  width: 18px;
-  height: 18px;
+  width: 1.8rem;
+  height: 1.8rem;
   background: url(../images/common/ico_share_16.svg) no-repeat center/cover;
 }
 .btn.small.search::before,
@@ -3013,8 +3021,8 @@ component
 .btn-line-round.small.search::before {
   content: "";
   display: block;
-  width: 18px;
-  height: 18px;
+  width: 1.8rem;
+  height: 1.8rem;
   background: url(../images/common/ico_search_black.svg) no-repeat center/cover;
 }
 .btn.small.preview::before,
@@ -3023,8 +3031,8 @@ component
 .btn-line-round.small.preview::before {
   content: "";
   display: block;
-  width: 18px;
-  height: 18px;
+  width: 1.8rem;
+  height: 1.8rem;
   background: url(../images/common/ico_search_black.svg) no-repeat center/cover;
 }
 .btn.small.add::before,
@@ -3033,8 +3041,8 @@ component
 .btn-line-round.small.add::before {
   content: "";
   display: block;
-  width: 18px;
-  height: 18px;
+  width: 1.8rem;
+  height: 1.8rem;
   background: url(../images/common/ico_add_black.svg) no-repeat center/cover;
 }
 .btn.xsmall,
@@ -3123,8 +3131,8 @@ component
 .btn-line.white.download::before {
   content: "";
   display: block;
-  width: 18px;
-  height: 18px;
+  width: 1.8rem;
+  height: 1.8rem;
   background: url(../images/common/ico_download-white18.svg) no-repeat center/cover;
 }
 .btn-line.white.large {
@@ -4218,11 +4226,7 @@ component
   max-height: 63.2rem;
   overflow-y: auto;
   background: #fff;
-  scrollbar-width: none;
   min-height: 0;
-}
-.popup-box .popup-body::-webkit-scrollbar {
-  display: none;
 }
 .popup-box .popup-body .title-box {
   display: flex;
@@ -4390,7 +4394,7 @@ component
   background-color: #f3f3f3;
   background-position: 50% 50%;
   background-repeat: no-repeat;
-  background-size: 18px 18px;
+  background-size: 1.8rem 1.8rem;
 }
 .pagination .list-pagination .btn-go-first {
   background-image: url(../images/common/ico_arrow_left_double_18.svg);

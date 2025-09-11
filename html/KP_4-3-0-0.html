@@ -360,7 +360,7 @@
 <!-- // top 메뉴 -->
 
 <!-- 팝업 시작 -->
-<div id="layer_popup_01" class="popup-box dimmed modal" tabindex="0" >
+<div id="layer_popup_01" class="popup-box dimmed modal" tabindex="0" style="display:none;">
     <div class="popup-container xl">
         <div class="popup-header">
             <strong class="popup_tit">K-FINCO 홍보영상</strong>
@@ -378,7 +378,7 @@
                         preload="auto"
                         data-setup="{}"
                 >
-                    <source src="visual_video.mp4" type="video/mp4" />
+                    <source src="../asset/mv/visual_video.mp4" type="video/mp4" />
 
                     <p class="vjs-no-js">
                         To view this video please enable JavaScript, and consider upgrading to a
@@ -409,11 +409,7 @@
         if (popup) {
             popup.style.display = 'block'; // show()
             document.body.style.overflow = 'hidden';
-            const closeBtn = popupBody.querySelector('.modal_off');
-            if (closeBtn) {
-                closeBtn.focus(); // 포커스 이동
-                document.body.style.overflow = 'visible';
-            }
+
         }
     };
 
