@@ -259,7 +259,56 @@
     <!-- top 메뉴 -->
     <a href="#top" class="btn-top"></a>
     <!-- // top 메뉴 -->
+    <!-- 팝업 시작 -->
+    <div
+      id="layer_popup_01"
+      class="popup-box dimmed"
+      tabindex="0"
+      style="display: none">
+      <div class="popup-container xl">
+        <div class="popup-header">
+          <strong class="popup_tit" style="border-bottom: 0"
+            >보증서 발급사실</strong
+          >
+          <img
+            src="../asset/images/sub/temp6.jpg"
+            alt=""
+            style="margin-top: 30px; border-bottom: 2px solid #000" />
+        </div>
+        <div class="popup-body">
+          <img
+            src="../asset/images/sub/temp5.jpg"
+            alt=""
+            style="margin-top: 30px" />
+        </div>
+        <div class="popup_footer">
+          <div class="btn-area text-center">
+            <a
+              href="javascript:void(0);"
+              class="btn primary large"
+              role="button">
+              조회
+            </a>
+          </div>
+          <a
+            href="javascript:void(0);"
+            class="modal_off"
+            tabindex="-1"
+            onclick="layerPopupFn.closeFn('layer_popup_01');"
+            ><span class="blind">닫기</span></a
+          >
+        </div>
+      </div>
+      <!-- popup_container 영역 종료 -->
+    </div>
+    <!-- 팝업  영역 END -->
+
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+    <script>
+      document.querySelector('.item-issued').addEventListener('click', () => {
+        document.getElementById('layer_popup_01').style.display = 'block';
+      });
+    </script>
   </body>
 </html>
