@@ -41,10 +41,18 @@
           <div class="tab-wrap">
             <div class="tab-inner">
               <div class="tabs tab-underline" id="">
-                <div class="tab active" data-tab="tab1" data-tabnumb="tab01">
+                <div
+                  class="tab active"
+                  data-tab="tab1"
+                  data-tabnumb="tab01"
+                  data-url="KP_1-2-1T-0.html">
                   일반현황
                 </div>
-                <div class="tab" data-tab="tab2" data-tabnumb="tab02">
+                <div
+                  class="tab"
+                  data-tab="tab2"
+                  data-tabnumb="tab02"
+                  data-url="KP_1-2-2T-0.html">
                   조직 구성도
                 </div>
               </div>
@@ -62,8 +70,9 @@
                           class="img-bg" />
                         <div class="visual-sub-txt">
                           <strong class="title"
-                            >전문건설인의 편의를 위해 업무를 지원하고,<br />소중한
-                            의견에 귀 기울이는 소통의 창구입니다.</strong
+                            >본부와 전지점의 유기적 협력을 통해 <br />
+                            전국 어디서나 신뢰할 수 있는 금융서비스를
+                            제공합니다.</strong
                           >
                           <button class="btn-file-download"></button>
                         </div>
@@ -647,5 +656,18 @@
     <!-- // top 메뉴 -->
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+    <script>
+      const tabs = document.querySelectorAll('.tab');
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const url = tab.dataset.url;
+          if (url) {
+            // 실제 페이지 이동
+            window.location.href = url;
+          }
+        });
+      });
+    </script>
   </body>
 </html>
