@@ -1627,10 +1627,13 @@ component
     margin: 0 4rem;
     padding: 0 0 4rem 0;
     max-height: 63.2rem;
-
     background: #fff;
     min-height: 0;
     overflow: auto;
+    // scrollbar-width: none;
+    // &::-webkit-scrollbar {
+    //   display: none;
+    // }
     .title-box {
       display: flex;
       justify-content: space-between;
