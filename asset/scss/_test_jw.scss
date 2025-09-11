@@ -137,7 +137,7 @@
     padding-right: 19rem;
     position: sticky;
     top: 16rem;
-    height: 100vh;
+    height: calc(100vh - 8rem);
     .list-year {
       position: relative;
       .year {
@@ -177,6 +177,8 @@
   }
   .column-right {
     position: relative;
+    padding-bottom: 48rem;
+    margin-top: 7rem;
     &::before {
       content: '';
       position: absolute;
@@ -190,7 +192,6 @@
     .history-detail {
       display: flex;
       align-items: flex-start;
-      padding-top: 11.3rem;
       .list-history {
         position: relative;
         padding-left: 14rem;

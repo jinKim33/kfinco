@@ -4770,7 +4770,7 @@ component
   padding-right: 19rem;
   position: sticky;
   top: 16rem;
-  height: 100vh;
+  height: calc(100vh - 8rem);
 }
 .sc-history .column-left .list-year {
   position: relative;
@@ -4812,6 +4812,8 @@ component
 }
 .sc-history .column-right {
   position: relative;
+  padding-bottom: 48rem;
+  margin-top: 7rem;
 }
 .sc-history .column-right::before {
   content: "";
@@ -4826,7 +4828,6 @@ component
 .sc-history .column-right .history-detail {
   display: flex;
   align-items: flex-start;
-  padding-top: 11.3rem;
 }
 .sc-history .column-right .history-detail .list-history {
   position: relative;
