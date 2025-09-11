@@ -1574,8 +1574,8 @@ component
       width: 100rem;
       min-height: 55.9rem;
       .popup_footer {
+        padding: 4rem;
         .btn-area {
-          margin: 4rem 4rem;
         }
       }
     }
@@ -1627,9 +1627,10 @@ component
     margin: 0 4rem;
     padding: 0 0 4rem 0;
     max-height: 63.2rem;
-    overflow-y: auto;
+
     background: #fff;
     min-height: 0;
+    overflow: auto;
     .title-box {
       display: flex;
       justify-content: space-between;
@@ -1755,7 +1756,7 @@ component
     // padding-bottom: 4rem;
     border-bottom-left-radius: 1rem;
     border-bottom-right-radius: 1rem;
-
+    padding: 2rem;
     .modal_off {
       display: block;
       position: absolute;
