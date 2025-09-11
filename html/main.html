@@ -1034,9 +1034,22 @@
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
     <script>
+      function mainLoad() {
+        const mainVideo = document.getElementById('mainVideo');
+
+        mainVideo.addEventListener('loadeddata', () => {
+          const visualItem = document.querySelector(
+            '.main-visual .main-visual-item'
+          );
+
+          visualItem.classList.add('ready');
+          mainVisual();
+        });
+      }
+      mainLoad();
+
       window.addEventListener('load', () => {
         counterNum();
-        mainVisual();
         fixedParallex();
         slideUp();
         directSwiper();
@@ -1135,11 +1148,11 @@
         });
 
         mainVisualTL
-          .fromTo(
-            '.main-visual .main-visual-item',
-            { height: 0 },
-            { height: '100%', duration: 1.5, ease: 'power2.out' }
-          )
+          .to('.main-visual .main-visual-item', {
+            height: '100%',
+            duration: 1.5,
+            ease: 'power2.out',
+          })
           .fromTo(
             '.main-visual .item-txt .shell > *',
             { yPercent: 100 },

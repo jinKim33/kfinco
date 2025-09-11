@@ -709,7 +709,10 @@ main
 }
 .main-visual .main-visual-item {
   position: relative;
-  height: 100%;
+  height: 0;
+}
+.main-visual .main-visual-item.ready::after {
+  opacity: 1;
 }
 .main-visual .main-visual-item::after {
   position: absolute;
@@ -721,6 +724,7 @@ main
   width: 100%;
   height: 100%;
   z-index: 0;
+  opacity: 0;
 }
 .main-visual .main-visual-item .item-inner {
   position: relative;
@@ -738,7 +742,6 @@ main
   object-fit: cover;
 }
 .main-visual .main-visual-item .item-txt {
-  opacity: 1;
   position: absolute;
   left: 50%;
   top: 50%;
@@ -1297,7 +1300,7 @@ main
 .section-main.type02 .section_inner .credit-stats ul li:not(.first) dl dd .comment {
   margin-top: 3.2rem;
   display: block;
-  color: #fff;
+  color: rgba(255, 255, 255, 0.8);
 }
 
 .section-main.our-service {
@@ -4216,6 +4219,7 @@ component
   overflow-y: auto;
   background: #fff;
   scrollbar-width: none;
+  min-height: 0;
 }
 .popup-box .popup-body::-webkit-scrollbar {
   display: none;
