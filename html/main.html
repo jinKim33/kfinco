@@ -1150,32 +1150,35 @@
               stagger: 0.1,
             },
             '-=0.8'
-          );
+          )
 
-        gsap.to('.main-visual', {
-          scrollTrigger: {
-            trigger: '.main-visual',
-            start: 'top 5%',
-            end: 'bottom 70%',
-            scrub: true,
-            // markers: true,
-            // pin: true,
-          },
-          width: '100%',
-          height: '100vh',
-          borderRadius: 0,
-          margin: 0,
-        });
+          .to('.main-visual', {
+            scrollTrigger: {
+              trigger: '.main-visual',
+              start: 'top 5%',
+              end: 'bottom 70%',
+              scrub: true,
+              // markers: true,
+              // pin: true,
+            },
+            width: '100%',
+            height: '100vh',
+            borderRadius: 0,
+            margin: 0,
+          })
 
-        gsap.to('.main-visual .item-txt', {
-          scrollTrigger: {
-            trigger: '.main-visual',
-            start: 'top top',
-            end: 'bottom 50%',
-            scrub: true,
-            // markers: true,
-          },
-          opacity: 0,
+          .to('.main-visual .item-txt', {
+            scrollTrigger: {
+              trigger: '.main-visual',
+              start: 'top top',
+              end: 'bottom 50%',
+              scrub: true,
+              // markers: true,
+            },
+            opacity: 0,
+          });
+        mainVisualTL.eventCallback('onComplete', () => {
+          ScrollTrigger.refresh();
         });
       }
 
@@ -1190,7 +1193,7 @@
             `+=${sectionMains[0].offsetHeight + sectionMains[1].offsetHeight}`,
           pin: true,
           scrub: true,
-          // markers: true,
+          markers: true,
         });
 
         gsap.to(sectionMains[0], {
