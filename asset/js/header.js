@@ -92,8 +92,7 @@
   txt += '              <ul class="sub-menu-list">';
   txt +=
     '                <li class="sub-menu"><a href="../html/KP_2-5-1T-0.html">신용평가 개요</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_3-2-0-0.html">신용평가체계</a></li>';
+
   txt += '              </ul>';
   txt += '            </li>';
   txt += '            <li>';
@@ -153,8 +152,7 @@
   txt += '          <ul class="menu-depth2">';
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/temp/KP_4-1-0-0.html">공지사항</a></strong></li>';
-  txt +=
-    '            <li><strong class="sub-menu-title"><a href="../html/temp/KP_4-2-0-0.html">보도자료</a></strong></li>';
+
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/KP_4-3-0-0.html">홍보영상</a></strong></li>';
   txt += '            <li>';
