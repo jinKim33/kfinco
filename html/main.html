@@ -1179,7 +1179,11 @@
             duration: 1,
             opacity: 0,
           });
-        tl03.from('.direct-swiper', { y: 100, duration: 0.8, opacity: 0 });
+        tl03.from(
+          '.direct-swiper',
+          { y: 100, duration: 0.8, opacity: 0 },
+          '-=0.4'
+        );
       }
       const video = document.getElementById('mainVideo');
       const btn = document.getElementById('playPauseBtn');
