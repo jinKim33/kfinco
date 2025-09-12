@@ -84,19 +84,39 @@
                   <div
                     class="img-box"
                     style="
-                      position: realative;
+                      position: relative;
                       max-width: 1400px;
                       margin: 0 auto;
                       padding-top: 16rem;
                     ">
-                    <a class="btn"
-                      href=""
+                    <a class="btn2"
+                       href="javascript:void()"
                       style="
                         position: absolute;
                         display: block;
-                        background-color: aqua;
+
                         width: 1400px;
                         height: 500px;
+                      "></a>
+                                          <a class="btn"
+                      href="javascript:void()"
+                      style="
+                        position: absolute;
+                        top:740px;
+                        display: block;
+    
+                        width: 1400px;
+                        height: 500px;
+                      "></a>
+                                                                <a class="btn3"
+                       href="javascript:void()"
+                      style="
+                        position: absolute;
+                        top:1800px;
+                        display: block;
+
+                        width: 1400px;
+                        height: 700px;
                       "></a>
                     <img src="../asset/images/sub/Group 3.png" alt="" />
                   </div>
@@ -344,7 +364,7 @@
 				</table>
             </div>
             <div class="popup_footer">
-                <a href="javascript:void(0);" class="modal_off" tabindex="-1" onclick="layerPopupFn.closeFn('layer_popup_01');"><span class="blind">닫기</span></a>        
+                <a href="javascript:void(0);" class="modal_off" tabindex="-1" onclick="layerPopupFn.closeFn('layer_popup_02');"><span class="blind">닫기</span></a>        
             </div>
         </div><!-- popup_container 영역 종료 -->    
     </div> 
@@ -352,7 +372,7 @@
 
 
         <!-- 팝업 시작 -->
-    <div id="layer_popup_01" class="popup-box dimmed" tabindex="0" style="display:none;">
+    <div id="layer_popup_03" class="popup-box dimmed" tabindex="0" style="display:none;">
         <div class="popup-container xl">
             <div class="popup-header">
                 <strong class="popup_tit">지점 정보</strong>
@@ -443,7 +463,7 @@
 				</table>
             </div>
             <div class="popup_footer">
-                <a href="javascript:void(0);" class="modal_off" tabindex="-1" onclick="layerPopupFn.closeFn('layer_popup_01');"><span class="blind">닫기</span></a>        
+                <a href="javascript:void(0);" class="modal_off" tabindex="-1" onclick="layerPopupFn.closeFn('layer_popup_03');"><span class="blind">닫기</span></a>        
             </div>
         </div><!-- popup_container 영역 종료 -->    
     </div> 
@@ -468,10 +488,10 @@
   document.getElementById('layer_popup_01').style.display = 'block';
 });
 document.querySelector('.btn2').addEventListener('click', function () {
-  document.getElementById('layer_popup_01').style.display = 'block';
+  document.getElementById('layer_popup_02').style.display = 'block';
 });
 document.querySelector('.btn3').addEventListener('click', function () {
-  document.getElementById('layer_popup_01').style.display = 'block';
+  document.getElementById('layer_popup_03').style.display = 'block';
 });
     </script>
   </body>

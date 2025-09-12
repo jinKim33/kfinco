@@ -14,7 +14,7 @@
      1차 메뉴 : 조합
   ========================== */
   txt += '        <li class="menu">';
-  txt += '          <a href="/html/" class="link-menu">조합</a>';
+  txt += '          <a href="javascript:void(0);" class="link-menu">조합</a>';
   txt += '          <ul class="menu-depth2">';
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/KP_1-1F-0-0.html">조합소개</a></strong></li>';
@@ -23,11 +23,14 @@
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">조직소개</a></strong>';
   txt += '              <ul class="sub-menu-list">';
   txt +=
-    '                <li class="sub-menu"><a href="../html/KP_1-2-1T-0.html">일반현황</a></li>';
+    '                <li class="sub-menu"><a href="../html/KP_1-2-2T-0.html">일반현황</a></li>';
   txt +=
     '                <li class="sub-menu"><a href="KP_1-2-2T-0.html">조직구성도</a></li>';
   txt += '              </ul>';
   txt += '            </li>';
+  txt +=
+    '            <li><strong class="sub-menu-title"><a href="../html/KP_1-3F-0-0.html">CEO 소개</a></strong></li>';
+  txt += '            ';
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/KP_1-3F-0-0.html">CEO 소개</a></strong></li>';
   txt += '            ';
@@ -55,7 +58,7 @@
      1차 메뉴 : 사업
   ========================== */
   txt += '        <li class="menu">';
-  txt += '          <a href="/html/" class="link-menu">사업</a>';
+  txt += '          <a href="javascript:void(0);" class="link-menu">사업</a>';
   txt += '          <ul class="menu-depth2">';
   txt += '            <li>';
   txt +=
@@ -115,7 +118,7 @@
      1차 메뉴 : 공시
   ========================== */
   txt += '        <li class="menu">';
-  txt += '          <a href="/html/" class="link-menu">공시</a>';
+  txt += '          <a href="javascript:void(0);" class="link-menu">공시</a>';
   txt += '          <ul class="menu-depth2">';
   txt += '            <li>';
   txt +=
@@ -129,6 +132,7 @@
   txt += '            </li>';
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/KP_3-2-0-0.html">신용평가등급</a></strong></li>';
+  ('            <li><strong class="sub-menu-title"><a href="../html/KP_3-2-0-0.html">신용평가등급</a></strong></li>');
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/temp/KP_3-3-0-0.html">기관장 업무추진비</a></strong></li>';
   txt +=
@@ -151,7 +155,8 @@
      1차 메뉴 : 홍보센터
   ========================== */
   txt += '        <li class="menu">';
-  txt += '          <a href="/html/" class="link-menu">홍보센터</a>';
+  txt +=
+    '          <a href="javascript:void(0);" class="link-menu">홍보센터</a>';
   txt += '          <ul class="menu-depth2">';
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/temp/KP_4-1-0-0.html">공지사항</a></strong></li>';
@@ -164,8 +169,6 @@
   txt += '              <ul class="sub-menu-list">';
   txt +=
     '                <li class="sub-menu"><a href="../html/temp/KP_4-4-0-0.html">E-홍보자료</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_4-4-1-0.html">ECON+매거진</a></li>';
   txt += '              </ul>';
   txt += '            </li>';
   txt += '          </ul>';
@@ -175,7 +178,8 @@
      1차 메뉴 : 고객지원
   ========================== */
   txt += '        <li class="menu">';
-  txt += '          <a href="../html/" class="link-menu">고객지원</a>';
+  txt +=
+    '          <a href="javascript:void(0);" class="link-menu">고객지원</a>';
   txt += '          <ul class="menu-depth2">';
   txt += '            <li>';
   txt +=
