@@ -108,7 +108,7 @@
   txt +=
     '                <li class="sub-menu"><a href="../html/KP_2-6-1T-0.html">임대</a></li>';
   txt +=
-    '                <li class="sub-menu"><a href="../html/temp/KP_2-6-2T-0.html">대관</a></li>';
+    '                <li class="sub-menu"><a href="../html/KP_2-6-2T-0.html">대관</a></li>';
   txt += '              </ul>';
   txt += '            </li>';
   txt += '          </ul>';
