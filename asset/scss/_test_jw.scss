@@ -715,7 +715,6 @@
     }
   }
   .thumb-area {
-    // position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -723,7 +722,7 @@
     gap: 2.4rem;
     width: 24rem;
     height: 24rem;
-    // overflow: hidden;
+    overflow: hidden;
     color: $white;
     background-position: 50% 50%;
     background-repeat: no-repeat;
@@ -775,7 +774,6 @@
   .txt-area {
     flex-grow: 1;
     padding: 5rem 0 5rem 4rem;
-
     .accent {
       @include sub-title02;
     }
