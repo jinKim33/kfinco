@@ -694,3 +694,95 @@
     }
   }
 }
+
+.list-employment {
+  display: flex;
+  gap: 4rem;
+  flex-wrap: wrap;
+  > li {
+    flex: 1 1 68rem;
+    max-width: 68rem;
+    display: flex;
+    align-items: stretch;
+    border: 0.1rem solid $grayscale-line03;
+    border-width: 0.1rem 0;
+    &:has(.expert, .customer) {
+      border: none;
+      .txt-area {
+        border: 0.1rem solid $grayscale-line03;
+        border-width: 0.1rem 0;
+      }
+    }
+  }
+  .thumb-area {
+    // position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2.4rem;
+    width: 24rem;
+    height: 24rem;
+    // overflow: hidden;
+    color: $white;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    .ico-employment {
+      display: block;
+      width: 4.4rem;
+      height: 4.4rem;
+      background-position: 50% 50%;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    &.challenge {
+      border-radius: 0 0 8rem 0;
+      background-image: url(../images/sub/@employee01.jpg);
+      .ico-employment {
+        background-image: url(../images/common/ico_employment01.svg);
+      }
+    }
+    &.lead {
+      border-radius: 0 8rem 0 0;
+      background-image: url(../images/sub/@employee02.jpg);
+      .ico-employment {
+        background-image: url(../images/common/ico_employment02.svg);
+      }
+    }
+    &.customer {
+      border-radius: 8rem 0 0 0;
+      background-image: url(../images/sub/@employee03.jpg);
+      .ico-employment {
+        background-image: url(../images/common/ico_employment03.svg);
+      }
+    }
+    &.expert {
+      border-radius: 0 0 0 8rem;
+      background-image: url(../images/sub/@employee04.jpg);
+      .ico-employment {
+        background-image: url(../images/common/ico_employment04.svg);
+      }
+    }
+    &.team {
+      border-radius: 0 8rem 0 0;
+      background-image: url(../images/sub/@employee05.jpg);
+      .ico-employment {
+        background-image: url(../images/common/ico_employment05.svg);
+      }
+    }
+  }
+  .txt-area {
+    flex-grow: 1;
+    padding: 5rem 0 5rem 4rem;
+
+    .accent {
+      @include sub-title02;
+    }
+    .desc {
+      @include body1;
+      line-height: 1.6;
+      margin-top: 2.4rem;
+    }
+  }
+}
