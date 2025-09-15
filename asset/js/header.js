@@ -23,7 +23,7 @@
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">조직소개</a></strong>';
   txt += '              <ul class="sub-menu-list">';
   txt +=
-    '                <li class="sub-menu"><a href="../html/KP_1-2-2T-0.html">일반현황</a></li>';
+    '                <li class="sub-menu"><a href="../html/KP_1-2-1T-0.html">일반현황</a></li>';
   txt +=
     '                <li class="sub-menu"><a href="KP_1-2-2T-0.html">조직구성도</a></li>';
   txt += '              </ul>';
@@ -31,9 +31,7 @@
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/KP_1-3F-0-0.html">CEO 소개</a></strong></li>';
   txt += '            ';
-  txt +=
-    '            <li><strong class="sub-menu-title"><a href="../html/KP_1-3F-0-0.html">CEO 소개</a></strong></li>';
-  txt += '            ';
+
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/KP_1-4F-0-0.html">K-FINCO\'s Way</a></strong></li>';
   txt += '            <li>';
@@ -146,8 +144,7 @@
 
   txt += '              </ul>';
   txt += '            </li>';
-  txt +=
-    '            <li><strong class="sub-menu-title"><a href="../html/temp/KP_3-6-0-0.html">자금운용</a></strong></li>';
+
   txt += '          </ul>';
   txt += '        </li>';
 
@@ -187,14 +184,6 @@
   txt += '              <ul class="sub-menu-list">';
   txt +=
     '                <li class="sub-menu"><a href="../html/temp/5-1-1-1.html">상담/문의</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_5-1-2-0.html">클린센터</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_5-1-3-0.html">법률상담센터</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_5-1-5-0.html">안전신문고</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_5-1-5-0.html">문의내역</a></li>';
   txt +=
     '                <li class="sub-menu"><a href="../html/KP_5-1-6P-0.html">간편인증 안내</a></li>';
   txt += '              </ul>';
