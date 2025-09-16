@@ -1008,6 +1008,7 @@ component
     }
     th,
     td {
+      position: relative;
       @include body1(400);
       border-right: 0.1rem solid $grayscale-line03;
       border-bottom: 0.1rem solid $grayscale-line03;
@@ -1016,6 +1017,39 @@ component
       }
       &.bold {
         font-weight: 700;
+      }
+      a {
+        text-decoration: underline;
+        &:hover + .tooltip {
+          display: block;
+        }
+      }
+      .tooltip {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 10px;
+        width: max-content;
+        color: $white;
+        padding: 3.2rem 4rem;
+        background-color: $secondary01;
+        z-index: 2;
+        border-radius: 1.2rem;
+        &:after {
+          position: absolute;
+          content: '';
+          top: -4px;
+          left: 8rem;
+          display: block;
+          background-color: $secondary01;
+          width: 2rem;
+          height: 1.2rem;
+          border-bottom: 5px solid $secondary01;
+          border-top: 5px solid $secondary01;
+          border-left: 5px solid $secondary01;
+          border-right: 5px solid $secondary01;
+          transform: rotate(-145deg);
+        }
       }
       .label {
         display: inline-block;
