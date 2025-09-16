@@ -33,6 +33,7 @@
   .table-wrap {
     flex: 1 1 49%;
     .table {
+      th,
       td {
         padding: 1.6rem;
         @include body2;
