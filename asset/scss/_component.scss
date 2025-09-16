@@ -703,6 +703,33 @@ component
   }
 }
 
+.keyword {
+  margin-top: 2.4rem;
+  display: flex;
+  justify-content: center;
+  dl {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+
+    dt {
+      @include body2(500);
+      margin-right: 4rem;
+    }
+    dd {
+      display: flex;
+      justify-content: start;
+      gap: 1.2rem;
+      .keyword-item {
+        display: block;
+        padding: 0.8rem 2rem;
+        background: rgba($color: #1065ff, $alpha: 0.06);
+        color: $primary;
+        border-radius: 10rem;
+      }
+    }
+  }
+}
 /*서브비쥬얼*/
 .wrap-visual-sub {
   margin: 0 auto;

@@ -50,22 +50,193 @@
           <div class="tab-wrap">
             <div class="tab-inner">
               <div class="tabs tab-underline" id="">
-                <div class="tab active" data-tab="tab1" data-tabnumb="tab01">
+                <button class="tab active" data-tab="tab1" data-tabnumb="tab01">
                   결산현황
-                </div>
-                <div class="" data-tab="tab2" data-tabnumb="tab02">
+                </button>
+                <button class="" data-tab="tab2" data-tabnumb="tab02">
                   사업현황 및 실적
+                </button>
+              </div>
+            </div>
+            <div id="tab01" class="tab-content mx-100p active">
+              <div class="section-sub02">
+                <div class="section-inner">
+                  <div class="page-sub-title">
+                    <h3 class="title">재무상태표</h3>
+                  </div>
+                  <div class="table-wrap">
+                    <table class="table">
+                      <caption>
+                        2023년도 및 2024년도 재무상태표 (단위: 원)
+                      </caption>
+                      <colgroup>
+                        <col style="width: 20%" />
+                        <col style="width: 30%" />
+                        <col style="width: auto" />
+                        <col style="width: auto" />
+                      </colgroup>
+                      <thead>
+                        <tr>
+                          <th scope="col" id="group">구분</th>
+                          <th scope="col" id="category">세부항목</th>
+                          <th scope="col" id="y2024">2024년도</th>
+                          <th scope="col" id="y2023">2023년도</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <!-- 자산 -->
+                        <tr>
+                          <th scope="rowgroup" id="asset" rowspan="11">자산</th>
+                          <td id="current-asset">유동자산</td>
+                          <td headers="asset current-asset y2024">
+                            2,228,336,287,571
+                          </td>
+                          <td headers="asset current-asset y2023">
+                            1,633,625,709,282
+                          </td>
+                        </tr>
+                        <tr>
+                          <td id="quick-asset">당좌자산</td>
+                          <td headers="asset quick-asset y2024">
+                            1,161,242,163,582
+                          </td>
+                          <td headers="asset quick-asset y2023">
+                            1,390,208,580,763
+                          </td>
+                        </tr>
+                        <tr>
+                          <td id="cash1">현금</td>
+                          <td headers="asset cash1 y2024">969,780,095,423</td>
+                          <td headers="asset cash1 y2023">143,165,371,006</td>
+                        </tr>
+                        <tr>
+                          <td id="etc-current">기타유동자산</td>
+                          <td headers="asset etc-current y2024">
+                            97,313,028,566
+                          </td>
+                          <td headers="asset etc-current y2023">
+                            100,251,757,513
+                          </td>
+                        </tr>
+                        <tr>
+                          <td id="noncurrent-asset">비유동자산</td>
+                          <td headers="asset noncurrent-asset y2024">
+                            4,601,850,042,316
+                          </td>
+                          <td headers="asset noncurrent-asset y2023">
+                            4,888,742,044,965
+                          </td>
+                        </tr>
+                        <tr>
+                          <td id="cash2">현금</td>
+                          <td headers="asset cash2 y2024">804,065,783,512</td>
+                          <td headers="asset cash2 y2023">1,468,196,197,781</td>
+                        </tr>
+                        <tr>
+                          <td id="investment">투자자산</td>
+                          <td headers="asset investment y2024">
+                            3,568,115,335,131
+                          </td>
+                          <td headers="asset investment y2023">
+                            3,176,573,871,185
+                          </td>
+                        </tr>
+                        <tr>
+                          <td id="tangible">유형자산</td>
+                          <td headers="asset tangible y2024">
+                            127,785,629,815
+                          </td>
+                          <td headers="asset tangible y2023">
+                            131,869,872,005
+                          </td>
+                        </tr>
+                        <tr>
+                          <td id="intangible">무형자산</td>
+                          <td headers="asset intangible y2024">
+                            1,760,048,955
+                          </td>
+                          <td headers="asset intangible y2023">617,314,325</td>
+                        </tr>
+                        <tr>
+                          <td id="etc-noncurrent">기타비유동자산</td>
+                          <td headers="asset etc-noncurrent y2024">
+                            100,123,244,903
+                          </td>
+                          <td headers="asset etc-noncurrent y2023">
+                            111,484,739,669
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row" id="total-asset">총자산</th>
+                          <td headers="asset total-asset y2024">
+                            6,830,185,329,887
+                          </td>
+                          <td headers="asset total-asset y2023">
+                            6,522,367,574,247
+                          </td>
+                        </tr>
+
+                        <!-- 부채 -->
+                        <tr>
+                          <th scope="rowgroup" id="liability" rowspan="3">
+                            부채
+                          </th>
+                          <td id="current-liability">유동부채</td>
+                          <td headers="liability current-liability y2024">
+                            265,655,648,365
+                          </td>
+                          <td headers="liability current-liability y2023">
+                            254,181,158,237
+                          </td>
+                        </tr>
+                        <tr>
+                          <td id="noncurrent-liability">비유동부채</td>
+                          <td headers="liability noncurrent-liability y2024">
+                            360,939,105,331
+                          </td>
+                          <td headers="liability noncurrent-liability y2023">
+                            373,210,619,234
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row" id="total-liability">부채총계</th>
+                          <td headers="liability total-liability y2024">
+                            626,594,753,696
+                          </td>
+                          <td headers="liability total-liability y2023">
+                            627,391,777,471
+                          </td>
+                        </tr>
+
+                        <!-- 자본 -->
+                        <tr>
+                          <td scope="rowgroup" id="equity" rowspan="2">자본</td>
+                          <td scope="row" id="total-equity">자본총계</td>
+                          <td headers="equity total-equity y2024">
+                            6,203,590,576,191
+                          </td>
+                          <td headers="equity total-equity y2023">
+                            5,894,975,796,776
+                          </td>
+                        </tr>
+                        <tr>
+                          <td scope="row" id="liability-equity">
+                            부채와 자본총계
+                          </td>
+                          <td headers="equity liability-equity y2024">
+                            6,830,185,329,887
+                          </td>
+                          <td headers="equity liability-equity y2023">
+                            6,522,367,574,247
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
                 </div>
               </div>
             </div>
-            <div id="tab01" class="tab-content mx-100p active"></div>
-
-            <div id="tab02" class="tab-content active mx_100p">
-              <img
-                src="../asset/images/main/temp10.png"
-                alt=""
-                style="margin-top: 8rem" />
-            </div>
+            <div id="tab02" class="tab-content active mx_100p"></div>
           </div>
         </div>
       </div>
