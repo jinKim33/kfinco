@@ -61,13 +61,20 @@
             <div id="tab01" class="tab-content mx-100p active">
               <div class="section-sub02">
                 <div class="section-inner">
-                  <div class="page-sub-title">
-                    <h3 class="title">재무상태표</h3>
+                  <div class="box-title">
+                    <div class="column-left">
+                      <div class="page-sub-title">
+                        <h4 class="title">재무상태표</h4>
+                      </div>
+                    </div>
+                    <div class="column-right">
+                      <span class="sub-txt">(단위 : 원)</span>
+                    </div>
                   </div>
                   <div class="table-wrap">
                     <table class="table">
                       <caption>
-                        2023년도 및 2024년도 재무상태표 (단위: 원)
+                        2023년도 및 2024년도 재무상태표
                       </caption>
                       <colgroup>
                         <col style="width: 20%" />
@@ -86,7 +93,7 @@
                       <tbody>
                         <!-- 자산 -->
                         <tr>
-                          <th scope="rowgroup" id="asset" rowspan="11">자산</th>
+                          <td scope="rowgroup" id="asset" rowspan="11">자산</td>
                           <td id="current-asset">유동자산</td>
                           <td headers="asset current-asset y2024">
                             2,228,336,287,571
@@ -128,7 +135,7 @@
                           </td>
                         </tr>
                         <tr>
-                          <td id="cash2">현금</td>
+                          <td id="cash2">융자금</td>
                           <td headers="asset cash2 y2024">804,065,783,512</td>
                           <td headers="asset cash2 y2023">1,468,196,197,781</td>
                         </tr>
@@ -167,7 +174,7 @@
                           </td>
                         </tr>
                         <tr>
-                          <th scope="row" id="total-asset">총자산</th>
+                          <td scope="row" id="total-asset">총자산</td>
                           <td headers="asset total-asset y2024">
                             6,830,185,329,887
                           </td>
@@ -178,10 +185,10 @@
 
                         <!-- 부채 -->
                         <tr>
-                          <th scope="rowgroup" id="liability" rowspan="3">
+                          <td scope="rowgroup" id="liability" rowspan="3">
                             부채
-                          </th>
-                          <td id="current-liability">유동부채</td>
+                          </td>
+                          <td id="current-liability">유동자산</td>
                           <td headers="liability current-liability y2024">
                             265,655,648,365
                           </td>
@@ -199,7 +206,7 @@
                           </td>
                         </tr>
                         <tr>
-                          <th scope="row" id="total-liability">부채총계</th>
+                          <td scope="row" id="total-liability">부채</td>
                           <td headers="liability total-liability y2024">
                             626,594,753,696
                           </td>
@@ -211,7 +218,7 @@
                         <!-- 자본 -->
                         <tr>
                           <td scope="rowgroup" id="equity" rowspan="2">자본</td>
-                          <td scope="row" id="total-equity">자본총계</td>
+                          <td scope="row" id="total-equity">자본</td>
                           <td headers="equity total-equity y2024">
                             6,203,590,576,191
                           </td>
@@ -232,6 +239,172 @@
                         </tr>
                       </tbody>
                     </table>
+                  </div>
+                </div>
+              </div>
+              <div class="section-sub02">
+                <div class="section-inner">
+                  <div class="box-title">
+                    <div class="column-left">
+                      <div class="page-sub-title">
+                        <h4 class="title">손익계산서</h4>
+                      </div>
+                    </div>
+                    <div class="column-right">
+                      <span class="sub-txt">(단위 : 원)</span>
+                    </div>
+                  </div>
+                  <div id="" class="chart-box">
+                    <canvas id="chart1" aria-label="보증현황 그래프"></canvas>
+                  </div>
+                  <div class="table-wrap">
+                    <table class="table">
+                      <caption>
+                        2023년도 및 2024년도 손익계산서 (단위: 원)
+                      </caption>
+                      <colgroup>
+                        <col style="width: 30%" />
+                        <col style="width: 35%" />
+                        <col style="width: 35%" />
+                      </colgroup>
+                      <thead>
+                        <tr>
+                          <th scope="col" id="category">구분</th>
+                          <th scope="col" id="y2024">2024년도</th>
+                          <th scope="col" id="y2023">2023년도</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td id="gross">총수익</td>
+                          <td headers="gross y2024">510,057,957,001</td>
+                          <td headers="gross y2023">472,615,436,481</td>
+                        </tr>
+                        <tr>
+                          <td id="op-revenue">영업수익</td>
+                          <td headers="op-revenue y2024">297,663,779,442</td>
+                          <td headers="op-revenue y2023">276,863,539,278</td>
+                        </tr>
+                        <tr>
+                          <td id="op-income">영업외수익</td>
+                          <td headers="op-income y2024">212,394,177,559</td>
+                          <td headers="op-income y2023">195,751,897,203</td>
+                        </tr>
+                        <tr>
+                          <td id="total-expense">총비용</td>
+                          <td headers="total-expense y2024">301,387,177,352</td>
+                          <td headers="total-expense y2023">318,111,334,999</td>
+                        </tr>
+                        <tr>
+                          <td id="op-expense">영업비용</td>
+                          <td headers="op-expense y2024">271,378,489,243</td>
+                          <td headers="op-expense y2023">262,779,783,195</td>
+                        </tr>
+                        <tr>
+                          <td id="non-op-expense">영업외비용</td>
+                          <td headers="non-op-expense y2024">30,008,688,109</td>
+                          <td headers="non-op-expense y2023">55,331,551,804</td>
+                        </tr>
+                        <tr>
+                          <td id="pretax">법인세차감전순이익</td>
+                          <td headers="pretax y2024">208,670,779,649</td>
+                          <td headers="pretax y2023">154,504,101,482</td>
+                        </tr>
+                        <tr>
+                          <td id="tax">법인세비용</td>
+                          <td headers="tax y2024">55,143,210,173</td>
+                          <td headers="tax y2023">38,543,301,092</td>
+                        </tr>
+                        <tr>
+                          <td scope="row" id="net-income">당기순이익</td>
+                          <td headers="net-income y2024">153,527,569,476</td>
+                          <td headers="net-income y2023">115,960,800,390</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <p class="table-footnote">
+                      ※ 총비용은 대손상각비, 대여채권처분비, 구상채권상각충당비,
+                      평가충당비 등 평가성비용을 반영한 결과임.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="section-sub02">
+                <div class="section-inner">
+                  <div class="box-title">
+                    <div class="column-left">
+                      <div class="page-sub-title">
+                        <h4 class="title">최근5년간 영업실적</h4>
+                      </div>
+                    </div>
+                    <div class="column-right">
+                      <span class="sub-txt">(단위 : 원)</span>
+                    </div>
+                  </div>
+                  <div class="table-wrap">
+                    <table class="table">
+                      <caption>
+                        최근 5년간 영업실적 (단위: 억원)
+                      </caption>
+                      <colgroup>
+                        <col style="width: 20%" />
+                        <col style="width: 16%" />
+                        <col style="width: 16%" />
+                        <col style="width: 16%" />
+                        <col style="width: 16%" />
+                        <col style="width: 16%" />
+                      </colgroup>
+                      <thead>
+                        <tr>
+                          <th scope="col" id="category">구분</th>
+                          <th scope="col" id="y2020">2020</th>
+                          <th scope="col" id="y2021">2021</th>
+                          <th scope="col" id="y2022">2022</th>
+                          <th scope="col" id="y2023">2023</th>
+                          <th scope="col" id="y2024">2024</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <th scope="row" id="revenue">수익합계</th>
+                          <td headers="revenue y2020">3,853</td>
+                          <td headers="revenue y2021">4,283</td>
+                          <td headers="revenue y2022">4,216</td>
+                          <td headers="revenue y2023">4,726</td>
+                          <td headers="revenue y2024">5,100</td>
+                        </tr>
+                        <tr>
+                          <th scope="row" id="expense">비용합계</th>
+                          <td headers="expense y2020">2,147</td>
+                          <td headers="expense y2021">2,213</td>
+                          <td headers="expense y2022">2,992</td>
+                          <td headers="expense y2023">3,181</td>
+                          <td headers="expense y2024">3,014</td>
+                        </tr>
+                        <tr>
+                          <th scope="row" id="net-income">당기순이익</th>
+                          <td headers="net-income y2020">1,231</td>
+                          <td headers="net-income y2021">1,451</td>
+                          <td headers="net-income y2022">837</td>
+                          <td headers="net-income y2023">1,160</td>
+                          <td headers="net-income y2024">1,535</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+              <div class="section-sub02">
+                <div class="section-inner">
+                  <div class="box-title">
+                    <div class="column-left">
+                      <div class="page-sub-title">
+                        <h4 class="title">재무성과지표</h4>
+                      </div>
+                    </div>
+                    <div class="column-right">
+                      <span class="sub-txt">(단위 : 원)</span>
+                    </div>
                   </div>
                 </div>
               </div>

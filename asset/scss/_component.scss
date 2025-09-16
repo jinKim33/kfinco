@@ -999,10 +999,14 @@ component
       color: $black;
       text-align: center;
     }
-    th {
-      border-top: 0.1rem solid $black;
-      border-bottom: 0.1rem solid $black;
+    thead {
+      th {
+        border-top: 0.1rem solid $black;
+        border-bottom: 0.1rem solid $black;
+        border-right: 0;
+      }
     }
+    th,
     td {
       @include body1(400);
       border-right: 0.1rem solid $grayscale-line03;
@@ -1080,6 +1084,10 @@ component
       @include label(600);
       margin-right: 5.5rem;
     }
+  }
+  .table-footnote {
+    @include body2();
+    margin-top: 2.4rem;
   }
 }
 
