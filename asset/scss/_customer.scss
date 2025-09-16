@@ -7,12 +7,13 @@
 .list-qna {
   border-top: 0.2rem solid $black;
   > li {
-    border-bottom: 0.1rem solid $grayscale-line03;
-  }
-  .link-qna {
     display: flex;
     align-items: center;
     padding: 3.2rem 4rem;
+    border-bottom: 0.1rem solid $grayscale-line03;
+    .link-qna {
+      width: 65%;
+    }
     .wrap-text-badge {
       min-width: 13.2rem;
     }
@@ -36,6 +37,71 @@
       }
       &.completed {
         color: $primary;
+      }
+    }
+    .order-num {
+      min-width: 6rem;
+      color: $grayscale08;
+      @include body1(500);
+    }
+    .title {
+      display: block;
+      @include label;
+    }
+    .wrap-list-title {
+      margin-left: 4rem;
+      .title {
+        display: block;
+        @include sub-title02(600);
+      }
+      .sub-txt {
+        display: block;
+        margin-top: 2rem;
+        @include body2(500);
+        color: $grayscale02;
+      }
+    }
+    .assistance {
+      text-align: right;
+      margin-left: auto;
+      .download-doc {
+        display: block;
+        width: 3.2rem;
+        height: 3.2rem;
+        background: url(../images/common/ico_doc_download_32.svg) no-repeat
+          center / cover;
+      }
+      .point {
+        display: block;
+        @include sub-title02(600);
+        color: $primary;
+      }
+      .period {
+        display: block;
+        margin-top: 1.2rem;
+        @include body1(600);
+      }
+      .date {
+        @include body1(400);
+        color: $grayscale05;
+      }
+    }
+    &.disabled {
+      background-color: #f6f6f6;
+      .order-num {
+        color: #bbb;
+      }
+      .wrap-list-title {
+        .title,
+        .sub-txt {
+          color: #bbb;
+        }
+      }
+      .assistance {
+        .download-doc {
+          background: url(../images/common/ico_doc_download_disabled32.svg)
+            no-repeat center / cover;
+        }
       }
     }
   }
