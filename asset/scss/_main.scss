@@ -487,6 +487,7 @@ main
                 line-height: 1;
               }
               dd {
+                @include label(700);
                 margin-top: 3.2rem;
                 .num {
                   @include title();

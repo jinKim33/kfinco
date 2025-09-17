@@ -637,3 +637,18 @@ topBtn.addEventListener('click', (e) => {
   e.preventDefault();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 });
+
+/*클리어버튼 클릭시 */
+const searchInput = document.getElementById('search-input');
+const clearBtn = document.querySelector('.btn-clear');
+// 입력 감지
+searchInput.addEventListener('input', () => {
+  clearBtn.style.display = searchInput.value ? 'block' : 'none';
+});
+
+// clear 버튼 클릭 시 입력 초기화
+clearBtn.addEventListener('click', () => {
+  searchInput.value = '';
+  clearBtn.style.display = 'none';
+  searchInput.focus();
+});

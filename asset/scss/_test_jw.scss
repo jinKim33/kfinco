@@ -362,9 +362,9 @@
   .item-management-rule {
     display: flex;
     padding: 5.2rem 3.2rem;
-    border-top: 0.1rem solid $grayscale-line04;
+    border-top: 0.1rem solid $grayscale-line03;
     &:last-child {
-      border-bottom: 0.1rem solid $grayscale-line04;
+      border-bottom: 0.1rem solid $grayscale-line03;
     }
     @include sub-title02;
     .accent {

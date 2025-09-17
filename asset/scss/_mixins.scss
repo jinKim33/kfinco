@@ -101,6 +101,7 @@ mixins
 }
 @mixin button {
   display: inline-flex;
+  justify-content: center;
   align-items: center;
   width: fit-content;
   color: $black;

@@ -162,6 +162,8 @@ component
   @include button();
   &.large {
     @include button-large();
+    min-width: 18rem;
+
     &.download {
       gap: 1.2rem;
       &::before {
@@ -176,6 +178,7 @@ component
   }
   &.medium {
     @include button-medium();
+    gap: 1.3rem;
     // &.ico-download:after{width:1.8rem;height:1.8rem}
     &.add {
       &::before {
@@ -185,6 +188,19 @@ component
         height: 1.8rem;
         background: url(../images/common/ico_add_black.svg) no-repeat center /
           cover;
+      }
+    }
+    &.secondary {
+      &.print {
+        padding-left: 2.2rem;
+        &::before {
+          content: '';
+          display: block;
+          width: 1.8rem;
+          height: 1.8rem;
+          background: url(../images/common/ico_print_white.svg) no-repeat center /
+            cover;
+        }
       }
     }
   }
@@ -511,6 +527,7 @@ component
       @include title(700);
       line-height: 1.4;
       & + .desc {
+        font-size: 2rem;
         margin-top: 1.6rem;
       }
     }
@@ -605,9 +622,14 @@ component
     @include page-sub-title01();
   }
   .desc {
-    @include body1(400);
+    @include label(400);
     margin-top: 4rem;
     line-height: 1.6;
+  }
+  .desc02 {
+    margin-top: 4rem;
+    @include page-sub-title02(700);
+    line-height: 1.3;
   }
 }
 
@@ -664,10 +686,15 @@ component
 
 /* 검색 박스 */
 .box-search {
+  fieldset {
+    border: none;
+  }
   .finco-input-box {
     position: relative;
     display: flex;
     align-items: center;
+    margin: 0 auto;
+    width: 69rem;
     border: 0.2rem solid $black;
     border-radius: 5rem;
     padding: 2rem 4rem;
@@ -738,6 +765,17 @@ component
   width: 140rem;
   height: 60rem;
   .visual-sub-txt {
+    &.visual-employment {
+      .title {
+        display: block;
+        gap: 0;
+        font-weight: 800;
+        img {
+          width: 25.5rem;
+          display: inline;
+        }
+      }
+    }
     .title {
       display: flex;
       align-items: center;
@@ -1152,6 +1190,14 @@ component
       font-size: 2rem;
       color: #333;
       line-height: 1.2;
+      .ico-que {
+        display: block;
+        margin-right: 4rem;
+        width: 2.2rem;
+        height: 3rem;
+        background: url('../images/common/ico_question.svg') no-repeat center /
+          2.2rem auto;
+      }
       .label {
         height: 4.6rem;
         display: inline-block;
@@ -1161,13 +1207,6 @@ component
         color: $black;
         @include label(600);
         margin-right: 5.5rem;
-        .ico_que {
-          display: block;
-          width: 3rem;
-          height: 2.2rem;
-          background: url('../images/common/ico_question.svg') no-repeat center/
-            3rem;
-        }
       }
       .question_txt {
         flex: 1;
@@ -1211,21 +1250,30 @@ component
       }
     }
     .answer {
-      display: block;
-      padding: 8rem 6rem 8rem 14.5rem;
+      // display: flex;
+      // justify-content: start;
+      // align-items: start;
+      display: none;
+      padding: 8rem 6rem 8rem 6rem;
       background-color: #f7f7f7;
       font-size: 1.6rem;
       color: #666;
-      &::before {
-        position: absolute;
-        top: 50%;
-        left: 4rem;
-        display: block;
-        transform: translateY(-50%);
-        background: url(../images/sub/ico_question.svg) no-repeat center / 100%
-          auto;
-        width: 2.3rem;
-        height: 3rem;
+      .answer-box {
+        display: flex;
+        justify-content: start;
+        align-items: start;
+        line-height: 2.8rem;
+        .ico-answer {
+          display: block;
+          margin-right: 6rem;
+          width: 2.8rem;
+          height: 2.8rem;
+          background: url('../images/common/ico_answer.png') no-repeat center /
+            2.2rem auto;
+        }
+        .answer-txt {
+          flex: 1;
+        }
       }
     }
   }
@@ -1440,7 +1488,7 @@ component
     .accordion-box {
       margin-top: 0rem;
       border-radius: 0;
-      border-bottom: 0.1rem solid $grayscale-line04;
+      border-bottom: 0.1rem solid $grayscale-line03;
       .accordion-title {
         background-color: transparent;
         display: flex;
@@ -1969,7 +2017,6 @@ component
 
 .box-rough-line {
   padding: 6rem;
-  border-radius: 2rem;
   border: 0.6rem solid #f2f2f2;
   &.flex {
     display: flex;
@@ -1978,12 +2025,21 @@ component
     gap: 6rem;
   }
 }
-
+.box-sqaure-line {
+  padding: 6rem;
+  border: 0.6rem solid #f2f2f2;
+  &.flex {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 6rem;
+  }
+}
 /*small-font*/
 .small-txt {
   display: block;
   color: $grayscale05;
-  @include body2(400);
+  @include body1(400);
 }
 
 /* link-txt */
@@ -2038,7 +2094,6 @@ component
   width: 100%;
   max-width: 1400px;
   aspect-ratio: 1400 / 470; /* 2.9787:1 */
-  border: 1px solid $grayscale-line04;
   border-radius: 1.6rem;
 }
 

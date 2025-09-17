@@ -52,6 +52,9 @@
       margin-left: 4rem;
       .title {
         display: block;
+        white-space: nowrap; /* 한 줄로 유지 */
+        overflow: hidden; /* 넘치는 텍스트 숨기기 */
+        text-overflow: ellipsis;
         @include sub-title02(600);
       }
       .sub-txt {
@@ -106,7 +109,23 @@
     }
   }
 }
-
+.search-result {
+  padding: 8rem 0;
+  border-top: 2px solid $black;
+  text-align: center;
+  strong {
+    @include page-sub-title02(700);
+  }
+  .search-txt {
+    margin-top: 2.4rem;
+    color: $grayscale08;
+  }
+  .search-link {
+    color: $primary;
+    @include body1(600);
+    text-decoration: underline;
+  }
+}
 .list-issued {
   @include flexDefault;
   .link-issued {
@@ -286,4 +305,163 @@
       }
     }
   }
+}
+
+/*상세페이지*/
+.page-detail {
+  .page-detail-head {
+    padding-bottom: 6rem;
+    border-bottom: 1px solid $grayscale-line04;
+
+    .page-detail-label {
+      color: $primary;
+      @include body1(600);
+      margin-bottom: 2.4rem;
+    }
+
+    .page-detail-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      gap: 7rem;
+      .left {
+        flex: 1;
+      }
+      .title {
+        @include page-main-title(700);
+      }
+    }
+    .page-detail-date {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 2.4rem;
+      ul {
+        display: flex;
+        justify-content: start;
+
+        li {
+          padding-right: 1.6rem;
+          margin-right: 1.6rem;
+          position: relative;
+          &::after {
+            content: '';
+            display: block;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            right: 0;
+            width: 1px;
+            height: 1rem;
+            background-color: $grayscale12;
+          }
+          &:last-child::after {
+            display: none;
+          }
+        }
+      }
+      .date {
+        color: $grayscale08;
+      }
+    }
+
+    .txt-gray {
+      color: $grayscale08;
+      @include body2(400);
+    }
+    .txt-department {
+      margin-right: 1.6rem;
+    }
+  }
+  .page-detail-content {
+    padding: 8rem 0;
+    .page-deatil-txt {
+      line-height: 1.6;
+      @include body1(400);
+    }
+    .attach.gray {
+      padding: 4rem;
+      background: $grayscale06;
+      border-top: 0;
+    }
+    .btn_area {
+      margin-top: 8rem;
+    }
+    .page-detail-list {
+      li {
+        position: relative;
+        padding-left: 1.6rem;
+        &:after {
+          content: '';
+          display: block;
+          position: absolute;
+          top: 1.1rem;
+          left: 0.3rem;
+          width: 4px;
+          height: 4px;
+          border-radius: 50%;
+          background-color: $black;
+        }
+      }
+    }
+  }
+  .page-detail-footer {
+    dl {
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      padding: 3rem 4rem;
+      border-bottom: 1px solid $grayscale-line04;
+      &:first-child {
+        border-top: 1px solid $grayscale-line04;
+      }
+      dt {
+        position: relative;
+        @include body1(400);
+        padding-right: 7.4rem;
+        &:after {
+          content: '';
+          display: block;
+          position: absolute;
+          top: 0;
+          right: 0;
+          width: 2.4rem;
+          height: 2.4rem;
+          background: url('../images/common/ico_arrow_detail.svg') no-repeat
+            center / 2.4rem auto;
+        }
+        &.last:after {
+          transform: rotate(-180deg);
+        }
+      }
+      dd {
+        position: relative;
+        @include body1(400);
+        color: $grayscale05;
+        padding-left: 2.5rem;
+        margin-left: 2.5rem;
+        &:before {
+          content: '';
+          display: block;
+          position: absolute;
+          top: 50%;
+          left: 0;
+          width: 1px;
+          height: 2rem;
+          background-color: #ddd;
+          transform: translateY(-50%);
+        }
+      }
+    }
+  }
+  .link {
+    text-decoration: underline;
+  }
+}
+
+.ico-share {
+  background: url('../images/common/ico_ShareNetwork.svg') no-repeat center/
+    3.2rem auto;
+  width: 3.2rem;
+  height: 3.2rem;
 }

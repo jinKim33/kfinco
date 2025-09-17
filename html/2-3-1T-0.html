@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>융자 > 융자상품</title>
+    <title>융자 > 융자소개</title>
     <script src="../asset/js/head.js"></script>
     <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
@@ -33,7 +33,7 @@
                   <li
                     class="breadcrumb-item depth-3 active"
                     aria-current="page">
-                    융자상품
+                    융자소개
                   </li>
                 </ol>
               </nav>
@@ -63,28 +63,174 @@
           </div>
         </div>
         <div class="tab-wrap">
-          <div class="tabs tab-underline" id="">
-            <button class="tab active" data-tab="tab1" data-tabnumb="tab01">
-              융자 소개
-            </button>
-            <button class="tab" data-tab="tab2" data-tabnumb="tab02">
-              융자상품
-            </button>
+          <div class="tab-inner">
+            <div class="tabs tab-underline" id="">
+              <button class="tab" data-tab="tab1" data-tabnumb="tab01">
+                융자 소개
+              </button>
+              <button class="tab active" data-tab="tab2" data-tabnumb="tab02">
+                융자상품
+              </button>
+            </div>
+          </div>
+          <div id="tab01" class="tab-content mx-100p active">
+            <div class="section-sub">
+              <div class="section-inner">
+                <div class="page-sub-title">
+                  <h3 class="title">융자상품</h3>
+                </div>
+                <div class="tab-wrap">
+                    <div class="tabs tab-square" id="">
+                      <div class="tab active" data-tab="tab1" data-tabnumb="tab1">신용운영자금</div>
+                      <div class="tab" data-tab="tab2" data-tabnumb="tab2">담보운영자금</div>
+                      <div class="tab" data-tab="tab3" data-tabnumb="tab3">어음할인</div>
+                    </div>
+                  <div id="tab1" class="tab-content active">
+                    <div class="page-sub-title02">
+                      <h3 class="title">상품한도</h3>
+                      <p class="desc">
+                        조합원에게 필요한 유동성 지원을 위하여 출자증권을 담보로 융자를 하는 제도입니다.
+                      </p>        
+                    </div>
+                                        <div class="page-sub-title02">
+                      <h3 class="title">상품소개</h3>
+                      <p class="desc">
+                        조합원에게 필요한 유동성 지원을 위하여 출자증권을 담보로 융자를 하는 제도입니다.
+                      </p>        
+                    </div>
+                  </div>
+
+                  <div id="tab2" class="tab-content">
+                    <h3>탭 2 내용</h3>
+                    <p>여기는 탭 2의 콘텐츠입니다.</p>
+                  </div>
+
+                  <div id="tab3" class="tab-content">
+                    <h3>탭 3 내용</h3>
+                    <p>여기는 탭 3의 콘텐츠입니다.</p>
+                  </div>
+                  <div id="tab4" class="tab-content">
+                    <h3>탭 3 내용</h3>
+                    <p>여기는 탭 4의 콘텐츠입니다.</p>
+                  </div>
+                  <div id="tab5" class="tab-content">
+                    <h3>탭 2 내용</h3>
+                    <p>여기는 탭 5의 콘텐츠입니다.</p>
+                  </div>
+
+                  <div id="tab6" class="tab-content">
+                    <h3>탭 3 내용</h3>
+                    <p>여기는 탭 6의 콘텐츠입니다.</p>
+                  </div>
+                  <div id="tab7" class="tab-content">
+                    <h3>탭 2 내용</h3>
+                    <p>여기는 탭 7의 콘텐츠입니다.</p>
+                  </div>
+
+                  <div id="tab8" class="tab-content">
+                    <h3>탭 3 내용</h3>
+                    <p>여기는 탭 8의 콘텐츠입니다.</p>
+                  </div>        
+			          </div>
+              </div>
+            </div>
+            <div class="section-sub02 pt0">
+              <div class="section-inner">
+                <div class="page-sub-title">
+                  <h3 class="title">융자종류</h3>
+                </div>
+                <div class="table-wrap">
+                  <table class="table">
+                    <caption>
+                      융자의 종류와 내용
+                    </caption>
+                    <colgroup>
+                      <col style="width: 24%" />
+                      <col style="width: auto" />
+                    </colgroup>
+                    <thead>
+                      <tr>
+                        <th scope="col" id="loan-type">융자의 종류</th>
+                        <th scope="col" id="loan-desc">내용</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row" id="credit-loan">신용운영자금</th>
+                        <td headers="credit-loan loan-desc">
+                          건설산업 영위에 필요한 자금의 융자 중 차주의
+                          출자증권에 의한 운영자금
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="secured-loan">담보운영자금</th>
+                        <td headers="secured-loan loan-desc">
+                          건설산업 영위에 필요한 자금의 융자 중 차주의 출자증권
+                          외 기타 물적담보에 의한 운영자금
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="bill-discount">어음할인</th>
+                        <td headers="bill-discount loan-desc">
+                          공사대금으로 수령한 어음의 할인
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="section-sub02">
+            <div class="section-inner">
+              <div class="page-sub-title">
+                <h3 class="title">융자한도</h3> 
+              </div>
+              <div class="credit-limit">
+                <ul>
+                  <li>
+                    <div class="credit-title">
+                      <span class="ico01"></span>
+                      <span class="text">신용운영자금</span>
+                    </div>
+                    <div class="credit-amount">
+                      <div class="sub-txt">기준좌수</div>
+                      <div class="amount">
+                        530,000원
+                        <span class="small">(초과 좌수당 722,000원)</span>
+                      </div>
+                    </div>     
+                  </li>
+                  <li>
+                    <div class="credit-title">
+                      <span class="ico02"></span>
+                      <span class="text">담보운영자금</span>
+                    </div>
+                    <div class="credit-amount">
+                      <div class="sub-txt">1좌당</div>
+                      <div class="amount">
+                        3,000,000원
+                      </div>
+                    </div>     
+                  </li>
+                  <li>
+                    <div class="credit-title">
+                      <span class="ico03"></span>
+                      <span class="text">어음할인</span>
+                    </div>
+                    <div class="credit-amount">
+                      <div class="sub-txt">1좌당</div>
+                      <div class="amount">
+                        1,000,000원
+                      </div>
+                    </div>     
+                  </li>
+                </ul>
+
+            </div>
           </div>
 
-          <div id="tab01" class="tab-content mx-100p text-center">
-            <img
-              src="../asset/images/sub/bojeong-temp3.png"
-              alt=""
-              style="margin: 0 auto" />
-          </div>
-
-          <div id="tab02" class="tab-content mx-100p text-center active">
-            <img
-              src="../asset/images/sub/bojeong-temp5.png"
-              alt=""
-              style="margin: 0 auto" />
-          </div>
+          <div id="tab02" class="tab-content mx-100p text-center"></div>
         </div>
       </div>
     </main>
