@@ -406,6 +406,171 @@
                       <span class="sub-txt">(단위 : 원)</span>
                     </div>
                   </div>
+                  <div class="table-wrap">
+                    <table class="table">
+                      <caption>
+                        재무성과지표 (단위: %, 원)
+                      </caption>
+                      <colgroup>
+                        <col style="width: 12%" />
+                        <col style="width: 18%" />
+                        <col style="width: 14%" />
+                        <col style="width: 14%" />
+                        <col style="width: 14%" />
+                        <col style="width: 14%" />
+                        <col style="width: 14%" />
+                      </colgroup>
+                      <thead>
+                        <tr>
+                          <th rowspan="2" id="category">구분</th>
+                          <th rowspan="2" id="indicator">재무지표</th>
+                          <th colspan="5" id="percent">비율</th>
+                        </tr>
+                        <tr>
+                          <th id="y2020">2020년</th>
+                          <th id="y2021">2021년</th>
+                          <th id="y2022">2022년</th>
+                          <th id="y2023">2023년</th>
+                          <th id="y2024">2024년</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <!-- 성장성 -->
+                        <tr>
+                          <th scope="rowgroup" rowspan="2" id="growth">
+                            성장성
+                          </th>
+                          <th scope="row" id="total-asset-growth">
+                            <a
+                              href="javascript:void();"
+                              title="총자산증가율 자세히보기"
+                              >총자산증가율</a
+                            >
+                            <div class="tooltip">
+                              {(당기말총자산-전기말총자산)÷전기말총자산}×100
+                            </div>
+                          </th>
+                          <td headers="growth total-asset-growth y2020">
+                            5.49
+                          </td>
+                          <td headers="growth total-asset-growth y2021">
+                            5.46
+                          </td>
+                          <td headers="growth total-asset-growth y2022">
+                            -0.30
+                          </td>
+                          <td headers="growth total-asset-growth y2023">
+                            6.20
+                          </td>
+                          <td headers="growth total-asset-growth y2024">
+                            4.72
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row" id="equity-growth">
+                            <a
+                              href="javascript:void();"
+                              title="자기자본증가율 자세히보기"
+                              >자기자본증가율</a
+                            >
+                            <div class="tooltip">
+                              {(당기말자기자본-전기말자기자본)÷전기말자기자본}×100
+                            </div>
+                          </th>
+                          <td headers="growth equity-growth y2020">6.40</td>
+                          <td headers="growth equity-growth y2021">5.75</td>
+                          <td headers="growth equity-growth y2022">-0.32</td>
+                          <td headers="growth equity-growth y2023">6.52</td>
+                          <td headers="growth equity-growth y2024">5.24</td>
+                        </tr>
+
+                        <!-- 수익성 -->
+                        <tr>
+                          <th scope="rowgroup" rowspan="3" id="profit">
+                            수익성
+                          </th>
+                          <th scope="row" id="roa">
+                            <a
+                              href="javascript:void();"
+                              title="총자산순이익률 자세히보기"
+                              >총자산순이익률</a
+                            >
+                            <div class="tooltip">(당기순이익÷총자산)×100</div>
+                          </th>
+                          <td headers="profit roa y2020">2.11</td>
+                          <td headers="profit roa y2021">2.36</td>
+                          <td headers="profit roa y2022">1.36</td>
+                          <td headers="profit roa y2023">1.78</td>
+                          <td headers="profit roa y2024">2.25</td>
+                        </tr>
+                        <tr>
+                          <th scope="row" id="roe">
+                            <a
+                              href="javascript:void();"
+                              title="자기자본순이익률 자세히보기"
+                              >자기자본순이익률</a
+                            >
+                            <div class="tooltip">(당기순이익÷자기자본)×100</div>
+                          </th>
+                          <td headers="profit roe y2020">2.34</td>
+                          <td headers="profit roe y2021">2.61</td>
+                          <td headers="profit roe y2022">1.51</td>
+                          <td headers="profit roe y2023">2.03</td>
+                          <td headers="profit roe y2024">2.47</td>
+                        </tr>
+                        <tr>
+                          <th scope="row" id="equity-ratio">
+                            <a
+                              href="javascript:void();"
+                              title="자기자본비율 자세히보기"
+                              >자기자본비율</a
+                            >
+                            <div class="tooltip">(자기자본÷총자본)×100</div>
+                          </th>
+                          <td headers="profit equity-ratio y2020">89.89</td>
+                          <td headers="profit equity-ratio y2021">90.14</td>
+                          <td headers="profit equity-ratio y2022">90.11</td>
+                          <td headers="profit equity-ratio y2023">90.38</td>
+                          <td headers="profit equity-ratio y2024">90.83</td>
+                        </tr>
+
+                        <!-- 안정성 -->
+                        <tr>
+                          <th scope="rowgroup" rowspan="2" id="stability">
+                            안정성
+                          </th>
+                          <th scope="row" id="liquidity">
+                            <a
+                              href="javascript:void();"
+                              title="유동성비율 자세히보기"
+                              >유동성비율</a
+                            >
+                            <div class="tooltip">(유동자산÷유동부채)×100</div>
+                          </th>
+                          <td headers="stability liquidity y2020">1,175.12</td>
+                          <td headers="stability liquidity y2021">1,099.76</td>
+                          <td headers="stability liquidity y2022">919.61</td>
+                          <td headers="stability liquidity y2023">642.70</td>
+                          <td headers="stability liquidity y2024">838.81</td>
+                        </tr>
+                        <tr>
+                          <th scope="row" id="debt-ratio">
+                            <a
+                              href="javascript:void();"
+                              title="부채비율 자세히보기"
+                              >부채비율</a
+                            >
+                            <div class="tooltip">(부채÷자기자본)×100</div>
+                          </th>
+                          <td headers="stability debt-ratio y2020">11.24</td>
+                          <td headers="stability debt-ratio y2021">10.94</td>
+                          <td headers="stability debt-ratio y2022">10.97</td>
+                          <td headers="stability debt-ratio y2023">10.64</td>
+                          <td headers="stability debt-ratio y2024">10.10</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
                 </div>
               </div>
             </div>

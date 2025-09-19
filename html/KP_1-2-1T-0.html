@@ -323,18 +323,27 @@
                   </div>
                   <div class="tab-wrap type02">
                     <div class="tabs tab-text" id="">
-                      <div
+                      <button
                         class="tab active"
                         data-tab="tab1"
-                        data-tabnumb="tab_1">
+                        data-tabnumb="tab_1"
+                        aria-selected="true">
                         총회
-                      </div>
-                      <div class="tab" data-tab="tab2" data-tabnumb="tab_2">
+                      </button>
+                      <button
+                        class="tab"
+                        aria-selected="false"
+                        data-tab="tab2"
+                        data-tabnumb="tab_2">
                         운영위원회
-                      </div>
-                      <div class="tab" data-tab="tab3" data-tabnumb="tab_3">
+                      </button>
+                      <button
+                        class="tab"
+                        aria-selected="false"
+                        data-tab="tab3"
+                        data-tabnumb="tab_3">
                         이사회
-                      </div>
+                      </button>
                     </div>
                     <div id="tab_1" class="tab-content active">
                       <div class="wrap-box-line-flex">

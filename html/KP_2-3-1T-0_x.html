@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>융자 > 융자소개</title>
+    <script src="../asset/js/head.js"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+  </head>
+
+  <body>
+    <script src="../asset/js/header.js"></script>
+
+    <main class="container" id="app">
+      <div class="section-wrap">
+        <div class="section-title">
+          <div class="section-inner">
+            <div class="title-area">
+              <div class="page-title">
+                <i class="ico-page-tag"></i>
+                <h2 class="title">융자</h2>
+              </div>
+              <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                  <li class="breadcrumb-item depth-1 home">
+                    <a href="javascript:void(0);" class="link-bread">
+                      <span class="blind">홈</span>
+                    </a>
+                  </li>
+                  <li class="breadcrumb-item depth-2">
+                    <a href="javascript:void(0);" class="link-bread">융자</a>
+                  </li>
+                  <li
+                    class="breadcrumb-item depth-3 active"
+                    aria-current="page">
+                    융자상품
+                  </li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </div>
+        <div class="section-sub02 pb0 pt0">
+          <div class="section-inner m0">
+            <div class="tab-wrap">
+              <div class="tab-inner">
+                <div class="tabs tab-underline" id="">
+                  <button
+                    class="tab active"
+                    data-tab="tab1"
+                    data-tabnumb="tab01"
+                    data-url="KP_2-3-1T-0.html">
+                    융자 소개
+                  </button>
+                  <button
+                    class="tab"
+                    data-tab="tab2"
+                    data-tabnumb="tab02"
+                    data-url="KP_2-3-2T-0.html">
+                    융자 상품
+                  </button>
+                </div>
+              </div>
+
+              <div id="tab01" class="tab-content mx-100p text-center active">
+                <div class="visual-pin">
+                  <div class="wrap-visual-sub">
+                    <div class="visual-sub-bg">
+                      <div class="overlay"></div>
+                      <img
+                        src="../asset/images/sub/@img_sub_visual10.jpg"
+                        alt=""
+                        class="img-bg" />
+                      <div class="visual-sub-txt">
+                        <strong class="title"
+                          >든든한 자금 지원으로 <br />
+                          조합원과 함께 성장하는 기반을 만들어 갑니다.</strong
+                        >
+                        <button class="btn-file-download"></button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <img
+                  src="../asset/images/sub/bojeong-temp3.png"
+                  alt=""
+                  style="margin: 0 auto" />
+              </div>
+
+              <div id="tab02" class="tab-content mx-100p text-center">
+                <!-- 융자상품
+                <img
+                  src="../asset/images/sub/bojeong-temp5.png"
+                  alt=""
+                  style="margin: 0 auto" /> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer-wrap">
+        <div class="corp-area">
+          <div class="top-area">
+            <span class="logo"><a href="/" class="link-home"></a></span>
+            <div class="wrap-corp-info">
+              <div class="info">
+                <address class="corp-address">
+                  서울시 동작구 보라매로5길 15 (신대방동, 전문건설회관)
+                </address>
+                <span class="tel">
+                  대표전화
+                  <a href="tel:0232842000">02-3284-2000</a>
+                </span>
+              </div>
+              <span class="copy">
+                Copyright 2025. KFINCO, all rights reserved.
+              </span>
+            </div>
+          </div>
+          <div class="bottom-area">
+            <div class="family-site">
+              <button
+                class="btn-family-site"
+                aria-expanded="false"
+                aria-controls="familySiteList">
+                관련 사이트
+              </button>
+              <ul id="familySiteList" role="listbox" class="family-site-list">
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">대한건설정책연구원</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">국토교통부</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">코스카컨트리클럽</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">KISCON</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site"
+                    >건문건설공제조합 기술교육원</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">재난안전정보시스템</a>
+                </li>
+              </ul>
+            </div>
+            <div class="group-mark">
+              <span class="mark wa"
+                ><img src="../asset/images/common/@img_web_access.png" alt=""
+              /></span>
+              <span class="mark isms"
+                ><img src="../asset/images/common/@img_isms.png" alt=""
+              /></span>
+              <span class="mark fitch"
+                ><img src="../asset/images/common/@img_fitch.png" alt=""
+              /></span>
+              <span class="mark moodys"
+                ><img src="../asset/images/common/@img_moodys.png" alt=""
+              /></span>
+            </div>
+          </div>
+        </div>
+        <div class="footer-link-area">
+          <ul class="list-footer-link">
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer">
+                <em class="accent">개인정보처리방침</em>
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer">
+                신용정보활용체제
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer">
+                영상정보처리기기운영 관리방침
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer"> 클린센터 </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <!-- Quick menu -->
+    <nav class="quick-menu" aria-label="퀵 메뉴">
+      <ul class="quick-list">
+        <li>
+          <a href="javascript:void(0);" class="quick-link">인터넷 창구</a>
+          <ul class="list-user">
+            <li class="item-user union">
+              <a href="javascript:void(0);" class="quick-link">조합원용</a>
+            </li>
+            <li class="item-user operator">
+              <a href="javascript:void(0);" class="quick-link">기계업자용</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link">지점찾기</a>
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link">통합게시판</a>
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link"
+            >발급사실/<br />진행현황</a
+          >
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link">원격지원</a>
+        </li>
+      </ul>
+    </nav>
+    <!-- top 메뉴 -->
+    <a href="#top" class="btn-top"></a>
+    <!-- // top 메뉴 -->
+    <!-- // Quick menu -->
+    <script src="../asset/js/swiper-10.3.1.min.js"></script>
+    <script src="../asset/js/common.js"></script>
+    <!-- 팝업  영역 END -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const tabs = document.querySelectorAll('.tab');
+
+        tabs.forEach((tab) => {
+          tab.addEventListener('click', () => {
+            const url = tab.dataset.url;
+            if (url) {
+              // 실제 페이지 이동
+              window.location.href = url;
+            }
+          });
+        });
+      });
+    </script>
+
+    <!-- vue 영역-->
+    <script>
+      const { createApp, ref } = Vue;
+
+      const vueData = {
+        debug: false,
+        subscription: {
+          businessSelect: '',
+          businessTypeList: [
+            {
+              code: '0',
+              name: '지반포장 외',
+            },
+            {
+              code: '1',
+              name: '철도, 강구조',
+            },
+            {
+              code: '2',
+              name: '시설물',
+            },
+            {
+              code: '3',
+              name: '가스난방',
+            },
+          ],
+          corporationSelect: '',
+          corporationList: [],
+          ratingSelect: '',
+          ratingList: [],
+          resultMap: new Map(),
+          resultSelect: {
+            needCount: '',
+            eachPrice: '',
+            deposit: '',
+          },
+        },
+        resultList: [],
+        total: 0,
+      };
+
+      createApp({
+        data() {
+          return vueData;
+        },
+        mixins: [],
+        mounted() {
+          const $this = this;
+
+          $this.makeResult();
+          $this.resetResult();
+
+          setTimeout(function () {}, 1);
+        },
+        methods: {
+          addCommas(value) {
+            if (!value) {
+              return '';
+            }
+
+            return parseFloat(value).toLocaleString('en-US', {
+              minimumFractionDigits: 0,
+              maximumFractionDigits: 0,
+            });
+          },
+          makeResult: function () {
+            const $this = this;
+
+            $this.subscription.resultMap.set('0217', {
+              //지반포장, 공통, CC
+              needCount: 43,
+              eachPrice: '951,294',
+              deposit: 40905642,
+            });
+            $this.subscription.resultMap.set('0218', {
+              //지반포장, 공통, C
+              needCount: 53,
+              eachPrice: '951,294',
+              deposit: 50419582,
+            });
+            $this.subscription.resultMap.set('1017', {
+              //철도, 개인, CC
+              needCount: 85,
+              eachPrice: '951,294',
+              deposit: 80859990,
+            });
+            $this.subscription.resultMap.set('1018', {
+              //철도, 개인, C
+              needCount: 106,
+              eachPrice: '951,294',
+              deposit: 100837164,
+            });
+            $this.subscription.resultMap.set('1117', {
+              //철도, 법인, CC
+              needCount: 43,
+              eachPrice: '951,294',
+              deposit: 40905642,
+            });
+            $this.subscription.resultMap.set('1118', {
+              //철도, 법인, C
+              needCount: 53,
+              eachPrice: '951,294',
+              deposit: 50419582,
+            });
+            $this.subscription.resultMap.set('2217', {
+              //시설물, 공통, CC
+              needCount: 64,
+              eachPrice: '951,294',
+              deposit: 60882816,
+            });
+            $this.subscription.resultMap.set('2218', {
+              //시설물, 공통, C
+              needCount: 79,
+              eachPrice: '951,294',
+              deposit: 75152226,
+            });
+            $this.subscription.resultMap.set('3299', {
+              //가스난방, 공통, -
+              needCount: 43,
+              eachPrice: '951,294',
+              deposit: 40905642,
+            });
+          },
+          getCorporationList: function () {
+            const $this = this;
+
+            $this.subscription.corporationSelect = '';
+            $this.subscription.corporationList = [];
+            $this.resetRating();
+
+            if (!$this.subscription.businessSelect) {
+              return;
+            }
+
+            if ($this.subscription.businessSelect.code == '0') {
+              //지반포장 외
+              $this.subscription.corporationList = [
+                {
+                  code: '2',
+                  name: '법인/개인',
+                },
+              ];
+              return;
+            } else if ($this.subscription.businessSelect.code == '1') {
+              //철도, 강구조
+              $this.subscription.corporationList = [
+                {
+                  code: '0',
+                  name: '개인',
+                },
+                {
+                  code: '1',
+                  name: '법인',
+                },
+              ];
+              return;
+            } else if ($this.subscription.businessSelect.code == '2') {
+              //시설물
+              $this.subscription.corporationList = [
+                {
+                  code: '2',
+                  name: '법인/개인',
+                },
+              ];
+              return;
+            } else if ($this.subscription.businessSelect.code == '3') {
+              //가스난방
+              $this.subscription.corporationList = [
+                {
+                  code: '2',
+                  name: '법인/개인',
+                },
+              ];
+              return;
+            }
+          },
+          getRating: function () {
+            const $this = this;
+
+            $this.resetRating();
+
+            if ($this.subscription.businessSelect.code == '0') {
+              //지반포장 외
+              if ($this.subscription.corporationSelect.code == '2') {
+                $this.subscription.ratingList = [
+                  {
+                    code: '17',
+                    name: 'CC이상',
+                  },
+                  {
+                    code: '18',
+                    name: 'C',
+                  },
+                ];
+              }
+            } else if ($this.subscription.businessSelect.code == '1') {
+              //철도, 강구조
+              if ($this.subscription.corporationSelect.code == '0') {
+                //개인
+                $this.subscription.ratingList = [
+                  {
+                    code: '17',
+                    name: 'CC이상',
+                  },
+                  {
+                    code: '18',
+                    name: 'C',
+                  },
+                ];
+              } else if ($this.subscription.corporationSelect.code == '1') {
+                //법인
+                $this.subscription.ratingList = [
+                  {
+                    code: '17',
+                    name: 'CC이상',
+                  },
+                  {
+                    code: '18',
+                    name: 'C',
+                  },
+                ];
+              }
+              return;
+            } else if ($this.subscription.businessSelect.code == '2') {
+              //시설물
+              $this.subscription.ratingList = [
+                {
+                  code: '17',
+                  name: 'CC이상',
+                },
+                {
+                  code: '18',
+                  name: 'C',
+                },
+              ];
+              return;
+            } else if ($this.subscription.businessSelect.code == '3') {
+              //가스난방
+              $this.subscription.ratingList = [
+                {
+                  code: '99',
+                  name: '-',
+                },
+              ];
+              return;
+            }
+          },
+          resetRating: function () {
+            const $this = this;
+
+            $this.subscription.ratingSelect = '';
+            $this.subscription.ratingList = [];
+
+            $this.resetResult();
+          },
+          getResult: function () {
+            const $this = this;
+
+            const key =
+              $this.subscription.businessSelect.code +
+              $this.subscription.corporationSelect.code +
+              $this.subscription.ratingSelect.code;
+            const selectItem = $this.subscription.resultMap.get(key);
+
+            $this.subscription.resultSelect = selectItem;
+          },
+          resetResult: function () {
+            const $this = this;
+
+            $this.subscription.resultSelect = {
+              needCount: '',
+              eachPrice: '',
+              deposit: '',
+            };
+          },
+          stackAdd: function () {
+            //업종 추가
+            const $this = this;
+
+            if (!$this.subscription.resultSelect.needCount) {
+              return;
+            } else if ($this.resultList.length == 3) {
+              return;
+            }
+
+            const resultClone = _.cloneDeep($this.subscription);
+
+            $this.resultList.push(resultClone);
+
+            $this.evaluateSum();
+
+            $this.resetResult();
+          },
+          evaluateSum: function () {
+            const $this = this;
+            $this.total = 0;
+            for (i = 0; i < $this.resultList.length; i++) {
+              $this.total += $this.resultList[i].resultSelect.deposit;
+            }
+          },
+          stackDelete: function (item) {
+            //업종 추가
+            const $this = this;
+
+            $this.resultList.splice($this.resultList.indexOf(item), 1);
+            $this.evaluateSum();
+          },
+        },
+      }).mount('#app');
+    </script>
+  </body>
+</html>
