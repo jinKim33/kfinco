@@ -369,3 +369,45 @@
     }
   }
 }
+
+.visual-sub-box {
+  padding: 4rem 6rem;
+  max-width: 1400px;
+  height: 25.2rem;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url('../images/sub/@img_sub_visual12.jpg') no-repeat center / cover;
+  border-radius: 2rem;
+  .title {
+    color: $white;
+    font-size: 6rem;
+    line-height: 1.4;
+    font-weight: 800;
+  }
+  .visual-sub-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-top: 4rem;
+    .note {
+      color: $white;
+    }
+  }
+}
+
+.banner-blue {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10rem;
+  padding: 4.25rem 6rem 4.25rem 15.8rem;
+  background: url('../images/sub/bg_banner_blue.png') no-repeat,
+    linear-gradient(to bottom, #529dff 0%, #529dff 5%, #1065ff 100%);
+
+  p {
+    align-content: center;
+    color: $white;
+    @include sub-title02(700);
+  }
+  .btn-line.white.large {
+    min-width: 24rem;
+  }
+}
