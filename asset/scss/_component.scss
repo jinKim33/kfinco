@@ -1900,6 +1900,12 @@ component
     }
     .pop-table {
       margin-top: 3.2rem;
+      tr.disabled {
+        td {
+          background: $grayscale11;
+          color: $grayscale08;
+        }
+      }
       caption {
         position: absolute;
         width: 0.1rem;
@@ -1911,6 +1917,21 @@ component
       width: 100%;
       color: $black;
       margin-top: 3.2rem;
+      th,
+      td {
+        .table-link {
+          color: $primary;
+          @include body2(700);
+          text-decoration: underline;
+        }
+        .bold {
+          font-weight: 700;
+        }
+        .point {
+          @include body2(700);
+          color: $warning;
+        }
+      }
       th {
         text-align: center;
         padding: 1.6rem;
@@ -1930,6 +1951,18 @@ component
     .pop-txt {
       @include body1();
       line-height: 1.6;
+    }
+    .pop-note {
+      margin-top: 3.2rem;
+      line-height: 1.437;
+      .flex {
+        display: flex;
+        justify-content: start;
+        gap: 0.5rem;
+      }
+      p + p {
+        margin-top: 1rem;
+      }
     }
     .btn-area {
       margin-top: 4rem;
@@ -2641,7 +2674,7 @@ fieldset {
   min-height: 6rem;
   ul {
     overflow: hidden;
-    font-size: 14px;
+
     li {
       position: relative;
       display: inline-block;
@@ -2666,6 +2699,7 @@ fieldset {
 
 /*popup form*/
 .pop-form.form-write {
+  border-top: 0;
   > .pop-form-box {
     border-top: 2px solid $black;
     &.scroll {
@@ -2675,7 +2709,8 @@ fieldset {
     }
     dl {
       padding: 1.6rem 1.6rem 1.6rem 0;
-      min-height: inherit;
+      min-height: 0;
+      border-bottom: 1px solid $grayscale-line03;
       dt {
         color: $black;
         min-width: 16.8rem;
