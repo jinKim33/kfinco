@@ -2307,6 +2307,7 @@ component
     url('../images/main/@img-main-motionbg.png') no-repeat center / cover;
   -ms-overflow-style: none;
   scrollbar-width: none;
+  background-attachment: fixed;
   // .parallax {
   //   position: absolute;
   //   top: 0;
