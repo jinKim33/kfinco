@@ -52,3 +52,37 @@
     }
   }
 }
+
+/*신용평가 등급*/
+.level-box {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  column-gap: 6rem;
+  margin-top: 6rem !important;
+  & + .table-wrap {
+    margin-top: 6rem;
+  }
+  .level-img {
+    width: 29rem;
+    height: 29rem;
+    border-radius: 50%;
+    border: 3px solid $grayscale-line02;
+    align-content: center;
+    text-align: center;
+    img {
+      display: inline-block;
+    }
+  }
+  .level-title {
+    strong {
+      @include title(700);
+    }
+    .level-desc {
+      margin-top: 2.4rem;
+      @include label(400);
+      color: $secondary01;
+      line-height: 1.6;
+    }
+  }
+}

@@ -65,7 +65,7 @@ button {
   margin: 0;
   padding: 0;
   border: none;
-  outline: none;
+  // outline: none;
   background: none;
   font-family: inherit;
   font-size: inherit;
@@ -83,11 +83,11 @@ textarea {
   min-height: 0;
 }
 
-input[type='text'],
-input[type='password'],
-input[type='email'],
-input[type='number'],
-input[type='search'] {
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+input[type="search"] {
   -webkit-appearance: none;
   -moz-appearance: none;
   appearance: none;
@@ -106,7 +106,7 @@ button {
 }
 
 body {
-  font-feature-settings: 'ss01' on;
+  font-feature-settings: "ss01" on;
   font-size: 1.6rem; /*1rem = 16px*/
-  font-family: 'Pretendard', '맑은 고딕', 'Malgun Gothic', sans-serif;
+  font-family: "Pretendard", "맑은 고딕", "Malgun Gothic", sans-serif;
 }
