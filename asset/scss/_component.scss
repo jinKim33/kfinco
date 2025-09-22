@@ -1583,8 +1583,9 @@ component
   .accFaq-box {
     overflow: hidden;
     border-radius: 1.2rem;
-    border: 1px solid $grayscale-line05;
+    border: 1px solid $grayscale-line04;
     &.active {
+      border: 1px solid $grayscale-line08;
       .accFaq-title {
         .more::after {
           transform: translate3d(-50%, -50%, 0);
