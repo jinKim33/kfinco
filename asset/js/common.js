@@ -310,6 +310,62 @@ function tabMenu() {
   });
 }
 
+//tab메뉴 웹접근성
+
+document.addEventListener('DOMContentLoaded', function () {
+  const tabs = document.querySelectorAll('[role="tab"]');
+  const tabList = document.querySelector('[role="tablist"]');
+  let tabFocus = 0;
+  // 키보드로 탭 이동 기능 구현
+  tabList.addEventListener('keydown', function (e) {
+    const keydownLeft = 37;
+    const keydownRight = 39;
+    // 왼쪽 화살표 키로 이동
+    if (e.keyCode === keydownLeft) {
+      tabs[tabFocus].setAttribute('tabindex', -1);
+      if (tabFocus === 0) {
+        tabFocus = tabs.length - 1;
+      } else {
+        tabFocus--;
+      }
+    }
+    // 오른쪽 화살표 키로 이동
+    else if (e.keyCode === keydownRight) {
+      tabs[tabFocus].setAttribute('tabindex', -1);
+      if (tabFocus === tabs.length - 1) {
+        tabFocus = 0;
+      } else {
+        tabFocus++;
+      }
+    }
+    tabs[tabFocus].setAttribute('tabindex', 0);
+    tabs[tabFocus].focus();
+  });
+  // 탭 클릭 시 탭 변경
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', changeTabs);
+  });
+  // 탭을 변경하는 함수
+  function changeTabs(e) {
+    const target = e.target;
+    const parent = target.parentNode;
+    const grandparent = parent.parentNode;
+    // 현재 선택된 탭 제거
+    parent
+      .querySelectorAll('[aria-selected="true"]')
+      .forEach((t) => t.setAttribute('aria-selected', 'false'));
+    // 선택된 탭 설정
+    target.setAttribute('aria-selected', 'true');
+    // 모든 탭 패널 숨기기
+    grandparent.parentNode
+      .querySelectorAll('[role="tabpanel"]')
+      .forEach((p) => p.setAttribute('hidden', 'true'));
+    // 선택된 탭 패널 보이기
+    grandparent.parentNode
+      .querySelector(`#${target.getAttribute('aria-controls')}`)
+      .removeAttribute('hidden');
+  }
+});
 //FAQ
 function faq() {
   const questions = document.querySelectorAll('.alink');
@@ -330,6 +386,29 @@ function faq() {
   });
 }
 // 서브비쥬얼 이미지 인터렉션
+
+//아코디언 웹접근성
+
+document.addEventListener('DOMContentLoaded', function () {
+  const triggers = document.querySelectorAll('.alink .more');
+
+  triggers.forEach((btn) => {
+    // 초기 상태 동기화
+    const panel = document.getElementById(btn.getAttribute('aria-controls'));
+    if (btn.getAttribute('aria-expanded') === 'true') {
+      panel.hidden = false;
+    } else {
+      panel.hidden = true;
+    }
+
+    // 클릭 이벤트
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      panel.hidden = expanded;
+    });
+  });
+});
 
 // 연혁
 function historyScroll() {
