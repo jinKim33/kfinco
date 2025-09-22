@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>전문건설공제조합</title>
     <script src="../asset/js/head.js"></script>
-    <!-- <script src="https://unpkg.com/@studio-freight/lenis@1.0.32/dist/lenis.min.js"></script> -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.32/dist/lenis.min.js"></script>
   </head>
   <body class="main">
     <div id="topBanner" class="top-banner">
@@ -78,6 +78,7 @@
           </div>
         </div>
       </div>
+
       <div class="section pin pride">
         <div class="section-main type01">
           <div class="section_inner">
@@ -154,7 +155,6 @@
             <!-- 카운트 끝 -->
           </div>
         </div>
-
         <div class="section-main type02">
           <div class="section_inner">
             <div class="box-title">
@@ -244,6 +244,7 @@
           </div>
         </div>
       </div>
+
       <div class="section-main our-service">
         <div class="gray-background"></div>
         <div class="section_inner">
@@ -874,13 +875,6 @@
       }
       mainLoad();
 
-      window.addEventListener('load', () => {
-        counterNum();
-        fixedParallex();
-        slideUp();
-        directSwiper();
-      });
-
       function counterNum() {
         function sleep(ms) {
           return new Promise((resolve) => setTimeout(resolve, ms));
@@ -971,6 +965,9 @@
             toggleActions: 'play none none none',
             // markers: true,
           },
+          onComplete: function () {
+            ScrollTrigger.refresh();
+          },
         });
 
         mainVisualTL
@@ -1001,7 +998,7 @@
               // pin: true,
             },
             width: '100%',
-            height: '100vh',
+            height: () => window.innerHeight,
             borderRadius: 0,
             margin: 0,
           })
@@ -1016,55 +1013,29 @@
             },
             opacity: 0,
           });
-        mainVisualTL.eventCallback('onComplete', () => {
-          ScrollTrigger.refresh();
-        });
       }
 
-      function fixedParallex() {
-        const pinSection = document.querySelector('.section.pin');
-        const sectionMains = pinSection.querySelectorAll('.section-main');
+      function onePage() {
+        const sections = document.querySelectorAll(
+          '.section.pride .section-main'
+        );
 
-        ScrollTrigger.create({
-          trigger: pinSection,
-          start: 'top top',
-          end: () =>
-            `+=${sectionMains[0].offsetHeight + sectionMains[1].offsetHeight}`,
-          pin: true,
-          scrub: true,
-          // markers: true,
-        });
-
-        gsap.to(sectionMains[0], {
-          y: () => -sectionMains[0].offsetHeight,
-          scrollTrigger: {
-            trigger: pinSection,
+        sections.forEach((section) => {
+          ScrollTrigger.create({
+            trigger: section,
             start: 'top top',
-            end: () =>
-              `+=${
-                sectionMains[0].offsetHeight + sectionMains[1].offsetHeight
-              }`,
-            scrub: true,
-          },
+            end: 'bottom top',
+            pin: true,
+            pinSpacing: true,
+            scrub: false,
+            markers: true,
+          });
         });
 
-        gsap.to(sectionMains[1], {
-          y: () => -sectionMains[1].offsetHeight,
-          scrollTrigger: {
-            trigger: pinSection,
-            start: 'top top',
-            // end: () => `+=${sectionMains[0].offsetHeight * 1.1}`,
-            end: () =>
-              `+=${
-                sectionMains[0].offsetHeight + sectionMains[1].offsetHeight
-              }`,
-            scrub: true,
-          },
-        });
+        ScrollTrigger.refresh();
       }
 
       function slideUp() {
-        // our-service 섹션
         const tl = gsap.timeline({
           scrollTrigger: {
             trigger: '.our-service',
@@ -1215,6 +1186,13 @@
           autoPlay = !autoPlay;
         });
       }
+
+      window.addEventListener('load', () => {
+        counterNum();
+        slideUp();
+        directSwiper();
+        onePage();
+      });
     </script>
   </body>
 </html>
