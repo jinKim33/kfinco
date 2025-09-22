@@ -2358,12 +2358,7 @@ fieldset {
     &:last-child {
       border-bottom: 0;
     }
-    .radio-area {
-      display: flex;
-      justify-content: start;
-      align-items: center;
-      overflow: hidden;
-    }
+
     dl {
       display: flex;
       padding: 3.2rem 0;
@@ -2379,6 +2374,9 @@ fieldset {
         vertical-align: top;
       }
       dd {
+        &.multi {
+          flex-direction: row;
+        }
         flex: 1;
         display: flex;
         flex-direction: column;
@@ -2412,7 +2410,7 @@ fieldset {
       }
     }
 
-    .email-area {
+    .multi-area {
       display: flex;
       justify-content: start;
       width: 100%;
@@ -2439,12 +2437,11 @@ fieldset {
     [type='text'],
     [type='password'] {
       padding: 2rem 1.5rem;
-      width: 100%;
       box-sizing: border-box;
       border: 1px solid $grayscale-line04;
       border-radius: 0.4rem;
-      min-width: 12rem;
       min-height: 5.2rem;
+      max-height: 6rem;
       @include body1(400);
       color: $black;
     }
@@ -2475,6 +2472,12 @@ fieldset {
 
 /*input - radio */
 /* Radio Button Styles */
+.radio-area {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  overflow: hidden;
+}
 .radio-box {
   margin-right: 4rem;
 
@@ -2599,5 +2602,30 @@ fieldset {
         font-size: 0;
       }
     }
+  }
+}
+
+/*popup form*/
+.pop-form.form-write {
+  > div {
+    dl {
+      padding: 1.6rem 1.6rem 1.6rem 0;
+      min-height: inherit;
+      dt {
+        color: $black;
+        min-width: 16.8rem;
+        font-weight: 500;
+      }
+      dd {
+        padding: 0 9.3rem 0 1.6rem;
+      }
+    }
+  }
+
+  .tab-area {
+    padding: 3.2rem 0;
+  }
+  .radio-box {
+    margin-right: 2.4rem;
   }
 }
