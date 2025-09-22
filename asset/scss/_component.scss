@@ -1178,6 +1178,43 @@ component
   }
 }
 
+.table-list {
+  .table {
+    caption {
+      position: absolute;
+      width: 0.1rem;
+      height: 0.1rem;
+      overflow: hidden;
+      margin: -0.1rem;
+      clip: rect(0 0 0 0);
+    }
+
+    &.align-center {
+      th,
+      td {
+        text-align: center;
+      }
+    }
+    th,
+    td {
+      text-align: left;
+      border-left: 1px solid $grayscale-line03;
+      border-bottom: 1px solid $grayscale-line03;
+    }
+    th {
+      &:first-child {
+        border-left: 0;
+      }
+      padding: 1.6rem 2.4rem;
+      background: $grayscale06;
+      @include body2(400);
+    }
+    td {
+      padding: 1.6rem 2.4rem;
+      @include body2(400);
+    }
+  }
+}
 /*FAQ*/
 
 .faq_area {
@@ -1813,6 +1850,9 @@ component
       padding: 2rem;
       margin-top: 3.2rem;
       background-color: $bluesky01;
+      &.center {
+        justify-content: center;
+      }
       .title-left {
         color: $black;
         @include label(700);
@@ -2365,6 +2405,7 @@ fieldset {
       height: 2.4rem;
     }
     .inp-calender {
+      width: 100%;
       padding-right: 6rem;
     }
   }
@@ -2627,6 +2668,11 @@ fieldset {
 .pop-form.form-write {
   > .pop-form-box {
     border-top: 2px solid $black;
+    &.scroll {
+      overflow-y: auto;
+      min-height: 10.8rem;
+      max-height: 36.8rem;
+    }
     dl {
       padding: 1.6rem 1.6rem 1.6rem 0;
       min-height: inherit;
