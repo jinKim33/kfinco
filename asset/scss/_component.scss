@@ -988,7 +988,7 @@ component
     }
   }
   .tab-content {
-    max-width: $desktop;
+    max-width: 100%;
     margin: 0 auto;
     display: none;
     &.active {
@@ -1789,7 +1789,7 @@ component
     .popup_tit {
       display: block;
       padding: 2.8rem 0 2.4rem;
-      border-bottom: 0.1rem solid $black;
+      // border-bottom: 0.1rem solid $black;
       color: #333;
       text-align: left;
       @include sub-title01(600);
@@ -2351,6 +2351,24 @@ fieldset {
 .form-write {
   border: 0;
   border-top: 2px solid $black;
+
+  .calendar {
+    position: relative;
+    .btn-calendar {
+      background: url('../images/common/ico_calendar.svg') no-repeat;
+      content: '';
+      display: block;
+      position: absolute;
+      top: 1.8rem;
+      right: 1.8rem;
+      width: 2.4rem;
+      height: 2.4rem;
+    }
+    .inp-calender {
+      padding-right: 6rem;
+    }
+  }
+
   > div {
     width: 100%;
     overflow: hidden;
@@ -2607,13 +2625,15 @@ fieldset {
 
 /*popup form*/
 .pop-form.form-write {
-  > div {
+  > .pop-form-box {
+    border-top: 2px solid $black;
     dl {
       padding: 1.6rem 1.6rem 1.6rem 0;
       min-height: inherit;
       dt {
         color: $black;
         min-width: 16.8rem;
+        width: inherit;
         font-weight: 500;
       }
       dd {
