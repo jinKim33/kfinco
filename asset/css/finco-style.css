@@ -4387,6 +4387,39 @@ component
   margin-top: 2.4rem;
 }
 
+.table-list .table caption {
+  position: absolute;
+  width: 0.1rem;
+  height: 0.1rem;
+  overflow: hidden;
+  margin: -0.1rem;
+  clip: rect(0 0 0 0);
+}
+.table-list .table.align-center th,
+.table-list .table.align-center td {
+  text-align: center;
+}
+.table-list .table th,
+.table-list .table td {
+  text-align: left;
+  border-left: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+}
+.table-list .table th {
+  padding: 1.6rem 2.4rem;
+  background: #f8f8f8;
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+.table-list .table th:first-child {
+  border-left: 0;
+}
+.table-list .table td {
+  padding: 1.6rem 2.4rem;
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+
 /*FAQ*/
 .faq_area {
   width: 100%;
@@ -4952,6 +4985,9 @@ component
   margin-top: 3.2rem;
   background-color: #f6f8fc;
 }
+.popup-box .popup-body .title-box.center {
+  justify-content: center;
+}
 .popup-box .popup-body .title-box .title-left {
   color: #000;
   font-size: 2rem;
@@ -5002,6 +5038,10 @@ component
   color: #000;
   margin-top: 3.2rem;
 }
+.popup-box .popup-body .pop-table tr.disabled td {
+  background: #f2f2f2;
+  color: #999;
+}
 .popup-box .popup-body .pop-table caption {
   position: absolute;
   width: 0.1rem;
@@ -5009,6 +5049,23 @@ component
   overflow: hidden;
   margin: -0.1rem;
   clip: rect(0 0 0 0);
+}
+.popup-box .popup-body .pop-table th .table-link,
+.popup-box .popup-body .pop-table td .table-link {
+  color: #1065ff;
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.popup-box .popup-body .pop-table th .bold,
+.popup-box .popup-body .pop-table td .bold {
+  font-weight: 700;
+}
+.popup-box .popup-body .pop-table th .point,
+.popup-box .popup-body .pop-table td .point {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ff0030;
 }
 .popup-box .popup-body .pop-table th {
   text-align: center;
@@ -5029,6 +5086,18 @@ component
   font-size: 1.8rem;
   font-weight: 500;
   line-height: 1.6;
+}
+.popup-box .popup-body .pop-note {
+  margin-top: 3.2rem;
+  line-height: 1.437;
+}
+.popup-box .popup-body .pop-note .flex {
+  display: flex;
+  justify-content: start;
+  gap: 0.5rem;
+}
+.popup-box .popup-body .pop-note p + p {
+  margin-top: 1rem;
 }
 .popup-box .popup-body .btn-area {
   margin-top: 4rem;
@@ -5463,6 +5532,7 @@ fieldset {
   height: 2.4rem;
 }
 .form-write .calendar .inp-calender {
+  width: 100%;
   padding-right: 6rem;
 }
 .form-write > div {
@@ -5666,7 +5736,6 @@ fieldset {
 }
 .add-file-area ul {
   overflow: hidden;
-  font-size: 14px;
 }
 .add-file-area ul li {
   position: relative;
@@ -5688,12 +5757,21 @@ fieldset {
 }
 
 /*popup form*/
+.pop-form.form-write {
+  border-top: 0;
+}
 .pop-form.form-write > .pop-form-box {
   border-top: 2px solid #000;
 }
+.pop-form.form-write > .pop-form-box.scroll {
+  overflow-y: auto;
+  min-height: 10.8rem;
+  max-height: 36.8rem;
+}
 .pop-form.form-write > .pop-form-box dl {
   padding: 1.6rem 1.6rem 1.6rem 0;
-  min-height: inherit;
+  min-height: 0;
+  border-bottom: 1px solid #e5e5e5;
 }
 .pop-form.form-write > .pop-form-box dl dt {
   color: #000;
