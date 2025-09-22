@@ -43,6 +43,10 @@
               <div class="tabs tab-underline" id="">
                 <button
                   class="tab"
+                  id="tab1"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="tab01"
                   data-tab="tab1"
                   data-tabnumb="tab01"
                   data-url="KP_1-2-1T-0.html">
@@ -50,6 +54,10 @@
                 </button>
                 <button
                   class="tab active"
+                  id="tab2"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="tab02"
                   data-tab="tab2"
                   data-tabnumb="tab02"
                   data-url="KP_1-2-2T-0.html">
@@ -57,9 +65,19 @@
                 </button>
               </div>
             </div>
-            <div id="tab01" class="tab-content mx-100p"></div>
+            <div
+              id="tab01"
+              role="tabpanel"
+              aria-labelledby="tab1"
+              hidden="true"
+              class="tab-content mx-100p"></div>
 
-            <div id="tab02" class="tab-content active mx-100p">
+            <div
+              id="tab02"
+              role="tabpanel"
+              aria-labelledby="tab2"
+              hidden="false"
+              class="tab-content active mx-100p">
               <div class="section-sub02 pb0 pt0">
                 <div class="section-inner m0">
                   <div class="visual-pin">

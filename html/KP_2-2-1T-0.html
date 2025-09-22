@@ -53,8 +53,8 @@
                     class="img-bg" />
                   <div class="visual-sub-txt">
                     <strong class="title"
-                      >조합은 조합원이 건설업 수행 중 <br>
-                      발생하는 의무와 채무를 대신 보증하여<br>
+                      >조합은 조합원이 건설업 수행 중 <br />
+                      발생하는 의무와 채무를 대신 보증하여<br />
                       안심하고 사업에 전념할 수 있도록 지원합니다.</strong
                     >
                     <button class="btn-file-download"></button>
@@ -63,32 +63,60 @@
               </div>
             </div>
           </div>
-        </div>        
+        </div>
         <div class="tab-wrap">
           <div class="tab-inner">
             <div class="tabs tab-underline" id="">
-              <button class="tab active" data-tab="tab1" data-tabnumb="tab01">
+              <button
+                class="tab active"
+                role="tab"
+                id="tab1"
+                aria-controls="tab01"
+                aria-selected="true"
+                data-tab="tab1"
+                data-tabnumb="tab01">
                 보증소개
               </button>
-              <button class="tab" data-tab="tab2" data-tabnumb="tab02">
+              <button
+                class="tab"
+                role="tab"
+                id="tab2"
+                aria-controls="tab01"
+                aria-selected="false"
+                data-tab="tab2"
+                data-tabnumb="tab02">
                 보증상품
               </button>
-              <button class="tab" data-tab="tab3" data-tabnumb="tab03">
+              <button
+                class="tab"
+                role="tab"
+                id="tab3"
+                aria-controls="tab01"
+                aria-selected="false"
+                data-tab="tab3"
+                data-tabnumb="tab03">
                 보증금 청구
               </button>
             </div>
           </div>
           <div
             id="tab01"
-            class="tab-content active mx-100p text-center"
-            style="">
+            role="tabpanel"
+            aria-labelledby="tab1"
+            hidden="true"
+            class="tab-content active mx-100p text-center">
             <img
               src="../asset/images/sub/bojeong-temp2.png"
               alt=""
               style="margin: 0 auto" />
           </div>
 
-          <div id="tab02" class="tab-content mx_100p">
+          <div
+            id="tab02"
+            role="tabpanel"
+            aria-labelledby="tab2"
+            hidden="true"
+            class="tab-content mx_100p">
             <div class="section-sub">
               <div class="section-inner">
                 <div class="page-sub-title">
@@ -329,7 +357,12 @@
             </div>
           </div>
 
-          <div id="tab03" class="tab-content mx_100p"></div>
+          <div
+            id="tab03"
+            role="tabpanel"
+            aria-labelledby="tab2"
+            hidden="true"
+            class="tab-content mx_100p"></div>
         </div>
       </div>
     </main>

@@ -43,50 +43,40 @@
             <div class="tab-inner">
               <div class="tabs tab-underline" id="">
                 <button
+                  id="tab1"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="tab01"
                   class="tab"
                   data-tab="tab1"
-                  data-tabnumb="tab01"
-                  data-url="KP_2-6-1T-0.html">
+                  data-tabnumb="tab01">
                   임대
                 </button>
                 <button
+                  id="tab2"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="tab02"
                   class="tab active"
                   data-tab="tab2"
-                  data-tabnumb="tab02"
-                  data-url="KP_2-6-2T-0.html">
+                  data-tabnumb="tab02">
                   대관
                 </button>
               </div>
             </div>
-            <div id="tab01" class="tab-content active mx-100p">
-              <div class="visual-pin">
-                <div class="wrap-visual-sub">
-                  <div class="visual-sub-bg">
-                    <div class="overlay"></div>
-                    <img
-                      src="../asset/images/sub/@img_sub_visual05.png"
-                      alt=""
-                      class="img-bg" />
-                    <div class="visual-sub-txt">
-                      <strong class="title">
-                        전문건설공제조합의,<br />시설 임대·대관 서비스를 통해<br />편리하고
-                        만족스러운 공간을 경험해 보세요.
-                      </strong>
-                      <button class="btn-file-download"></button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div id="tab02" class="tab-content active mx_100p">
-                <div class="section-sub">
-                  <div class="section-inner">
-                    <img src="./temp/resource/images/KP_2-6-2T-0.png" alt="" />
-                  </div>
-                </div>
-              </div>
-            </div>
+            <div
+              id="tab01"
+              role="tabpanel"
+              aria-labelledby="tab1"
+              hidden="true"
+              class="tab-content mx-100p"></div>
 
-            <div id="tab02" class="tab-content mx_100p">
+            <div
+              id="tab02"
+              role="tabpanel"
+              aria-labelledby="tab2"
+              hidden="false"
+              class="tab-content active mx_100p">
               <div class="visual-pin">
                 <div class="wrap-visual-sub">
                   <div class="visual-sub-bg">
@@ -103,6 +93,11 @@
                       <button class="btn-file-download"></button>
                     </div>
                   </div>
+                </div>
+              </div>
+              <div class="section-sub">
+                <div class="section-inner">
+                  <img src="./temp/resource/images/KP_2-6-2T-0.png" alt="" />
                 </div>
               </div>
             </div>

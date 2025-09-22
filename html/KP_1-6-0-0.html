@@ -61,11 +61,11 @@
               </div>
               <div class=" tab-wrap">
                   <div class="tabs tab-round" id="">
-                      <button class="tab active" data-tab="tab1" data-tabnumb="tab_1">중앙</button>
-                      <button class="tab" data-tab="tab2" data-tabnumb="tab_2">영등포</button>
-                      <button class="tab" data-tab="tab3" data-tabnumb="tab_3">사당</button>
+                      <button class="tab active" id="tab01" role="tab" aria-selected="true" aria-controls="tab_1" >중앙</button>
+                      <button class="tab" id="tab02" role="tab" aria-selected="false" aria-controls="tab_2">영등포</button>
+                      <button class="tab" id="tab03" role="tab" aria-selected="false" aria-controls="tab_3">사당</button>
                   </div>	
-                  <div id="tab_1" class="tab-content active">
+                  <div id="tab_1" role="tabpanel" aria-labelledby="tab01" aria-hidden="false" class="tab-content active">
                       <div class="map-area">
                           <div class="page-sub-title02">
                               <h3 class="title">중앙지점</h3>    
@@ -103,12 +103,12 @@
 
                   </div>
 
-                  <div id="tab_2" class="tab-content">
+                  <div id="tab_2" role="tabpanel" aria-labelledby="tab02" aria-hidden="true" class="tab-content">
                       <h3>탭 2 내용</h3>
                       <p>여기는 탭 2의 콘텐츠입니다.</p>
                   </div>
 
-                  <div id="tab_3" class="tab-content">
+                  <div id="tab_3" role="tabpanel" aria-labelledby="tab03" aria-hidden="true" class="tab-content">
                       <h3>탭 3 내용</h3>
                       <p>여기는 탭 3의 콘텐츠입니다.</p>
                   </div>
@@ -121,15 +121,15 @@
               </div>
               <div class="tab-wrap">
                   <div class="tabs tab-square" id="">
-                      <button class="tab active" data-tab="tab1" data-tabnumb="tab1">서울</button>
-                      <button class="tab" data-tab="tab2" data-tabnumb="tab2">경기 / 인천</button>
-                      <button class="tab" data-tab="tab3" data-tabnumb="tab3">대전 / 충청</button>
-                      <button class="tab" data-tab="tab4" data-tabnumb="tab4">대구 / 경북</button>
-                      <button class="tab" data-tab="tab5" data-tabnumb="tab5">광주 / 전라</button>
-                      <button class="tab" data-tab="tab6" data-tabnumb="tab6">부산 / 울산 / 경남</button>
-                      <button class="tab" data-tab="tab7" data-tabnumb="tab7">강원 / 제주</button>
+                      <button id="tab1_1" class="tab active" role="tab" aria-selected="true" aria-controls="tab1" data-tab="tab1" data-tabnumb="tab1">서울</button>
+                      <button id="tab2_1" class="tab" role="tab" aria-selected="false" aria-controls="tab2" data-tab="tab2" data-tabnumb="tab2">경기 / 인천</button>
+                      <button id="tab3_1" class="tab" role="tab" aria-selected="false" aria-controls="tab3" data-tab="tab3" data-tabnumb="tab3">대전 / 충청</button>
+                      <button id="tab4_1" class="tab" role="tab" aria-selected="false" aria-controls="tab4" data-tab="tab4" data-tabnumb="tab4">대구 / 경북</button>
+                      <button id="tab5_1" class="tab" role="tab" aria-selected="false" aria-controls="tab5" data-tab="tab5" data-tabnumb="tab5">광주 / 전라</button>
+                      <button id="tab6_1" class="tab" role="tab" aria-selected="false" aria-controls="tab6" data-tab="tab6" data-tabnumb="tab6">부산 / 울산 / 경남</button>
+                      <button id="tab7_1" class="tab" role="tab" aria-selected="false" aria-controls="tab7" data-tab="tab7" data-tabnumb="tab7">강원 / 제주</button>
                   </div>	
-                  <div id="tab1" class="tab-content active">
+                  <div id="tab1" aria-labelledby="tab1_1" hidden="true" class="tab-content active">
                       <div class="map-area">
                         <div class="page-sub-title02">
                             <h3 class="title">본부</h3>    
@@ -461,39 +461,35 @@
                       </div>
                   </div>
 
-                  <div id="tab2" class="tab-content">
+                  <div id="tab2" aria-labelledby="tab2_1" hidden="true" class="tab-content">
                       <h3>탭 2 내용</h3>
                       <p>여기는 탭 2의 콘텐츠입니다.</p>
                   </div>
 
-                  <div id="tab3" class="tab-content">
+                  <div id="tab3" aria-labelledby="tab3_1" hidden="true" class="tab-content">
                       <h3>탭 3 내용</h3>
                       <p>여기는 탭 3의 콘텐츠입니다.</p>
                   </div>
 
-                  <div id="tab4" class="tab-content">
+                  <div id="tab4" aria-labelledby="tab4_1" hidden="true" class="tab-content">
                       <h3>탭 3 내용</h3>
                       <p>여기는 탭 3의 콘텐츠입니다.</p>
                   </div>
 
-                  <div id="tab5" class="tab-content">
+                  <div id="tab5" aria-labelledby="tab5_1" hidden="true" class="tab-content">
                       <h3>탭 3 내용</h3>
                       <p>여기는 탭 3의 콘텐츠입니다.</p>
                   </div>
 
-                  <div id="tab6" class="tab-content">
+                  <div id="tab6" aria-labelledby="tab6_1" hidden="true" class="tab-content">
                       <h3>탭 3 내용</h3>
                       <p>여기는 탭 3의 콘텐츠입니다.</p>
                   </div>
 
-                  <div id="tab7" class="tab-content">
+                  <div id="tab7" aria-labelledby="tab7_1" hidden="true" class="tab-content">
                       <h3>탭 3 내용</h3>
                       <p>여기는 탭 3의 콘텐츠입니다.</p>
                   </div>
-                  <div id="tab8" class="tab-content">
-              <h3>탭 3 내용</h3>
-              <p>여기는 탭 3의 콘텐츠입니다.</p>
-              </div>
               </div>                 
             </div>
           </div>

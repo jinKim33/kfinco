@@ -52,15 +52,34 @@
           <div class="tab-wrap">
             <div class="tab-inner">
               <div class="tabs tab-underline" id="">
-                <button class="tab active" data-tab="tab1" data-tabnumb="tab01">
+                <button
+                  id="tab1"
+                  aria-controls="tab01"
+                  aria-selected="true"
+                  role="tab"
+                  class="tab active"
+                  data-tab="tab1"
+                  data-tabnumb="tab01">
                   E-홍보자료
                 </button>
-                <button class="tab" data-tab="tab2" data-tabnumb="tab02">
+                <button
+                  id="tab2"
+                  aria-controls="tab02"
+                  aria-selected="false"
+                  role="tab"
+                  class="tab"
+                  data-tab="tab2"
+                  data-tabnumb="tab02">
                   ECON+매거진
                 </button>
               </div>
             </div>
-            <div id="tab01" class="tab-content mx-100p active">
+            <div
+              id="tab01"
+              role="tabpanel"
+              aria-labelledby="tab1"
+              hidden="false"
+              class="tab-content mx-100p active">
               <div class="section-sub02">
                 <div class="section-inner">
                   <div class="e-cnt-card">
@@ -165,7 +184,12 @@
                 </div>
               </div>
             </div>
-            <div id="tab02" class="tab-content mx_100p">
+            <div
+              id="tab02"
+              role="tabpanel"
+              aria-labelledby="tab2"
+              hidden="true"
+              class="tab-content mx_100p">
               <div class="section-sub02">
                 <div class="section-inner">
                   <div class="e-cnt-card">

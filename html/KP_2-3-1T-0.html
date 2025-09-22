@@ -65,15 +65,15 @@
         <div class="tab-wrap">
           <div class="tab-inner">
             <div class="tabs tab-underline" role="tablist">
-              <button class="tab active" data-tab="tab1" data-tabnumb="tab01" id="tab1" aria-selected="true">
+              <button class="tab active" role="tab" aria-controls="tab01" data-tab="tab1" data-tabnumb="tab01" id="tab1" aria-selected="true">
                 융자 소개
               </button>
-              <button class="tab" data-tab="tab2" data-tabnumb="tab02" id="tab2" aria-selected="false">
+              <button class="tab" role="tab" aria-controls="tab02" data-tab="tab2" data-tabnumb="tab02" id="tab2" aria-selected="false">
                 융자상품
               </button>
             </div>
           </div>
-          <div id="tab01" class="tab-content mx-100p active" role="tabpanel" aria-labelledby="tab1" >
+          <div id="tab01" hidden="false" class="tab-content mx-100p active" role="tabpanel" aria-labelledby="tab1" >
             <div class="section-sub03 pb0">
             <div class="section-inner">
               <div class="page-sub-title">
@@ -169,193 +169,193 @@
             </div>
             </div>
           </div>
-        <div id="tab02" class="tab-content mx-100p" role="tabpanel" aria-labelledby="tab2" >
-        <div class="section-sub03 pb0">
-          <div class="section-inner">
-          <div class="page-sub-title">
-            <h3 class="title">융자상품</h3>
-          </div>
-          <div class="tab-wrap">
-            <div class="tabs tab-square" role="tablist" aria-label="">
-              <button class="tab active" id="tab-1" aria-selected="true" data-tab="tab1" data-tabnumb="tab_cont01">신용운영자금</button>
-              <button class="tab" id="tab-2" aria-selected="false" data-tab="tab2" data-tabnumb="tab_cont02">담보운영자금</button>
-              <button class="tab" id="tab-3" aria-selected="false" data-tab="tab3" data-tabnumb="tab_cont03">어음할인</button>
+          <div id="tab02" hidden="true" class="tab-content mx-100p" role="tabpanel" aria-labelledby="tab2" >
+          <div class="section-sub03 pb0">
+            <div class="section-inner">
+            <div class="page-sub-title">
+              <h3 class="title">융자상품</h3>
             </div>
-            
-            <div id="tab_cont01" class="tab-content active" role="tabpanel" aria-labelledby="tab-1" >
-              <div class="section-sub03">
-              <div class="section-inner">
-                <div class="page-sub-title02">
-                <h3 class="title">상품소개</h3>
-                <p class="desc">
-                  조합원에게 필요한 유동성 지원을 위하여 출자증권을 담보로 융자를 하는 제도입니다.
-                </p>        
-                </div>
-                <div class="page-sub-title02">
-                <h3 class="title">상품한도</h3>       
-                </div>
-                <ul class="list-bullet">
-                <li>
-                  보증채권자가 국가계약법령을 적용·준용하는 기관:
-                  선금지급요령에 의한 기준에 의거 보증서 발급일로부터
-                  준공일자에 60일을 가산한 기한까지
-                </li>
-                <li>
-                  기타의 보증 채권자 : 도급계약서 및 선급금 지급조건 등에서
-                  특별한 명시규정이 없으면 보증서 발급일로부터
-                  계약이행기일까지로 함
-                </li>
-                </ul>
-                <p class="list-note">※ 보증가능금액확인서 발급에 필요한 출자좌수(기준좌수)는 동 확인서 발급일로부터 2년간 융자제한</p>
-                <div class="page-sub-title02">
-                <h3 class="title">상품이자율</h3>
-                </div>
-                <div class="table-wrap">
-                <table class="table">
-                  <caption>상품이자율 테이블</caption>
-                  <colgroup>
-                  <col style="width:24%">
-                  <col style="width:auto">
-                  <col style="width:auto">
-                  </colgroup>		
-                  <thead> 
-                  <tr>
-                    <th>이자납부기간</th>
-                    <th>등급정의</th>
-                  </tr>
-                  </thead>
-                  <tbody>
-                  <tr>
-                    <td>1개월 이내(기준이율)</td>
-                    <td>1.01% ~ 1.61%</td>
-                  </tr>
-                  <tr>
-                    <td>1개월 초과 2개월 이내</td>
-                    <td>기준이율에 0.15%P 가산 적용</td>
-                  </tr>		
-                  <tr>
-                    <td>2개월 초과 3개월 이내</td>
-                    <td>기준이율에 0.30%P 가산 적용</td>
-                  </tr>			
-                  <tr>
-                    <td>3개월 초과, 연체이율</td>
-                    <td>10%</td>
-                  </tr>														
-                  </tbody>										
-                </table>
-                <p class="table-footnote">
-                  ※ 신용운영자금 이자율은 이자 계산 기간 기산일의 조합원의 신용등급에 따라 차등적용 됨
-                </p>
-                </div>  
-                <div class="page-sub-sub-title">
-                <h5 class="title">필요서류</h5>
-                </div>
-                <ul class="list-bullet" style="
-                  padding: 3rem 0;
-                  border-top: 1px solid #000;
-                  border-bottom: 1px solid #000;
-                ">
-                <li>
-                  1. 융자거래약정서
-                  <div class="btn-area">
-                  <button type="button" class="btn-line xsmall search">
-                    미리보기
-                  </button>
-                  <a href="javascript:void(0);" download="" class="btn-line xsmall download">
-                    다운로드
-                  </a>
-                  </div>
-                </li>
-                <li>
-                  2. 신용정보동의서 (법인 : 기업용 / 개인사업자 : 기업용, 개인사업대표자용)
-                  <div class="btn-area">
-                  <button type="button" class="btn-line xsmall search">
-                    미리보기
-                  </button>
-                  <a href="javascript:void(0);" download="" class="btn-line xsmall download">
-                    다운로드
-                  </a>
-                  </div>
-                </li>
-                <li>3. 법인등기부등본 및 법인인감증명서 (개인사업자 : 사업자등록증, 개인인감증명서)</li>
-                <li>4. 국세완납증명서(고지분 납부기한 등 연장증명서 포함)</li>
-                </ul>
-                <div class="page-sub-title02">
-                <h3 class="title">자주 하시는 질문</h3>   
-                </div>
-                <div class="accFaq-area">
-                <div class="accFaq-box faq_box active">
-                  <div class="accFaq-title alink">
-                  <i class="label"></i>
-                  <span class="accFaq-txt">조합원에 가입하고 싶어요</span>
-                  <button class="more"></button>
-                  </div>
-                  <div class="accFaq-cont">
-                  <i class="answer"></i><span class="accFaq-txt">가까운 지점에 방문하시면 가입 상담이 가능합니다.
-                  필요 서류는 아래와 같습니다.</span>
-                  <div class="attach">
-                    <ul>
-                    <li>
-                      <span class="txt"><i class="attach-icon"><img src="../asset/images/common/ico_file.svg" alt="첨부파일 아이콘"></i>시용 평가신청서.hwp</span>
-                      <span>
-                      <a href="javascript:void(0);" class="btn-line xsmall preview" role="button">미리보기</a>
-                      <a href="javascript:void(0);" class="btn-line xsmall download" role="button">다운로드</a>
-                      </span>
-                    </li>
-                    <li>
-                      <span class="txt"><i class="attach-icon"><img src="../asset/images/common/ico_file.svg" alt="첨부파일 아이콘"></i>시용 평가신청서.hwp</span>
-                      <span>
-                      <a href="javascript:void(0);" class="btn-line xsmall download" role="button">다운로드</a>
-                      </span>
-                    </li>
-                    </ul>
-                  </div>
-                  </div>
-                </div>
-                <div class="accFaq-box faq_box">
-                  <div class="accFaq-title alink">
-                  <i class="label"></i>
-                  <span class="accFaq-txt">대리인이 업무를 진행하려면 어떻게 해야 하나요?</span>
-                  <button class="more"></button>
-                  </div>
-                  <div class="accFaq-cont">
-                  <i class="answer"></i><span class="accFaq-txt">가까운 지점에 방문하시면 가입 상담이 가능합니다.
-                  필요 서류는 아래와 같습니다.<br>fdsdfsdafsafsfs</span>
-                  </div>
-                </div>
-                <div class="accFaq-box faq_box">
-                  <div class="accFaq-title alink">
-                  <i class="label"></i>
-                  <span class="accFaq-txt">신용평가를 진행하고 싶어요.</span>
-                  <button class="more"></button>
-                  </div>
-                  <div class="accFaq-cont">
-                  <i class="answer"></i><span class="accFaq-txt">가까운 지점에 방문하시면 가입 상담이 가능합니다.
-                  필요 서류는 아래와 같습니다.<br>fdsdfsdafsafsfs</span>
-                  </div>
-                </div>                             
-                </div>
-                <div class="box-line">
-                <div class="box-line-img"><img src="../asset/images/sub/ico_location.svg" alt=""></div>
-                <div class="box-line-txt">
-                  <p class="tit">전문건설공제조합과 함께 사업 안정과 신뢰를 실현하세요.</p>
-                  <p class="txt">지금 바로, 가까운 지점에서 보증 상담을 받아보세요.</p>
-                </div>
-                <div class="box-line-right">
-                  <a href="javascript:void(0);" class="btn gray large" role="button">
-                  가까운 지점 찾기
-                  </a>
-                </div>
-                </div>  
+            <div class="tab-wrap">
+              <div class="tabs tab-square" role="tablist" aria-label="">
+                <button class="tab active" role="tab" aria-controls="tab_cont01" id="tab-1" aria-selected="true" data-tab="tab1" data-tabnumb="tab_cont01">신용운영자금</button>
+                <button class="tab" role="tab" aria-controls="tab_cont02" id="tab-2" aria-selected="false" data-tab="tab2" data-tabnumb="tab_cont02">담보운영자금</button>
+                <button class="tab" role="tab" aria-controls="tab_cont03" id="tab-3" aria-selected="false" data-tab="tab3" data-tabnumb="tab_cont03">어음할인</button>
               </div>
+              
+              <div id="tab_cont01" hidden="false" class="tab-content active" role="tabpanel" aria-labelledby="tab-1" >
+                <div class="section-sub03">
+                <div class="section-inner">
+                  <div class="page-sub-title02">
+                  <h3 class="title">상품소개</h3>
+                  <p class="desc">
+                    조합원에게 필요한 유동성 지원을 위하여 출자증권을 담보로 융자를 하는 제도입니다.
+                  </p>        
+                  </div>
+                  <div class="page-sub-title02">
+                  <h3 class="title">상품한도</h3>       
+                  </div>
+                  <ul class="list-bullet">
+                  <li>
+                    보증채권자가 국가계약법령을 적용·준용하는 기관:
+                    선금지급요령에 의한 기준에 의거 보증서 발급일로부터
+                    준공일자에 60일을 가산한 기한까지
+                  </li>
+                  <li>
+                    기타의 보증 채권자 : 도급계약서 및 선급금 지급조건 등에서
+                    특별한 명시규정이 없으면 보증서 발급일로부터
+                    계약이행기일까지로 함
+                  </li>
+                  </ul>
+                  <p class="list-note">※ 보증가능금액확인서 발급에 필요한 출자좌수(기준좌수)는 동 확인서 발급일로부터 2년간 융자제한</p>
+                  <div class="page-sub-title02">
+                  <h3 class="title">상품이자율</h3>
+                  </div>
+                  <div class="table-wrap">
+                  <table class="table">
+                    <caption>상품이자율 테이블</caption>
+                    <colgroup>
+                    <col style="width:24%">
+                    <col style="width:auto">
+                    <col style="width:auto">
+                    </colgroup>		
+                    <thead> 
+                    <tr>
+                      <th>이자납부기간</th>
+                      <th>등급정의</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                      <td>1개월 이내(기준이율)</td>
+                      <td>1.01% ~ 1.61%</td>
+                    </tr>
+                    <tr>
+                      <td>1개월 초과 2개월 이내</td>
+                      <td>기준이율에 0.15%P 가산 적용</td>
+                    </tr>		
+                    <tr>
+                      <td>2개월 초과 3개월 이내</td>
+                      <td>기준이율에 0.30%P 가산 적용</td>
+                    </tr>			
+                    <tr>
+                      <td>3개월 초과, 연체이율</td>
+                      <td>10%</td>
+                    </tr>														
+                    </tbody>										
+                  </table>
+                  <p class="table-footnote">
+                    ※ 신용운영자금 이자율은 이자 계산 기간 기산일의 조합원의 신용등급에 따라 차등적용 됨
+                  </p>
+                  </div>  
+                  <div class="page-sub-sub-title">
+                  <h5 class="title">필요서류</h5>
+                  </div>
+                  <ul class="list-bullet" style="
+                    padding: 3rem 0;
+                    border-top: 1px solid #000;
+                    border-bottom: 1px solid #000;
+                  ">
+                  <li>
+                    1. 융자거래약정서
+                    <div class="btn-area">
+                    <button type="button" class="btn-line xsmall search">
+                      미리보기
+                    </button>
+                    <a href="javascript:void(0);" download="" class="btn-line xsmall download">
+                      다운로드
+                    </a>
+                    </div>
+                  </li>
+                  <li>
+                    2. 신용정보동의서 (법인 : 기업용 / 개인사업자 : 기업용, 개인사업대표자용)
+                    <div class="btn-area">
+                    <button type="button" class="btn-line xsmall search">
+                      미리보기
+                    </button>
+                    <a href="javascript:void(0);" download="" class="btn-line xsmall download">
+                      다운로드
+                    </a>
+                    </div>
+                  </li>
+                  <li>3. 법인등기부등본 및 법인인감증명서 (개인사업자 : 사업자등록증, 개인인감증명서)</li>
+                  <li>4. 국세완납증명서(고지분 납부기한 등 연장증명서 포함)</li>
+                  </ul>
+                  <div class="page-sub-title02">
+                  <h3 class="title">자주 하시는 질문</h3>   
+                  </div>
+                  <div class="accFaq-area">
+                  <div class="accFaq-box faq_box active">
+                    <div class="accFaq-title alink">
+                    <i class="label"></i>
+                    <span class="accFaq-txt">조합원에 가입하고 싶어요</span>
+                    <button class="more"></button>
+                    </div>
+                    <div class="accFaq-cont">
+                    <i class="answer"></i><span class="accFaq-txt">가까운 지점에 방문하시면 가입 상담이 가능합니다.
+                    필요 서류는 아래와 같습니다.</span>
+                    <div class="attach">
+                      <ul>
+                      <li>
+                        <span class="txt"><i class="attach-icon"><img src="../asset/images/common/ico_file.svg" alt="첨부파일 아이콘"></i>시용 평가신청서.hwp</span>
+                        <span>
+                        <a href="javascript:void(0);" class="btn-line xsmall preview" role="button">미리보기</a>
+                        <a href="javascript:void(0);" class="btn-line xsmall download" role="button">다운로드</a>
+                        </span>
+                      </li>
+                      <li>
+                        <span class="txt"><i class="attach-icon"><img src="../asset/images/common/ico_file.svg" alt="첨부파일 아이콘"></i>시용 평가신청서.hwp</span>
+                        <span>
+                        <a href="javascript:void(0);" class="btn-line xsmall download" role="button">다운로드</a>
+                        </span>
+                      </li>
+                      </ul>
+                    </div>
+                    </div>
+                  </div>
+                  <div class="accFaq-box faq_box">
+                    <div class="accFaq-title alink">
+                    <i class="label"></i>
+                    <span class="accFaq-txt">대리인이 업무를 진행하려면 어떻게 해야 하나요?</span>
+                    <button class="more"></button>
+                    </div>
+                    <div class="accFaq-cont">
+                    <i class="answer"></i><span class="accFaq-txt">가까운 지점에 방문하시면 가입 상담이 가능합니다.
+                    필요 서류는 아래와 같습니다.<br>fdsdfsdafsafsfs</span>
+                    </div>
+                  </div>
+                  <div class="accFaq-box faq_box">
+                    <div class="accFaq-title alink">
+                    <i class="label"></i>
+                    <span class="accFaq-txt">신용평가를 진행하고 싶어요.</span>
+                    <button class="more"></button>
+                    </div>
+                    <div class="accFaq-cont">
+                    <i class="answer"></i><span class="accFaq-txt">가까운 지점에 방문하시면 가입 상담이 가능합니다.
+                    필요 서류는 아래와 같습니다.<br>fdsdfsdafsafsfs</span>
+                    </div>
+                  </div>                             
+                  </div>
+                  <div class="box-line">
+                  <div class="box-line-img"><img src="../asset/images/sub/ico_location.svg" alt=""></div>
+                  <div class="box-line-txt">
+                    <p class="tit">전문건설공제조합과 함께 사업 안정과 신뢰를 실현하세요.</p>
+                    <p class="txt">지금 바로, 가까운 지점에서 보증 상담을 받아보세요.</p>
+                  </div>
+                  <div class="box-line-right">
+                    <a href="javascript:void(0);" class="btn gray large" role="button">
+                    가까운 지점 찾기
+                    </a>
+                  </div>
+                  </div>  
+                </div>
+                </div>
               </div>
+              <div id="tab_cont02" hidden="true" class="tab-content" role="tabpanel" aria-labelledby="tab-2" >2</div>   
+              <div id="tab_cont03" hidden="true" class="tab-content " role="tabpanel" aria-labelledby="tab-3" >3</div>   
             </div>
-            <div id="tab_cont02" class="tab-content active" role="tabpanel" aria-labelledby="tab-2" >2</div>   
-            <div id="tab_cont03" class="tab-content active" role="tabpanel" aria-labelledby="tab-3" >3</div>   
+            </div>
           </div>
           </div>
-        </div>
-        </div>
       </div>
     </main>
     <footer class="footer">

@@ -50,15 +50,34 @@
           <div class="tab-wrap">
             <div class="tab-inner">
               <div class="tabs tab-underline" id="">
-                <button class="tab active" data-tab="tab1" data-tabnumb="tab01">
+                <button
+                  class="tab active"
+                  role="tab"
+                  id="tab1"
+                  aria-controls="tab01"
+                  aria-selected="true"
+                  data-tab="tab1"
+                  data-tabnumb="tab01">
                   결산현황
                 </button>
-                <button class="" data-tab="tab2" data-tabnumb="tab02">
+                <button
+                  class="tab"
+                  role="tab"
+                  id="tab2"
+                  aria-controls="tab01"
+                  aria-selected="false"
+                  data-tab="tab2"
+                  data-tabnumb="tab02">
                   사업현황 및 실적
                 </button>
               </div>
             </div>
-            <div id="tab01" class="tab-content mx-100p active">
+            <div
+              id="tab01"
+              role="tabpanel"
+              aria-labelledby="tab1"
+              hidden="false"
+              class="tab-content mx-100p active">
               <div class="section-sub02">
                 <div class="section-inner">
                   <div class="box-title">
@@ -574,7 +593,12 @@
                 </div>
               </div>
             </div>
-            <div id="tab02" class="tab-content active mx_100p"></div>
+            <div
+              id="tab02"
+              role="tabpanel"
+              aria-labelledby="tab2"
+              hidden="true"
+              class="tab-content active mx_100p"></div>
           </div>
         </div>
       </div>

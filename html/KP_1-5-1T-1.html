@@ -50,26 +50,46 @@
                   class="tab"
                   data-tab="tab1"
                   data-tabnumb="tab01"
-                  data-url="KP_1-5-1T-0.html">
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="tab01"
+                  id="tab1">
                   채용안내
                 </button>
                 <button
                   class="tab active"
                   data-tab="tab2"
                   data-tabnumb="tab02"
-                  data-url="KP_1-5-1T-1.html">
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="tab02"
+                  id="tab2">
                   채용FAQ
                 </button>
                 <button
                   class="tab"
                   data-tab="tab2"
-                  data-tabnumb="tab02"
-                  data-url="KP_1-5-2T-0.html">
+                  data-tabnumb="tab03"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="tab03"
+                  id="tab3">
                   채용공고
                 </button>
               </div>
             </div>
-            <div id="tab02" class="tab-content active mx-100p">
+            <div
+              id="tab01"
+              role="tabpanel"
+              aria-labelledby="tab1"
+              hidden="true"
+              class="tab-content mx-100p"></div>
+            <div
+              id="tab02"
+              role="tabpanel"
+              aria-labelledby="tab2"
+              hidden="false"
+              class="tab-content active mx-100p">
               <div class="section-sub02 pb0 pt0">
                 <div class="section-inner m0">
                   <div class="visual-pin">
@@ -106,29 +126,80 @@
                       <div
                         class="tab active"
                         data-tab="tab1"
-                        data-tabnumb="tab_1">
+                        data-tabnumb="tab_1"
+                        role="tab"
+                        aria-selected="false"
+                        id="tab1_1"
+                        aria-controls="tab_1">
                         전체
                       </div>
-                      <div class="tab" data-tab="tab2" data-tabnumb="tab_2">
+                      <div
+                        class="tab"
+                        data-tab="tab2"
+                        data-tabnumb="tab_2"
+                        role="tab"
+                        aria-selected="false"
+                        id="tab1_2"
+                        aria-controls="tab_2">
                         지원서작성
                       </div>
-                      <div class="tab" data-tab="tab3" data-tabnumb="tab_3">
+                      <div
+                        class="tab"
+                        data-tab="tab3"
+                        data-tabnumb="tab_3"
+                        role="tab"
+                        aria-selected="false"
+                        id="tab1_3"
+                        aria-controls="tab_3">
                         자격사항
                       </div>
-                      <div class="tab" data-tab="tab4" data-tabnumb="tab_4">
+                      <div
+                        class="tab"
+                        data-tab="tab4"
+                        data-tabnumb="tab_4"
+                        role="tab"
+                        aria-selected="false"
+                        id="tab1_4"
+                        aria-controls="tab_4">
                         서류전형
                       </div>
-                      <div class="tab" data-tab="tab5" data-tabnumb="tab_5">
+                      <div
+                        class="tab"
+                        data-tab="tab5"
+                        data-tabnumb="tab_5"
+                        role="tab"
+                        aria-selected="false"
+                        id="tab1_5"
+                        aria-controls="tab_5">
                         서류반환
                       </div>
-                      <div class="tab" data-tab="tab6" data-tabnumb="tab_6">
+                      <div
+                        class="tab"
+                        data-tab="tab6"
+                        data-tabnumb="tab_6"
+                        role="tab"
+                        aria-selected="false"
+                        id="tab1_6"
+                        aria-controls="tab_6">
                         면접
                       </div>
-                      <div class="tab" data-tab="tab7" data-tabnumb="tab_7">
+                      <div
+                        class="tab"
+                        data-tab="tab7"
+                        data-tabnumb="tab_7"
+                        role="tab"
+                        aria-selected="false"
+                        id="tab1_7"
+                        aria-controls="tab_7">
                         기타
                       </div>
                     </div>
-                    <div id="tab_1" class="tab-content active">
+                    <div
+                      id="tab_1"
+                      role="tabpanel"
+                      aria-labelledby="tab1_1"
+                      hidden="false"
+                      class="tab-content active">
                       <div class="faq_area">
                         <div class="faq_box">
                           <div class="question alink">
@@ -504,32 +575,62 @@
                       </div>
                     </div>
 
-                    <div id="tab_2" class="tab-content">
+                    <div
+                      id="tab_2"
+                      role="tabpanel"
+                      aria-labelledby="tab1_2"
+                      hidden="true"
+                      class="tab-content">
                       <h3>탭 2 내용</h3>
                       <p>여기는 탭 2의 콘텐츠입니다.</p>
                     </div>
 
-                    <div id="tab_3" class="tab-content">
+                    <div
+                      id="tab_3"
+                      role="tabpanel"
+                      aria-labelledby="tab1_3"
+                      hidden="true"
+                      class="tab-content">
                       <h3>탭 3 내용</h3>
                       <p>여기는 탭 3의 콘텐츠입니다.</p>
                     </div>
 
-                    <div id="tab_4" class="tab-content">
+                    <div
+                      id="tab_4"
+                      role="tabpanel"
+                      aria-labelledby="tab1_4"
+                      hidden="true"
+                      class="tab-content">
                       <h3>탭 3 내용</h3>
                       <p>여기는 탭 3의 콘텐츠입니다.</p>
                     </div>
 
-                    <div id="tab_5" class="tab-content">
+                    <div
+                      id="tab_5"
+                      role="tabpanel"
+                      aria-labelledby="tab1_5"
+                      hidden="true"
+                      class="tab-content">
                       <h3>탭 3 내용</h3>
                       <p>여기는 탭 3의 콘텐츠입니다.</p>
                     </div>
 
-                    <div id="tab_6" class="tab-content">
+                    <div
+                      id="tab_6"
+                      role="tabpanel"
+                      aria-labelledby="tab1_6"
+                      hidden="true"
+                      class="tab-content">
                       <h3>탭 3 내용</h3>
                       <p>여기는 탭 3의 콘텐츠입니다.</p>
                     </div>
 
-                    <div id="tab_7" class="tab-content">
+                    <div
+                      id="tab_7"
+                      role="tabpanel"
+                      aria-labelledby="tab1_7"
+                      hidden="true"
+                      class="tab-content">
                       <h3>탭 3 내용</h3>
                       <p>여기는 탭 3의 콘텐츠입니다.</p>
                     </div>
@@ -537,6 +638,12 @@
                 </div>
               </div>
             </div>
+            <div
+              id="tab03"
+              role="tabpanel"
+              aria-labelledby="tab3"
+              hidden="true"
+              class="tab-content mx-100p"></div>
           </div>
         </div>
       </div>

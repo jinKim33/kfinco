@@ -43,6 +43,10 @@
               <div class="tabs tab-underline" id="">
                 <button
                   class="tab active"
+                  role="tab"
+                  id="tab1"
+                  aria-controls="tab01"
+                  aria-selected="true"
                   data-tab="tab1"
                   data-tabnumb="tab01"
                   data-url="KP_1-2-1T-0.html">
@@ -50,6 +54,10 @@
                 </button>
                 <button
                   class="tab"
+                  role="tab"
+                  id="tab2"
+                  aria-controls="tab02"
+                  aria-selected="false"
                   data-tab="tab2"
                   data-tabnumb="tab02"
                   data-url="KP_1-2-2T-0.html">
@@ -57,7 +65,12 @@
                 </button>
               </div>
             </div>
-            <div id="tab01" class="tab-content active mx-100p">
+            <div
+              id="tab01"
+              role="tabpanel"
+              aria-labelledby="tab1"
+              hidden="false"
+              class="tab-content active mx-100p">
               <div class="section-sub02 pb0 pt0">
                 <div class="section-inner m0">
                   <div class="visual-pin">
@@ -325,6 +338,9 @@
                     <div class="tabs tab-text" id="">
                       <button
                         class="tab active"
+                        role="tab"
+                        id="tab1_1"
+                        aria-controls="tab_1"
                         data-tab="tab1"
                         data-tabnumb="tab_1"
                         aria-selected="true">
@@ -332,6 +348,9 @@
                       </button>
                       <button
                         class="tab"
+                        role="tab"
+                        id="tab2_1"
+                        aria-controls="tab_2"
                         aria-selected="false"
                         data-tab="tab2"
                         data-tabnumb="tab_2">
@@ -339,13 +358,21 @@
                       </button>
                       <button
                         class="tab"
+                        role="tab"
+                        id="tab3_1"
+                        aria-controls="tab_3"
                         aria-selected="false"
                         data-tab="tab3"
                         data-tabnumb="tab_3">
                         이사회
                       </button>
                     </div>
-                    <div id="tab_1" class="tab-content active">
+                    <div
+                      id="tab_1"
+                      role="tabpanel"
+                      aria-labelledby="tab1_1"
+                      hidden="false"
+                      class="tab-content active">
                       <div class="wrap-box-line-flex">
                         <div class="box-line-flex">
                           <i class="ico-round-60 people"></i>
@@ -382,7 +409,12 @@
                       </div>
                     </div>
 
-                    <div id="tab_2" class="tab-content">
+                    <div
+                      id="tab_2"
+                      role="tabpanel"
+                      aria-labelledby="tab2_1"
+                      hidden="true"
+                      class="tab-content">
                       <div class="wrap-box-line-flex">
                         <div class="box-line-flex">
                           <i class="ico-round-60 people"></i>
@@ -425,7 +457,12 @@
                       </div>
                     </div>
 
-                    <div id="tab_3" class="tab-content">
+                    <div
+                      id="tab_3"
+                      role="tabpanel"
+                      aria-labelledby="tab3_1"
+                      hidden="true"
+                      class="tab-content">
                       <div class="wrap-box-line-flex">
                         <div class="box-line-flex">
                           <i class="ico-round-60 people"></i>
@@ -517,7 +554,12 @@
               </div>
             </div>
 
-            <div id="tab02" class="tab-content mx_100p">
+            <div
+              id="tab02"
+              role="tabpanel"
+              aria-labelledby="tab2"
+              hidden="true"
+              class="tab-content mx_100p">
               <div class="wrap-visual-sub">
                 <div class="visual-sub-bg">
                   <img

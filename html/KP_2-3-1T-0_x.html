@@ -47,6 +47,10 @@
               <div class="tab-inner">
                 <div class="tabs tab-underline" id="">
                   <button
+                    id="tab1"
+                    role="tab"
+                    aria-controls="tab01"
+                    aria-selected="true"
                     class="tab active"
                     data-tab="tab1"
                     data-tabnumb="tab01"
@@ -54,6 +58,10 @@
                     융자 소개
                   </button>
                   <button
+                    id="tab2"
+                    role="tab"
+                    aria-controls="tab02"
+                    aria-selected="false"
                     class="tab"
                     data-tab="tab2"
                     data-tabnumb="tab02"
@@ -63,7 +71,12 @@
                 </div>
               </div>
 
-              <div id="tab01" class="tab-content mx-100p text-center active">
+              <div
+                id="tab01"
+                aria-labelledby="tab1"
+                hidden="false"
+                role="tabpanel"
+                class="tab-content mx-100p text-center active">
                 <div class="visual-pin">
                   <div class="wrap-visual-sub">
                     <div class="visual-sub-bg">
@@ -88,7 +101,12 @@
                   style="margin: 0 auto" />
               </div>
 
-              <div id="tab02" class="tab-content mx-100p text-center">
+              <div
+                id="tab02"
+                aria-labelledby="tab2"
+                hidden="true"
+                role="tabpanel"
+                class="tab-content mx-100p text-center">
                 <!-- 융자상품
                 <img
                   src="../asset/images/sub/bojeong-temp5.png"

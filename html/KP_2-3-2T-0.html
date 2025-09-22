@@ -65,15 +65,15 @@
         <div class="tab-wrap">
           <div class="tab-inner">
             <div class="tabs tab-underline" id="">
-              <button class="tab" data-tab="tab1" data-tabnumb="tab01">
+              <button class="tab" role="tab" id="tab1" aria-controls="tab01" aria-selected="false"   data-tab="tab1" data-tabnumb="tab01">
                 융자 소개
               </button>
-              <button class="tab active" data-tab="tab2" data-tabnumb="tab02">
+              <button class="tab active" role="tab" id="tab2" aria-controls="tab01" aria-selected="true"   data-tab="tab2" data-tabnumb="tab02">
                 융자상품
               </button>
             </div>
           </div>
-			<div id="tab01" class="tab-content mx-100p">
+			<div id="tab01"  role="tabpanel" aria-labelledby="tab1" hidden="true" class="tab-content mx-100p">
 				<div class="section-sub03 pb0">
 				<div class="section-inner">
 					<div class="page-sub-title">
@@ -169,7 +169,7 @@
 				</div>
 				</div>
 			</div>
-		<div id="tab02" class="tab-content mx-100p active">
+		<div id="tab02" role="tabpanel" aria-labelledby="tab2"  hidden="false" class="tab-content mx-100p active">
 		<div class="section-sub03 pb0">
 			<div class="section-inner">
 			<div class="page-sub-title">
@@ -177,12 +177,12 @@
 			</div>
 			<div class="tab-wrap">
 				<div class="tabs tab-square" role="tablist" aria-label="">
-					<button class="tab active" id="tab-1" aria-selected="true" data-tab="tab1" data-tabnumb="tab_cont01">신용운영자금</button>
-					<button class="tab" id="tab-2" aria-selected="false" data-tab="tab2" data-tabnumb="tab_cont02">담보운영자금</button>
-					<button class="tab" id="tab-3" aria-selected="false" data-tab="tab3" data-tabnumb="tab_cont03">어음할인</button>
+					<button class="tab active" role="tab" aria-controls="tab_cont01" id="tab-1" aria-selected="true" data-tab="tab1" data-tabnumb="tab_cont01">신용운영자금</button>
+					<button class="tab" role="tab" aria-controls="tab_cont02" id="tab-2" aria-selected="false" data-tab="tab2" data-tabnumb="tab_cont02">담보운영자금</button>
+					<button class="tab" role="tab" aria-controls="tab_cont03" id="tab-3" aria-selected="false" data-tab="tab3" data-tabnumb="tab_cont03">어음할인</button>
 				</div>
 				
-				<div id="tab_cont01" class="tab-content active" role="tabpanel" aria-labelledby="tab-1" >
+				<div id="tab_cont01" class="tab-content active" role="tabpanel" aria-labelledby="tab-1" hidden="false">
 					<div class="section-sub03">
 					<div class="section-inner">
 						<div class="page-sub-title02">
@@ -350,8 +350,8 @@
 					</div>
 					</div>
 				</div>
-				<div id="tab_cont02" class="tab-content active" role="tabpanel" aria-labelledby="tab-2" >2</div>   
-				<div id="tab_cont03" class="tab-content active" role="tabpanel" aria-labelledby="tab-3" >3</div>   
+				<div id="tab_cont02" class="tab-content" role="tabpanel" aria-labelledby="tab-2" hidden="true">2</div>   
+				<div id="tab_cont03" class="tab-content" role="tabpanel" aria-labelledby="tab-3" hidden="true">3</div>   
 			</div>
 			</div>
 		</div>

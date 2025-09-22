@@ -44,25 +44,57 @@
         <div class="tab-wrap">
           <div class="tab-inner">
             <div class="tabs tab-underline" id="">
-              <button class="tab" data-tab="tab1" data-tabnumb="tab01">
+              <button
+                class="tab"
+                id="tab1"
+                role="tab"
+                aria-selected="false"
+                aria-controls="tab01"
+                data-tab="tab1"
+                data-tabnumb="tab01">
                 보증소개
               </button>
-              <button class="tab active" data-tab="tab2" data-tabnumb="tab02">
+              <button
+                class="tab active"
+                id="tab2"
+                role="tab"
+                aria-selected="true"
+                aria-controls="tab02"
+                data-tab="tab2"
+                data-tabnumb="tab02">
                 보증상품
               </button>
-              <button class="tab" data-tab="tab3" data-tabnumb="tab03">
+              <button
+                class="tab"
+                id="tab3"
+                role="tab"
+                aria-selected="false"
+                aria-controls="tab03"
+                data-tab="tab3"
+                data-tabnumb="tab03">
                 보증금 청구
               </button>
             </div>
           </div>
-          <div id="tab01" class="tab-content mx-100p text-center" style="">
+          <div
+            id="tab01"
+            role="tabpanel"
+            aria-labelledby="tab1"
+            hidden="true"
+            class="tab-content mx-100p text-center"
+            style="">
             <img
               src="../asset/images/sub/bojeong-temp2.png"
               alt=""
               style="margin: 0 auto" />
           </div>
 
-          <div id="tab02" class="tab-content active mx_100p">
+          <div
+            id="tab02"
+            role="tabpanel"
+            aria-labelledby="tab2"
+            hidden="false"
+            class="tab-content active mx_100p">
             <div class="section-sub">
               <div class="section-inner">
                 <div class="page-sub-title">
@@ -324,7 +356,12 @@
             </div>
           </div>
 
-          <div id="tab03" class="tab-content mx_100p"></div>
+          <div
+            id="tab03"
+            role="tabpanel"
+            aria-labelledby="tab3"
+            hidden="true"
+            class="tab-content mx_100p"></div>
         </div>
       </div>
     </main>

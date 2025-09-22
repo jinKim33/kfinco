@@ -45,18 +45,44 @@
           <div class="tab-wrap">
             <div class="tab-inner">
               <div class="tabs tab-underline" id="">
-                <button class="tab" data-tab="tab1" data-tabnumb="tab01">
+                <button
+                  id="tab1"
+                  role="tab"
+                  aria-controls="tab01"
+                  aria-selected="false"
+                  class="tab"
+                  data-tab="tab1"
+                  data-tabnumb="tab01">
                   공제소개
                 </button>
-                <button class="tab active" data-tab="tab2" data-tabnumb="tab02">
+                <button
+                  id="tab2"
+                  role="tab"
+                  aria-controls="tab01"
+                  aria-selected="true"
+                  class="tab active"
+                  data-tab="tab2"
+                  data-tabnumb="tab02">
                   공제상품
                 </button>
-                <button class="tab" data-tab="tab3" data-tabnumb="tab03">
+                <button
+                  id="tab3"
+                  role="tab"
+                  aria-controls="tab01"
+                  aria-selected="false"
+                  class="tab"
+                  data-tab="tab3"
+                  data-tabnumb="tab03">
                   공제보상
                 </button>
               </div>
             </div>
-            <div id="tab01" class="tab-content active mx-100p">
+            <div
+              id="tab01"
+              role="tabpanel"
+              aria-labelledby="tab1"
+              hidden="true"
+              class="tab-content active mx-100p">
               <div class="visual-pin">
                 <div class="wrap-visual-sub">
                   <div class="visual-sub-bg">
@@ -311,13 +337,23 @@
               </div>
             </div>
 
-            <div id="tab02" class="tab-content mx_100p">
+            <div
+              id="tab02"
+              role="tabpanel"
+              aria-labelledby="tab2"
+              hidden="false"
+              class="tab-content mx_100p">
               <div class="section-sub pb0">
                 <div class="section-inner"></div>
               </div>
             </div>
 
-            <div id="tab03" class="tab-content mx_100p"></div>
+            <div
+              id="tab03"
+              role="tabpanel"
+              aria-labelledby="tab3"
+              hidden="true"
+              class="tab-content mx_100p"></div>
           </div>
         </div>
       </div>

@@ -48,28 +48,54 @@
               <div class="tabs tab-underline" id="">
                 <button
                   class="tab"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="tab01"
                   data-tab="tab1"
                   data-tabnumb="tab01"
-                  data-url="KP_1-5-1T-0.html">
+                  id="tab1">
                   채용안내
                 </button>
                 <button
                   class="tab"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="tab02"
+                  id="tab2"
                   data-tab="tab2"
-                  data-tabnumb="tab02"
-                  data-url="KP_1-5-1T-1.html">
+                  data-tabnumb="tab02">
                   채용FAQ
                 </button>
                 <button
                   class="tab active"
-                  data-tab="tab3"
-                  data-tabnumb="tab03"
-                  data-url="KP_1-5-2T-0.html">
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="tab03"
+                  id="tab3"
+                  data-tab="tab2"
+                  data-tabnumb="tab03">
                   채용공고
                 </button>
               </div>
             </div>
-            <div id="tab03" class="tab-content active mx-100p">
+            <div
+              id="tab01"
+              class="tab-content mx-100p"
+              role="tabpanel"
+              aria-labelledby="tab1"
+              hidden="true"></div>
+            <div
+              id="tab02"
+              class="tab-content mx-100p"
+              role="tabpanel"
+              aria-labelledby="tab2"
+              hidden="true"></div>
+            <div
+              id="tab03"
+              class="tab-content active mx-100p"
+              role="tabpanel"
+              aria-labelledby="tab3"
+              hidden="false">
               <div class="section-sub02 pb0 pt0">
                 <div class="section-inner m0">
                   <div class="visual-pin">
