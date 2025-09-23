@@ -634,34 +634,63 @@
                 <dt><label for="phone">보증서발급일</label></dt>
                 <dd>
                   <!-- input 여러개일 경우-->
-                  <div class="calendar">
-                    <label for="datepicker" class="blind"
-                      >보증서발급일 입력</label
-                    >
-                    <input
-                      type="text"
-                      id="datepicker"
-                      placeholder="날짜 입력"
-                      class="inp-calender" />
-                    <button
-                      type="button"
-                      class="btn-calendar"
-                      aria-label="달력 열기"></button>
+                  <div class="multi-area">
+                    <select
+                      name=""
+                      id=""
+                      style="width: 200px !important"></select>
+                    <div class="multi-calendar">
+                      <div class="calendar">
+                        <label for="datepicker" class="blind"
+                          >보증서발급일 입력</label
+                        >
+                        <input
+                          type="text"
+                          id="datepicker"
+                          placeholder="날짜 입력"
+                          class="inp-calender" />
+                        <button
+                          type="button"
+                          class="btn-calendar"
+                          aria-label="달력 열기"></button>
+                      </div>
+                      <span>-</span>
+                      <div class="calendar">
+                        <label for="datepicker" class="blind"
+                          >보증서발급일 입력</label
+                        >
+                        <input
+                          type="text"
+                          id="datepicker"
+                          placeholder="날짜 입력"
+                          class="inp-calender" />
+                        <button
+                          type="button"
+                          class="btn-calendar"
+                          aria-label="달력 열기"></button>
+                      </div>
+                    </div>
                   </div>
-                  <span>-</span>
-                  <div class="calendar">
-                    <label for="datepicker" class="blind"
-                      >보증서발급일 입력</label
-                    >
+                </dd>
+              </dl>
+              <dl>
+                <dt><label for="phone">보증서발급일</label></dt>
+                <dd>
+                  <!-- input 여러개일 경우-->
+                  <div class="multi-area">
+                    <label for="datepicker" class="blind">구분(전체)</label>
+                    <select name="" id="" style="">
+                      <option value="">선택</option>
+                    </select>
+                    <label for="datepicker" class="blind">구분(전체)</label>
+                    <select name="" id="" style="">
+                      <option value="">선택</option>
+                    </select>
                     <input
                       type="text"
-                      id="datepicker"
-                      placeholder="날짜 입력"
-                      class="inp-calender" />
-                    <button
-                      type="button"
-                      class="btn-calendar"
-                      aria-label="달력 열기"></button>
+                      id="amount"
+                      name="amount"
+                      placeholder="숫자만 입력 (예시: 01012341234)" />
                   </div>
                 </dd>
               </dl>
