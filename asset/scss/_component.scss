@@ -1977,6 +1977,9 @@ component
       p + p {
         margin-top: 1rem;
       }
+      .require {
+        margin-left: 0;
+      }
     }
     .btn-area {
       margin-top: 4rem;
@@ -2521,15 +2524,33 @@ fieldset {
       justify-content: start;
       width: 100%;
       gap: 0.8rem;
+
+      .select-type01 {
+        width: 20rem;
+        flex: none;
+      }
+      .multi-calendar {
+        flex: 1;
+      }
+      &.col4 {
+        > input[type='text'] {
+          width: 25%;
+        }
+      }
+      input[type='text']::placeholder {
+        color: $grayscale08;
+        @include label(400);
+      }
       input[type='text'],
       select {
         flex: 1;
       }
       span {
         align-content: center;
-      }
-      .calendar {
-        flex: 1;
+        @include sub-title02(400);
+        &.txt {
+          @include label(400);
+        }
       }
     }
 
@@ -2538,11 +2559,15 @@ fieldset {
       justify-content: start;
       width: 100%;
       gap: 0.8rem;
-      border: 1px solid $grayscale-line04;
-      .calendar {
-        input[type='text'] {
-          border: 0;
+      span {
+        align-content: center;
+        @include sub-title02(400);
+        &.txt {
+          @include label(400);
         }
+      }
+      .calendar {
+        flex: 1;
       }
     }
 

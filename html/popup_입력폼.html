@@ -592,39 +592,40 @@
             <div class="pop-form-box scroll">
               <dl>
                 <dt>
-                  <label for="phone">보증서 번호</label
+                  <label for="guarantee-prefix">보증서 번호</label
                   ><strong class="require">필수</strong>
                 </dt>
                 <dd>
                   <div class="multi-area">
                     <!-- input 여러개일 경우-->
-                    <label for="email-id" class="blind"
-                      >보증서번호 앞자리 입력</label
-                    >
                     <input
                       type="text"
-                      id="num01"
-                      name="num01"
-                      placeholder="전자보증은 앞16자리 입력" />
+                      id="guarantee-prefix"
+                      name="guarantee-prefix"
+                      placeholder="전자보증은 앞16자리 입력"
+                      required />
                     <span class="txt">-</span>
                     <label for="email-id" class="blind"
                       >보증서번호 뒷자리 입력</label
                     >
-                    <input type="text" id="num02" name="num02" placeholder="" />
+                    <input
+                      type="text"
+                      id="guarantee-suffix"
+                      name="guarantee-suffix"
+                      required />
                     <span class="txt">호</span>
                   </div>
                 </dd>
               </dl>
               <dl>
-                <dt><label for="phone">보증서 번호</label></dt>
+                <dt><label for="num">보증서 번호</label></dt>
                 <dd>
                   <div class="multi-area">
                     <!-- input 여러개일 경우-->
-                    <label for="email-id" class="blind">보증금액</label>
                     <input
                       type="text"
-                      id="amount"
-                      name="amount"
+                      id="num"
+                      name="num"
                       placeholder="숫자만 입력 (예시: 01012341234)" />
                     <span class="txt">원</span>
                   </div>
@@ -635,18 +636,22 @@
                 <dd>
                   <!-- input 여러개일 경우-->
                   <div class="multi-area">
+                    <label for="issue-month" class="blind">월 선택</label>
                     <select
-                      name=""
-                      id=""
-                      style="width: 200px !important"></select>
+                      class="select-type01"
+                      name="issue-month"
+                      id="issue-month"
+                      style="">
+                      <option value="">선택</option>
+                    </select>
                     <div class="multi-calendar">
                       <div class="calendar">
-                        <label for="datepicker" class="blind"
-                          >보증서발급일 입력</label
+                        <label for="month" class="blind"
+                          >보증서발급 시작일 입력</label
                         >
                         <input
                           type="text"
-                          id="datepicker"
+                          id="month"
                           placeholder="날짜 입력"
                           class="inp-calender" />
                         <button
@@ -656,12 +661,12 @@
                       </div>
                       <span>-</span>
                       <div class="calendar">
-                        <label for="datepicker" class="blind"
-                          >보증서발급일 입력</label
+                        <label for="date" class="blind"
+                          >보증서발급 종료일 입력</label
                         >
                         <input
                           type="text"
-                          id="datepicker"
+                          id="date"
                           placeholder="날짜 입력"
                           class="inp-calender" />
                         <button
@@ -677,13 +682,50 @@
                 <dt><label for="phone">보증서발급일</label></dt>
                 <dd>
                   <!-- input 여러개일 경우-->
+                    <div class="multi-calendar">
+                      <div class="calendar">
+                        <label for="month" class="blind"
+                          >보증서발급 시작일 입력</label
+                        >
+                        <input
+                          type="text"
+                          id="month"
+                          placeholder="날짜 입력"
+                          class="inp-calender" />
+                        <button
+                          type="button"
+                          class="btn-calendar"
+                          aria-label="달력 열기"></button>
+                      </div>
+                      <span>-</span>
+                      <div class="calendar">
+                        <label for="date" class="blind"
+                          >보증서발급 종료일 입력</label
+                        >
+                        <input
+                          type="text"
+                          id="date"
+                          placeholder="날짜 입력"
+                          class="inp-calender" />
+                        <button
+                          type="button"
+                          class="btn-calendar"
+                          aria-label="달력 열기"></button>
+                      </div>
+
+                </dd>
+              </dl>
+              <dl>
+                <dt><label for="phone">보증서발급일</label></dt>
+                <dd>
+                  <!-- input 여러개일 경우-->
                   <div class="multi-area">
                     <label for="datepicker" class="blind">구분(전체)</label>
-                    <select name="" id="" style="">
+                    <select name="" id="datepicker01" style="">
                       <option value="">선택</option>
                     </select>
                     <label for="datepicker" class="blind">구분(전체)</label>
-                    <select name="" id="" style="">
+                    <select name="" id="datepicker02" style="">
                       <option value="">선택</option>
                     </select>
                     <input
@@ -691,6 +733,45 @@
                       id="amount"
                       name="amount"
                       placeholder="숫자만 입력 (예시: 01012341234)" />
+                  </div>
+                </dd>
+              </dl>
+              <dl>
+                <dt><label for="contract-num-label">공제계약번호</label></dt>
+                <dd>
+                  <!-- input 여러개일 경우-->
+                  <div
+                    role="group"
+                    aria-labelledby="contract-num-label"
+                    class="multi-area col4">
+                    <input
+                      type="text"
+                      id="contract-num-1"
+                      name="contract-num-1"
+                      aria-label="공제 계약번호 첫 번째 숫자 입력"
+                      maxlength="4"
+                      title="공제 계약번호 첫 번째" />
+                    <span>-</span>
+                    <input
+                      type="text"
+                      id="contract-num-2"
+                      name="contract-num-2"
+                      aria-label="공제 계약번호 두 번째 숫자 입력"
+                      maxlength="4" />
+                    <span>-</span>
+                    <input
+                      type="text"
+                      id="contract-num-3"
+                      name="contract-num-3"
+                      aria-label="공제 계약번호 세 번째 숫자 입력"
+                      maxlength="4" />
+                    <span>-</span>
+                    <input
+                      type="text"
+                      id="contract-num-4"
+                      name="contract-num-4"
+                      aria-label="공제 계약번호 네 번째 숫자 입력"
+                      maxlength="4" />
                   </div>
                 </dd>
               </dl>
