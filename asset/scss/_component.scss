@@ -201,6 +201,14 @@ component
             cover;
         }
       }
+      &.search::before {
+        content: '';
+        display: block;
+        width: 1.8rem;
+        height: 1.8rem;
+        background: url(../images/common/ico_search_white18.svg) no-repeat
+          center / cover;
+      }
     }
   }
   &.small {
