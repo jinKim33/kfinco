@@ -2514,6 +2514,9 @@ fieldset {
       span {
         align-content: center;
       }
+      .calendar {
+        flex: 1;
+      }
     }
 
     select {
