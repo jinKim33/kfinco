@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>조합 > 조합소개 > 일반현황</title>
+    <title>고객지원 > 보증서 발급사실</title>
     <script src="../asset/js/head.js"></script>
   </head>
   <body>
@@ -271,36 +271,278 @@
       style="display: block">
       <div class="popup-container xl">
         <div class="popup-header">
-          <strong class="popup_tit" style="border-bottom: 0"
-            >보증서 발급사실</strong
-          >
-          <img
-            src="../asset/images/sub/temp6.jpg"
-            alt=""
-            style="margin-top: 30px; border-bottom: 2px solid #000" />
+          <strong class="popup_tit">보증서 발급사실 조회</strong>
         </div>
         <div class="popup-body">
-          <img
-            src="../asset/images/sub/temp5.jpg"
-            alt=""
-            style="margin-top: 30px" />
+          <div class="form-write pop-form">
+            <div class="tab-area">
+              <div class="radio-area">
+                <div class="radio-box">
+                  <input type="radio" id="radio01" name="choice" required="" />
+                  <label for="radio01">보증서번호정보(전보증)</label>
+                </div>
+                <div class="radio-box">
+                  <input type="radio" id="radio02" name="choice" />
+                  <label for="radio02">계약서정보(하자보증)</label>
+                </div>
+                <div class="radio-box">
+                  <input type="radio" id="radio03" name="choice" required="" />
+                  <label for="radio03">개별 건설기계보증</label>
+                </div>
+                <div class="radio-box">
+                  <input type="radio" id="radio04" name="choice" />
+                  <label for="radio04">Foreign Currency Guarantee</label>
+                </div>
+              </div>
+            </div>
+
+            <!-- [dev] 보증서번호정보(전보증) 인 경우 -->
+            <div class="pop-form-box">
+              <dl>
+                <dt><label for="num01">보증서 번호</label></dt>
+                <dd>
+                  <div class="multi-area">
+                    <!-- input 여러개일 경우-->
+                    <label for="num01" class="blind"
+                      >보증서번호 앞자리 입력</label
+                    >
+                    <input
+                      type="text"
+                      id="num01"
+                      name="num01"
+                      placeholder="전자보증은 앞16자리 입력" />
+                    <span class="txt">-</span>
+                    <label for="num02" class="blind"
+                      >보증서번호 뒷자리 입력</label
+                    >
+                    <input type="text" id="num02" name="num02" placeholder="" />
+                    <span class="txt">호</span>
+                  </div>
+                </dd>
+              </dl>
+              <dl>
+                <dt><label for="amount">보증금액</label></dt>
+                <dd>
+                  <div class="multi-area">
+                    <!-- input 여러개일 경우-->
+                    <label for="amount" class="blind">보증금액 입력</label>
+                    <input
+                      type="text"
+                      id="amount"
+                      name="amount"
+                      placeholder="숫자만 입력 (예시: 01012341234)" />
+                    <span class="txt">원</span>
+                  </div>
+                </dd>
+              </dl>
+              <dl>
+                <dt><label for="datepicker">보증서발급일</label></dt>
+                <dd>
+                  <div class="multi-area">
+                    <!-- input 여러개일 경우-->
+                    <div class="calendar">
+                      <label for="datepicker" class="blind"
+                        >보증서발급일 입력</label
+                      >
+                      <input
+                        type="text"
+                        id="datepicker"
+                        placeholder="날짜 입력"
+                        class="inp-calender" />
+                      <button
+                        type="button"
+                        class="btn-calendar"
+                        aria-label="달력 열기"></button>
+                    </div>
+                  </div>
+                </dd>
+              </dl>
+            </div>
+            <!-- // [dev] 보증서번호정보(전보증) 인 경우 -->
+
+            <!-- [dev] 계약서정보(하자보증) 인 경우 -->
+            <div class="pop-form-box">
+              <dl>
+                <dt><label for="amount02">계약금액</label></dt>
+                <dd>
+                  <div class="multi-area">
+                    <!-- input 여러개일 경우-->
+                    <label for="amount02" class="blind"
+                      >계약금액 숫자만 입력</label
+                    >
+                    <input
+                      type="text"
+                      id="amount02"
+                      name="amount02"
+                      placeholder="숫자만 입력 (예시: 01012341234)" />
+                    <span class="txt">원</span>
+                  </div>
+                </dd>
+              </dl>
+              <dl>
+                <dt><label for="amount03">보증금액</label></dt>
+                <dd>
+                  <div class="multi-area">
+                    <!-- input 여러개일 경우-->
+                    <label for="amount03" class="blind">보증금액</label>
+                    <input
+                      type="text"
+                      id="amount03"
+                      name="amount03"
+                      placeholder="숫자만 입력 (예시: 01012341234)" />
+                    <span class="txt">원</span>
+                  </div>
+                </dd>
+              </dl>
+              <dl>
+                <dt><label for="datepicker02">보증기간</label></dt>
+                <dd>
+                  <div class="multi-area">
+                    <!-- input 여러개일 경우-->
+                    <div class="calendar">
+                      <label for="datepicker02" class="blind"
+                        >보증서발급일 입력</label
+                      >
+                      <input
+                        type="text"
+                        id="datepicker02"
+                        placeholder="날짜 입력"
+                        class="inp-calender" />
+                      <button
+                        type="button"
+                        class="btn-calendar"
+                        aria-label="달력 열기"></button>
+                    </div>
+                  </div>
+                </dd>
+              </dl>
+              <dl>
+                <dt><label for="name">채권자명</label></dt>
+                <dd>
+                  <div class="multi-area">
+                    <!-- input 여러개일 경우-->
+                    <label for="name" class="blind">채권자명 입력</label>
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      placeholder="(주) 또는 주식회사 생략" />
+                  </div>
+                </dd>
+              </dl>
+            </div>
+            <!-- // [dev] 계약서정보(하자보증) 인 경우 -->
+
+            <!-- [dev] 개별 건설기계보증 인 경우 -->
+            <div class="pop-form-box">
+              <dl>
+                <dt><label for="num03">보증서 번호</label></dt>
+                <dd>
+                  <div class="multi-area">
+                    <!-- input 여러개일 경우-->
+                    <label for="num03" class="blind"
+                      >보증서번호 앞자리 입력</label
+                    >
+                    <input
+                      type="text"
+                      id="num03"
+                      name="num03"
+                      placeholder="전자보증은 앞16자리 입력" />
+                    <span class="txt">-</span>
+                    <label for="num04" class="blind"
+                      >보증서번호 뒷자리 입력</label
+                    >
+                    <input type="text" id="num04" name="num04" placeholder="" />
+                    <span class="txt">호</span>
+                  </div>
+                </dd>
+              </dl>
+              <dl>
+                <dt><label for="amount">차량등록번호</label></dt>
+                <dd>
+                  <div class="multi-area">
+                    <!-- input 여러개일 경우-->
+                    <label for="carnum" class="blind">차량등록번호 입력</label>
+                    <input
+                      type="text"
+                      id="carnum"
+                      name="carnum"
+                      placeholder="예시: 서울01가1234" />
+                    <span class="txt">원</span>
+                  </div>
+                </dd>
+              </dl>
+            </div>
+            <!-- // [dev] 개별 건설기계보증 인 경우 -->
+
+            <!-- [dev] Foreign Currency Guarantee 인 경우 -->
+            <div class="pop-form-box">
+              <dl>
+                <dt><label for="num05">Guarantee No</label></dt>
+                <dd>
+                  <div class="multi-area">
+                    <!-- input 여러개일 경우-->
+                    <label for="num05" class="blind"
+                      >Guarantee No 앞자리 입력</label
+                    >
+                    <input
+                      type="text"
+                      id="date"
+                      name="num05"
+                      placeholder="전자보증은 앞16자리 입력" />
+                    <span class="txt">-</span>
+                    <label for="num06" class="blind"
+                      >Guarantee No 뒷자리 입력</label
+                    >
+                    <input type="text" id="num06" name="num06" placeholder="" />
+                    <span class="txt">호</span>
+                  </div>
+                </dd>
+              </dl>
+              <dl>
+                <dt><label for="datepicker03">Date of issuance</label></dt>
+                <dd>
+                  <div class="multi-area">
+                    <!-- input 여러개일 경우-->
+                    <div class="calendar">
+                      <label for="datepicker03" class="blind"
+                        >보증서발급일 입력</label
+                      >
+                      <input
+                        type="text"
+                        id="datepicker03"
+                        placeholder="날짜 입력"
+                        class="inp-calender" />
+                      <button
+                        type="button"
+                        class="btn-calendar"
+                        aria-label="달력 열기"></button>
+                    </div>
+                  </div>
+                </dd>
+              </dl>
+            </div>
+            <!-- // [dev] Foreign Currency Guarantee 인 경우 -->
+
+            <div class="reference">
+              <div>
+                ※ 감액보증서의 경우, 상기 보증서발급사실 조회에서 확인이 되지
+                않으므로, 해당 보증서 발급지점으로 문의주시거나,<br />
+                보증서 하단의 기재된 QR코드를 통해 확인해 주시기 바랍니다.
+              </div>
+            </div>
+          </div>
         </div>
         <div class="popup_footer">
           <div class="btn-area text-center">
-            <a
-              href="javascript:void(0);"
-              class="btn primary large"
-              role="button">
-              조회
-            </a>
+            <button class="btn primary large">조회</button>
           </div>
-          <a
-            href="javascript:void(0);"
+          <button
             class="modal_off"
             tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_01');"
-            ><span class="blind">닫기</span></a
-          >
+            onclick="layerPopupFn.closeFn('layer_popup_01');">
+            <span class="blind">닫기</span>
+          </button>
         </div>
       </div>
       <!-- popup_container 영역 종료 -->

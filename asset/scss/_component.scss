@@ -1171,6 +1171,20 @@ component
       @include label(600);
       margin-right: 5.5rem;
     }
+    &.type02 {
+      th {
+        background-color: $grayscale06;
+      }
+      th,
+      td {
+        @include body2(400);
+        padding: 1.6rem 2.4rem;
+        text-align: left;
+        &.al-c {
+          text-align: center;
+        }
+      }
+    }
   }
   .table-footnote {
     @include body2();

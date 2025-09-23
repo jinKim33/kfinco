@@ -646,9 +646,11 @@
 }
 
 .section {
-  &.pin {
+  .section-main {
     height: 100vh;
-    overflow: hidden;
+    .section_inner {
+      padding: 20rem 0;
+    }
   }
 }
 
