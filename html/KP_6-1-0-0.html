@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>고객지원 > 자주하는 질문</title>
+    <title>검색 > 통합 검색</title>
     <script src="../asset/js/head.js"></script>
   </head>
   <body>
@@ -16,7 +16,7 @@
             <div class="title-area">
               <div class="page-title">
                 <i class="ico-page-tag"></i>
-                <h2 class="title">자주하는 질문</h2>
+                <h2 class="title">통합검색</h2>
               </div>
               <nav aria-label="breadcrumb">
                 <ol class="breadcrumb">
@@ -27,143 +27,115 @@
                   </li>
                   <li class="breadcrumb-item depth-2">
                     <a href="javascript:void(0);" class="link-bread"
-                      >고객지원</a
+                      >홍보센터</a
                     >
                   </li>
                   <li
                     class="breadcrumb-item depth-3 active"
                     aria-current="page">
-                    자주하는 질문
+                    <a href="javascript:void(0);" class="link-bread"
+                      >홍보영상</a
+                    >
                   </li>
                 </ol>
               </nav>
             </div>
           </div>
         </div>
+        <div class="box-search">
+          <fieldset>
+            <legend class="blind">질문검색</legend>
+            <div class="finco-input-box">
+              <label for="search-input" class="blind">검색하기</label>
+              <input
+                id="search-input"
+                type="text"
+                placeholder="검색어를 입력하세요"
+                class="finco-input" />
+              <button
+                type="button"
+                class="btn-clear"
+                aria-label="검색어 삭제"></button>
+              <button
+                type="button"
+                class="btn-search"
+                aria-label="검색"></button>
+            </div>
+          </fieldset>
+        </div>
+        <!-- 검색결과 없을 때 -->
+        <div class="search-result">
+          <strong>검색 결과가 없습니다.</strong>
+          <p class="search-txt">
+            필요한 정보가 있으시다면
+            <a href="KP_5-1-1-0.html" class="search-link">상담/문의</a>를
+            이용해주세요.
+          </p>
+        </div>
+        <!--// 검색결과 없을 때 -->
         <div class="section-sub02">
           <div class="section-inner">
-            <div class="box-search">
-              <fieldset>
-                <legend class="blind">질문검색</legend>
-                <div class="finco-input-box">
-                  <label for="search-input" class="blind">검색하기</label>
-                  <input
-                    id="search-input"
-                    type="text"
-                    placeholder="검색어를 입력하세요"
-                    class="finco-input" />
-                  <button
-                    type="button"
-                    class="btn-clear"
-                    aria-label="검색어 삭제"></button>
-                  <button
-                    type="button"
-                    class="btn-search"
-                    aria-label="검색"></button>
-                </div>
-              </fieldset>
-            </div>
-            <div class="tab-wrap mt80">
+            <div class="tab-wrap">
               <div class="tabs tab-round" id="">
                 <div
+                  role="tab"
                   id="tab1"
                   aria-controls="tab_1"
                   aria-selected="true"
-                  role="tab"
                   class="tab active"
                   data-tab="tab1"
                   data-tabnumb="tab_1">
                   전체
                 </div>
                 <div
+                  role="tab"
                   id="tab2"
                   aria-controls="tab_2"
                   aria-selected="false"
-                  role="tab"
                   class="tab"
                   data-tab="tab2"
                   data-tabnumb="tab_2">
-                  가입/출자
+                  조합안내(1건)
                 </div>
                 <div
+                  role="tab"
                   id="tab3"
                   aria-controls="tab_3"
                   aria-selected="false"
-                  role="tab"
                   class="tab"
                   data-tab="tab3"
                   data-tabnumb="tab_3">
-                  보증
+                  사업소개(11건)
                 </div>
                 <div
+                  role="tab"
                   id="tab4"
                   aria-controls="tab_4"
                   aria-selected="false"
-                  role="tab"
                   class="tab"
                   data-tab="tab4"
                   data-tabnumb="tab_4">
-                  보증
+                  경영공시(2건)
                 </div>
                 <div
+                  role="tab"
                   id="tab5"
                   aria-controls="tab_5"
                   aria-selected="false"
-                  role="tab"
                   class="tab"
                   data-tab="tab5"
                   data-tabnumb="tab_5">
-                  건설기계
+                  홍보센터(1건)
                 </div>
                 <div
+                  role="tab"
                   id="tab6"
                   aria-controls="tab_6"
                   aria-selected="false"
-                  role="tab"
                   class="tab"
                   data-tab="tab6"
                   data-tabnumb="tab_6">
-                  융자
-                </div>
-                <div
-                  id="tab7"
-                  aria-controls="tab_7"
-                  aria-selected="false"
-                  role="tab"
-                  class="tab"
-                  data-tab="tab7"
-                  data-tabnumb="tab_7">
-                  공제
-                </div>
-                <div
-                  id="tab8"
-                  aria-controls="tab_8"
-                  aria-selected="false"
-                  role="tab"
-                  class="tab"
-                  data-tab="tab8"
-                  data-tabnumb="tab_8">
-                  보상
-                </div>
-                <div
-                  id="tab9"
-                  aria-controls="tab_9"
-                  aria-selected="false"
-                  role="tab"
-                  class="tab"
-                  data-tab="tab9"
-                  data-tabnumb="tab_9">
-                  전산(모바일앱)
-                </div>
-                <div
-                  id="tab10"
-                  aria-controls="tab_10"
-                  aria-selected="false"
-                  role="tab"
-                  class="tab"
-                  data-tab="tab10"
-                  data-tabnumb="tab_10">
-                  기타
+                  고객센터(1건)
                 </div>
               </div>
               <div
@@ -172,37 +144,196 @@
                 aria-labelledby="tab1"
                 hidden="false"
                 class="tab-content active">
-                <div class="page_navi">
-                  <ul>
-                    <li class="first">
-                      <a href="/"><span class="blind">처음페이지</span></a>
-                    </li>
-                    <li class="prev">
-                      <a href="/"><span class="blind">이전페이지</span></a>
-                    </li>
-                    <li><a href="/" class="on">1</a></li>
-                    <li><a href="/">2</a></li>
-                    <li><a href="/">3</a></li>
-                    <li><a href="/">4</a></li>
-                    <li><a href="/">5</a></li>
-                    <li class="next">
-                      <a href="/"><span class="blind">다음페이지</span></a>
-                    </li>
-                    <li class="last">
-                      <a href="/"><span class="blind">마지막페이지</span></a>
-                    </li>
-                  </ul>
+                <div class="search-box">
+                  <div class="search-title">
+                    <div class="page-sub-title02">
+                      <h3 class="title">
+                        조합안내 <span class="small">(1건)</span>
+                      </h3>
+                    </div>
+                  </div>
+                  <div class="search-cont">
+                    <div class="search-link">조합소개</div>
+                    <p class="search-txt">
+                      조합원은 건설산업기본법에 의하여 전문건설업(기계설비공사업
+                      제외)을 등록하고 조합에 업종별 자본금 기준금액의 20%
+                      이상을 출자한 자이어야 합니다.
+                    </p>
+                    <div class="search-category">
+                      <span class="category-item">홈</span>
+                      <span class="category-item">조합안내</span>
+                      <span class="category-item">조합소개</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="search-box">
+                  <div class="search-title">
+                    <div class="page-sub-title02">
+                      <h3 class="title">
+                        사업소개 <span class="small">(1건)</span>
+                      </h3>
+                    </div>
+                  </div>
+                  <div class="search-cont">
+                    <div class="serach-sub-title">조합소개</div>
+                    <p class="search-txt">
+                      조합원은 건설산업기본법에 의하여 전문건설업(기계설비공사업
+                      제외)을 등록하고 조합에 업종별 자본금 기준금액의 20%
+                      이상을 출자한 자이어야 합니다.
+                    </p>
+                    <div class="search-category">
+                      <span class="category-item">홈</span>
+                      <span class="category-item">조합안내</span>
+                      <span class="category-item">조합소개</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="search-box">
+                  <div class="search-title">
+                    <div class="page-sub-title02">
+                      <h3 class="title">
+                        고객센터 <span class="small">(1건)</span>
+                      </h3>
+                    </div>
+                  </div>
+                  <div class="search-cont">
+                    <div class="search-link">조합소개</div>
+                    <p class="search-txt">
+                      조합원은 건설산업기본법에 의하여 전문건설업(기계설비공사업
+                      제외)을 등록하고 조합에 업종별 자본금 기준금액의 20%
+                      이상을 출자한 자이어야 합니다.
+                    </p>
+                    <p class="search-date">2025. 08. 12</p>
+                    <div class="search-category">
+                      <span class="category-item">홈</span>
+                      <span class="category-item">조합안내</span>
+                      <span class="category-item">조합소개</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="search-result border-none">
+                  <strong
+                    ><span class="point">청구서</span> 에 대한 검색 결과가
+                    없습니다</strong
+                  >
                 </div>
               </div>
-
               <div
                 id="tab_2"
                 role="tabpanel"
                 aria-labelledby="tab2"
                 hidden="true"
                 class="tab-content">
-                <h3>탭 2 내용</h3>
-                <p>여기는 탭 2의 콘텐츠입니다.</p>
+                <h3 class="blind">전체 공지사항</h3>
+                <ul class="list-qna">
+                  <li>
+                    <span class="order-num">197</span>
+                    <a href="javascript:void(0);" class="link-qna">
+                      <div class="wrap-list-title">
+                        <strong class="title"
+                          >2025년 하반기 신입직원 채용 공고</strong
+                        >
+                        <span class="sub-txt">2025-07-28</span>
+                      </div>
+                    </a>
+                    <div class="assistance">
+                      <a
+                        href="javascript:void(0);"
+                        class="download-doc"
+                        aria-label="문서 다운로드 버튼"></a>
+                    </div>
+                  </li>
+
+                  <li>
+                    <span class="order-num">197</span>
+                    <a href="javascript:void(0);" class="link-qna">
+                      <div class="wrap-list-title">
+                        <strong class="title"
+                          >2025년 하반기 신입직원 채용 공고</strong
+                        >
+                        <span class="sub-txt">2025-07-28</span>
+                      </div>
+                    </a>
+                    <div class="assistance">
+                      <a
+                        href="javascript:void(0);"
+                        class="download-doc"
+                        aria-label="문서 다운로드 버튼"></a>
+                    </div>
+                  </li>
+
+                  <li>
+                    <span class="order-num">197</span>
+                    <a href="javascript:void(0);" class="link-qna">
+                      <div class="wrap-list-title">
+                        <strong class="title"
+                          >2025년 하반기 신입직원 채용 공고</strong
+                        >
+                        <span class="sub-txt">2025-07-28</span>
+                      </div>
+                    </a>
+                    <div class="assistance">
+                      <a
+                        href="javascript:void(0);"
+                        class="download-doc"
+                        aria-label="문서 다운로드 버튼"></a>
+                    </div>
+                  </li>
+
+                  <li>
+                    <span class="order-num">197</span>
+                    <a href="javascript:void(0);" class="link-qna">
+                      <div class="wrap-list-title">
+                        <strong class="title"
+                          >2025년 하반기 신입직원 채용 공고</strong
+                        >
+                        <span class="sub-txt">2025-07-28</span>
+                      </div>
+                    </a>
+                    <div class="assistance">
+                      <a
+                        href="javascript:void(0);"
+                        class="download-doc"
+                        aria-label="문서 다운로드 버튼"></a>
+                    </div>
+                  </li>
+
+                  <li>
+                    <span class="order-num">197</span>
+                    <a href="javascript:void(0);" class="link-qna">
+                      <div class="wrap-list-title">
+                        <strong class="title"
+                          >2025년 하반기 신입직원 채용 공고</strong
+                        >
+                        <span class="sub-txt">2025-07-28</span>
+                      </div>
+                    </a>
+                    <div class="assistance">
+                      <a
+                        href="javascript:void(0);"
+                        class="download-doc"
+                        aria-label="문서 다운로드 버튼"></a>
+                    </div>
+                  </li>
+
+                  <li class="disabled">
+                    <span class="order-num">197</span>
+                    <a href="javascript:void(0);" class="link-qna">
+                      <div class="wrap-list-title">
+                        <strong class="title"
+                          >2025년 하반기 신입직원 채용 공고</strong
+                        >
+                        <span class="sub-txt">2025-07-28</span>
+                      </div>
+                    </a>
+                    <div class="assistance">
+                      <a
+                        href="javascript:void(0);"
+                        class="download-doc"
+                        aria-label="문서 다운로드 버튼"></a>
+                    </div>
+                  </li>
+                </ul>
               </div>
 
               <div
@@ -211,8 +342,45 @@
                 aria-labelledby="tab3"
                 hidden="true"
                 class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
+                <h3 class="blind">조합소식 공지사항</h3>
+                <ul class="list-qna">
+                  <li>
+                    <span class="order-num">197</span>
+                    <a href="javascript:void(0);" class="link-qna">
+                      <div class="wrap-list-title">
+                        <strong class="title"
+                          >다이렉트 보증 서비스 도입 안내</strong
+                        >
+                        <span class="sub-txt">2025-07-28</span>
+                      </div>
+                    </a>
+                    <div class="assistance">
+                      <a
+                        href="javascript:void(0);"
+                        class="download-doc"
+                        aria-label="문서 다운로드 버튼">
+                      </a>
+                    </div>
+                  </li>
+                  <li class="disabled">
+                    <span class="order-num">197</span>
+                    <a href="javascript:void(0);" class="link-qna">
+                      <div class="wrap-list-title">
+                        <strong class="title"
+                          >보이스피싱 및 개인정보유출 주의 안내</strong
+                        >
+                        <span class="sub-txt">2025-07-28</span>
+                      </div>
+                    </a>
+                    <div class="assistance">
+                      <a
+                        href="javascript:void(0);"
+                        class="download-doc"
+                        aria-label="문서 다운로드 버튼">
+                      </a>
+                    </div>
+                  </li>
+                </ul>
               </div>
 
               <div
@@ -221,8 +389,45 @@
                 aria-labelledby="tab4"
                 hidden="true"
                 class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
+                <h3 class="blind">건설소식 공지사항</h3>
+                <ul class="list-qna">
+                  <li>
+                    <span class="order-num">197</span>
+                    <a href="javascript:void(0);" class="link-qna">
+                      <div class="wrap-list-title">
+                        <strong class="title"
+                          >2025년 하반기 신입직원 채용 공고</strong
+                        >
+                        <span class="sub-txt">2025-07-28</span>
+                      </div>
+                    </a>
+                    <div class="assistance">
+                      <a
+                        href="javascript:void(0);"
+                        class="download-doc"
+                        aria-label="문서 다운로드 버튼">
+                      </a>
+                    </div>
+                  </li>
+                  <li class="disabled">
+                    <span class="order-num">197</span>
+                    <a href="javascript:void(0);" class="link-qna">
+                      <div class="wrap-list-title">
+                        <strong class="title"
+                          >2025년 하반기 신입직원 채용 공고</strong
+                        >
+                        <span class="sub-txt">2025-07-28</span>
+                      </div>
+                    </a>
+                    <div class="assistance">
+                      <a
+                        href="javascript:void(0);"
+                        class="download-doc"
+                        aria-label="문서 다운로드 버튼">
+                      </a>
+                    </div>
+                  </li>
+                </ul>
               </div>
 
               <div
@@ -231,8 +436,45 @@
                 aria-labelledby="tab5"
                 hidden="true"
                 class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
+                <h3 class="blind">입찰공고 공지사항</h3>
+                <ul class="list-qna">
+                  <li>
+                    <span class="order-num">197</span>
+                    <a href="javascript:void(0);" class="link-qna">
+                      <div class="wrap-list-title">
+                        <strong class="title"
+                          >2025년 하반기 신입직원 채용 공고</strong
+                        >
+                        <span class="sub-txt">2025-07-28</span>
+                      </div>
+                    </a>
+                    <div class="assistance">
+                      <a
+                        href="javascript:void(0);"
+                        class="download-doc"
+                        aria-label="문서 다운로드 버튼">
+                      </a>
+                    </div>
+                  </li>
+                  <li class="disabled">
+                    <span class="order-num">197</span>
+                    <a href="javascript:void(0);" class="link-qna">
+                      <div class="wrap-list-title">
+                        <strong class="title"
+                          >2025년 하반기 신입직원 채용 공고</strong
+                        >
+                        <span class="sub-txt">2025-07-28</span>
+                      </div>
+                    </a>
+                    <div class="assistance">
+                      <a
+                        href="javascript:void(0);"
+                        class="download-doc"
+                        aria-label="문서 다운로드 버튼">
+                      </a>
+                    </div>
+                  </li>
+                </ul>
               </div>
 
               <div
@@ -241,7 +483,7 @@
                 aria-labelledby="tab6"
                 hidden="true"
                 class="tab-content">
-                <h3>탭 3 내용</h3>
+                <h3 class="blind">탭 3 내용</h3>
                 <p>여기는 탭 3의 콘텐츠입니다.</p>
               </div>
 
@@ -251,31 +493,13 @@
                 aria-labelledby="tab7"
                 hidden="true"
                 class="tab-content">
-                <h3>탭 3 내용</h3>
+                <h3 class="blind">탭 3 내용</h3>
                 <p>여기는 탭 3의 콘텐츠입니다.</p>
               </div>
               <div
                 id="tab_8"
                 role="tabpanel"
                 aria-labelledby="tab8"
-                hidden="true"
-                class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
-              </div>
-              <div
-                id="tab_9"
-                role="tabpanel"
-                aria-labelledby="tab9"
-                hidden="true"
-                class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
-              </div>
-              <div
-                id="tab_10"
-                role="tabpanel"
-                aria-labelledby="tab10"
                 hidden="true"
                 class="tab-content">
                 <h3>탭 3 내용</h3>
@@ -411,37 +635,52 @@
     <!-- top 메뉴 -->
     <a href="#top" class="btn-top"></a>
     <!-- // top 메뉴 -->
+
     <!-- 팝업 시작 -->
     <div
       id="layer_popup_01"
-      class="popup-box dimmed"
+      class="popup-box dimmed modal"
       tabindex="0"
       style="display: none">
       <div class="popup-container xl">
         <div class="popup-header">
-          <strong class="popup_tit" style="border-bottom: 0"
-            >보증서 발급사실</strong
-          >
-          <img
-            src="../asset/images/sub/temp6.jpg"
-            alt=""
-            style="margin-top: 30px; border-bottom: 2px solid #000" />
+          <strong class="popup_tit">K-FINCO 홍보영상</strong>
         </div>
         <div class="popup-body">
-          <img
-            src="../asset/images/sub/temp5.jpg"
-            alt=""
-            style="margin-top: 30px" />
+          <!-- 영상 테스트 용 -->
+          <div
+            style="
+              margin-top: 3.2rem;
+              background-color: #ffffff;
+              width: 100%;
+              height: auto;
+              display: flex;
+              justify-content: center;
+            "
+            data-vjs-player>
+            <video
+              autoplay
+              muted
+              id="my-video"
+              class="video-js"
+              controls
+              preload="auto"
+              data-setup="{}">
+              <source src="../asset/mv/visual_video.mp4" type="video/mp4" />
+
+              <p class="vjs-no-js">
+                To view this video please enable JavaScript, and consider
+                upgrading to a web browser that
+                <a
+                  href="https://videojs.com/html5-video-support/"
+                  target="_blank"
+                  >supports HTML5 video</a
+                >
+              </p>
+            </video>
+          </div>
         </div>
         <div class="popup_footer">
-          <div class="btn-area text-center">
-            <a
-              href="javascript:void(0);"
-              class="btn primary large"
-              role="button">
-              조회
-            </a>
-          </div>
           <a
             href="javascript:void(0);"
             class="modal_off"
@@ -457,10 +696,17 @@
 
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+
     <script>
-      document.querySelector('.item-issued').addEventListener('click', () => {
-        document.getElementById('layer_popup_01').style.display = 'block';
-      });
+      function openVideo() {
+        const popupBody = document.querySelector('.popup_container');
+        const popup = document.getElementById('layer_popup_01');
+
+        if (popup) {
+          popup.style.display = 'block'; // show()
+          document.body.style.overflow = 'hidden';
+        }
+      }
     </script>
   </body>
 </html>

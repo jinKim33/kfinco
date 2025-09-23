@@ -86,3 +86,57 @@
     }
   }
 }
+
+/*통합검색*/
+.search-box {
+  & + & {
+    margin-top: 10rem;
+  }
+  .search-title {
+    padding-bottom: 3.2rem;
+    border-bottom: 1px solid $black;
+    .small {
+      @include sub-title02(400);
+    }
+  }
+  .search-cont {
+    padding: 4rem 0;
+    border-bottom: 1px solid $grayscale-line03;
+    .search-link {
+      color: $primary;
+      text-decoration: underline;
+      @include sub-title02(700);
+    }
+    .serach-sub-title {
+      @include sub-title02(700);
+    }
+    .search-txt {
+      margin-top: 3.2rem;
+    }
+    .search-date {
+      margin-top: 2rem;
+      color: $grayscale05;
+      font-weight: 700;
+    }
+    .search-category {
+      margin-top: 3.2rem;
+      color: $grayscale05;
+      .category-item {
+        position: relative;
+        padding-right: 2.2rem;
+        &:after {
+          width: 0.8rem;
+          height: 0.8rem;
+          border-right: 1px solid $grayscale05;
+          border-top: 1px solid $grayscale05;
+          content: '';
+          display: block;
+          position: absolute;
+          top: 50%;
+          right: 0.8rem;
+          transform: translateY(-50%) rotate(45deg);
+        }
+      }
+    }
+  }
+}
