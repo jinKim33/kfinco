@@ -112,6 +112,12 @@
     }
     .search-txt {
       margin-top: 3.2rem;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      word-break: break-word;
     }
     .search-date {
       margin-top: 2rem;
