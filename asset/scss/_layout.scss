@@ -410,6 +410,11 @@ footer {
 .container {
   margin: 0 auto;
 }
+/*기본 중앙정렬 박스 */
+.inner-box {
+  max-width: $desktop;
+  margin: 0 auto;
+}
 
 /*section - 메인*/
 .section-main {
