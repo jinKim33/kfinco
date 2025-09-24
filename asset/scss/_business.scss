@@ -116,6 +116,32 @@
 .box-blue {
   padding: 6rem;
   background: $bluesky01;
+  .group-flex {
+    display: flex;
+    align-items: center;
+    .info-title {
+      @include label(600);
+      position: relative;
+      &::after {
+        content: '';
+        display: inline-block;
+        height: 1.6rem;
+        width: 0.1rem;
+        background-color: $grayscale-line04;
+        margin-left: 1.6rem;
+        margin-right: 1.6rem;
+      }
+    }
+    .wrap-info-txt {
+      .txt {
+        @include body1;
+      }
+    }
+    .btn-area {
+      margin-left: auto;
+    }
+  }
+
   &.summary {
     margin-top: 6rem;
     ul {
@@ -232,6 +258,7 @@
 .step {
   ul {
     display: flex;
+    justify-content: center;
     gap: 7.6rem;
     .step-item {
       position: relative;
@@ -283,6 +310,9 @@
             color: $grayscale05;
             @include body2;
             text-align: center;
+          }
+          &::after {
+            right: -6.4rem;
           }
         }
       }
@@ -576,5 +606,49 @@
 
 .btn {
   &.goto {
+  }
+}
+
+/* 테이블 내 바로가기 버튼 - KP_2-6-2T-0 */
+.table-wrap {
+  .table {
+    &.gray {
+      background-color: $grayscale06;
+    }
+  }
+  .btn-go-direct {
+    margin-left: 0.8rem;
+  }
+  td {
+    .refer {
+      margin-top: 1.6rem;
+      color: $grayscale05;
+    }
+  }
+}
+
+.btn-go-direct {
+  display: inline-block;
+  width: 2.4rem;
+  height: 2.4rem;
+  background: url(../images/common/ico_go_direct.svg) no-repeat center / cover;
+}
+
+.swiper-coronation {
+  overflow: hidden;
+  .txt {
+    @include body1;
+    display: block;
+    text-align: center;
+    margin-top: 1rem;
+  }
+  .swiper-pagination {
+    position: relative;
+    margin-top: 4rem;
+    height: 0.3rem;
+    background-color: $grayscale-line03;
+    .swiper-pagination-progressbar-fill {
+      background-color: $black;
+    }
   }
 }

@@ -526,3 +526,28 @@
     }
   }
 }
+
+.branch-info {
+  .branch-row {
+    display: flex;
+    gap: 14rem;
+    padding: 3.6rem 0;
+    border-top: 0.1rem solid $grayscale-line03;
+    @include label(400);
+    &:last-child {
+      border-bottom: 0.1rem solid $grayscale-line03;
+    }
+    .region {
+      font-weight: 700;
+      min-width: 20rem;
+    }
+    .group-flex {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      > span {
+        min-width: 12rem;
+      }
+    }
+  }
+}
