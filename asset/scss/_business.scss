@@ -268,7 +268,114 @@
   .small-txt {
     margin: 2.4rem;
   }
+  &.type02 {
+    &.big {
+      ul {
+        gap: 10.4rem;
+        .step-item {
+          width: 24rem;
+          height: 24rem;
+          .step-num {
+            margin-top: 1.6rem;
+          }
+          .step-sub-txt {
+            margin-top: 0.8rem;
+            color: $grayscale05;
+            @include body2;
+            text-align: center;
+          }
+        }
+      }
+    }
+    ul {
+      gap: 6.4rem;
+      .step-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        flex: none;
+        width: 18rem;
+        height: 18rem;
+        border-radius: 50%;
+        padding: 0;
+        min-height: auto;
+        border: 0.2rem solid $grayscale03;
+        .step-num {
+          margin-top: 0.8rem;
+        }
+        .step-txt {
+          margin-top: 0.8rem;
+          @include body1(700);
+        }
+        &::after {
+          width: 2.4rem;
+          height: 2.4rem;
+          background: url('../images/sub/ico_step.svg') no-repeat center /
+            2.4rem auto;
+          right: -4.4rem;
+        }
+      }
+    }
+  }
+  &.type03 {
+    ul {
+      gap: 4.8rem;
+      .step-item {
+        border: 0.1rem solid $grayscale-line03;
+        border-radius: 0;
+        background-color: $white;
+        padding: 2rem 2.4rem;
+        margin-bottom: 0 !important;
+        min-height: auto;
+        .step-num {
+          width: 2.8rem;
+          height: 2.4rem;
+          background-color: $primary;
+          border-radius: 0.4rem;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          color: $white;
+          @include body2(500);
+        }
+        .step-txt {
+          @include body1(600);
+        }
+        .step-sub-txt {
+          margin-top: 1.2rem;
+          color: $grayscale05;
+          @include body2;
+        }
+        &::after {
+          width: 2.4rem;
+          height: 2.4rem;
+          background: url('../images/sub/ico_step.svg') no-repeat center /
+            2.4rem auto;
+          right: -3.6rem;
+        }
+      }
+    }
+  }
 }
+
+// .step02 {
+//   .list-step {
+//     display: flex;
+//     align-items: center;
+
+//     .step-item {
+//       width: 18rem;
+//       height: 18rem;
+//       border-radius: 50%;
+
+//       .step-num {
+//         color: $primary;
+//         @include label(700);
+//       }
+//     }
+//   }
+// }
 
 /*출자 계산*/
 .calculater {
@@ -419,5 +526,47 @@
   }
   .btn-line.white.large {
     min-width: 24rem;
+  }
+}
+
+.list-intro-deduction {
+  @include flexDefault;
+  gap: 2rem;
+  align-items: stretch;
+  > li {
+    flex: 1 1 33.5rem;
+    .thumb {
+      width: 100%;
+      height: 28rem;
+      overflow: hidden;
+      img {
+        object-fit: cover;
+        width: 100%;
+        height: auto;
+      }
+    }
+    .wrap-info {
+      margin-top: 3.2rem;
+      .tit {
+        @include sub-title02(600);
+      }
+      .desc {
+        display: block;
+        margin-top: 1.6rem;
+      }
+    }
+  }
+}
+
+.box-line {
+  &.light {
+    border-radius: 0;
+    border: 0.1rem solid $grayscale-line04;
+    padding: 3.7rem 6rem;
+  }
+}
+
+.btn {
+  &.goto {
   }
 }

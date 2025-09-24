@@ -2227,6 +2227,29 @@ component
       top: 1.2rem;
     }
   }
+  &.gray {
+    > li {
+      color: $grayscale05;
+      & + li {
+        margin-top: 0.8rem;
+      }
+      &::before {
+        content: '';
+        background-color: $grayscale05;
+      }
+    }
+  }
+  &.flex {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    > li {
+      margin-bottom: 0 !important;
+      & + li {
+        margin-top: 0;
+      }
+    }
+  }
 }
 
 .list-note {
