@@ -130,6 +130,13 @@
     text-decoration: underline;
   }
 }
+
+.search-box {
+  line-height: 1.43;
+  .search-txt {
+    color: $grayscale05;
+  }
+}
 .list-issued {
   @include flexDefault;
   .link-issued {

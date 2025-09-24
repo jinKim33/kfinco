@@ -1875,6 +1875,7 @@ component
     background: #fff;
     min-height: 0;
     overflow: auto;
+    padding-bottom: 14rem;
     // scrollbar-width: none;
     // &::-webkit-scrollbar {
     //   display: none;
@@ -1932,6 +1933,11 @@ component
             }
           }
         }
+      }
+    }
+    .list-bullet {
+      & + .pop-form {
+        margin-top: 3.2rem;
       }
     }
     .pop-table {
@@ -2002,6 +2008,21 @@ component
         .point {
           color: $warning;
           @include label(700);
+        }
+      }
+      div + & {
+        margin-top: 6rem;
+      }
+
+      &:has(.pop-sub-title) {
+        margin-top: 3.2rem;
+        & + .list-bullet {
+          margin-top: 2.4rem;
+        }
+      }
+      &:has(.pop-small-txt) {
+        & + * {
+          margin-top: 2.4rem;
         }
       }
     }
@@ -2096,11 +2117,10 @@ component
 
   .popup_footer {
     position: fixed;
+    bottom: 0;
     float: left;
     width: 100%;
     background: #fff;
-    // padding-top: 3rem;
-    // padding-bottom: 4rem;
     border-bottom-left-radius: 1rem;
     border-bottom-right-radius: 1rem;
     padding: 2rem;
@@ -2836,6 +2856,13 @@ fieldset {
   border-top: 0;
   > .pop-form-box {
     border-top: 2px solid $black;
+    &.type02 {
+      dl {
+        dt {
+          width: 31rem;
+        }
+      }
+    }
     &.scroll {
       overflow-y: auto;
       min-height: 10.8rem;
@@ -2855,7 +2882,7 @@ fieldset {
         font-weight: 500;
       }
       dd {
-        padding: 0 9.3rem 0 1.6rem;
+        padding: 0 1.6rem 0 1.6rem;
       }
     }
   }
