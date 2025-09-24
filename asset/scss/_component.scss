@@ -1044,6 +1044,9 @@ component
 
 .table-wrap {
   .table {
+    &.border-top01 {
+      border-top: 1px solid;
+    }
     &.align-left {
       th,
       td {
@@ -1852,6 +1855,65 @@ component
     left: 50%;
     transform: translate(-50%, -50%);
     background: #fff;
+
+    .pop-line-box {
+      display: flex;
+      justify-content: space-between;
+      gap: 2rem;
+      width: 100%;
+      .box-item {
+        padding: 3.2rem 2rem;
+        flex: 1;
+        border: 1px solid $grayscale-line04;
+        .box-title {
+          @include label(700);
+        }
+        .box-txt {
+          @include body1();
+          margin-top: 1.6rem;
+        }
+        .btn-area {
+          margin-top: 2.4rem;
+          button {
+            flex: 1;
+            padding: 1.2rem 1rem;
+          }
+        }
+      }
+    }
+    .pop-banner {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      gap: 4rem;
+      background-color: $navy02;
+      padding: 3.5rem 7rem;
+      &::after,
+      &::before {
+        position: absolute;
+        top: 0;
+        content: '';
+        display: block;
+        width: 6.9rem;
+        height: 100%;
+        background: url('../images/sub/bg_pop_simbol.svg') no-repeat center /
+          cover;
+      }
+      &::before {
+        left: 0;
+      }
+      &::after {
+        right: 0;
+        transform: scale(-1, -1);
+      }
+      .pop-txt-title {
+        color: $white;
+      }
+      .pop-txt-cont {
+        color: $white;
+        @include body1(600);
+      }
+    }
   }
 
   .popup-header {
@@ -2065,6 +2127,103 @@ component
         }
       }
     }
+    .step-box {
+      ol {
+        display: flex;
+
+        li {
+          flex: 1;
+          position: relative;
+          margin-right: 4.8rem;
+          display: flex;
+          flex-direction: column;
+          background: #fff;
+          border: 1px solid $grayscale-line03;
+          padding: 2rem 2.4rem;
+
+          &::before {
+            counter-increment: step; // 1씩 증가
+            content: counter(step); // 숫자 출력
+            background: $primary;
+            margin-bottom: 2rem;
+            color: #fff;
+            width: 2.4rem;
+            height: 2.4rem;
+            line-height: 2.5rem;
+            text-align: center;
+            border-radius: 0.4rem;
+          }
+          &::after {
+            content: '';
+            display: block;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            right: 1.2rem;
+            width: 2.4rem;
+            height: 2.4rem;
+            background: url('../images/sub/step_arrow.svg') no-repeat center /
+              2.4rem auto;
+          }
+          .step-item {
+            flex: 1; /* li 안에서 높이를 채움 */
+            display: flex;
+            flex-direction: column;
+            justify-content: start; /* 수직 정렬 (옵션) */
+            padding: 1rem;
+
+            background: $white;
+
+            .step-title {
+              @include body1(600);
+            }
+            .step-txt {
+              margin-top: 1.2rem;
+            }
+          }
+        }
+      }
+      .list-bullet {
+        margin-top: 2.4rem;
+        color: $grayscale05;
+        li {
+          & + li {
+            margin-top: 0.4rem;
+          }
+          &:has(.list-none) {
+            flex-direction: column;
+            gap: 0;
+          }
+          .list-none {
+            margin-top: 1.2rem;
+          }
+        }
+      }
+    }
+    .pop-line-box02 {
+      ul {
+        display: flex;
+        justify-content: center;
+        border: 1px solid $grayscale-line04;
+        width: 100%;
+        li {
+          flex: 1;
+          padding: 3.2rem;
+          text-align: left;
+          border-left: 1px solid $grayscale-line04;
+          &:first-child {
+            border-left: 0;
+          }
+          dt {
+            color: $grayscale02;
+          }
+          dd {
+            margin-top: 0.8rem;
+            @include body1(500);
+          }
+        }
+      }
+    }
     /*결과 없음 */
     .no-result {
       padding: 5rem 0;
@@ -2089,6 +2248,26 @@ component
         margin-left: 0;
       }
     }
+    .pop-sub-sub-title {
+      margin-top: 3.2rem;
+      strong {
+        @include label(700);
+      }
+      & + .pop-table {
+        margin-top: 2.4rem;
+      }
+      & + .pop-line-box02 {
+        margin-top: 2.4rem;
+      }
+    }
+    .text {
+      margin-top: 1.6rem;
+      @include body1(400);
+      & + .list-hyphen {
+        margin-top: 1.2rem;
+      }
+    }
+
     .btn-area {
       margin-top: 4rem;
       display: flex;
@@ -2273,7 +2452,24 @@ component
     }
   }
 }
-
+.list-hyphen {
+  padding-left: 1rem;
+  li {
+    position: relative;
+    padding-left: 1.5rem;
+    line-height: 1.56;
+    color: $grayscale05;
+    &::before {
+      position: absolute;
+      content: '-';
+      top: 0;
+      left: 0;
+      color: #888;
+      width: 2rem;
+      height: 2rem;
+    }
+  }
+}
 .list-num-circle {
   counter-reset: term; /* 카운터 초기화 */
   list-style: none; /* 기본 목록 점 제거 */
@@ -2357,6 +2553,7 @@ component
 
 /*box-line*/
 .box-line {
+  margin-top: 10rem;
   display: flex;
   justify-content: start;
   align-items: center;

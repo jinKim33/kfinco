@@ -426,6 +426,14 @@
   .btn-line-round {
     margin: 4rem auto 0;
   }
+  .title-blue {
+    color: $primary;
+    @include sub-title02(700);
+  }
+  .txt02 {
+    margin-top: 1.6rem;
+    color: $secondary01;
+  }
 }
 
 .gray-box {
