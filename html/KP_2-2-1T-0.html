@@ -81,7 +81,59 @@
             role="tabpanel"
             aria-labelledby="tab1"
             hidden="true"
-            class="tab-content active text-center">
+            class="tab-content active">
+            <div
+              class="pin-spacer"
+              style="
+                float: none;
+                flex-shrink: 0;
+                display: block;
+                margin: 0px;
+                inset: 0px;
+                position: relative;
+                overflow: visible;
+                box-sizing: border-box;
+                width: 1905px;
+                height: 1605px;
+                padding: 0px 0px 1000px;
+              ">
+              <div
+                class="visual-pin"
+                style="
+                  transform: translate3d(0px, 0px, 0px);
+                  inset: 0px auto auto 0px;
+                  margin: 0px;
+                  max-width: 1905px;
+                  width: 1905px;
+                  max-height: 605px;
+                  height: 605px;
+                  padding: 0px;
+                ">
+                <div
+                  class="wrap-visual-sub"
+                  style="
+                    border-radius: 0px 100px 0px 0px;
+                    height: 600px;
+                    width: 1385px;
+                  ">
+                  <div class="visual-sub-bg">
+                    <div class="overlay" style="opacity: 0"></div>
+                    <img
+                      src="../asset/images/sub/@img_sub_visual_group.jpg"
+                      alt=""
+                      class="img-bg" />
+                    <div class="visual-sub-txt" style="opacity: 0; top: 360px">
+                      <strong class="title"
+                        >본부와 전지점의 유기적 협력을 통해 <br />
+                        전국 어디서나 신뢰할 수 있는 금융서비스를
+                        제공합니다.</strong
+                      >
+                      <button class="btn-file-download"></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
             <div class="section-sub">
               <div class="section-inner">
                 <div class="page-sub-title">
@@ -90,26 +142,56 @@
                 <div class="object-guarante">
                   <ul>
                     <li>
+                      <div class="img-box">
+                        <img
+                          src="../asset/images/sub/ico-guarntee01.svg"
+                          alt="건설산업 아이콘" />
+                      </div>
                       <span class="sm-txt"> 건설산업기본법에 의한 </span>
                       건설산업
                     </li>
                     <li>
+                      <div class="img-box">
+                        <img
+                          src="../asset/images/sub/ico-guarntee02.svg"
+                          alt="건설산업 아이콘" />
+                      </div>
                       <span class="sm-txt"> 해외건설촉진법에 의한 </span>
                       해외건설업
                     </li>
                     <li>
+                      <div class="img-box">
+                        <img
+                          src="../asset/images/sub/ico-guarntee03.png"
+                          alt="건설산업 아이콘" />
+                      </div>
                       <span class="sm-txt"> 전기공사업법에 의한 </span>
                       전기공사업
                     </li>
                     <li>
+                      <div class="img-box">
+                        <img
+                          src="../asset/images/sub/ico-guarntee04.svg"
+                          alt="건설산업 아이콘" />
+                      </div>
                       <span class="sm-txt"> 정보통신공사업법에 의한</span>
                       정보통신공사업
                     </li>
                     <li>
+                      <div class="img-box">
+                        <img
+                          src="../asset/images/sub/ico-guarntee05.svg"
+                          alt="건설산업 아이콘" />
+                      </div>
                       <span class="sm-txt"> 소방시설공사업법에 의한 </span>
                       소방설비공사업
                     </li>
                     <li>
+                      <div class="img-box">
+                        <img
+                          src="../asset/images/sub/ico-guarntee06.svg"
+                          alt="건설산업 아이콘" />
+                      </div>
                       <span class="sm-txt">
                         국가유산수리등에관한법률에 의한
                       </span>
@@ -117,6 +199,16 @@
                     </li>
                   </ul>
                 </div>
+              </div>
+            </div>
+            <div class="section-sub02 pt0">
+              <div class="section-inner">
+                <div class="page-sub-title">
+                  <h3 class="title">보증 업무 흐름도</h3>
+                </div>
+                <img
+                  src="../asset/images/sub/chart-box-flow.png"
+                  alt="보증업무흐름도" />
               </div>
             </div>
             <div class="section-sub02">
@@ -183,9 +275,330 @@
                 </div>
                 <div class="img-box">
                   <img
-                    src=""
+                    src="../asset/images/sub/@img_graph_box.jpg"
                     alt="[예시] 보증위험 가중치를 2로 가정 시 보증한도 10억, 보증잔액 
-3억" />
+3억, =(3×2) 가중치 보증잔액6억, =(10-6) 여유한도4억,가중치 보증잔액6억, =(4÷2) 발급가능액
+2억" />
+                </div>
+              </div>
+            </div>
+            <div class="section-sub02">
+              <div class="section-inner">
+                <div class="page-sub-title">
+                  <h3 class="title">보증 수수료 계산 및 보증 수수료율</h3>
+                </div>
+                <div class="box-rough-line">
+                  <div class="title-blue">
+                    <p>
+                      보증수수료 = 보증금액 x 보증수수료율x (보증기간 / 365)
+                    </p>
+                  </div>
+                  <p class="txt02">
+                    보증수수료율은 보증종류·도급별 기본요율에
+                    공사종류·신용등급별 운용요율을 합산해 결정되며 아래는
+                    기본요율입니다.
+                  </p>
+                </div>
+                <div class="accordion-area type-line">
+                  <div class="accordion-box faq_box active">
+                    <div class="accordion-title alink">
+                      <span class="label">보증 수수료율</span>
+                      <button
+                        class="btn-more"
+                        id="accordian-01"
+                        aria-controls="cont01"
+                        aria-expanded="true"></button>
+                    </div>
+                    <div
+                      class="accordion-cont"
+                      id="cont01"
+                      role="region"
+                      aria-labelledby="accordian-01"
+                      hidden="">
+                      <div class="table-wrap">
+                        <table class="table">
+                          <caption>
+                            보증 수수료율 테이블
+                          </caption>
+                          <colgroup>
+                            <col style="width: 33%" />
+                            <col style="width: 33%" />
+                            <col style="width: auto" />
+                          </colgroup>
+                          <thead>
+                            <tr>
+                              <th scope="col">보증종류</th>
+                              <th scope="col">도급구분</th>
+                              <th scope="col">기본 요율</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>입찰보증</td>
+                              <td>전체</td>
+                              <td>건당 0.015 %</td>
+                            </tr>
+                            <tr>
+                              <td rowspan="2">계약보증</td>
+                              <td>원도급</td>
+                              <td>연 0.289 %</td>
+                            </tr>
+                            <tr>
+                              <td>하도급</td>
+                              <td>연 0.462 %</td>
+                            </tr>
+
+                            <tr>
+                              <td rowspan="2">하자보증</td>
+                              <td>원도급</td>
+                              <td>연 0.162 %</td>
+                            </tr>
+                            <tr>
+                              <td>하도급</td>
+                              <td>연 0.223 %</td>
+                            </tr>
+                            <tr>
+                              <td rowspan="2">선급금보증</td>
+                              <td>원도급</td>
+                              <td>연 0.162 %</td>
+                            </tr>
+                            <tr>
+                              <td>하도급</td>
+                              <td>연 0.223 %</td>
+                            </tr>
+                            <tr>
+                              <td rowspan="2">선급금보증</td>
+                              <td>원도급</td>
+                              <td>연 0.582 %</td>
+                            </tr>
+                            <tr>
+                              <td>하도급</td>
+                              <td>연 0.975 %</td>
+                            </tr>
+                            <tr>
+                              <td rowspan="2">공사이행보증</td>
+                              <td>공동</td>
+                              <td>연 0.110 %</td>
+                            </tr>
+                            <tr>
+                              <td>단독</td>
+                              <td>연 0.197 %</td>
+                            </tr>
+                            <tr>
+                              <td>유보기성금보증</td>
+                              <td>전체</td>
+                              <td>연 0.397 %</td>
+                            </tr>
+                            <tr>
+                              <td>하도급대금지급보증</td>
+                              <td>전체</td>
+                              <td>(현장별) 0.240% (개별) 0.786</td>
+                            </tr>
+                            <tr>
+                              <td>임시전력수용예납보증</td>
+                              <td>전체</td>
+                              <td>연 0.776 %</td>
+                            </tr>
+                            <tr>
+                              <td>지급보증의보증</td>
+                              <td>전체</td>
+                              <td>연 1.168 %</td>
+                            </tr>
+                            <tr>
+                              <td>손해배상보증</td>
+                              <td>전체</td>
+                              <td>건당 1.460 %</td>
+                            </tr>
+                            <tr>
+                              <td>차액보증</td>
+                              <td>전체</td>
+                              <td>연 1.460 %</td>
+                            </tr>
+                            <tr>
+                              <td>대출보증</td>
+                              <td>전체</td>
+                              <td>연 1.460 %</td>
+                            </tr>
+                            <tr>
+                              <td>리스보증</td>
+                              <td>전체</td>
+                              <td>연 1.460 %</td>
+                            </tr>
+                            <tr>
+                              <td>자재구입보증</td>
+                              <td>전체</td>
+                              <td>연 2.903 %</td>
+                            </tr>
+                            <tr>
+                              <td>현장별 건설기계대여대금지급보증</td>
+                              <td>전체</td>
+                              <td>연 1.344%</td>
+                            </tr>
+                            <tr>
+                              <td>개별 건설기계대여대금지급보증</td>
+                              <td>전체</td>
+                              <td>연 0.896%</td>
+                            </tr>
+                            <tr>
+                              <td>건설기계대여계약이행보증</td>
+                              <td>전체</td>
+                              <td>연 0.540%</td>
+                            </tr>
+                            <tr>
+                              <td>사업이행보증</td>
+                              <td>전체</td>
+                              <td>
+                                (사회기반시설사업) 연 0.2%<br />(기타사업) 연
+                                0.4%
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>가설기자재대여대금지급보증</td>
+                              <td>전체</td>
+                              <td>연 1.6%</td>
+                            </tr>
+                            <tr>
+                              <td>협약이행보증</td>
+                              <td>전체</td>
+                              <td>연 0.5%</td>
+                            </tr>
+                            <tr>
+                              <td rowspan="2">시공보증</td>
+                              <td>공동</td>
+                              <td>연 0.2%</td>
+                            </tr>
+                            <tr>
+                              <td>단독</td>
+                              <td>연 0.6%</td>
+                            </tr>
+                            <tr>
+                              <td>민간발주자 공사대금지급보증</td>
+                              <td>전체</td>
+                              <td>연 0.786%</td>
+                            </tr>
+                            <tr>
+                              <td>납품보증</td>
+                              <td colspan="2">
+                                납품보증의 각 보증은 위 보증별 위험 가중치를
+                                적용함
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="section-sub02">
+              <div class="section-inner">
+                <div class="page-sub-title">
+                  <h3 class="title">전자보증시행</h3>
+                  <div class="desc">
+                    민간기업 간(B2B) 전자계약 관련 보증서와 전자근재증권을
+                    보증기관이 보증채권자에게 직접 전송하는 전자보증 제도를
+                    시행합니다.
+                  </div>
+                </div>
+                <div class="eguarantee">
+                  <ul>
+                    <li>
+                      <div class="ico01">
+                        <img
+                          src="../asset/images/sub/ico_eguarantee01.png"
+                          alt=""
+                          class="img-box" />
+                      </div>
+                      <div class="eguarantee-txt">계약보증</div>
+                    </li>
+                    <li>
+                      <div class="ico02">
+                        <img
+                          src="../asset/images/sub/ico_eguarantee02.png"
+                          alt=""
+                          class="img-box" />
+                      </div>
+                      <div class="eguarantee-txt">하자보수보증</div>
+                    </li>
+                    <li>
+                      <div class="ico03">
+                        <img
+                          src="../asset/images/sub/ico_eguarantee03.png"
+                          alt=""
+                          class="img-box" />
+                      </div>
+                      <div class="eguarantee-txt">선급금지급보증</div>
+                    </li>
+                    <li>
+                      <div class="ico04">
+                        <img
+                          src="../asset/images/sub/ico_eguarantee04.png"
+                          alt=""
+                          class="img-box" />
+                      </div>
+                      <div class="eguarantee-txt">근재증권</div>
+                    </li>
+                  </ul>
+                </div>
+                <div class="accordion-area type-line">
+                  <div class="accordion-box faq_box active">
+                    <div class="accordion-title alink">
+                      <span class="label">전자 보증 51개사</span>
+                      <button
+                        class="btn-more"
+                        id="accordian-01"
+                        aria-controls="cont01"
+                        aria-expanded="true"></button>
+                    </div>
+                    <div
+                      class="accordion-cont"
+                      id="cont01"
+                      role="region"
+                      aria-labelledby="accordian-01"
+                      hidden="">
+                      <p>
+                        경남기업, 계룡건설산업, 극동건설, 금호건설, 기업은행,
+                        대명건설, 대아건설, 대우건설, 대우에스티, 동부건설,
+                        두산건설, 두산중공업, 디엘건설, 디엘이앤씨, 롯데건설,
+                        삼부토건, 삼성물산, 삼성엔지니어링, 삼환기업,
+                        신동아건설, 신세계건설, 쌍용건설, 우림건설,
+                        이상네트웍스, 이테크건설, 인천국제공항공사, 일성건설,
+                        지와이커머스, 진흥기업, 코오롱글로벌, 태영건설,
+                        포스코건설, 한국전력, 한라, 한신공영, 한양, 한진중공업,
+                        한화건설, 현대건설, 현대엔지니어링, 호반건설,
+                        효성티앤에스, GS건설, HDC현대산업개발, KCC건설, KR산업,
+                        KTestate, LS산전, 자이씨앤에이(주), SK에코플랜트,
+                        SK티엔에스
+                      </p>
+                    </div>
+                  </div>
+                  <div class="accordion-box faq_box">
+                    <div class="accordion-title alink">
+                      <span class="label">전자 근재 29개사</span>
+                      <button
+                        class="btn-more"
+                        id="accordian-04"
+                        aria-controls="acc-cont04"
+                        aria-expanded="true"></button>
+                    </div>
+                    <div
+                      class="accordion-cont"
+                      id="acc-cont04"
+                      role="region"
+                      aria-labelledby="accordian-04"
+                      hidden="">
+                      <p>
+                        삼환기업, 현대건설, 두산건설, 디엘건설(구.삼호),
+                        대우건설, 일성건설, 신동아건설, 에스앤아이코퍼레이션,
+                        (주)한양, 한신공영, HDC현대산업개발, 벽산건설, 쌍용건설,
+                        노틸러스（한양）, 코오롱 글로벌(주), 울트라건설,
+                        케이알산업, 우림건설, 신세계건설, 극동건설, 동부건설,
+                        KCC건설, (주)이테크건설, (주)한라, 대명건설, 포스코건설,
+                        계룡건설산업, 두산중공업, 자이씨앤에이(주)
+                      </p>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>

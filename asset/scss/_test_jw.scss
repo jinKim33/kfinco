@@ -418,6 +418,16 @@
       height: auto;
     }
   }
+  .title-blue {
+    text-align: center;
+    color: $primary;
+    @include sub-title02(700);
+  }
+  .txt02 {
+    text-align: center;
+    margin-top: 1.6rem;
+    color: $secondary01;
+  }
 }
 
 .list-deduction-prd {
