@@ -648,6 +648,14 @@ component
     @include page-sub-title02(700);
     line-height: 1.3;
   }
+  &:has(.supplement) {
+    .title {
+      display: inline-block;
+    }
+    .supplement {
+      @include sub-title02(600);
+    }
+  }
 }
 
 // 페이지 서브 - 서브 타이틀

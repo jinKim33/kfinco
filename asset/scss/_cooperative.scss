@@ -551,3 +551,114 @@
     }
   }
 }
+
+/* 조직 구성도 */
+.org-chart {
+  position: relative;
+  min-height: 127.6rem;
+  max-width: 125.6rem;
+  margin: 6rem auto 0;
+  &::before {
+    content: '';
+    position: absolute;
+    top: 14rem;
+    transform: translateX(-50%);
+    left: 50%;
+    display: block;
+    width: 100rem;
+    height: 34.8rem;
+    z-index: -1;
+    background: url(../images/sub/@org_line.png) no-repeat center / cover;
+  }
+  .node {
+    width: 26rem;
+    height: 6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10rem;
+    @include body1(600);
+
+    &.highest {
+      width: 16rem;
+      height: 16rem;
+      border-radius: 50%;
+      background-color: $primary;
+      margin: 0 auto;
+      color: $white;
+      @include sub-title02(700);
+    }
+  }
+  .level1 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    .item-level1 {
+      width: 100%;
+    }
+  }
+  .level2 {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+
+    .item-level2 {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      &.center {
+        margin-top: 10rem;
+      }
+      .node {
+        color: $primary;
+        border: 0.2rem solid $primary;
+        background-color: $white;
+        &.highlight {
+          background-color: $primary;
+          color: $white;
+        }
+        &.square-high {
+          border-radius: 0.8rem;
+          background-color: $primary;
+          color: $white;
+        }
+        & + .node {
+          margin-top: 1.6rem;
+        }
+      }
+    }
+  }
+  .level3 {
+    display: flex;
+    position: absolute;
+    top: 30.4rem;
+    flex-wrap: wrap;
+    gap: 7.2rem;
+    .item-level3 {
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+      width: calc((100% - 216px) / 4);
+      > .node {
+        border: 0.2rem solid #aaa9bc;
+        background-color: #f6f6f6;
+        font-weight: 600;
+        color: $black;
+        & + .node {
+          margin-top: 0.8rem;
+        }
+      }
+      .item-level4 {
+        &.node {
+          color: $black;
+          background-color: $white;
+          border: 0.1rem solid $grayscale-line04;
+          font-weight: 400;
+        }
+      }
+    }
+  }
+}

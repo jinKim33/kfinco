@@ -19,11 +19,24 @@
       cover;
   }
   .name {
-    margin-left: 1.2rem;
     @include body1(500);
   }
   .btn-area {
     margin-left: 4rem;
+  }
+  .btn {
+    &.preview {
+      &::before {
+        background: url(../images/common/ico_search_gray.svg) no-repeat center /
+          cover !important;
+      }
+    }
+    &.download {
+      &::before {
+        background: url(../images/common/ico_download_gray.svg) no-repeat center /
+          cover !important;
+      }
+    }
   }
 }
 
@@ -143,6 +156,90 @@
           transform: translateY(-50%) rotate(45deg);
         }
       }
+    }
+  }
+}
+
+.box-institution {
+  display: flex;
+  align-items: center;
+  gap: 6rem;
+  margin-bottom: 6rem;
+  .institution-mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 29rem;
+    height: 29rem;
+    border-radius: 50%;
+    border: 0.3rem solid #eee;
+  }
+  .wrap-txt {
+    .tit {
+      @include title(700);
+    }
+    .sub-txt {
+      @include body1(400);
+      color: $secondary01;
+    }
+  }
+}
+
+/* 자금운용 */
+.list-fund-manage {
+  display: flex;
+  border: 0.1rem solid $grayscale-line04;
+  > li {
+    flex: 1;
+    padding: 4rem;
+    &:not(:last-child) {
+      border-right: 0.1rem solid $grayscale-line04;
+    }
+  }
+  .ico-fund {
+    display: block;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 5.2rem;
+    height: 5.2rem;
+    &.safe {
+      background-image: url(../images/common/ico_fund_manage01.svg);
+    }
+    &.liquidity {
+      background-image: url(../images/common/ico_fund_manage02.svg);
+    }
+    &.profit {
+      background-image: url(../images/common/ico_fund_manage03.svg);
+    }
+    &.independence {
+      background-image: url(../images/common/ico_fund_manage04.svg);
+    }
+  }
+  .tit {
+    display: block;
+    @include page-sub-title02(700);
+    margin-top: 3.2rem;
+  }
+  .desc {
+    margin-top: 3.2rem;
+    @include body1(400);
+    color: #666;
+  }
+}
+
+.wrap-decision-making {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  .box-blue {
+    flex: 1;
+    .tit {
+      @include sub-title02(700);
+    }
+    .desc {
+      margin-top: 1.6rem;
+      color: #666;
     }
   }
 }
