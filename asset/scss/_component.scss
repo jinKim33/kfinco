@@ -408,6 +408,28 @@ component
     color: $white;
   }
 }
+
+.link {
+  &.arrow {
+    display: block;
+    text-decoration: underline;
+    color: $primary;
+    position: relative;
+    padding-right: 1.8rem;
+    &.arrow::after {
+      content: '';
+      display: block;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      right: 0;
+      width: 1.8rem;
+      height: 1.8rem;
+      background: url('../images/common/pop-link-arrow.svg') no-repeat center
+        center/ 1.8rem auto;
+    }
+  }
+}
 // .fin-btn {
 //   display: inline-flex;
 //   align-items: center;
@@ -2118,25 +2140,6 @@ component
     .pop-gray-box {
       padding: 2.4rem 4rem 2.4rem 1.6rem;
       background: $grayscale06;
-      .link {
-        display: block;
-        text-decoration: underline;
-        color: $primary;
-        position: relative;
-        padding-right: 1.8rem;
-        &.arrow::after {
-          content: '';
-          display: block;
-          position: absolute;
-          top: 50%;
-          transform: translateY(-50%);
-          right: 0;
-          width: 1.8rem;
-          height: 1.8rem;
-          background: url('../images/common/pop-link-arrow.svg') no-repeat
-            center center/ 1.8rem auto;
-        }
-      }
     }
     .step-box {
       ol {
@@ -2399,7 +2402,7 @@ component
     align-items: flex-start;
     gap: 2rem;
     line-height: 1.6;
-    @include body3(400);
+    @include body1(400);
     & + li {
       margin-top: 1.2rem;
     }
