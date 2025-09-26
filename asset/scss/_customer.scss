@@ -389,6 +389,13 @@
     .page-deatil-txt {
       line-height: 1.6;
       @include body1(400);
+      + .attach {
+        padding-bottom: 8rem;
+        border-bottom: .1rem solid $grayscale-line04;
+        + .answer-area {
+          margin-top: -.1rem;
+        }
+      }
     }
     .answer-area {
       margin-top: 8rem;

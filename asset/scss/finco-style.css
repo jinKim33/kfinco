@@ -1676,6 +1676,7 @@ main
   display: flex;
   gap: 8rem;
   margin-top: 10rem;
+  align-items: center;
 }
 .box-gray.flex .info-title {
   font-size: 1.8rem;
@@ -1695,6 +1696,9 @@ main
   height: 1.6rem;
   background-color: #ccc;
   margin: 0 1.6rem;
+}
+.box-gray.flex .btn-area {
+  margin-left: auto;
 }
 
 .reference {
@@ -3159,7 +3163,6 @@ main
 
 .search-result {
   padding: 8rem 0;
-  border-top: 2px solid #000;
   text-align: center;
 }
 .search-result strong {
@@ -3437,6 +3440,77 @@ main
   font-size: 1.8rem;
   font-weight: 400;
 }
+.page-detail .page-detail-content .page-deatil-txt + .attach {
+  padding-bottom: 8rem;
+  border-bottom: 0.1rem solid #ddd;
+}
+.page-detail .page-detail-content .page-deatil-txt + .attach + .answer-area {
+  margin-top: -0.1rem;
+}
+.page-detail .page-detail-content .answer-area {
+  margin-top: 8rem;
+  padding: 8rem 6rem;
+  background: #f8f8f8;
+  border-top: 0;
+}
+.page-detail .page-detail-content .answer-area .answer-txt {
+  padding: 4rem 0;
+}
+.page-detail .page-detail-content .answer-area .info-txt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.page-detail .page-detail-content .answer-area .info-txt ul {
+  display: flex;
+  justify-content: start;
+}
+.page-detail .page-detail-content .answer-area .info-txt ul li {
+  display: flex;
+  align-items: center;
+  padding-right: 1.6rem;
+  margin-right: 1.6rem;
+  position: relative;
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+.page-detail .page-detail-content .answer-area .info-txt ul li .name {
+  font-weight: 500;
+}
+.page-detail .page-detail-content .answer-area .info-txt ul li .team {
+  padding-left: 1.2rem;
+  color: #666;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+.page-detail .page-detail-content .answer-area .info-txt ul li > .tel {
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+.page-detail .page-detail-content .answer-area .info-txt ul li > .tel + .tel-num {
+  padding-left: 0.4rem;
+}
+.page-detail .page-detail-content .answer-area .info-txt ul li .date {
+  color: #999;
+  font-size: 1.6rem;
+}
+.page-detail .page-detail-content .answer-area .info-txt ul li::after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 0;
+  width: 1px;
+  height: 1rem;
+  background-color: #ccc;
+}
+.page-detail .page-detail-content .answer-area .info-txt ul li:last-child::after {
+  display: none;
+}
+.page-detail .page-detail-content .answer-area .attach {
+  margin-top: 4rem;
+}
 .page-detail .page-detail-content .attach.gray {
   padding: 4rem;
   background: #f8f8f8;
@@ -3527,14 +3601,16 @@ main
   border: 1px solid #ddd;
   border-radius: 1.2rem;
 }
+.resource-list ul li .resource-title {
+  font-size: 2rem;
+  font-weight: 600;
+}
 .resource-list ul li .resource-title .number {
   display: inline-block;
   margin-right: 2rem;
   width: 3.2rem;
   height: 3.2rem;
   background: #f2f2f2;
-  font-size: 2rem;
-  font-weight: 600;
   text-align: center;
   line-height: 3.2rem;
   border-radius: 50%;
@@ -3542,6 +3618,11 @@ main
 .resource-list ul li .resource-title .txt {
   margin-left: 2rem;
   color: #666;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+.resource-list ul li + li {
+  margin-top: 1.2rem;
 }
 
 .resource-gray {
@@ -4393,6 +4474,16 @@ component
   height: 1.8rem;
   background: url(../images/common/ico_search_white16.svg) no-repeat center/cover;
 }
+.btn.small.go-direct::before,
+.btn-line.small.go-direct::before,
+.btn-round.small.go-direct::before,
+.btn-line-round.small.go-direct::before {
+  content: "";
+  display: block;
+  width: 1.8rem;
+  height: 1.8rem;
+  background: url(../images/common/ico_go_direct.svg) no-repeat center/cover;
+}
 .btn.xsmall,
 .btn-line.xsmall,
 .btn-round.xsmall,
@@ -4443,6 +4534,16 @@ component
   width: 14px;
   height: 14px;
   background: url(../images/common/ico_search_black.svg) no-repeat center/cover;
+}
+.btn.xsmall.go-direct::before,
+.btn-line.xsmall.go-direct::before,
+.btn-round.xsmall.go-direct::before,
+.btn-line-round.xsmall.go-direct::before {
+  content: "";
+  display: block;
+  width: 1.8rem;
+  height: 1.8rem;
+  background: url(../images/common/ico_go_direct.svg) no-repeat center/cover;
 }
 
 .btn.primary,
@@ -7910,4 +8011,4 @@ fieldset {
   font-weight: 500;
   line-height: 1.6;
   margin-top: 2.4rem;
-}/*# sourceMappingURL=finco-style.css.map */
+}
