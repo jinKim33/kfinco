@@ -3069,26 +3069,26 @@ fieldset {
   }
 }
 /*input upload*/
-.input_upload {
+.input-upload {
   float: right;
   position: relative;
-  width: 930px;
+  width: 93rem;
 
   em {
     position: absolute;
     left: 0;
-    top: 16px;
-    width: 101px;
-    height: 38px;
+    top: 1.6rem;
+    width: 10.1rem;
+    height: 3.8rem;
     background: transparent url(../../image/pc/common/btn_file.png) no-repeat
       left top;
   }
-
-  input[type='file'] {
-    width: 90px;
-    height: 30px;
-    opacity: 0;
+  .btn-upload {
     cursor: pointer;
+  }
+  input[type='file'] {
+    width: 100%;
+    height: 100%;
   }
   p {
     margin-top: 1.6rem;
@@ -3107,14 +3107,13 @@ fieldset {
   min-height: 6rem;
   ul {
     overflow: hidden;
-
     li {
       position: relative;
       display: inline-block;
       padding: 1.1rem 5.2rem 1.1rem 1.6rem;
       background: $grayscale11;
       border-radius: 0.8rem;
-      > a {
+      .btn-delete-file {
         position: absolute;
         top: 0.8rem;
         right: 1.6rem;
