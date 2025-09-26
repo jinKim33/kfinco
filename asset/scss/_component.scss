@@ -2637,6 +2637,25 @@ component
   }
 }
 
+.box-line-gray {
+  width: 100%;
+  height: 40rem;
+  margin-top: 8rem;
+  padding: 4rem 4rem 0rem 6rem;
+  border: 0.1rem solid $grayscale-line06;
+  background-color: $grayscale06;
+  overflow-y: auto;
+  .tit {
+    @include sub-title02(500);
+    + .cont-txt {
+      margin: 4rem 0;
+    }
+  }
+  .cont-txt {
+    font-size: 1.8rem;
+  }
+}
+
 /* chart */
 .chart-box {
   padding: 3.5rem;
