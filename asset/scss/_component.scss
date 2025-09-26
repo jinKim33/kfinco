@@ -748,6 +748,7 @@ component
 
 /* 검색 박스 */
 .box-search {
+  margin-bottom: 8rem;
   fieldset {
     border: none;
   }
@@ -1107,6 +1108,7 @@ component
         border-top: 0.1rem solid $black;
         border-bottom: 0.1rem solid $black;
         border-right: 0;
+        @include body1(600);
       }
     }
     th,
@@ -1527,6 +1529,15 @@ component
       display: none;
       padding: 4rem 6rem;
       background: $bluesky01;
+      &:has(.table-wrap) {
+        padding: 0 !important;
+      }
+      .table-wrap {
+        .table {
+          border-top: 0;
+        }
+      }
+
       ul {
         li {
           @include body1(400);
@@ -2471,6 +2482,11 @@ component
 }
 .list-hyphen {
   padding-left: 1rem;
+  &.black {
+    li {
+      color: $black;
+    }
+  }
   li {
     position: relative;
     padding-left: 1.5rem;
@@ -3223,6 +3239,22 @@ fieldset {
           }
         }
       }
+    }
+  }
+}
+
+.line-box-vertical {
+  padding: 2.8rem 4rem;
+  border-top: 1px solid $black;
+  border-bottom: 1px solid black;
+  @include body1(400);
+  ul {
+    li {
+      &:first-child {
+        margin-top: 0;
+      }
+      line-height: 1.6;
+      margin-top: 1.6rem;
     }
   }
 }
