@@ -390,6 +390,69 @@
       line-height: 1.6;
       @include body1(400);
     }
+    .answer-area {
+      margin-top: 8rem;
+      padding: 8rem 6rem;
+      background: $grayscale06;
+      border-top: 0;
+      .answer-txt {
+        padding: 4rem 0;     
+      }      
+      .info-txt {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        ul {
+          display: flex;
+          justify-content: start;
+          li {
+            display: flex;
+            align-items: center;
+            padding-right: 1.6rem;
+            margin-right: 1.6rem;
+            position: relative;
+            @include body1($font-weight: 400);
+            .name {
+              font-weight: 500;              
+            }
+            .team {
+              padding-left: 1.2rem;
+              color: $grayscale05;
+              font-size: 1.6rem;
+              font-weight: 700;              
+            }
+            > .tel {
+              font-size: 1.6rem;
+              font-weight: 400;
+              + .tel-num {
+                padding-left: .4rem;
+              }
+            }
+            .date {
+              color: $grayscale08;
+              font-size: 1.6rem;
+            }
+            &::after {
+              content: '';
+              display: block;
+              position: absolute;
+              top: 50%;
+              transform: translateY(-50%);
+              right: 0;
+              width: 1px;
+              height: 1rem;
+              background-color: $grayscale12;
+            }
+            &:last-child::after {
+              display: none;
+            }
+          }
+        }
+      }
+      .attach {
+        margin-top: 4rem;
+      }
+    }
     .attach.gray {
       padding: 4rem;
       background: $grayscale06;
