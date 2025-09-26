@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>고객지원 > 통합자료실 > 약관</title>
+    <script src="../asset/js/head.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- datalabels 플러그인: 반드시 Chart.js 로드 뒤, 차트 생성 전에 로드 -->
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+  </head>
+  <body>
+    <script src="../asset/js/header.js"></script>
+
+    <main class="container">
+      <div class="section-wrap">
+        <div class="section-title">
+          <div class="section-inner">
+            <div class="title-area">
+              <div class="page-title">
+                <i class="ico-page-tag"></i>
+                <h2 class="title">통합자료실</h2>
+              </div>
+              <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                  <li class="breadcrumb-item depth-1 home">
+                    <a href="javascript:void(0);" class="link-bread">
+                      <span class="blind">홈</span>
+                    </a>
+                  </li>
+                  <li class="breadcrumb-item depth-2">
+                    <a href="javascript:void(0);" class="link-bread"
+                      >고객지원</a
+                    >
+                  </li>
+                  <li class="breadcrumb-item depth-3">
+                    <a href="javascript:void(0);" class="link-bread"
+                      >통합자료실</a
+                    >
+                  </li>
+                  <li
+                    class="breadcrumb-item depth-4 active"
+                    aria-current="page">
+                    서식
+                  </li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </div>
+        <div class="section-sub">
+          <div class="tab-wrap">
+            <div class="tab-inner">
+              <div class="tabs tab-underline" id="" role="tablist">
+                <button
+                  id="tab1"
+                  class="tab"
+                  data-tab="tab1"
+                  data-tabnumb="tab01"
+                  aria-controls="tab01"
+                  aria-selected="true"
+                  role="tab">
+                  서식
+                </button>
+                <button
+                  class="tab active"
+                  id="tab2"
+                  data-tab="tab2"
+                  data-tabnumb="tab02"
+                  aria-controls="tab02"
+                  aria-selected="false"
+                  role="tab">
+                  약관
+                </button>
+                <button
+                  class="tab"
+                  id="tab3"
+                  data-tab="tab3"
+                  data-tabnumb="tab03"
+                  aria-controls="tab03"
+                  aria-selected="false"
+                  role="tab">
+                  업무안내자료
+                </button>
+                <button
+                  class="tab"
+                  id="tab4"
+                  data-tab="tab4"
+                  data-tabnumb="tab04"
+                  aria-controls="tab04"
+                  aria-selected="false"
+                  role="tab">
+                  기타 자료
+                </button>
+              </div>
+            </div>
+            <div
+              id="tab01"
+              role="tabpanel"
+              hidden="false"
+              aria-labelledby="tab1"
+              class="tab-content">
+              탭컨텐츠1
+            </div>
+            <div
+              id="tab02"
+              class="tab-content active"
+              role="tabpanel"
+              hidden="true"
+              aria-labelledby="tab2">
+              <div class="section-sub02 pb0 pt0">
+                <div class="section-inner">
+                  <div class="box-gray flex">
+                    <strong class="info-title">업무 거래 기본 약관</strong>
+                    <div class="btn-area">
+                      <button
+                        type="button"
+                        class="btn-line small preview"
+                        aria-label="미리보기 버튼">
+                        미리보기
+                      </button>
+                      <a
+                        href="/path/to/file.pdf"
+                        download=""
+                        class="btn-line small download"
+                        role="button"
+                        aria-label="파일 다운로드">
+                        다운로드
+                      </a>
+                    </div>
+                  </div>
+                  <div class="box-rough-line search">
+                    <strong class="title">찾으시는 약관을 검색해주세요</strong>
+                    <div class="wrap-filter">
+                      <div class="radio-area">
+                        <div class="radio-box">
+                          <input
+                            type="radio"
+                            id="radio01"
+                            name="choice"
+                            required="" />
+                          <label for="radio01">전체</label>
+                        </div>
+                        <div class="radio-box">
+                          <input
+                            type="radio"
+                            id="radio02"
+                            name="choice"
+                            required="" />
+                          <label for="radio02">보증</label>
+                        </div>
+                        <div class="radio-box">
+                          <input
+                            type="radio"
+                            id="radio03"
+                            name="choice"
+                            required="" />
+                          <label for="radio03">공제</label>
+                        </div>
+                      </div>
+                      <div class="select-box">
+                        <label for="location" name="location" class="blind"
+                          >상품명 입력</label
+                        >
+                        <select name="" id="location" class="small" required>
+                          <option value="">상품명</option>
+                          <option value=""></option>
+                          <option value=""></option>
+                        </select>
+                      </div>
+                      <div class="input-box">
+                        <label for="phone" class="blind">연락처</label>
+                        <input
+                          type="text"
+                          id="phone"
+                          name="phone"
+                          placeholder="숫자만 입력 (예시: 01012341234)" />
+                      </div>
+                      <button class="btn secondary medium">검색</button>
+                    </div>
+                  </div>
+                  <!-- [dev] 검색결과 노출시 -->
+                  <div class="search-result">
+                    <strong
+                      ><span class="point">계약보증</span>에 대한 검색 결과 (총
+                      <span class="point">10</span>건)</strong
+                    >
+                  </div>
+                  <!-- // [dev] 검색결과 노출시 -->
+                  <div class="table-wrap">
+                    <table class="table">
+                      <caption>
+                        임원현황 테이블
+                      </caption>
+                      <colgroup>
+                        <col style="width: 10%" />
+                        <col style="width: auto" />
+                        <col style="width: auto" />
+                        <col style="width: auto" />
+                        <col style="width: auto" />
+                        <col style="width: auto" />
+                        <col style="width: auto" />
+                      </colgroup>
+                      <thead>
+                        <tr>
+                          <th scope="col">상품종류</th>
+                          <th scope="col">상품명</th>
+                          <th scope="col">가입기간</th>
+                          <th scope="col">언어</th>
+                          <th scope="col">약관</th>
+                          <th scope="col">상품요약서</th>
+                          <th scope="col">사용설명서</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>보증</td>
+                          <td>계약보증 약관(민간채권용)</td>
+                          <td>2018. 09. 17 ~</td>
+                          <td>국문</td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>보증</td>
+                          <td>계약보증 약관(민간채권용)</td>
+                          <td>2018. 09. 17 ~</td>
+                          <td>국문</td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>보증</td>
+                          <td>계약보증 약관(민간채권용)</td>
+                          <td>2018. 09. 17 ~</td>
+                          <td>국문</td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>보증</td>
+                          <td>계약보증 약관(민간채권용)</td>
+                          <td>2018. 09. 17 ~</td>
+                          <td>국문</td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>보증</td>
+                          <td>계약보증 약관(민간채권용)</td>
+                          <td>2018. 09. 17 ~</td>
+                          <td>국문</td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>보증</td>
+                          <td>계약보증 약관(민간채권용)</td>
+                          <td>2018. 09. 17 ~</td>
+                          <td>국문</td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>보증</td>
+                          <td>계약보증 약관(민간채권용)</td>
+                          <td>2018. 09. 17 ~</td>
+                          <td>국문</td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>보증</td>
+                          <td>계약보증 약관(민간채권용)</td>
+                          <td>2018. 09. 17 ~</td>
+                          <td>국문</td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                          <td>
+                            <div class="btn-area column">
+                              <button type="button" class="btn-line xsmall">
+                                미리보기
+                              </button>
+                              <a
+                                href="javascript:void(0);"
+                                download=""
+                                class="btn-line xsmall">
+                                다운로드
+                              </a>
+                            </div>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <!-- [dev] 검색결과 없을 시 -->
+                  <div class="search-result">
+                    <strong
+                      ><span class="point">계약보증</span>에 대한 검색 결과가
+                      없습니다
+                    </strong>
+                  </div>
+                  <!-- // [dev] 검색결과 없을 시 -->
+                </div>
+              </div>
+            </div>
+            <div
+              id="tab03"
+              class="tab-content mx_100p"
+              role="tabpanel"
+              hidden="true"
+              aria-labelledby="tab3">
+              <div class="section-sub02">
+                <div class="section-inner">
+                  <div class="e-cnt-card">
+                    <ul class="list-cnt-card">
+                      <li>
+                        <button class="thumb-pdf-view" aria-label="PDF 열기">
+                          <img
+                            src="../asset/images/sub/@img_magazine01.png"
+                            alt="" />
+                        </button>
+                        <div class="wrap-info-txt">
+                          <strong class="tit">VOL.5 2025년 4월호</strong>
+                          <div class="btn-area">
+                            <button
+                              type="button"
+                              class="btn-line xsmall search">
+                              미리보기
+                            </button>
+                            <a
+                              href="javascript:void(0);"
+                              download=""
+                              class="btn-line xsmall download">
+                              다운로드
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <button class="thumb-pdf-view" aria-label="PDF 열기">
+                          <img
+                            src="../asset/images/sub/@img_magazine02.png"
+                            alt="" />
+                        </button>
+                        <div class="wrap-info-txt">
+                          <strong class="tit">2024년 11월호 VOL.4</strong>
+                          <div class="btn-area">
+                            <button
+                              type="button"
+                              class="btn-line xsmall search">
+                              미리보기
+                            </button>
+                            <a
+                              href="javascript:void(0);"
+                              download=""
+                              class="btn-line xsmall download">
+                              다운로드
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <button class="thumb-pdf-view" aria-label="PDF 열기">
+                          <img
+                            src="../asset/images/sub/@img_magazine03.png"
+                            alt="" />
+                        </button>
+                        <div class="wrap-info-txt">
+                          <strong class="tit">2023년 11월호 VOL.3</strong>
+                          <div class="btn-area">
+                            <button
+                              type="button"
+                              class="btn-line xsmall search">
+                              미리보기
+                            </button>
+                            <a
+                              href="javascript:void(0);"
+                              download=""
+                              class="btn-line xsmall download">
+                              다운로드
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <button class="thumb-pdf-view" aria-label="PDF 열기">
+                          <img
+                            src="../asset/images/sub/@img_magazine04.png"
+                            alt="" />
+                        </button>
+                        <div class="wrap-info-txt">
+                          <strong class="tit">2023년 1월호 VOL.2</strong>
+                          <div class="btn-area">
+                            <button
+                              type="button"
+                              class="btn-line xsmall search">
+                              미리보기
+                            </button>
+                            <a
+                              href="javascript:void(0);"
+                              download=""
+                              class="btn-line xsmall download">
+                              다운로드
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <button class="thumb-pdf-view" aria-label="PDF 열기">
+                          <img
+                            src="../asset/images/sub/@img_magazine05.png"
+                            alt="" />
+                        </button>
+                        <div class="wrap-info-txt">
+                          <strong class="tit">2022년 11월호 창간호</strong>
+                          <div class="btn-area">
+                            <button
+                              type="button"
+                              class="btn-line xsmall search">
+                              미리보기
+                            </button>
+                            <a
+                              href="javascript:void(0);"
+                              download=""
+                              class="btn-line xsmall download">
+                              다운로드
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              id="tab04"
+              class="tab-content mx_100p"
+              role="tabpanel"
+              hidden="true"
+              aria-labelledby="tab4">
+              <div class="section-sub02">
+                <div class="section-inner">
+                  <div class="e-cnt-card">
+                    <ul class="list-cnt-card">
+                      <li>
+                        <button class="thumb-pdf-view" aria-label="PDF 열기">
+                          <img
+                            src="../asset/images/sub/@img_magazine01.png"
+                            alt="" />
+                        </button>
+                        <div class="wrap-info-txt">
+                          <strong class="tit">VOL.5 2025년 4월호</strong>
+                          <div class="btn-area">
+                            <button
+                              type="button"
+                              class="btn-line xsmall search">
+                              미리보기
+                            </button>
+                            <a
+                              href="javascript:void(0);"
+                              download=""
+                              class="btn-line xsmall download">
+                              다운로드
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <button class="thumb-pdf-view" aria-label="PDF 열기">
+                          <img
+                            src="../asset/images/sub/@img_magazine02.png"
+                            alt="" />
+                        </button>
+                        <div class="wrap-info-txt">
+                          <strong class="tit">2024년 11월호 VOL.4</strong>
+                          <div class="btn-area">
+                            <button
+                              type="button"
+                              class="btn-line xsmall search">
+                              미리보기
+                            </button>
+                            <a
+                              href="javascript:void(0);"
+                              download=""
+                              class="btn-line xsmall download">
+                              다운로드
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <button class="thumb-pdf-view" aria-label="PDF 열기">
+                          <img
+                            src="../asset/images/sub/@img_magazine03.png"
+                            alt="" />
+                        </button>
+                        <div class="wrap-info-txt">
+                          <strong class="tit">2023년 11월호 VOL.3</strong>
+                          <div class="btn-area">
+                            <button
+                              type="button"
+                              class="btn-line xsmall search">
+                              미리보기
+                            </button>
+                            <a
+                              href="javascript:void(0);"
+                              download=""
+                              class="btn-line xsmall download">
+                              다운로드
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <button class="thumb-pdf-view" aria-label="PDF 열기">
+                          <img
+                            src="../asset/images/sub/@img_magazine04.png"
+                            alt="" />
+                        </button>
+                        <div class="wrap-info-txt">
+                          <strong class="tit">2023년 1월호 VOL.2</strong>
+                          <div class="btn-area">
+                            <button
+                              type="button"
+                              class="btn-line xsmall search">
+                              미리보기
+                            </button>
+                            <a
+                              href="javascript:void(0);"
+                              download=""
+                              class="btn-line xsmall download">
+                              다운로드
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <button class="thumb-pdf-view" aria-label="PDF 열기">
+                          <img
+                            src="../asset/images/sub/@img_magazine05.png"
+                            alt="" />
+                        </button>
+                        <div class="wrap-info-txt">
+                          <strong class="tit">2022년 11월호 창간호</strong>
+                          <div class="btn-area">
+                            <button
+                              type="button"
+                              class="btn-line xsmall search">
+                              미리보기
+                            </button>
+                            <a
+                              href="javascript:void(0);"
+                              download=""
+                              class="btn-line xsmall download">
+                              다운로드
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer-wrap">
+        <div class="corp-area">
+          <div class="top-area">
+            <span class="logo"><a href="/" class="link-home"></a></span>
+            <div class="wrap-corp-info">
+              <div class="info">
+                <address class="corp-address">
+                  서울시 동작구 보라매로5길 15 (신대방동, 전문건설회관)
+                </address>
+                <span class="tel">
+                  대표전화
+                  <a href="tel:0232842000">02-3284-2000</a>
+                </span>
+              </div>
+              <span class="copy">
+                Copyright 2025. KFINCO, all rights reserved.
+              </span>
+            </div>
+          </div>
+          <div class="bottom-area">
+            <div class="family-site">
+              <button
+                class="btn-family-site"
+                aria-expanded="false"
+                aria-controls="familySiteList">
+                관련 사이트
+              </button>
+              <ul id="familySiteList" role="listbox" class="family-site-list">
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">대한건설정책연구원</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">국토교통부</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">코스카컨트리클럽</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">KISCON</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site"
+                    >건문건설공제조합 기술교육원</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">재난안전정보시스템</a>
+                </li>
+              </ul>
+            </div>
+            <div class="group-mark">
+              <span class="mark wa"
+                ><img src="../asset/images/common/@img_web_access.png" alt=""
+              /></span>
+              <span class="mark isms"
+                ><img src="../asset/images/common/@img_isms.png" alt=""
+              /></span>
+              <span class="mark fitch"
+                ><img src="../asset/images/common/@img_fitch.png" alt=""
+              /></span>
+              <span class="mark moodys"
+                ><img src="../asset/images/common/@img_moodys.png" alt=""
+              /></span>
+            </div>
+          </div>
+        </div>
+        <div class="footer-link-area">
+          <ul class="list-footer-link">
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer">
+                <em class="accent">개인정보처리방침</em>
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer">
+                신용정보활용체제
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer">
+                영상정보처리기기운영 관리방침
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer"> 클린센터 </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <!-- Quick menu -->
+    <nav class="quick-menu" aria-label="퀵 메뉴">
+      <ul class="quick-list">
+        <li>
+          <a href="javascript:void(0);" class="quick-link">인터넷 창구</a>
+          <ul class="list-user">
+            <li class="item-user union">
+              <a href="javascript:void(0);" class="quick-link">조합원용</a>
+            </li>
+            <li class="item-user operator">
+              <a href="javascript:void(0);" class="quick-link">기계업자용</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link">지점찾기</a>
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link">통합게시판</a>
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link"
+            >발급사실/<br />진행현황</a
+          >
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link">원격지원</a>
+        </li>
+      </ul>
+    </nav>
+    <!-- // Quick menu -->
+    <!-- top 메뉴 -->
+    <a href="#top" class="btn-top"></a>
+    <!-- // top 메뉴 -->
+    <script>
+      // bar chart
+      if (
+        typeof Chart !== 'undefined' &&
+        typeof ChartDataLabels !== 'undefined'
+      ) {
+        Chart.register(ChartDataLabels);
+      } else {
+        console.error(
+          'Chart 또는 ChartDataLabels 불러오기 실패. 콘솔 확인 필요.'
+        );
+      }
+
+      // 차트별 데이터와 라벨
+      const chartData = [
+        {
+          labels: ['2020', '2021', '2022', '2023', '2024'],
+          values: [182703, 189371, 227462, 240654, 257509],
+          label: '보증실적',
+          color: '#0f6fff',
+        },
+        {
+          labels: ['2020', '2021', '2022', '2023', '2024'],
+          values: [150000, 165000, 180000, 200000, 220000],
+          label: '보증실적',
+          color: '#0f6fff',
+        },
+        {
+          labels: ['2020', '2021', '2022', '2023', '2024'],
+          values: [120000, 130000, 140000, 160000, 180000],
+          label: '보증실적',
+          color: '#0f6fff',
+        },
+        {
+          labels: ['2020', '2021', '2022', '2023', '2024'],
+          values: [120000, 130000, 140000, 160000, 180000],
+          label: '교육실적',
+          color: '#0f6fff',
+        },
+      ];
+
+      // 공통 옵션 생성 함수
+      function createChart(ctx, dataObj) {
+        return new Chart(ctx, {
+          type: 'bar',
+          data: {
+            labels: dataObj.labels,
+            datasets: [
+              {
+                label: dataObj.label,
+                data: dataObj.values,
+                backgroundColor: dataObj.color,
+                borderRadius: 3,
+                borderSkipped: false,
+                barThickness: 60,
+                maxBarThickness: 100,
+              },
+            ],
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            layout: { padding: { top: 20, right: 10, left: 10, bottom: 10 } },
+            plugins: {
+              legend: {
+                display: true,
+                position: 'top',
+                labels: { boxWidth: 12, padding: 12 },
+              },
+              tooltip: {
+                callbacks: {
+                  label: function (context) {
+                    return (
+                      context.dataset.label +
+                      ': ' +
+                      context.raw.toLocaleString()
+                    );
+                  },
+                },
+              },
+              datalabels: {
+                anchor: 'end',
+                align: 'end',
+                offset: 0,
+                formatter: (v) => v.toLocaleString(),
+                color: dataObj.color,
+                font: { weight: '700', size: 12 },
+              },
+            },
+            scales: {
+              x: { grid: { display: false }, ticks: { color: '#666' } },
+              y: {
+                beginAtZero: true,
+                ticks: { callback: (v) => v.toLocaleString() },
+                grid: { color: '#eee' },
+              },
+            },
+          },
+        });
+      }
+
+      // 차트 생성
+      chartData.forEach((dataObj, index) => {
+        const ctx = document
+          .getElementById('chart' + (index + 1))
+          .getContext('2d');
+        createChart(ctx, dataObj);
+      });
+
+      // 데이터셋
+      const labels = [
+        '전체',
+        '본부',
+        '부산',
+        '대구',
+        '인천',
+        '광주',
+        '대전',
+        '수원',
+        '강원',
+        '청주',
+        '충남',
+        '전국',
+        '전남',
+        '창원',
+        '울산',
+        '제주',
+      ];
+      const values = [
+        95, 99, 99, 100, 100, 82, 100, 100, 85, 80, 100, 79, 84, 78, 75, 98,
+      ];
+
+      const ctx02 = document.getElementById('chart6').getContext('2d');
+
+      const myChart02 = new Chart(ctx02, {
+        type: 'bar',
+        data: {
+          labels: labels,
+          datasets: [
+            {
+              label: '24년 평균',
+              data: values,
+              backgroundColor: '#0f6fff',
+              borderRadius: 3,
+              borderSkipped: false,
+              barThickness: 32,
+              maxBarThickness: 50,
+            },
+          ],
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          layout: { padding: { top: 20, right: 20, left: 20, bottom: 20 } },
+          plugins: {
+            legend: {
+              display: true,
+              position: 'top',
+              align: 'start',
+              labels: { boxWidth: 12, padding: 0 },
+            },
+            tooltip: {
+              callbacks: {
+                label: function (context) {
+                  return context.dataset.label + ': ' + context.raw;
+                },
+              },
+            },
+            datalabels: {
+              anchor: 'end',
+              align: 'start',
+              offset: -15,
+              formatter: (v) => v,
+              color: '#0f6fff',
+              font: { weight: '700', size: 12 },
+            },
+          },
+          scales: {
+            x: { grid: { display: false }, ticks: { color: '#000' } },
+            y: {
+              beginAtZero: true,
+              ticks: { stepSize: 20, color: '#666' },
+              grid: { color: '#eee' },
+            },
+          },
+        },
+      });
+
+      /*line chart */
+      const linelabels = [
+        '7/12',
+        '8/12',
+        '9/12',
+        '10/12',
+        '11/12',
+        '12/12',
+        '13/12',
+      ];
+
+      const data1 = {
+        labels: linelabels,
+        datasets: [
+          {
+            data: [110, 190, 185, 200, 180, 240, 300],
+            borderColor: 'rgba(75, 0, 255, 1)',
+            backgroundColor: 'rgba(75, 0, 255, 0.1)',
+            tension: 0,
+          },
+          {
+            data: [50, 30, 100, 140, 220, 100, 130],
+            borderColor: 'rgba(0, 200, 255, 1)',
+            backgroundColor: 'rgba(0, 200, 255, 0.1)',
+            tension: 0,
+          },
+        ],
+      };
+
+      const data2 = {
+        labels: linelabels,
+        datasets: [
+          {
+            data: [120, 180, 220, 210, 170, 250, 310],
+            borderColor: 'rgba(75, 0, 255, 1)',
+            backgroundColor: 'rgba(75, 0, 255, 0.1)',
+            tension: 0,
+          },
+          {
+            data: [40, 60, 200, 150, 100, 270, 240],
+            borderColor: 'rgba(0, 200, 255, 1)',
+            backgroundColor: 'rgba(0, 200, 255, 0.1)',
+            tension: 0,
+          },
+        ],
+      };
+
+      const options = {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: {
+            display: false,
+            position: 'top',
+          },
+          title: {
+            display: false,
+          },
+          datalabels: {
+            display: false, // 선 위 숫자 숨기기
+          },
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+          },
+        },
+      };
+
+      // 차트 생성
+      new Chart(document.getElementById('line-chart1'), {
+        type: 'line',
+        data: data1,
+        options: options,
+      });
+
+      new Chart(document.getElementById('line-chart2'), {
+        type: 'line',
+        data: data2,
+        options: options,
+      });
+    </script>
+    <script src="../asset/js/swiper-10.3.1.min.js"></script>
+    <script src="../asset/js/common.js"></script>
+  </body>
+</html>
