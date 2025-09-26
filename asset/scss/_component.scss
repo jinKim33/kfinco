@@ -272,6 +272,14 @@ component
       background: url(../images/common/ico_search_white16.svg) no-repeat center /
         cover;
     }
+    &.go-direct::before {
+      content: '';
+      display: block;
+      width: 1.8rem;
+      height: 1.8rem;
+      background: url(../images/common/ico_go_direct.svg) no-repeat center /
+        cover;
+    }
 
     // &.ico-download:after{width:1.6rem;height:1.6rem}
   }
@@ -317,6 +325,14 @@ component
         background: url(../images/common/ico_search_black.svg) no-repeat center /
           cover;
       }
+    }
+    &.go-direct::before {
+      content: '';
+      display: block;
+      width: 1.8rem;
+      height: 1.8rem;
+      background: url(../images/common/ico_go_direct.svg) no-repeat center /
+        cover;
     }
     // &.ico-download:after{width:1.4rem;height:1.4rem}
   }
