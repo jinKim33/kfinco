@@ -133,6 +133,25 @@ select {
           + .form-item {
             margin-top: 1.2rem;
           }
+          &.pwd {
+            position: relative;
+            .ico-eye {
+              position: absolute;
+              top: 50%;
+              right: 2rem;
+              flex: none;
+              align-self: center;
+              width: 2.4rem;
+              height: 2.4rem;
+              margin-left: 8px;
+              transform: translateY(-50%);
+              background-image: url(../images/sub/ico_eye_on.svg), url(../images/sub/ico_eye_off.svg);
+              background-repeat: no-repeat, no-repeat;
+              background-position: center -999.9rem, center center;
+              background-size: contain, contain;
+              text-indent: -999.9rem;
+            }
+          }
         }
       }
       .search-box {

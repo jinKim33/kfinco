@@ -32,11 +32,12 @@
                   id="iptId"
                   placeholder="아이디(조합원번호)를 입력해 주세요." />    
               </div>
-              <div class="form-item">     
+              <div class="form-item pwd">     
                 <input
                   type="password"
                   id="iptPwd"
                   placeholder="비밀번호를 입력해 주세요." />
+                  <button type="button" class="ico-eye">비밀번호 보이기</button>
               </div>
             </div>
             <div class="search-box">
@@ -100,5 +101,21 @@
 
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+    <script>
+      document.querySelectorAll(".ico-eye").forEach(function (eyeBtn) {
+        eyeBtn.addEventListener("click", function () {
+          const passwordInput = this.parentElement.querySelector(".form-item.pwd input");
+          const type = passwordInput.getAttribute("type");
+
+          if (type === "password") {
+            passwordInput.setAttribute("type", "text");
+            this.textContent = "비밀번호 숨기기";
+          } else {
+            passwordInput.setAttribute("type", "password");
+            this.textContent = "비밀번호 보이기";
+          }
+        });
+      });
+    </script>
   </body>
 </html>
