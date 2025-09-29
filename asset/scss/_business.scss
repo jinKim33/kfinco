@@ -322,6 +322,9 @@
           }
         }
       }
+      & + .box-blue {
+        margin-top: 6rem;
+      }
     }
     ul {
       gap: 6.4rem;
@@ -468,6 +471,14 @@
   display: flex;
   justify-content: space-between;
   gap: 2rem;
+  &.pd60 {
+    .gray-item {
+      padding: 6rem;
+    }
+  }
+  & + .list-bullet {
+    margin-top: 2.4rem;
+  }
   .gray-item {
     padding: 4rem;
     width: calc(50% - 1rem);
@@ -478,6 +489,7 @@
     }
     .gray-txt {
       margin-top: 1.6rem;
+      @include label(400);
     }
     .small-txt {
       margin-top: 1.6rem;
@@ -602,11 +614,6 @@
   }
 }
 
-.btn {
-  &.goto {
-  }
-}
-
 /* 테이블 내 바로가기 버튼 - KP_2-6-2T-0 */
 .table-wrap {
   .table {
@@ -634,6 +641,7 @@
 
 .swiper-coronation {
   overflow: hidden;
+  margin-bottom: 10rem;
   .txt {
     @include body1;
     display: block;
@@ -807,5 +815,94 @@
         }
       }
     }
+  }
+}
+
+.credit-rating {
+  border-top: 1px solid $black;
+  ul {
+    li {
+      padding: 4rem 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid $grayscale-line03;
+      div[class^='ico'] {
+        width: 6rem;
+        height: 6rem;
+        & + .page-sub-sub-title {
+          margin-top: 2.4rem;
+        }
+      }
+      @include sub-title02(700);
+      .img-box {
+        width: 40rem;
+        height: 26.6rem;
+        img {
+          width: 100%;
+        }
+      }
+      .page-sub-sub-title {
+        .desc {
+          color: $grayscale05;
+        }
+      }
+    }
+  }
+}
+
+.credit-list {
+  ul {
+    display: flex;
+    gap: 2rem;
+    li {
+      flex: 1;
+      height: 44rem;
+      align-content: end;
+      padding: 4rem 3.2rem;
+      color: $white;
+      line-height: 1.3;
+      @include sub-title02(700);
+      &.item01 {
+        background: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.42)),
+          url(../images/sub/@img_credit_list01.jpg) no-repeat center / cover;
+      }
+      &.item02 {
+        background: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.42)),
+          url(../images/sub/@img_credit_list02.jpg) no-repeat center / cover;
+      }
+
+      &.item03 {
+        background: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.42)),
+          url(../images/sub/@img_credit_list03.jpg) no-repeat center / cover;
+      }
+      &.item04 {
+        background: linear-gradient(rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.42)),
+          url(../images/sub/@img_credit_list04.jpg) no-repeat center / cover;
+      }
+    }
+  }
+}
+
+.img-level {
+  padding: 6rem 3rem;
+  background: $grayscale13;
+  img {
+    margin: 0 auto;
+  }
+}
+.img-group-chart {
+  padding: 8rem;
+  border: 6px solid $grayscale11;
+}
+
+.business {
+  .resource-list {
+    margin-top: 2.4rem;
+  }
+}
+.tab-content {
+  > .page-sub-title02:nth-child(1) {
+    margin-top: 6rem;
   }
 }

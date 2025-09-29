@@ -324,6 +324,9 @@
   align-items: stretch;
   border-top: 0.1rem solid $black;
   border-bottom: 0.1rem solid $grayscale-line03;
+  & + .accordion-area {
+    margin-top: 10rem;
+  }
   .box-line-flex {
     flex: 1;
     height: inherit;

@@ -8,7 +8,7 @@ main
 }
 .main-visual {
   position: relative;
-  margin: 3rem;
+  margin: 0 3rem 3rem;
   border-radius: 2.4rem;
   overflow: hidden;
   height: calc(100vh - 3rem * 2 - 9.8rem);
@@ -396,7 +396,7 @@ main
       align-items: center;
       gap: 2rem;
       position: absolute;
-      right: 4.6rem;
+      left: 8rem;
       bottom: 6rem;
       z-index: 1;
       padding: 0.9rem 1.6rem;
@@ -753,7 +753,7 @@ main
 
 /* 상단 띠배너 */
 #topBanner {
-  background-color: #333;
+  background-color: #2e2d38;
   color: #fff;
   position: relative;
   vertical-align: baseline;
@@ -769,10 +769,10 @@ main
       text-align: center;
 
       a {
-        padding: 13px 0;
+        padding: 2.3rem 0;
         display: inline-block;
         background: url('../images/main/@img_top_banner.png') no-repeat left
-          bottom -4.5rem/7rem auto;
+          bottom -4.5rem/8rem auto;
       }
     }
     .title {

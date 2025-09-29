@@ -61,6 +61,19 @@ commmon
 .flex-column {
   flex-direction: column;
 }
+
+.flex-none {
+  flex: none !important;
+}
+
+.space-between {
+  display: flex;
+  justify-content: space-between;
+}
+
+.align-end {
+  align-items: end !important;
+}
 // .border-right {
 //   border-right: 0.1rem solid #e5e5e5 !important;
 // }

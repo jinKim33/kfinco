@@ -4,7 +4,7 @@
 
 ************************************************************************************ */
 .coop-service {
-  margin-top: 10rem !important;
+  margin-top: 10rem;
   ul {
     display: flex;
     justify-content: space-between;
@@ -31,7 +31,7 @@
 }
 
 .coop-vision {
-  margin-top: 10rem !important;
+  margin-top: 10rem;
 }
 
 .coop-goal {
@@ -59,16 +59,16 @@
         background-size: 6rem auto;
       }
       &.goal-01::after {
-        background-image: url('../images/sub/ico_coop_goal01.png');
+        background-image: url('../images/sub/ico_coop_goal01.svg');
       }
       &.goal-02::after {
-        background-image: url('../images/sub/ico_coop_goal02.png');
+        background-image: url('../images/sub/ico_coop_goal02.svg');
       }
       &.goal-03::after {
-        background-image: url('../images/sub/ico_coop_goal03.png');
+        background-image: url('../images/sub/ico_coop_goal03.svg');
       }
       &.goal-04::after {
-        background-image: url('../images/sub/ico_coop_goal04.png');
+        background-image: url('../images/sub/ico_coop_goal04.svg');
       }
       p {
         @include sub-title02(500);
@@ -145,49 +145,43 @@
       display: inline-block;
       padding: 4rem 6rem;
       border-radius: 6rem;
-      color: $primary;
+      color: $secondary02;
       background: $white;
-      border: 2px solid $primary;
+      border: 2px solid $secondary02;
       @include label(600);
       &.primary {
-        background: $primary;
+        background: $secondary02;
         color: $white;
       }
     }
   }
 }
 
-.ci {
-  .box-title {
-    margin-bottom: 5.3rem;
-  }
-  .ci-box {
+.ci-box {
+  & ~ & {
     margin-top: 12rem;
-    display: flex;
-    justify-content: space-between;
-    .ci-box-cont {
-      width: 104.5rem;
-      .col2 {
-        display: flex;
-        justify-content: space-between;
-        gap: 2rem;
-        flex-wrap: wrap;
-        div {
-          width: calc(50% - 1rem);
-        }
+  }
+  display: flex;
+  justify-content: space-between;
+  .ci-box-cont {
+    width: 104.5rem;
+    img {
+      display: inline-block;
+    }
+    .col3 {
+      display: flex;
+      justify-content: start;
+      > div {
+        width: 33.333%;
       }
-      .col3 {
-        margin-top: 2rem;
-        display: flex;
-        justify-content: space-between;
-        gap: 2rem;
-
-        div {
-          width: calc(33.333333% - 1.5rem);
-        }
-      }
-      img {
-        display: inline-block;
+    }
+    .col2 {
+      display: flex;
+      justify-content: start;
+      flex-wrap: wrap;
+      gap: 2rem;
+      > div {
+        width: calc(50% - 2rem);
       }
     }
   }
@@ -212,7 +206,6 @@
   }
   .page-sub-title02 .title {
     color: $white;
-    line-height: 1.3125;
   }
   .page-sub-title + .page-sub-title02 {
     margin: 4rem 0 0 0;
@@ -331,16 +324,16 @@
     background-repeat: no-repeat;
     background-size: cover;
     &.window {
-      background-image: url(../images/common/ico_window_60.png);
+      background-image: url(../images/common/ico_window_60.svg);
     }
     &.wallet {
-      background-image: url(../images/common/ico_wallet_60.png);
+      background-image: url(../images/common/ico_wallet_60.svg);
     }
     &.avatar {
-      background-image: url(../images/common/ico_avatar_60.png);
+      background-image: url(../images/common/ico_avatar_60.svg);
     }
     &.home {
-      background-image: url(../images/common/ico_home_60.png);
+      background-image: url(../images/common/ico_home_60.svg);
     }
   }
 }
@@ -432,10 +425,12 @@
     margin-top: 0;
   }
   &.print {
+    .map-sec {
+      margin-top: 4rem;
+    }
   }
   .map-area {
-    padding-top: 6rem;
-    border-top: 1px solid $black;
+    border-top: 1px solid $grayscale-line04;
     .map-cont {
       display: flex;
       justify-content: space-between;
@@ -487,22 +482,24 @@
 
     .map-traffic {
       margin-top: 8rem;
+      .table-wrap {
+        .table {
+          border-top: 1px solid $black;
+        }
+      }
     }
 
     .map-spot {
+      margin-top: 2.4rem;
       .box-flex {
         display: flex;
         gap: 2rem;
         flex-wrap: wrap;
-        margin-top: 2rem;
-
-        &:first-child {
-          margin-top: 0;
-        }
+        margin-top: 2.4rem;
         .box-col2 {
           width: calc(50% - 2rem);
           padding: 4rem;
-          border: 1px solid $grayscale-line03;
+          border: 1px solid $grayscale-line04;
           .map-sec {
             height: 32rem;
           }
@@ -522,142 +519,6 @@
     .column-right {
       .download {
         margin-top: 3.6rem;
-      }
-    }
-  }
-}
-
-.branch-info {
-  .branch-row {
-    display: flex;
-    gap: 14rem;
-    padding: 3.6rem 0;
-    border-top: 0.1rem solid $grayscale-line03;
-    @include label(400);
-    &:last-child {
-      border-bottom: 0.1rem solid $grayscale-line03;
-    }
-    .region {
-      font-weight: 700;
-      min-width: 20rem;
-    }
-    .group-flex {
-      display: flex;
-      align-items: center;
-      gap: 2rem;
-      > span {
-        min-width: 12rem;
-      }
-    }
-  }
-}
-
-/* 조직 구성도 */
-.org-chart {
-  position: relative;
-  min-height: 127.6rem;
-  max-width: 125.6rem;
-  margin: 6rem auto 0;
-  &::before {
-    content: '';
-    position: absolute;
-    top: 14rem;
-    transform: translateX(-50%);
-    left: 50%;
-    display: block;
-    width: 100rem;
-    height: 34.8rem;
-    z-index: -1;
-    background: url(../images/sub/@org_line.png) no-repeat center / cover;
-  }
-  .node {
-    width: 26rem;
-    height: 6rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 10rem;
-    @include body1(600);
-
-    &.highest {
-      width: 16rem;
-      height: 16rem;
-      border-radius: 50%;
-      background-color: $primary;
-      margin: 0 auto;
-      color: $white;
-      @include sub-title02(700);
-    }
-  }
-  .level1 {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    .item-level1 {
-      width: 100%;
-    }
-  }
-  .level2 {
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    margin-top: 2rem;
-
-    .item-level2 {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      &.center {
-        margin-top: 10rem;
-      }
-      .node {
-        color: $primary;
-        border: 0.2rem solid $primary;
-        background-color: $white;
-        &.highlight {
-          background-color: $primary;
-          color: $white;
-        }
-        &.square-high {
-          border-radius: 0.8rem;
-          background-color: $primary;
-          color: $white;
-        }
-        & + .node {
-          margin-top: 1.6rem;
-        }
-      }
-    }
-  }
-  .level3 {
-    display: flex;
-    position: absolute;
-    top: 30.4rem;
-    flex-wrap: wrap;
-    gap: 7.2rem;
-    .item-level3 {
-      display: flex;
-      flex-direction: column;
-      flex-wrap: wrap;
-      width: calc((100% - 216px) / 4);
-      > .node {
-        border: 0.2rem solid #aaa9bc;
-        background-color: #f6f6f6;
-        font-weight: 600;
-        color: $black;
-        & + .node {
-          margin-top: 0.8rem;
-        }
-      }
-      .item-level4 {
-        &.node {
-          color: $black;
-          background-color: $white;
-          border: 0.1rem solid $grayscale-line04;
-          font-weight: 400;
-        }
       }
     }
   }

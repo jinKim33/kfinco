@@ -179,8 +179,10 @@
       @include title(700);
     }
     .sub-txt {
+      margin-top: 2.4rem;
       @include body1(400);
       color: $secondary01;
+      line-height: 1.6;
     }
   }
 }
