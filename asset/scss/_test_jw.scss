@@ -931,3 +931,20 @@
     }
   }
 }
+
+.wrap-visual-sub {
+  &.xsmall {
+    position: relative;
+    width: 100%;
+    transform: none;
+    height: 24rem;
+    top: 0;
+    left: 0;
+    overflow: auto;
+    img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+  }
+}
