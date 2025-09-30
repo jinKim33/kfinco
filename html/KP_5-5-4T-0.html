@@ -110,480 +110,554 @@
               aria-labelledby="tab2">
               <div class="section-sub02 pb0 pt0">
                 <div class="section-inner">
-                  <div class="box-gray flex">
-                    <strong class="info-title">업무 거래 기본 약관</strong>
-                    <div class="btn-area">
-                      <button
-                        type="button"
-                        class="btn-line small preview"
-                        aria-label="미리보기 버튼">
-                        미리보기
-                      </button>
-                      <a
-                        href="/path/to/file.pdf"
-                        download=""
-                        class="btn-line small download"
-                        role="button"
-                        aria-label="파일 다운로드">
-                        다운로드
-                      </a>
+                  <!-- tab squre -->
+                  <div class="tab-wrap integration-data-type">
+                    <div class="tab-inner">
+                      <div class="tabs tab-square" id="">
+                        <button
+                          class="tab active"
+                          role="tab"
+                          id="tab_square01"
+                          aria-controls="tabcont1"
+                          aria-selected="true"
+                          data-tab="tab-square01"
+                          data-tabNumb="tabcont11">
+                          보증
+                        </button>
+                        <button
+                          id="tab_square02"
+                          class="tab"
+                          role="tab"
+                          aria-controls="tabcont2"
+                          aria-selected="false"
+                          data-tab="tab-square02"
+                          data-tabNumb="tabcont21">
+                          공제
+                        </button>
+                      </div>
                     </div>
-                  </div>
-                  <div class="box-rough-line search">
-                    <strong class="title">찾으시는 약관을 검색해주세요</strong>
-                    <div class="wrap-filter">
-                      <div class="radio-area">
-                        <div class="radio-box">
-                          <input
-                            type="radio"
-                            id="radio01"
-                            name="choice"
-                            required="" />
-                          <label for="radio01">전체</label>
-                        </div>
-                        <div class="radio-box">
-                          <input
-                            type="radio"
-                            id="radio02"
-                            name="choice"
-                            required="" />
-                          <label for="radio02">보증</label>
-                        </div>
-                        <div class="radio-box">
-                          <input
-                            type="radio"
-                            id="radio03"
-                            name="choice"
-                            required="" />
-                          <label for="radio03">공제</label>
+                    <div
+                      id="tabcont11"
+                      class="tab-content active"
+                      role="tabpanel"
+                      aria-labelledby="tab_square01"
+                      hidden="true">                      
+                      <div class="box-gray flex">
+                        <strong class="info-title">업무 거래 기본 약관</strong>
+                        <div class="btn-area">
+                          <button
+                            type="button"
+                            class="btn-line small preview"
+                            aria-label="미리보기 버튼">
+                            미리보기
+                          </button>
+                          <a
+                            href="/path/to/file.pdf"
+                            download=""
+                            class="btn-line small download"
+                            role="button"
+                            aria-label="파일 다운로드">
+                            다운로드
+                          </a>
                         </div>
                       </div>
-                      <div class="select-box">
-                        <label for="location" name="location" class="blind"
-                          >상품명 입력</label
+                      <div class="box-rough-line search">
+                        <strong class="title">찾으시는 약관을 검색해주세요</strong>
+                        <div class="wrap-filter">
+                          <div class="select-box">
+                            <label for="location" name="location" class="blind"
+                              >선택</label
+                            >
+                            <select name="" id="location" class="size-xs">
+                              <option value="">가입기간 + 상품명</option>
+                              <option value=""></option>
+                              <option value=""></option>
+                            </select>
+                          </div>
+                        <div class="multi-calendar">
+                          <div class="calendar">
+                            <label for="month" class="blind"
+                              >시작일 입력</label
+                            >
+                            <input
+                              type="text"
+                              id="month"
+                              placeholder="날짜 입력"
+                              class="inp-calender" />
+                            <button
+                              type="button"
+                              class="btn-calendar"
+                              aria-label="달력 열기"></button>
+                          </div>
+                          <span>-</span>
+                          <div class="calendar">
+                            <label for="date" class="blind"
+                              >종료일 입력</label
+                            >
+                            <input
+                              type="text"
+                              id="date"
+                              placeholder="날짜 입력"
+                              class="inp-calender" />
+                            <button
+                              type="button"
+                              class="btn-calendar"
+                              aria-label="달력 열기"></button>
+                          </div>
+                        </div>
+                          <div class="input-box">
+                            <label for="phone" class="blind">상품명</label>
+                            <input
+                              type="text"
+                              id="phone"
+                              name="phone"
+                              placeholder="상품명 입력"
+                              class="ipt-search" />
+                          </div>
+                          <button class="btn secondary medium">검색</button>
+                        </div>
+                        <!-- select + input + button type case
+                        <div class="wrap-filter">
+                          <div class="select-box">
+                            <label for="select1" class="blind"
+                              >선택</label
+                            >
+                            <select id="select1" class="size-xs">
+                              <option value="">상품명</option>
+                              <option value=""></option>
+                              <option value=""></option>
+                            </select>
+                          </div>
+                          <div class="input-box">
+                            <label for="prdname1" class="blind">상품명</label>
+                            <input
+                              type="text"
+                              id="prdname1"
+                              placeholder="상품명 입력"
+                              class="ipt-search" />
+                          </div>
+                          <button class="btn secondary medium">검색</button>
+                        </div> 
+                        -->
+                      </div>
+                      <!-- [dev] 검색결과 노출시 -->
+                      <div class="search-result">
+                        <strong
+                          ><span class="point">계약보증</span>에 대한 검색 결과 (총
+                          <span class="point">10</span>건)</strong
                         >
-                        <select name="" id="location" class="small" required>
-                          <option value="">상품명</option>
-                          <option value=""></option>
-                          <option value=""></option>
-                        </select>
                       </div>
-                      <div class="input-box">
-                        <label for="phone" class="blind">연락처</label>
-                        <input
-                          type="text"
-                          id="phone"
-                          name="phone"
-                          placeholder="숫자만 입력 (예시: 01012341234)" />
+                      <!-- // [dev] 검색결과 노출시 -->
+                      <div class="table-wrap">
+                        <table class="table">
+                          <caption>
+                            임원현황 테이블
+                          </caption>
+                          <colgroup>
+                            <col style="width: 10%" />
+                            <col style="width: auto" />
+                            <col style="width: auto" />
+                            <col style="width: auto" />
+                            <col style="width: auto" />
+                            <col style="width: auto" />
+                            <col style="width: auto" />
+                          </colgroup>
+                          <thead>
+                            <tr>
+                              <th scope="col">상품종류</th>
+                              <th scope="col">상품명</th>
+                              <th scope="col">가입기간</th>
+                              <th scope="col">언어</th>
+                              <th scope="col">약관</th>
+                              <th scope="col">상품요약서</th>
+                              <th scope="col">사용설명서</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>보증</td>
+                              <td>계약보증 약관(민간채권용)</td>
+                              <td>2018. 09. 17 ~</td>
+                              <td>국문</td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>보증</td>
+                              <td>계약보증 약관(민간채권용)</td>
+                              <td>2018. 09. 17 ~</td>
+                              <td>국문</td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>보증</td>
+                              <td>계약보증 약관(민간채권용)</td>
+                              <td>2018. 09. 17 ~</td>
+                              <td>국문</td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>보증</td>
+                              <td>계약보증 약관(민간채권용)</td>
+                              <td>2018. 09. 17 ~</td>
+                              <td>국문</td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>보증</td>
+                              <td>계약보증 약관(민간채권용)</td>
+                              <td>2018. 09. 17 ~</td>
+                              <td>국문</td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>보증</td>
+                              <td>계약보증 약관(민간채권용)</td>
+                              <td>2018. 09. 17 ~</td>
+                              <td>국문</td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>보증</td>
+                              <td>계약보증 약관(민간채권용)</td>
+                              <td>2018. 09. 17 ~</td>
+                              <td>국문</td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>보증</td>
+                              <td>계약보증 약관(민간채권용)</td>
+                              <td>2018. 09. 17 ~</td>
+                              <td>국문</td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="btn-area column">
+                                  <button type="button" class="btn-line xsmall">
+                                    미리보기
+                                  </button>
+                                  <a
+                                    href="javascript:void(0);"
+                                    download=""
+                                    class="btn-line xsmall">
+                                    다운로드
+                                  </a>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
                       </div>
-                      <button class="btn secondary medium">검색</button>
+                      <!-- [dev] 검색결과 없을 시 -->
+                      <div class="search-result">
+                        <strong
+                          ><span class="point">계약보증</span>에 대한 검색 결과가
+                          없습니다
+                        </strong>
+                      </div>
+                      <!-- // [dev] 검색결과 없을 시 -->
+                    </div>
+
+                    <div
+                      id="tabcont21"
+                      class="tab-content"
+                      role="tabpanel"
+                      aria-labelledby="tab_square02"
+                      hidden="true">
+                      <h3>탭 2 내용</h3>
+                      <p>여기는 탭 2의 콘텐츠입니다.</p>
                     </div>
                   </div>
-                  <!-- [dev] 검색결과 노출시 -->
-                  <div class="search-result">
-                    <strong
-                      ><span class="point">계약보증</span>에 대한 검색 결과 (총
-                      <span class="point">10</span>건)</strong
-                    >
-                  </div>
-                  <!-- // [dev] 검색결과 노출시 -->
-                  <div class="table-wrap">
-                    <table class="table">
-                      <caption>
-                        임원현황 테이블
-                      </caption>
-                      <colgroup>
-                        <col style="width: 10%" />
-                        <col style="width: auto" />
-                        <col style="width: auto" />
-                        <col style="width: auto" />
-                        <col style="width: auto" />
-                        <col style="width: auto" />
-                        <col style="width: auto" />
-                      </colgroup>
-                      <thead>
-                        <tr>
-                          <th scope="col">상품종류</th>
-                          <th scope="col">상품명</th>
-                          <th scope="col">가입기간</th>
-                          <th scope="col">언어</th>
-                          <th scope="col">약관</th>
-                          <th scope="col">상품요약서</th>
-                          <th scope="col">사용설명서</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>보증</td>
-                          <td>계약보증 약관(민간채권용)</td>
-                          <td>2018. 09. 17 ~</td>
-                          <td>국문</td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>보증</td>
-                          <td>계약보증 약관(민간채권용)</td>
-                          <td>2018. 09. 17 ~</td>
-                          <td>국문</td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>보증</td>
-                          <td>계약보증 약관(민간채권용)</td>
-                          <td>2018. 09. 17 ~</td>
-                          <td>국문</td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>보증</td>
-                          <td>계약보증 약관(민간채권용)</td>
-                          <td>2018. 09. 17 ~</td>
-                          <td>국문</td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>보증</td>
-                          <td>계약보증 약관(민간채권용)</td>
-                          <td>2018. 09. 17 ~</td>
-                          <td>국문</td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>보증</td>
-                          <td>계약보증 약관(민간채권용)</td>
-                          <td>2018. 09. 17 ~</td>
-                          <td>국문</td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>보증</td>
-                          <td>계약보증 약관(민간채권용)</td>
-                          <td>2018. 09. 17 ~</td>
-                          <td>국문</td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>보증</td>
-                          <td>계약보증 약관(민간채권용)</td>
-                          <td>2018. 09. 17 ~</td>
-                          <td>국문</td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                          <td>
-                            <div class="btn-area column">
-                              <button type="button" class="btn-line xsmall">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                download=""
-                                class="btn-line xsmall">
-                                다운로드
-                              </a>
-                            </div>
-                          </td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                  <!-- [dev] 검색결과 없을 시 -->
-                  <div class="search-result">
-                    <strong
-                      ><span class="point">계약보증</span>에 대한 검색 결과가
-                      없습니다
-                    </strong>
-                  </div>
-                  <!-- // [dev] 검색결과 없을 시 -->
+                  <!-- tab squre -->
                 </div>
               </div>
             </div>
@@ -1244,6 +1318,14 @@
         type: 'line',
         data: data2,
         options: options,
+      });
+
+      document.addEventListener('DOMContentLoaded', function () {
+        flatpickr('#datepicker', {
+          dateFormat: 'Y-m-d', // 출력 포맷
+          defaultDate: 'today', // 오늘 날짜 기본 선택
+          locale: 'ko', // 한국어 설정 (언어 지원)
+        });
       });
     </script>
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
