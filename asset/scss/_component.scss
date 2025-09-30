@@ -125,7 +125,9 @@ component
     @include body3(400);
   }
 }
-
+.text01 {
+  @include label(400);
+}
 .btn-area {
   font-size: 0;
 }

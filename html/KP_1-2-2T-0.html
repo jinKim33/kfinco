@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
@@ -29,8 +29,7 @@
                   </li>
                   <li
                     class="breadcrumb-item depth-3 active"
-                    aria-current="page"
-                  >
+                    aria-current="page">
                     조합소개
                   </li>
                 </ol>
@@ -50,8 +49,7 @@
                   aria-controls="tab01"
                   data-tab="tab1"
                   data-tabnumb="tab01"
-                  data-url="KP_1-2-1T-0.html"
-                >
+                  data-url="KP_1-2-1T-0.html">
                   일반현황
                 </button>
                 <button
@@ -62,8 +60,7 @@
                   aria-controls="tab02"
                   data-tab="tab2"
                   data-tabnumb="tab02"
-                  data-url="KP_1-2-2T-0.html"
-                >
+                  data-url="KP_1-2-2T-0.html">
                   조직 구성도
                 </button>
               </div>
@@ -73,25 +70,22 @@
               role="tabpanel"
               aria-labelledby="tab1"
               hidden="true"
-              class="tab-content"
-            ></div>
+              class="tab-content"></div>
 
             <div
               id="tab02"
               role="tabpanel"
               aria-labelledby="tab2"
               hidden="false"
-              class="tab-content active"
-            >
+              class="tab-content active">
               <div class="visual-pin">
                 <div class="wrap-visual-sub">
                   <div class="visual-sub-bg">
                     <div class="overlay"></div>
                     <img
-                      src="../asset/images/sub/sub_visual10.jpg"
+                      src="../asset/images/sub/@img_sub_visual_group.jpg"
                       alt=""
-                      class="img-bg"
-                    />
+                      class="img-bg" />
                     <div class="visual-sub-txt">
                       <strong class="title"
                         >본부와 전지점의 유기적 협력을 통해 <br />
@@ -105,7 +99,7 @@
               </div>
               <div class="section-sub pb0">
                 <div class="section-inner">
-                  <p class="description">
+                  <p class="text01">
                     전문건설공제조합은 5본부 1원 2실 28지점을 운영하고 있습니다.
                   </p>
                   <div class="org-chart">
@@ -165,8 +159,6 @@
                                 <div class="node">기술교육원</div>
                                 <div class="node item-level4">교학팀</div>
                                 <div class="node item-level4">교육지원팀</div>
-                                <div class="node item-level4">보상심사팀</div>
-                                <div class="node item-level4">하자보상팀</div>
                               </li>
                               <li class="item-level3">
                                 <div class="node">정보보호실</div>
@@ -292,8 +284,7 @@
               <button
                 class="btn-family-site"
                 aria-expanded="false"
-                aria-controls="familySiteList"
-              >
+                aria-controls="familySiteList">
                 관련 사이트
               </button>
               <ul id="familySiteList" role="listbox" class="family-site-list">
@@ -398,8 +389,7 @@
       id="layer_popup_01"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none"
-    >
+      style="display: none">
       <div class="popup-container xl">
         <div class="popup-header">
           <strong class="popup_tit">부서별 업무 및 연락처</strong>
@@ -427,8 +417,7 @@
       id="layer_popup_02"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none"
-    >
+      style="display: none">
       <div class="popup-container xl">
         <div class="popup-header">
           <strong class="popup_tit">부서별 업무 및 연락처</strong>
@@ -523,8 +512,7 @@
       id="layer_popup_03"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none"
-    >
+      style="display: none">
       <div class="popup-container xl">
         <div class="popup-header">
           <strong class="popup_tit">지점 정보</strong>
@@ -535,14 +523,12 @@
               display: flex;
               justify-content: space-between;
               margin-top: 2rem;
-            "
-          >
+            ">
             <span style="font-size: 20px; font-weight: bold">강남지점</span>
             <a
               href="javascript:void(0);"
               class="btn secondary small"
-              role="button"
-            >
+              role="button">
               빠른업무
             </a>
           </div>
@@ -642,10 +628,10 @@
     <script src="../asset/js/common.js"></script>
 
     <script>
-      const tabs = document.querySelectorAll(".tab");
+      const tabs = document.querySelectorAll('.tab');
 
       tabs.forEach((tab) => {
-        tab.addEventListener("click", () => {
+        tab.addEventListener('click', () => {
           const url = tab.dataset.url;
           if (url) {
             // 실제 페이지 이동
@@ -653,14 +639,14 @@
           }
         });
       });
-      document.querySelector(".btn").addEventListener("click", function () {
-        document.getElementById("layer_popup_01").style.display = "block";
+      document.querySelector('.btn').addEventListener('click', function () {
+        document.getElementById('layer_popup_01').style.display = 'block';
       });
-      document.querySelector(".btn2").addEventListener("click", function () {
-        document.getElementById("layer_popup_02").style.display = "block";
+      document.querySelector('.btn2').addEventListener('click', function () {
+        document.getElementById('layer_popup_02').style.display = 'block';
       });
-      document.querySelector(".btn3").addEventListener("click", function () {
-        document.getElementById("layer_popup_03").style.display = "block";
+      document.querySelector('.btn3').addEventListener('click', function () {
+        document.getElementById('layer_popup_03').style.display = 'block';
       });
     </script>
   </body>
