@@ -962,6 +962,14 @@ component
     align-items: center;
     cursor: pointer;
     @include sub-title02();
+    &.col8 {
+      flex-wrap: wrap;
+      margin-bottom: 10rem;
+      .tab {
+        width: 12.5%;
+        flex: none !important;
+      }
+    }
     .tabs_inner {
       display: flex;
       margin: 0 auto;
@@ -1109,6 +1117,10 @@ component
     &.border-top01 {
       border-top: 1px solid;
     }
+    .border-right01 {
+      border-right: 1px solid $grayscale-line03 !important;
+    }
+
     &.align-left {
       th,
       td {
@@ -1148,6 +1160,7 @@ component
       @include body1(400);
       border-right: 0.1rem solid $grayscale-line03;
       border-bottom: 0.1rem solid $grayscale-line03;
+
       &:last-child {
         border-right: 0;
       }

@@ -190,7 +190,8 @@
 /* 자금운용 */
 .list-fund-manage {
   display: flex;
-  border: 0.1rem solid $grayscale-line04;
+  border-top: 0.1rem solid $grayscale-line04;
+  border-bottom: 0.1rem solid $grayscale-line04;
   > li {
     flex: 1;
     padding: 4rem;
