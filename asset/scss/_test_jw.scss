@@ -910,16 +910,20 @@
         span {
           z-index: 1;
         }
+        &.active {
+          background-color: $white;
+          color: $black;
+        }
         &::after {
           content: '';
-          position: absolute; /* 부모 기준으로 위치 조정 */
+          position: absolute;
           top: 0;
           left: 0;
           width: 100%;
           height: 100%;
-          background-color: rgba(0, 0, 0, 0.1); /* 검정색 10% */
-          backdrop-filter: blur(20px); /* 배경 블러 20px */
-          -webkit-backdrop-filter: blur(20px); /* 사파리 호환 */
+          background-color: rgba(0, 0, 0, 0.1);
+          backdrop-filter: blur(2rem);
+          -webkit-backdrop-filter: blur(20rem);
           pointer-events: none;
           z-index: 0;
         }
