@@ -645,7 +645,6 @@ component
   justify-content: space-between;
 }
 .page-title {
-  margin-bottom: 10rem;
   .ico-page-tag {
     display: block;
     width: 4.4rem;
@@ -899,6 +898,7 @@ component
   }
   &.small {
     height: 40rem;
+    margin-top: 10rem;
   }
 }
 
@@ -1036,6 +1036,7 @@ component
     }
 
     &.tab-underline {
+      margin-top: 10rem;
       .tab {
         position: relative;
         padding: 3.2rem;
