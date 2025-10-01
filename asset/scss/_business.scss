@@ -88,6 +88,17 @@
   }
 }
 
+.reference02 {
+  width: fit-content;
+  margin-top: 2.4rem;
+  gap: 4rem;
+  color: $grayscale05;
+
+  &.end {
+    margin-left: auto;
+  }
+}
+
 .num-list {
   ul {
     display: flex;
@@ -492,6 +503,7 @@
       @include label(400);
     }
     .small-txt {
+      @include body2(700);
       margin-top: 1.6rem;
     }
   }
@@ -515,6 +527,9 @@
         content: '';
       }
     }
+  }
+  & + .btn-area {
+    margin-top: 4rem;
   }
 }
 .btn-text {

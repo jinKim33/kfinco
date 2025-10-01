@@ -130,6 +130,8 @@ component
 }
 .btn-area {
   font-size: 0;
+  display: flex;
+  align-items: center;
 }
 .btn-area .large ~ .large {
   margin-left: 2rem;
@@ -193,7 +195,6 @@ component
     }
     &.secondary {
       &.print {
-        padding-left: 2.2rem;
         &::before {
           content: '';
           display: block;
@@ -210,6 +211,16 @@ component
         height: 1.8rem;
         background: url(../images/common/ico_search_white18.svg) no-repeat
           center / cover;
+      }
+    }
+    &.map-search {
+      &::before {
+        content: '';
+        display: block;
+        width: 1.8rem;
+        height: 1.8rem;
+        background: url(../images/common/ico_search_black.svg) no-repeat center /
+          cover;
       }
     }
   }
@@ -1459,6 +1470,8 @@ component
         }
         .answer-txt {
           flex: 1;
+          color: $black;
+          @include label(400);
         }
       }
     }

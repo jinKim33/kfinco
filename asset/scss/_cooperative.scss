@@ -430,7 +430,8 @@
     }
   }
   .map-area {
-    border-top: 1px solid $grayscale-line04;
+    padding-top: 6rem;
+    border-top: 1px solid $black;
     .map-cont {
       display: flex;
       justify-content: space-between;
