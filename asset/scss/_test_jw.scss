@@ -331,6 +331,26 @@
     flex: 1;
     height: inherit;
     padding: 4rem;
+    .title {
+      @include sub-title02(700);
+    }
+    .sub-txt {
+      display: block;
+      margin-top: 2.4rem;
+      @include body1(400);
+    }
+    .call {
+      display: block;
+      color: $primary;
+      margin-top: 2.4rem;
+      @include body1(500);
+    }
+    .btn-area {
+      margin-top: 2.4rem;
+    }
+    .list-bullet {
+      margin-top: 2.4rem;
+    }
     &:not(:last-child) {
       border-right: 0.1rem solid $grayscale-line03;
     }

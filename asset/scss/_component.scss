@@ -1624,6 +1624,9 @@ component
         justify-content: start;
         align-items: center;
         gap: 2.4rem;
+        .desc {
+          @include body2(400);
+        }
       }
       .page-sub-sub-title02 {
         margin-top: 4rem;
@@ -2591,6 +2594,12 @@ component
   }
   & + .pop-line-box {
     margin-top: 3.2rem;
+  }
+  &.small {
+    > li {
+      font-size: 1.6rem !important;
+      font-weight: 400;
+    }
   }
 }
 
