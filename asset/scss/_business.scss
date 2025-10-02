@@ -33,13 +33,12 @@
   .table-wrap {
     flex: 1 1 49%;
     .table {
-      th,
-      td {
-        padding: 1.6rem;
-        @include body2;
-      }
-      .al {
-        text-align: left;
+      tbody {
+        th,
+        td {
+          padding: 1.6rem;
+          @include body2;
+        }
       }
     }
   }
@@ -762,6 +761,7 @@
   }
   .list-bullet + .small-txt {
     margin-top: 1.6rem;
+    @include body2(400);
   }
 }
 

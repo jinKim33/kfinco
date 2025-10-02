@@ -1175,11 +1175,14 @@ component
     width: 100%;
     th,
     td {
-      padding: 3.2rem 1rem;
+      padding: 3.2rem 1.6rem;
       line-height: 1.6;
       @include body1(600);
       color: $black;
       text-align: center;
+      &.text-left {
+        padding: 3.2rem 3.2rem;
+      }
     }
     thead {
       th {
@@ -1316,6 +1319,9 @@ component
           text-align: center;
         }
       }
+    }
+    .list-bullet {
+      margin-top: 1.2rem;
     }
   }
   .table-footnote {
@@ -2594,10 +2600,15 @@ component
 .list-num {
   counter-reset: num;
   > li {
+    display: flex;
+    align-items: center;
     counter-increment: num;
     position: relative;
     padding-left: 2rem;
     @include body1(400);
+    .btn-area {
+      margin-left: 2rem;
+    }
     & + li {
       margin-top: 1.6rem;
     }
@@ -2605,7 +2616,8 @@ component
       content: counter(num) '. ';
       position: absolute;
       left: 0;
-      top: 0;
+      top: 50%;
+      transform: translateY(-50%);
     }
   }
 }
@@ -2639,6 +2651,7 @@ component
   }
 }
 .list-hyphen {
+  @include body1(400);
   padding-left: 1rem;
   &.black {
     li {

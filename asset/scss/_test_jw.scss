@@ -672,7 +672,7 @@
     z-index: 10;
     opacity: 0;
     .title {
-      min-width: 130rem;
+      min-width: 140rem;
       text-align: center;
       @include sub-visual-title;
       color: $white;
@@ -682,14 +682,10 @@
   }
 }
 
-.wrap-visual-sub {
-}
 .visual-pin {
   position: relative;
   width: 100%;
   height: 100vh;
-  // display: flex;
-  // justify-content: center;
 }
 
 .section-inner {
@@ -835,7 +831,7 @@
     flex-grow: 1;
     padding: 5rem 0 5rem 4rem;
     .accent {
-      @include sub-title02;
+      @include sub-title02(700);
     }
     .desc {
       @include body1;
