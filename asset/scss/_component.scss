@@ -212,6 +212,14 @@ component
         background: url(../images/common/ico_search_white18.svg) no-repeat
           center / cover;
       }
+      &.go-direct::before {
+        content: '';
+        display: block;
+        width: 1.8rem;
+        height: 1.8rem;
+        background: url(../images/common/ico_share_white.svg) no-repeat center /
+          cover;
+      }
     }
     &.map-search {
       &::before {
@@ -1786,6 +1794,9 @@ component
   p {
     line-height: 1.6;
   }
+  & + .box-title {
+    margin-top: 2.4rem;
+  }
 }
 
 /*아코디언faq - 가입및 출자*/
@@ -2760,7 +2771,6 @@ component
 /* .box-gray */
 .box-gray {
   background-color: $grayscale06;
-  border-radius: 1.2rem;
   padding: 3.45rem 6rem;
 }
 

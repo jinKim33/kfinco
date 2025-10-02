@@ -55,6 +55,7 @@
     }
     .wrap-info-txt {
       display: flex;
+      color: $grayscale05;
       > span {
         display: flex;
         align-items: center;
@@ -852,8 +853,11 @@
       .img-box {
         width: 40rem;
         height: 26.6rem;
+        overflow: hidden;
         img {
           width: 100%;
+          height: 100%;
+          object-fit: cover;
         }
       }
       .page-sub-sub-title {
