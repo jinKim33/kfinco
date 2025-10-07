@@ -703,7 +703,7 @@
 
 
     <!-- 지도 선택 팝업 시작 -->
-    <div id="layer_popup_02" class="popup-box dimmed" tabindex="0" style="display:block">
+    <div id="layer_popup_map_select" class="popup-box dimmed" tabindex="0" style="display:block">
         <div class="popup-container small">
             <div class="popup-header">
                 <strong class="popup_tit">지도선택</strong>
@@ -729,11 +729,15 @@
               </div>              
             </div>
             <div class="popup_footer">
-                <a href="javascript:void(0);" class="modal_off" tabindex="-1" onclick="layerPopupFn.closeFn('layer_popup_02');"><span class="blind">닫기</span></a>        
+                <a href="javascript:void(0);" class="modal_off" tabindex="-1" onclick="layerPopupFn.closeFn('layer_popup_map_select');">
+                    <span class="blind">닫기</span>
+                </a>
             </div>
-        </div><!-- popup_container 영역 종료 -->    
+        </div>
+        <!-- popup_container 영역 종료 -->
     </div> 
-    <!-- 팝업  영역 END -->           
+    <!-- 팝업  영역 END -->
+
     <script>
         document.addEventListener("DOMContentLoaded", function () {
         const btns = document.querySelectorAll(".map-search");
