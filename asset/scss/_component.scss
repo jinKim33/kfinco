@@ -3892,3 +3892,82 @@ select {
     background-color: rgba($black, 0.75);
   }
 }
+
+// mobile(76.7rem), tablet(102.3rem)
+@media (max-width: 102.3rem) {
+  /* 퀵 메뉴 */
+  .quick-menu {
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 8rem;
+    transform: translateY(0%);
+    padding: 1.6rem .8rem 2.4rem;
+    border-radius: 0;
+    border: none;
+    .quick-list {
+      display: flex;
+      > li {        
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        width: 20%;
+        font-size: 1rem;
+        a {
+          color: $grayscale08;
+          br {
+            display: none;
+          }
+        }
+        &:nth-child(1) {          
+         a {
+            color: $primary;
+            background-image: url(../images/common/ico_mo_nav_pc.svg);
+          }
+        }
+        &:nth-child(2) {          
+         a {
+            background-image: url(../images/common/ico_mo_nav_map.svg);
+          }
+        }
+        &:nth-child(3) {          
+         a {
+            background-image: url(../images/common/ico_mo_nav_data.svg);
+          }
+        }
+        &:nth-child(4) {          
+         a {
+            background-image: url(../images/common/ico_mo_nav_file.svg);
+          }
+        }
+        &:nth-child(5) {          
+         a {
+            background-image: url(../images/common/ico_mo_nav_headset.svg);
+          }
+        }
+        &:first-child {
+          margin-bottom: 0;
+        }
+        &:nth-child(n + 3) {
+          &::before {
+            display: none;
+          }
+        }
+      }
+      .list-user {
+        display: none;
+      }
+      .quick-link {
+        min-height: 4rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2.6rem 0 0 0;
+        background-position: center top;
+        background-repeat: no-repeat;
+      }
+    }
+  }
+}
