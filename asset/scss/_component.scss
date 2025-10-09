@@ -3970,4 +3970,30 @@ select {
       }
     }
   }
+
+  /* breadcrumb */
+  .breadcrumb {
+    display: none;
+  }
+
+  // 페이지 타이틀
+  .title-area {
+    justify-content: flex-start;
+    padding: 0 2rem;
+  }
+  .page-title {
+    .ico-page-tag {
+      width: 3.2rem;
+      height: 3.2rem;
+    }
+    .title {
+      margin-top: 1.2rem;
+      font-size: 4rem;
+    }
+    .desc {
+      @include sub-title02(400);
+      margin-top: 4rem;
+    }
+  }
+
 }

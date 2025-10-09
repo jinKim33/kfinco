@@ -778,9 +778,6 @@ footer .footer-link-area .list-footer-link {
   header .header-tools .lang-switch-drop-down {
     display: none;
   }
-  .container {
-    display: none;
-  }
   /* footer */
   footer {
     position: relative;
@@ -856,9 +853,11 @@ footer .footer-link-area .list-footer-link {
     height: auto;
   }
   footer .footer-link-area .list-footer-link {
-    display: flex;
-    flex-direction: column;
     gap: 1.6rem;
+  }
+  /*section - 메인*/
+  .section-wrap {
+    padding: 2rem 0 6rem;
   }
 }
 /* ************************************************************************************
@@ -8072,6 +8071,27 @@ select.small {
     padding: 2.6rem 0 0 0;
     background-position: center top;
     background-repeat: no-repeat;
+  }
+  /* breadcrumb */
+  .breadcrumb {
+    display: none;
+  }
+  .title-area {
+    justify-content: flex-start;
+    padding: 0 2rem;
+  }
+  .page-title .ico-page-tag {
+    width: 3.2rem;
+    height: 3.2rem;
+  }
+  .page-title .title {
+    margin-top: 1.2rem;
+    font-size: 4rem;
+  }
+  .page-title .desc {
+    font-size: 2.4rem;
+    font-weight: 400;
+    margin-top: 4rem;
   }
 }
 .wrap-ceo-swiper {

@@ -570,7 +570,7 @@ footer {
     }
   }
   .container {
-    display: none;
+    // display: none;
   }
 
   /* footer */
@@ -654,11 +654,12 @@ footer {
       left: 2rem;
       height: auto;
       .list-footer-link {
-        display: flex;
-        flex-direction: column;
         gap: 1.6rem;
       }
     }
   }
-
+  /*section - 메인*/
+  .section-wrap {
+    padding: 2rem 0 6rem;
+  }
 }
