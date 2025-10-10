@@ -66,7 +66,7 @@ header {
           transition: width 0.3s ease;
         }
         &:hover::after {
-          width: 130%;
+          width: 152%;
         }
       }
       .menu-depth2 {
@@ -113,6 +113,7 @@ header {
         //   }
         // }
         .sub-menu-title {
+          @include label(600);
           &:hover {
             color: $primary;
           }
@@ -131,6 +132,7 @@ header {
     }
   }
   .header-tools {
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: end;
@@ -168,10 +170,19 @@ header {
       .lang-list {
         position: absolute;
         min-width: 7.3rem;
+        left: 0;
+        top: 0;
+        background: $white;
+        padding: 0.8rem 1.6rem;
+        border: 1px solid $grayscale-line04;
+        border-radius: 1.6rem;
         .lang-item {
           width: 100%;
           text-align: center;
-          padding-top: 1rem;
+          padding-top: 1.6rem;
+          &:first-child {
+            padding-top: 0;
+          }
           > a {
             text-align: center;
             padding: 0.5rem;
@@ -603,9 +614,9 @@ footer {
     }
     .top-area {
       display: block;
-        .logo {
-          margin-bottom: 21rem;
-        }
+      .logo {
+        margin-bottom: 21rem;
+      }
       .wrap-corp-info {
         .info {
           display: block;
@@ -613,7 +624,7 @@ footer {
           > span {
             display: flex;
             align-items: center;
-            margin-top: .8rem;
+            margin-top: 0.8rem;
             &::before {
               display: none;
             }
@@ -621,7 +632,7 @@ footer {
         }
         .copy {
           display: block;
-          margin-top: .8rem;
+          margin-top: 0.8rem;
           font-size: 1.4rem;
         }
       }

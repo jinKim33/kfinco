@@ -164,28 +164,34 @@
     ul {
       display: flex;
       gap: 4rem;
+      justify-content: center;
       li {
         position: relative;
         border: 1px solid $grayscale-line03;
         background-color: $white;
+        width: 400px;
         .summary-tit {
           @include body1(400);
-          padding: 2.4rem 3rem;
+          padding: 2.4rem 1rem;
           display: flex;
           justify-self: start;
           align-items: center;
           border-bottom: 1px solid $grayscale-line03;
+          width: 100%;
           .tit {
             position: relative;
             display: block;
-            padding: 0 3rem;
+            padding: 0 1rem;
+            flex: 1;
+            text-align: center;
             &:last-child::after {
               display: none;
             }
             &::after {
               position: absolute;
               right: 0;
-              top: 0.4rem;
+              top: 50%;
+              transform: translateY(-50%);
               display: block;
               content: '';
               width: 1px;

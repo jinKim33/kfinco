@@ -216,7 +216,9 @@
   txt += '      <div class="lang-switch-drop-down">';
   txt +=
     '        <button class="btn-lang" aria-expanded="false" aria-controls="langList">KR</button>';
-  txt += '        <ul id="langList" role="listbox" class="lang-list" hidden>';
+  txt += '        <ul id="langList" role="listbox" class="lang-list">';
+  txt +=
+    '          <li role="option" class="lang-item"><a href="#">KOR</a></li>';
   txt +=
     '          <li role="option" class="lang-item"><a href="#">ENG</a></li>';
   txt += '        </ul>';

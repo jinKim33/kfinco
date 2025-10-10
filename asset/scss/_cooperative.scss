@@ -548,7 +548,8 @@
       align-items: center;
       gap: 2rem;
 
-      > span {
+      > span,
+      button {
         min-width: 12rem;
       }
     }

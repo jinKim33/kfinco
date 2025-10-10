@@ -566,7 +566,7 @@
                     alt="노트북 이미지" />
                 </div>
               </div>
-              <div class="main-banner swiper-slide">
+              <!-- <div class="main-banner swiper-slide">
                 <div class="banner-content">
                   <h2 class="banner-title">다이렉트 보증서비스 도입</h2>
                   <p class="banner-text">
@@ -613,7 +613,7 @@
                     src="../asset/images/main/@img_banner-slide01.jpg"
                     alt="노트북 이미지" />
                 </div>
-              </div>
+              </div> -->
             </div>
             <!-- <div class="swiper-indicator">
               <div class="progress-bar">
@@ -650,42 +650,80 @@
               </span>
             </div>
           </div>
-            <div class="bottom-area">
-                <div class="family-site">
-                    <button
-                            class="btn-family-site"
-                            aria-expanded="false"
-                            aria-controls="familySiteList">
-                        관련 사이트
-                    </button>
-                    <ul id="familySiteList" role="listbox" class="family-site-list">
-                        <li role="option" class="family-site-item">
-                            <a href="https://www.ricon.re.kr" class="link-family-site" target="_blank">대한건설정책연구원</a>
-                        </li>
-                        <li role="option" class="family-site-item">
-                            <a href="https://www.molit.go.kr" class="link-family-site" target="_blank">국토교통부</a>
-                        </li>
-                        <li role="option" class="family-site-item">
-                            <a href="https://www.koscacc.kr" class="link-family-site" target="_blank">코스카컨트리클럽</a>
-                        </li>
-                        <li role="option" class="family-site-item">
-                            <a href="https://www.kiscon.net" class="link-family-site" target="_blank">KISCON</a>
-                        </li>
-                        <li role="option" class="family-site-item">
-                            <a href="https://www.kfinco.sc.kr" class="link-family-site" target="_blank">건문건설공제조합 기술교육원</a>
-                        </li>
-                        <li role="option" class="family-site-item">
-                            <a href="https://www.safekorea.go.kr" class="link-family-site" target="_blank">재난안전정보시스템</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="group-mark">
-                    <span class="mark wa"><img src="/asset/images/common/@img_web_access.png" alt=""/></span>
-                    <span class="mark isms"><img src="/asset/images/common/@img_isms.png" alt=""/></span>
-                    <span class="mark fitch"><img src="/asset/images/common/@img_fitch.png" alt=""/></span>
-                    <span class="mark moodys"><img src="/asset/images/common/@img_moodys.png" alt=""/></span>
-                </div>
+          <div class="bottom-area">
+            <div class="family-site">
+              <button
+                class="btn-family-site"
+                aria-expanded="false"
+                aria-controls="familySiteList">
+                관련 사이트
+              </button>
+              <ul id="familySiteList" role="listbox" class="family-site-list">
+                <li role="option" class="family-site-item">
+                  <a
+                    href="https://www.ricon.re.kr"
+                    class="link-family-site"
+                    target="_blank"
+                    >대한건설정책연구원</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a
+                    href="https://www.molit.go.kr"
+                    class="link-family-site"
+                    target="_blank"
+                    >국토교통부</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a
+                    href="https://www.koscacc.kr"
+                    class="link-family-site"
+                    target="_blank"
+                    >코스카컨트리클럽</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a
+                    href="https://www.kiscon.net"
+                    class="link-family-site"
+                    target="_blank"
+                    >KISCON</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a
+                    href="https://www.kfinco.sc.kr"
+                    class="link-family-site"
+                    target="_blank"
+                    >건문건설공제조합 기술교육원</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a
+                    href="https://www.safekorea.go.kr"
+                    class="link-family-site"
+                    target="_blank"
+                    >재난안전정보시스템</a
+                  >
+                </li>
+              </ul>
             </div>
+            <div class="group-mark">
+              <span class="mark wa"
+                ><img src="/asset/images/common/@img_web_access.png" alt=""
+              /></span>
+              <span class="mark isms"
+                ><img src="/asset/images/common/@img_isms.png" alt=""
+              /></span>
+              <span class="mark fitch"
+                ><img src="/asset/images/common/@img_fitch.png" alt=""
+              /></span>
+              <span class="mark moodys"
+                ><img src="/asset/images/common/@img_moodys.png" alt=""
+              /></span>
+            </div>
+          </div>
         </div>
         <div class="footer-link-area">
           <ul class="list-footer-link">
@@ -1051,15 +1089,22 @@
         document.querySelector('.top-banner').classList.add('hidden');
       });
 
+      const swiperEl = document.querySelector('.direct-swiper');
+      const slideCount = swiperEl.querySelectorAll('.swiper-slide').length;
+
       function directSwiper() {
         const swiper = new Swiper('.direct-swiper', {
-          loop: true,
+          loop: slideCount > 1,
           autoplay: { delay: 4000 },
           pagination: {
             el: '.swiper-pagination',
             clickable: true,
           },
         });
+        if (slideCount <= 1) {
+          swiperEl.querySelector('.swiper-pagination').style.display = 'none';
+          swiperEl.querySelector('.swiper-indicator').style.display = 'none';
+        }
 
         // 일시정지/재생 버튼
         const btnPause = document.querySelector('.btn-pause');

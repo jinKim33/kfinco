@@ -116,8 +116,11 @@
     padding: 4rem 0;
     border-bottom: 1px solid $grayscale-line03;
     .search-link {
-      color: $primary;
-      text-decoration: underline;
+      &:hover {
+        color: $primary;
+        text-decoration: underline;
+        cursor: pointer;
+      }
       @include sub-title02(700);
     }
     .serach-sub-title {

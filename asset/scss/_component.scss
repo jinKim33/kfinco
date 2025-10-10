@@ -1219,6 +1219,11 @@ component
           display: block;
         }
       }
+      .btn-area {
+        a {
+          text-decoration: none;
+        }
+      }
       .tooltip {
         display: none;
         position: absolute;
@@ -1870,10 +1875,10 @@ component
       .answer {
         margin-right: 3rem;
         display: inline-block;
-        width: 2.4rem;
+        width: 2.1rem;
         height: 2.4rem;
         vertical-align: top;
-        background: url('../images/sub/ico_answer.svg') no-repeat center/ 2.4rem
+        background: url('../images/sub/ico_answer.svg') no-repeat center/ 2.1rem
           auto;
       }
       .accFaq-txt {
@@ -2221,6 +2226,7 @@ component
         padding: 1.6rem;
         border-top: 0.1rem solid $black;
         border-bottom: 0.1rem solid $black;
+        @include body2(500);
       }
       td {
         &:last-child {
@@ -2859,9 +2865,8 @@ component
     position: absolute;
     top: calc(50% - 382px);
     right: calc(50% - 480px);
-
-    font-size: 30px;
-    color: #fff;
+    background: url('../images/sub/ico_white_close.svg') no-repeat center /
+      3.2rem auto;
     cursor: pointer;
     z-index: 10000;
   }
@@ -3060,7 +3065,7 @@ fieldset {
     }
     .inp-calender {
       width: 100%;
-      padding-right: 6rem;
+      padding-right: 4rem;
     }
   }
 
@@ -3107,18 +3112,27 @@ fieldset {
       display: flex;
       justify-content: space-between;
       align-items: end;
+      flex-direction: column;
       border: 1px solid $grayscale-line04;
       border-radius: 0.4rem;
       padding: 1.6rem 1.2rem;
+      height: 32rem;
       textarea {
         @include body2(400);
         flex: 1;
+        width: 100%;
       }
       .characters {
         color: $grayscale08;
         .num {
           font-weight: 400;
           color: $black;
+        }
+      }
+      textarea {
+        height: 100%;
+        &:focus {
+          outline: none;
         }
       }
     }
@@ -3220,6 +3234,10 @@ fieldset {
   text-align: right;
 }
 
+.flatpickr-input {
+  border: 0;
+}
+
 /*input - radio */
 /* Radio Button Styles */
 .radio-area {
@@ -3291,6 +3309,19 @@ fieldset {
     //     }
     //   }
     // }
+  }
+}
+/*input email */
+.email-area {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  .input-email,
+  input[type='text'] {
+    flex: 1;
+  }
+  span {
+    flex: 0 0 auto;
   }
 }
 /*input upload*/
@@ -3557,10 +3588,8 @@ select {
     .popup_footer {
       padding: 0;
       .modal_off {
-        top: -4.4rem;
-        right: 0;
-        background: url(../images/sub/ico_popup_white_close.svg) no-repeat
-          center center;
+        top: 2rem;
+        right: 2rem;
       }
     }
     .login-tit {
@@ -3787,6 +3816,7 @@ select {
     }
   }
   .header-tools {
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: start;
@@ -3824,6 +3854,10 @@ select {
       .lang-list {
         position: absolute;
         min-width: 7.3rem;
+        background: $white;
+        top: 0;
+        left: 0;
+
         .lang-item {
           width: 100%;
           text-align: center;
@@ -3903,12 +3937,12 @@ select {
     right: 0;
     height: 8rem;
     transform: translateY(0%);
-    padding: 1.6rem .8rem 2.4rem;
+    padding: 1.6rem 0.8rem 2.4rem;
     border-radius: 0;
     border: none;
     .quick-list {
       display: flex;
-      > li {        
+      > li {
         display: flex;
         justify-content: center;
         align-items: center;
@@ -3921,29 +3955,29 @@ select {
             display: none;
           }
         }
-        &:nth-child(1) {          
-         a {
+        &:nth-child(1) {
+          a {
             color: $primary;
             background-image: url(../images/common/ico_mo_nav_pc.svg);
           }
         }
-        &:nth-child(2) {          
-         a {
+        &:nth-child(2) {
+          a {
             background-image: url(../images/common/ico_mo_nav_map.svg);
           }
         }
-        &:nth-child(3) {          
-         a {
+        &:nth-child(3) {
+          a {
             background-image: url(../images/common/ico_mo_nav_data.svg);
           }
         }
-        &:nth-child(4) {          
-         a {
+        &:nth-child(4) {
+          a {
             background-image: url(../images/common/ico_mo_nav_file.svg);
           }
         }
-        &:nth-child(5) {          
-         a {
+        &:nth-child(5) {
+          a {
             background-image: url(../images/common/ico_mo_nav_headset.svg);
           }
         }
@@ -3995,5 +4029,4 @@ select {
       margin-top: 4rem;
     }
   }
-
 }
