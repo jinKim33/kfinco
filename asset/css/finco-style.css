@@ -8305,12 +8305,21 @@ select.small {
   .popup-box .popup-container.xxl {
     width: 100%;
   }
+  .popup-box .popup-container.xxl .popup_footer {
+    padding: 0;
+  }
+  .popup-box .popup-container.xxl .popup_footer:has(.btn-area) {
+    padding: 2rem !important;
+  }
   .popup-box .popup-container.xl {
     width: 100%;
     min-height: 100vh;
   }
   .popup-box .popup-container.xl .popup_footer {
-    padding: 4rem;
+    padding: 0;
+  }
+  .popup-box .popup-container.xl .popup_footer:has(.btn-area) {
+    padding: 2rem !important;
   }
   .popup-box .popup-container.xl .popup-header {
     min-height: 8.6rem;
@@ -8707,10 +8716,16 @@ select.small {
     background: #fff;
     border-bottom-left-radius: 1rem;
     border-bottom-right-radius: 1rem;
-    padding: 2rem;
+    padding: 0;
   }
-  .popup-box .popup_footer:not(.btn-area) {
-    padding: 0 !important;
+  .popup-box .popup_footer:has(.btn-area) {
+    padding: 2rem !important;
+  }
+  .popup-box .popup_footer .btn-area .btn.large {
+    flex: 1;
+  }
+  .popup-box .popup_footer .btn-area .btn.large + .btn.large {
+    margin-left: 0.8rem;
   }
   .popup-box .popup_footer .modal_off {
     top: 4rem;
@@ -8816,7 +8831,7 @@ select.small {
     min-height: 4.8rem;
     font-size: 1.8rem;
     font-weight: 500;
-    min-width: 18rem;
+    min-width: auto;
   }
   .btn.large.download,
   .btn-line.large.download,
