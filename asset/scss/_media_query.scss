@@ -32,11 +32,9 @@
       }
     }
   }
-  .section {
-    .section-main {
-      .section_inner {
-        padding: clamp(6rem, 16.67vw, 8rem);
-      }
+  .section-main {
+    .section_inner {
+      padding: clamp(5.5rem, 16.67vw, 8rem) clamp(1.8rem, 5.558vw, 2.4rem);
     }
   }
 }
@@ -47,6 +45,9 @@
     .main-visual-item {
       height: calc(100vh - 8rem) !important;
       .item-txt {
+        // top: clamp(7rem, 22.22vw, 12rem);
+        // left: 0;
+        // transform: none;
         width: 100%;
         p {
           font-size: min(8.6vw, 1.6rem);
@@ -60,14 +61,149 @@
           width: 60%;
           margin: 2em auto 0;
           line-height: 1.875;
-          white-space: normal;
-          word-break: keep-all;
-          overflow-wrap: break-word;
         }
       }
     }
   }
-  .section-main.infomative {
-    display: none;
+  .section-main {
+    .box-title {
+      flex-direction: column;
+      align-items: start;
+      margin-bottom: 2.5em;
+      .column-right {
+        margin: 1.5em 0 0 0;
+      }
+      .title02 {
+        font-size: 2.4rem;
+      }
+    }
+
+    &.type01 {
+      .section_inner {
+        .summary-stats {
+          ul {
+            flex-direction: column;
+            align-items: center;
+          }
+        }
+      }
+    }
+    &.infomative {
+      display: none;
+    }
+    &.our-service {
+      .gray-background {
+        display: none;
+      }
+      .box-title {
+        flex-direction: column;
+        align-items: start;
+      }
+    }
+    &.notice {
+      .default-swiper02 {
+        .thumb-img {
+          aspect-ratio: 248 / 160;
+        }
+        .item-ceo-act {
+          min-height: auto;
+          padding-bottom: clamp(5.5rem, 16.67vw, 8rem);
+          .wrap-info-txt {
+            justify-content: start;
+            margin-top: 0.8em;
+            min-height: auto;
+            .ctn-title {
+              min-height: clamp(4.2rem, 13.33vw, 4.8rem);
+            }
+          }
+        }
+      }
+      .direct-swiper {
+        border-top: 0.8rem solid $grayscale-line02;
+        .main-banner {
+          height: clamp(16.9rem, 47.78vw, 18rem);
+          margin-top: clamp(5.5rem, 16.67vw, 8rem);
+
+          .banner-content {
+            padding: 3.8rem 3.2rem;
+            .banner-title {
+              font-size: min(5vw, 1.9rem);
+            }
+            .banner-text {
+              font-size: min(8.6vw, 1.4rem);
+              color: rgba($color: $white, $alpha: 0.6);
+            }
+          }
+        }
+      }
+    }
+  }
+  .wrap-ceo-swiper {
+    .item-ceo-act {
+      .wrap-info-txt {
+        .ctn-title {
+          font-size: min(8.6vw, 1.6rem);
+          line-height: 1.5;
+        }
+        .date {
+          font-size: clamp(1.4rem, 3.89vw, 1.5rem);
+          margin-top: 0.8em;
+        }
+      }
+    }
+  }
+  .box-service {
+    min-height: auto;
+    flex-direction: column;
+
+    .finance-service,
+    .public-service,
+    .profitable-service {
+      padding: clamp(25px, 6.94vw, 53px) clamp(32px, 8.89vw, 68px);
+      &.inactive-hover {
+        align-items: start;
+        background: url("../images/sub/ico_plus.svg") no-repeat center right
+          3.2rem/ 2.4rem auto;
+        &::before {
+          background-color: rgba(0, 0, 0, 0.6);
+          z-index: -1;
+        }
+      }
+      .title-area {
+        .sub-txt {
+          font-size: min(4.76vw, 1.8rem);
+        }
+        .title-service {
+          font-size: 6.67vw;
+          margin-top: 0.2em;
+        }
+      }
+      .list-service {
+        flex-direction: column;
+        margin-top: clamp(2.4rem, 6.67vw, 2.7rem);
+        .item-service {
+          flex-direction: column;
+          border: 1px solid $white;
+          width: 100%;
+          border-radius: 0.8rem;
+          backdrop-filter: blur(8px);
+          align-items: start;
+          min-height: auto;
+          padding: clamp(16px, 4.44vw, 20px);
+          background: url("../images/common/ico_arrow_right__white_24.svg")
+            no-repeat center right 1.6rem / 2.4rem auto;
+          .link-service {
+            .title {
+              font-size: min(8.6vw, 1.6rem);
+              line-height: 1.5;
+            }
+          }
+
+          & + .item-service {
+            margin-top: 0.8em;
+          }
+        }
+      }
+    }
   }
 }

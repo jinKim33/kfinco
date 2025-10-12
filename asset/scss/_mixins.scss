@@ -128,6 +128,11 @@ mixins
   flex-wrap: wrap;
 }
 
+@mixin textOverflowAuto {
+  white-space: normal;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
 /* responsive */
 $mobile: 767px; //320 최소
 $tablet: 1023px; // 768 최소

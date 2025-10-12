@@ -660,9 +660,9 @@ const defaultSwiper02 = function () {
       slidesPerView: 4,
       spaceBetween: 24,
       breakpoints: {
-        360: {
-          // 360px 이상
-          slidesPerView: 1.3,
+        200: {
+          //200px 이상
+          slidesPerView: 1.27,
           spaceBetween: 16,
         },
         767: {
