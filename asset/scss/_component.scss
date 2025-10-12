@@ -4885,9 +4885,11 @@ select {
     border: 1px solid $grayscale-line04;
     border-radius: 0.4rem;
     padding: 1.5rem 3.6rem 1.5rem 1.5rem;
+    font-size: 1.4rem;
+    font-weight: 500;
     &.small {
       width: calc(100%/2.5);
-      margin-left: -10%;
+      margin-left: -5%;
     }
   }
   [type='text'],
@@ -4904,6 +4906,7 @@ select {
     }
   }
   .radio-box {
+    flex-shrink: 0;
     width: calc(100% / 3 - .4rem);
     margin-right: 0;   
     input[type='radio'] {
@@ -4965,30 +4968,18 @@ select {
   }
 
   .add-file-area {
-    padding: 2rem 2rem;
-    margin-top: 0.8rem;
-    border: 1px solid $grayscale-line07;
-    border-radius: 0.4rem;
-    min-height: 6rem;
+    padding: 1.6rem;
     ul {
-      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: .8rem;
       li {
-        position: relative;
-        display: inline-block;
         padding: 1.1rem 5.2rem 1.1rem 1.6rem;
-        background: $grayscale11;
-        border-radius: 0.8rem;
         .btn-delete-file {
-          position: absolute;
-          top: 0.8rem;
-          right: 1.6rem;
-          display: block;
-          width: 2.4rem;
-          height: 2.4rem;
-          font-size: 1.4rem;
+          width: 1.8rem;
+          height: 1.8rem;
           background: url(../images/common/ico_delete.png) no-repeat center /
-            2.3rem auto;
-          font-size: 0;
+            1.8rem auto;
         }
       }
     }
