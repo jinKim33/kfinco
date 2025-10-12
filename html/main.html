@@ -25,14 +25,16 @@
             type="checkbox"
             id="todayClose"
             name="todayClose"
-            value="todayClose" />
+            value="todayClose"
+          />
           <label for="todayClose">오늘 그만 보기</label>
         </div>
         <a class="close-btn">
           <button
             type="button"
             class="banner-close"
-            aria-label="상단 배너 닫기"></button>
+            aria-label="상단 배너 닫기"
+          ></button>
         </a>
       </div>
     </div>
@@ -51,7 +53,8 @@
                   loop
                   poster=""
                   autoplay="auto"
-                  id="mainVideo"></video>
+                  id="mainVideo"
+                ></video>
               </div>
             </div>
             <div class="item-txt">
@@ -93,7 +96,8 @@
                 <a
                   href="javascript:void(0);"
                   class="btn-line-round secondary medium white"
-                  role="button">
+                  role="button"
+                >
                   자세히보기
                 </a>
               </div>
@@ -168,7 +172,8 @@
                 <a
                   href="javascript:void(0);"
                   class="btn-line-round secondary medium white"
-                  role="button">
+                  role="button"
+                >
                   자세히보기
                 </a>
               </div>
@@ -201,7 +206,8 @@
                     <dt>
                       <img
                         src="../asset/images/main/@logo_fitchRatings.svg"
-                        alt="FitchRationgs" />
+                        alt="FitchRationgs"
+                      />
                     </dt>
                     <dd>
                       <span class="num">A+</span>
@@ -215,7 +221,8 @@
                     <dt>
                       <img
                         src="../asset/images/main/@logo_snpGlobal.png"
-                        alt="S&P Global" />
+                        alt="S&P Global"
+                      />
                     </dt>
                     <dd>
                       <span class="num">A+</span>
@@ -264,7 +271,8 @@
               <a
                 href="javascript:void(0);"
                 class="btn-line-round secondary medium"
-                role="button">
+                role="button"
+              >
                 자세히보기
               </a>
             </div>
@@ -365,7 +373,8 @@
               <a
                 href="javascript:void(0);"
                 class="btn-line-round secondary medium"
-                role="button">
+                role="button"
+              >
                 자세히보기
               </a>
             </div>
@@ -450,13 +459,15 @@
                 <a
                   href="javascript:void(0);"
                   class="btn-line-round secondary medium"
-                  role="button">
+                  role="button"
+                >
                   공지사항
                 </a>
                 <a
                   href="javascript:void(0);"
                   class="btn-line-round secondary medium"
-                  role="button">
+                  role="button"
+                >
                   보도자료
                 </a>
               </div>
@@ -470,7 +481,8 @@
                     <figure class="thumb-img">
                       <img
                         src="../asset/images/main/@img_ceo_cnt01.png"
-                        alt="" />
+                        alt=""
+                      />
                     </figure>
                     <div class="wrap-info-txt">
                       <strong class="ctn-title">
@@ -485,7 +497,8 @@
                     <figure class="thumb-img">
                       <img
                         src="../asset/images/main/@img_ceo_cnt02.png"
-                        alt="" />
+                        alt=""
+                      />
                     </figure>
                     <div class="wrap-info-txt">
                       <strong class="ctn-title">
@@ -500,7 +513,8 @@
                     <figure class="thumb-img">
                       <img
                         src="../asset/images/main/@img_ceo_cnt03.png"
-                        alt="" />
+                        alt=""
+                      />
                     </figure>
                     <div class="wrap-info-txt">
                       <strong class="ctn-title">
@@ -515,7 +529,8 @@
                     <figure class="thumb-img">
                       <img
                         src="../asset/images/main/@img_ceo_cnt07.png"
-                        alt="" />
+                        alt=""
+                      />
                     </figure>
                     <div class="wrap-info-txt">
                       <strong class="ctn-title">
@@ -531,7 +546,8 @@
                     <figure class="thumb-img">
                       <img
                         src="../asset/images/main/@img_ceo_cnt04.png"
-                        alt="" />
+                        alt=""
+                      />
                     </figure>
                     <div class="wrap-info-txt">
                       <strong class="ctn-title">
@@ -563,7 +579,8 @@
                 <div class="banner-img">
                   <img
                     src="../asset/images/main/@img_banner-slide01.jpg"
-                    alt="노트북 이미지" />
+                    alt="노트북 이미지"
+                  />
                 </div>
               </div>
               <!-- <div class="main-banner swiper-slide">
@@ -655,7 +672,8 @@
               <button
                 class="btn-family-site"
                 aria-expanded="false"
-                aria-controls="familySiteList">
+                aria-controls="familySiteList"
+              >
                 관련 사이트
               </button>
               <ul id="familySiteList" role="listbox" class="family-site-list">
@@ -789,14 +807,14 @@
     <script src="../asset/js/common.js"></script>
     <script>
       function mainLoad() {
-        const mainVideo = document.getElementById('mainVideo');
+        const mainVideo = document.getElementById("mainVideo");
 
-        mainVideo.addEventListener('loadeddata', () => {
+        mainVideo.addEventListener("loadeddata", () => {
           const visualItem = document.querySelector(
-            '.main-visual .main-visual-item'
+            ".main-visual .main-visual-item"
           );
 
-          visualItem.classList.add('ready');
+          visualItem.classList.add("ready");
           mainVisual();
         });
       }
@@ -809,16 +827,16 @@
 
         async function rollingCount(el, duration = 2000, interval = 50) {
           const parts = el.textContent.split(/(\d[\d,]*)/); // 숫자와 텍스트 분리
-          el.textContent = '';
+          el.textContent = "";
 
           const targets = parts.map((part) => {
-            if (/\d/.test(part)) return Number(part.replace(/,/g, ''));
+            if (/\d/.test(part)) return Number(part.replace(/,/g, ""));
             else return part;
           });
 
           const spans = targets.map((t) => {
-            if (typeof t === 'number') {
-              const span = document.createElement('span');
+            if (typeof t === "number") {
+              const span = document.createElement("span");
               el.appendChild(span);
               return span;
             } else {
@@ -829,7 +847,7 @@
 
           const steps = Math.ceil(duration / interval);
           const counters = targets.map((t) =>
-            typeof t === 'number' ? Array(steps).fill(0) : null
+            typeof t === "number" ? Array(steps).fill(0) : null
           );
 
           counters.forEach((arr, i) => {
@@ -864,22 +882,22 @@
           function checkAndCount() {
             if (!counted && isInViewport(section)) {
               section
-                .querySelectorAll('.num')
+                .querySelectorAll(".num")
                 .forEach((el) => rollingCount(el, 1000, 50));
               counted = true;
             }
           }
 
-          window.addEventListener('scroll', checkAndCount);
-          window.addEventListener('resize', checkAndCount);
-          window.addEventListener('load', checkAndCount);
+          window.addEventListener("scroll", checkAndCount);
+          window.addEventListener("resize", checkAndCount);
+          window.addEventListener("load", checkAndCount);
         }
 
         // type01 summary-stats
-        setupStatsCounter('.summary-stats');
+        setupStatsCounter(".summary-stats");
 
         // type02 credit-stats
-        setupStatsCounter('.credit-stats');
+        setupStatsCounter(".credit-stats");
       }
 
       // main-visual 애니메이션
@@ -887,9 +905,9 @@
       function mainVisual() {
         const mainVisualTL = gsap.timeline({
           scrollTrigger: {
-            trigger: '.main-visual',
-            start: 'top 80%',
-            toggleActions: 'play none none none',
+            trigger: ".main-visual",
+            start: "top 80%",
+            toggleActions: "play none none none",
             markers: false,
           },
           onComplete: function () {
@@ -898,43 +916,43 @@
         });
 
         mainVisualTL
-          .to('.main-visual .main-visual-item', {
-            height: '100%',
+          .to(".main-visual .main-visual-item", {
+            height: "100%",
             duration: 1.5,
-            ease: 'power2.out',
+            ease: "power2.out",
           })
           .fromTo(
-            '.main-visual .item-txt .shell > *',
+            ".main-visual .item-txt .shell > *",
             { yPercent: 100 },
             {
               yPercent: 0,
               duration: 1.5,
-              ease: 'power2.out',
+              ease: "power2.out",
               stagger: 0.1,
             },
-            '-=0.8'
+            "-=0.8"
           )
 
-          .to('.main-visual', {
+          .to(".main-visual", {
             scrollTrigger: {
-              trigger: '.main-visual',
-              start: 'top 5%',
-              end: 'bottom 70%',
+              trigger: ".main-visual",
+              start: "top 5%",
+              end: "bottom 70%",
               scrub: true,
               markers: false,
               // pin: true,
             },
-            width: '100%',
+            width: "100%",
             height: () => window.innerHeight,
             borderRadius: 0,
             margin: 0,
           })
 
-          .to('.main-visual .item-txt', {
+          .to(".main-visual .item-txt", {
             scrollTrigger: {
-              trigger: '.main-visual',
-              start: 'top top',
-              end: 'bottom 50%',
+              trigger: ".main-visual",
+              start: "top top",
+              end: "bottom 50%",
               scrub: true,
               markers: false,
             },
@@ -944,14 +962,14 @@
 
       function onePage() {
         const sections = document.querySelectorAll(
-          '.section.pride .section-main'
+          ".section.pride .section-main"
         );
 
         sections.forEach((section) => {
           ScrollTrigger.create({
             trigger: section,
-            start: 'top top',
-            end: 'bottom top',
+            start: "top top",
+            end: "bottom top",
             pin: true,
             pinSpacing: true,
             scrub: false,
@@ -965,88 +983,88 @@
       function slideUp() {
         const tl = gsap.timeline({
           scrollTrigger: {
-            trigger: '.our-service',
-            start: 'top 50%',
-            toggleActions: 'play none none none',
+            trigger: ".our-service",
+            start: "top 50%",
+            toggleActions: "play none none none",
             // markers: true, // 디버깅용
           },
         });
-        tl.from('.our-service .box-title', {
+        tl.from(".our-service .box-title", {
           y: 100,
           duration: 0.8,
           opacity: 0,
         })
           .from(
-            '.our-service .gray-background',
+            ".our-service .gray-background",
             {
               x: 100,
               duration: 0.5,
               opacity: 0,
             },
-            '-=0.4'
+            "-=0.4"
           )
           .from(
-            '.our-service .box-service',
+            ".our-service .box-service",
             {
               y: 100,
               duration: 0.8,
               opacity: 0,
             },
-            '-=0.6'
+            "-=0.6"
           );
 
         const tl01 = gsap.timeline({
           scrollTrigger: {
-            trigger: '.pride',
-            start: 'top 50%',
-            toggleActions: 'play none none none',
+            trigger: ".pride",
+            start: "top 50%",
+            toggleActions: "play none none none",
             // markers: true, // 디버깅용
           },
         });
         tl01
-          .from('.pride .type01 .box-title', {
+          .from(".pride .type01 .box-title", {
             y: 100,
             duration: 0.8,
             opacity: 0,
           })
           .from(
-            '.pride .summary-stats',
+            ".pride .summary-stats",
             {
               y: 100,
               duration: 0.8,
               opacity: 0,
             },
-            '-=0.4'
+            "-=0.4"
           )
-          .from('.pride .type02 .box-title', {
+          .from(".pride .type02 .box-title", {
             y: 100,
             duration: 0.8,
             opacity: 0,
           })
           .from(
-            '.pride .credit-stats',
+            ".pride .credit-stats",
             {
               y: 100,
               duration: 0.8,
               opacity: 0,
             },
-            '-=0.4'
+            "-=0.4"
           );
         // infomative 섹션
         const tl02 = gsap.timeline({
           scrollTrigger: {
-            trigger: '.infomative',
-            start: 'top 50%',
-            toggleActions: 'play none none none',
+            trigger: ".infomative",
+            start: "top 50%",
+            toggleActions: "play none none none",
           },
         });
         tl02
-          .from('.infomative .box-title', {
+          .from(".infomative .box-title", {
             y: 100,
             duration: 0.8,
             opacity: 0,
           })
-          .from('.infomative .info_cont', {
+          .from(".infomative .info_cont", {
             y: 10,
             duration: 0.8,
             opacity: 0,
@@ -1055,73 +1073,73 @@
         // notice 섹션
         const tl03 = gsap.timeline({
           scrollTrigger: {
-            trigger: '.notice',
-            start: 'top 50%',
-            toggleActions: 'play none none none',
+            trigger: ".notice",
+            start: "top 50%",
+            toggleActions: "play none none none",
           },
         });
         tl03
-          .from('.notice .box-title', { y: 100, duration: 0.8, opacity: 0 })
-          .from('.notice .wrap-ceo-swiper', {
+          .from(".notice .box-title", { y: 100, duration: 0.8, opacity: 0 })
+          .from(".notice .wrap-ceo-swiper", {
             y: 50,
             duration: 1,
             opacity: 0,
           });
         tl03.from(
-          '.direct-swiper',
+          ".direct-swiper",
           { y: 100, duration: 0.8, opacity: 0 },
-          '-=0.4'
+          "-=0.4"
         );
       }
-      const video = document.getElementById('mainVideo');
-      const btn = document.getElementById('playPauseBtn');
+      const video = document.getElementById("mainVideo");
+      const btn = document.getElementById("playPauseBtn");
 
-      btn.addEventListener('click', () => {
+      btn.addEventListener("click", () => {
         if (video.paused) {
           video.play();
         } else {
           video.pause();
         }
-        btn.classList.toggle('play');
+        btn.classList.toggle("play");
       });
 
-      document.querySelector('.close-btn').addEventListener('click', () => {
-        document.querySelector('.top-banner').classList.add('hidden');
+      document.querySelector(".close-btn").addEventListener("click", () => {
+        document.querySelector(".top-banner").classList.add("hidden");
       });
 
-      const swiperEl = document.querySelector('.direct-swiper');
-      const slideCount = swiperEl.querySelectorAll('.swiper-slide').length;
+      const swiperEl = document.querySelector(".direct-swiper");
+      const slideCount = swiperEl.querySelectorAll(".swiper-slide").length;
 
       function directSwiper() {
-        const swiper = new Swiper('.direct-swiper', {
+        const swiper = new Swiper(".direct-swiper", {
           loop: slideCount > 1,
           autoplay: { delay: 4000 },
           pagination: {
-            el: '.swiper-pagination',
+            el: ".swiper-pagination",
             clickable: true,
           },
         });
         if (slideCount <= 1) {
-          swiperEl.querySelector('.swiper-pagination').style.display = 'none';
-          swiperEl.querySelector('.swiper-indicator').style.display = 'none';
+          swiperEl.querySelector(".swiper-pagination").style.display = "none";
+          swiperEl.querySelector(".swiper-indicator").style.display = "none";
         }
 
         // 일시정지/재생 버튼
-        const btnPause = document.querySelector('.btn-pause');
+        const btnPause = document.querySelector(".btn-pause");
         let autoPlay = true;
-        btnPause.addEventListener('click', function () {
+        btnPause.addEventListener("click", function () {
           if (autoPlay) {
             swiper.autoplay.stop();
-            this.classList.add('in-active');
+            this.classList.add("in-active");
           } else {
             swiper.autoplay.start();
-            this.classList.remove('in-active');
+            this.classList.remove("in-active");
           }
           autoPlay = !autoPlay;
         });
       }
 
-      window.addEventListener('load', () => {
+      window.addEventListener("load", () => {
         counterNum();
         slideUp();
         directSwiper();

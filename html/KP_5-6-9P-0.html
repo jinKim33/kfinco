@@ -259,7 +259,8 @@
             <button
               class="btn-lang"
               aria-expanded="false"
-              aria-controls="langList">
+              aria-controls="langList"
+            >
               KR
             </button>
             <ul id="langList" role="listbox" class="lang-list" hidden>
@@ -277,7 +278,8 @@
                 aria-label="검색"
                 aria-expanded="false"
                 aria-controls="site-search-area"
-                class="btn-search-toggle"></button>
+                class="btn-search-toggle"
+              ></button>
             </div>
             <form class="search-form">
               <div id="site-search-area" class="input-area">
@@ -286,11 +288,13 @@
                   type="text"
                   id="site-search"
                   class="finco-input-text"
-                  placeholder="검색어 입력" />
+                  placeholder="검색어 입력"
+                />
                 <button
                   type="submit"
                   aria-label="검색 실행"
-                  class="btn-search"></button>
+                  class="btn-search"
+                ></button>
               </div>
             </form>
           </div>
@@ -300,7 +304,8 @@
           <button
             class="btn-mobile-menu"
             aria-label="메뉴 열기"
-            aria-expanded="false"></button>
+            aria-expanded="false"
+          ></button>
           <!-- 모바일 메뉴 버튼 -->
         </div>
       </div>
@@ -335,7 +340,8 @@
               <img
                 src="../asset/images/sub/@img_sub_visual.jpg"
                 alt=""
-                class="img-bg" />
+                class="img-bg"
+              />
               <div class="visual-sub-txt">
                 <strong class="title"
                   >전문건설인의 편의를 위해 업무를 지원하고,<br />소중한 의견에
@@ -459,7 +465,8 @@
               <button
                 class="btn-family-site"
                 aria-expanded="false"
-                aria-controls="familySiteList">
+                aria-controls="familySiteList"
+              >
                 관련 사이트
               </button>
               <ul id="familySiteList" role="listbox" class="family-site-list">
@@ -561,7 +568,8 @@
       id="layer_popup_bidding_information"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: block">
+      style="display: block"
+    >
       <div class="popup-container xl">
         <div class="popup-header">
           <strong class="popup_tit">입찰정보 조회</strong>
@@ -578,7 +586,8 @@
                     <select
                       class="select-type01"
                       name="issue-month"
-                      id="issue-month">
+                      id="issue-month"
+                    >
                       <option value="">입력일</option>
                     </select>
                     <div class="multi-calendar">
@@ -590,11 +599,13 @@
                           type="text"
                           id="month"
                           placeholder="날짜 입력"
-                          class="inp-calender" />
+                          class="inp-calender"
+                        />
                         <button
                           type="button"
                           class="btn-calendar"
-                          aria-label="달력 열기"></button>
+                          aria-label="달력 열기"
+                        ></button>
                       </div>
                       <span>-</span>
                       <div class="calendar">
@@ -605,11 +616,13 @@
                           type="text"
                           id="date"
                           placeholder="날짜 입력"
-                          class="inp-calender" />
+                          class="inp-calender"
+                        />
                         <button
                           type="button"
                           class="btn-calendar"
-                          aria-label="달력 열기"></button>
+                          aria-label="달력 열기"
+                        ></button>
                       </div>
                     </div>
                   </div>
@@ -632,7 +645,8 @@
                       type="text"
                       id="amount"
                       name="amount"
-                      placeholder="검색어 입력" />
+                      placeholder="검색어 입력"
+                    />
                   </div>
                 </dd>
               </dl>
@@ -646,7 +660,8 @@
           <button
             class="modal_off"
             tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_bidding_information');">
+            onclick="layerPopupFn.closeFn('layer_popup_bidding_information');"
+          >
             <span class="blind">닫기</span>
           </button>
         </div>
@@ -657,14 +672,6 @@
 
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
-    <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        flatpickr('#datepicker', {
-          dateFormat: 'Y-m-d', // 출력 포맷
-          defaultDate: 'today', // 오늘 날짜 기본 선택
-          locale: 'ko', // 한국어 설정 (언어 지원)
-        });
-      });
-    </script>
+    <script></script>
   </body>
 </html>
