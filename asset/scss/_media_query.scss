@@ -206,4 +206,23 @@
       }
     }
   }
+  .box-title {
+    .column-left {
+      width: 100%;
+      .label {
+        font-size: min(8.6vw, 1.6rem);
+      }
+      .title01 {
+        font-size: min(8.6vw, 2.6rem);
+        @include textOverflowAuto;
+        width: 100%;
+        & + .desc {
+          font-size: min(8.6vw, 1.4rem);
+        }
+      }
+    }
+    .column-right {
+      margin: 1.5em 0 0 0;
+    }
+  }
 }
