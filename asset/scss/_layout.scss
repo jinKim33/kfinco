@@ -584,6 +584,62 @@ footer {
     // display: none;
   }
 
+  /*section - 서브*/
+  .section-main,
+  .section-sub,
+  .section-sub02,
+  .section-sub03 {
+    &.pd0 {
+      > .section-inner {
+        padding: 0 2rem;
+      }
+    }
+    &.pb0 {
+      .section-inner {
+        padding-bottom: 0;
+      }
+    }
+    &.pt0 {
+      .section-inner {
+        padding-top: 0;
+      }
+    }
+    &.bg-gray {
+      background-color: $grayscale06;
+    }
+    .section-inner {
+      &.flex-50 {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+      }
+    }
+  }
+  .section-title {
+    .section-inner {
+      max-width: 100%;
+    }
+  }
+
+  .section-sub {
+    .section-inner {
+      max-width: 100%;
+      padding: 16rem 0;
+    }
+  }
+  .section-sub02 {
+    .section-inner {
+      max-width: 100%;
+      padding: 8rem 0;
+    }
+  }
+  .section-sub03 {
+    .section-inner {
+      max-width: 100%;
+      padding: 10rem 0;
+    }
+  }
+
   /* footer */
   footer {
     position: relative;
