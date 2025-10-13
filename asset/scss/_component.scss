@@ -2867,6 +2867,8 @@ component
     position: absolute;
     top: calc(50% - 382px);
     right: calc(50% - 480px);
+    width: 3.2rem;
+    height: 3.2rem;
     background: url('../images/sub/ico_white_close.svg') no-repeat center /
       3.2rem auto;
     cursor: pointer;
@@ -4030,7 +4032,7 @@ select {
       @include sub-title02(400);
       margin-top: 4rem;
     }
-  }  
+  }
 
   /*앵커 포인트 영역*/
   .anc-wrap {
@@ -4038,7 +4040,7 @@ select {
       max-width: 100%;
       flex-wrap: nowrap;
       overflow-x: auto;
-        font-size: 1.6rem;
+      font-size: 1.6rem;
       .anc-item {
         padding: 0rem 2rem;
         min-height: 5.6rem;
@@ -4054,7 +4056,7 @@ select {
         }
       }
     }
-  }  
+  }
 
   /*탭*/
   .tab-wrap {
@@ -4103,25 +4105,25 @@ select {
         margin: 0 -2rem;
         .tab {
           flex: none;
-          width: calc(100%/3);
+          width: calc(100% / 3);
           height: 5.6rem;
-          padding: 0rem .2rem;
+          padding: 0rem 0.2rem;
           font-size: 1.6rem;
           line-height: 5.6rem;
           white-space: nowrap;
           background-color: $white;
-          &:nth-child(n+3) {
-            margin-top: -.1rem;
+          &:nth-child(n + 3) {
+            margin-top: -0.1rem;
           }
         }
         &::after {
           display: block;
           position: absolute;
-          bottom: -.1rem;
+          bottom: -0.1rem;
           left: 0;
           content: '';
           width: 100%;
-          height: .1rem;
+          height: 0.1rem;
           background-color: $white;
         }
       }
@@ -4225,16 +4227,16 @@ select {
             display: flex;
           }
           .title-item ~ .title-item {
-            margin: .8rem 0 0 0;
+            margin: 0.8rem 0 0 0;
           }
           + .title-sec {
-            margin-top: .8rem;
+            margin-top: 0.8rem;
           }
           .title-dt {
-            padding-left: .8rem;
+            padding-left: 0.8rem;
             font-size: 1.4rem;
             &::after {
-              top: .8rem;
+              top: 0.8rem;
             }
           }
           .title-dd {
@@ -4572,7 +4574,7 @@ select {
         .btn.large {
           flex: 1;
           + .btn.large {
-            margin-left: .8rem;
+            margin-left: 0.8rem;
           }
         }
       }
@@ -4700,7 +4702,7 @@ select {
     }
     &.small {
       @include button-xsmall();
-      gap: .8rem;
+      gap: 0.8rem;
       &.download {
         &::before {
           width: 1.4rem;
@@ -4789,7 +4791,7 @@ select {
           width: 100%;
           font-size: 1.4rem;
           font-weight: 500;
-          margin-bottom: .8rem;
+          margin-bottom: 0.8rem;
           padding: 0;
         }
         dd {
@@ -4903,7 +4905,7 @@ select {
     font-size: 1.4rem;
     font-weight: 500;
     &.small {
-      width: calc(100%/2.5);
+      width: calc(100% / 2.5);
       margin-left: -5%;
     }
   }
@@ -4917,13 +4919,13 @@ select {
     row-gap: 1.6rem;
     select {
       height: 4rem;
-      padding: .7rem 3.6rem .7rem 1.5rem;
+      padding: 0.7rem 3.6rem 0.7rem 1.5rem;
     }
   }
   .radio-box {
     flex-shrink: 0;
-    width: calc(100% / 3 - .4rem);
-    margin-right: 0;   
+    width: calc(100% / 3 - 0.4rem);
+    margin-right: 0;
     input[type='radio'] {
       + label {
         min-width: calc(100% - 3.2rem);
@@ -4947,7 +4949,7 @@ select {
       text-align: center;
     }
     .input-email {
-      margin-top: .8rem;
+      margin-top: 0.8rem;
       width: 100%;
     }
   }
@@ -4987,7 +4989,7 @@ select {
     ul {
       display: flex;
       flex-direction: column;
-      gap: .8rem;
+      gap: 0.8rem;
       li {
         padding: 1.1rem 5.2rem 1.1rem 1.6rem;
         .btn-delete-file {

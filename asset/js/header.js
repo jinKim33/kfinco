@@ -21,12 +21,6 @@
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">조직소개</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_1-2-1T-0.html">일반현황</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="KP_1-2-2T-0.html">조직구성도</a></li>';
-  txt += '              </ul>';
   txt += '            </li>';
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/KP_1-3F-0-0.html">CEO 소개</a></strong></li>';
@@ -37,14 +31,6 @@
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">인재채용</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="javascript:void(0);">채용안내</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="javascript:void(0);">채용FAQ</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="javascript:void(0);">채용공고</a></li>';
-  txt += '              </ul>';
   txt += '            </li>';
 
   txt +=
@@ -65,49 +51,49 @@
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">보증</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_2-2-2T-0.html">보증상품</a></li>';
+  // txt += '              <ul class="sub-menu-list">';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/KP_2-2-2T-0.html">보증상품</a></li>';
 
-  txt += '              </ul>';
+  // txt += '              </ul>';
   txt += '            </li>';
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">융자</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_2-3-1T-0.html">융자소개</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_2-3-2T-0.html">융자상품</a></li>';
-  txt += '              </ul>';
+  // txt += '              <ul class="sub-menu-list">';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/KP_2-3-1T-0.html">융자소개</a></li>';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/KP_2-3-2T-0.html">융자상품</a></li>';
+  // txt += '              </ul>';
   txt += '            </li>';
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">공제</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_2-4-2T-0.html">공제상품</a></li>';
+  // txt += '              <ul class="sub-menu-list">';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/KP_2-4-2T-0.html">공제상품</a></li>';
 
-  txt += '              </ul>';
+  // txt += '              </ul>';
   txt += '            </li>';
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">신용평가</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_2-5-1T-0.html">신용평가 개요</a></li>';
+  // txt += '              <ul class="sub-menu-list">';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/KP_2-5-1T-0.html">신용평가 개요</a></li>';
 
-  txt += '              </ul>';
+  // txt += '              </ul>';
   txt += '            </li>';
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">임대 및 대관사업</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_2-6-1T-0.html">임대</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_2-6-2T-0.html">대관</a></li>';
-  txt += '              </ul>';
+  // txt += '              <ul class="sub-menu-list">';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/KP_2-6-1T-0.html">임대</a></li>';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/KP_2-6-2T-0.html">대관</a></li>';
+  // txt += '              </ul>';
   txt += '            </li>';
   txt += '          </ul>';
   txt += '        </li>';
@@ -121,12 +107,12 @@
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="javascript:void(0);"> 경영실적</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_3-1-1T-0.html">결산현황</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_3-1-2T-0.html">사업현황 및 실적</a></li>';
-  txt += '              </ul>';
+  // txt += '              <ul class="sub-menu-list">';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/KP_3-1-1T-0.html">결산현황</a></li>';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/KP_3-1-2T-0.html">사업현황 및 실적</a></li>';
+  // txt += '              </ul>';
   txt += '            </li>';
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/KP_3-2-0-0.html">신용평가등급</a></strong></li>';
@@ -138,11 +124,11 @@
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">공제(보험)공시</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/temp/KP_3-5-1T-0.html">공제경영공시</a></li>';
+  // txt += '              <ul class="sub-menu-list">';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/temp/KP_3-5-1T-0.html">공제경영공시</a></li>';
 
-  txt += '              </ul>';
+  // txt += '              </ul>';
   txt += '            </li>';
 
   txt += '          </ul>';
@@ -163,10 +149,10 @@
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">e-홍보자료</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/temp/KP_4-4-0-0.html">E-홍보자료</a></li>';
-  txt += '              </ul>';
+  // txt += '              <ul class="sub-menu-list">';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/temp/KP_4-4-0-0.html">E-홍보자료</a></li>';
+  // txt += '              </ul>';
   txt += '            </li>';
   txt += '          </ul>';
   txt += '        </li>';
@@ -181,22 +167,22 @@
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="../html/KP_5-1-0-0.html">고객센터</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/temp/5-1-1-1.html">상담/문의</a></li>';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/KP_5-1-6P-0.html">간편인증 안내</a></li>';
-  txt += '              </ul>';
+  // txt += '              <ul class="sub-menu-list">';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/temp/5-1-1-1.html">상담/문의</a></li>';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/KP_5-1-6P-0.html">간편인증 안내</a></li>';
+  // txt += '              </ul>';
   txt += '            </li>';
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/temp/KP_5-4-0-0.html">자주하는 질문</a></strong></li>';
   txt += '            <li>';
   txt +=
     '              <strong class="sub-menu-title"><a href="javascript:void(0);">통합자료실</a></strong>';
-  txt += '              <ul class="sub-menu-list">';
-  txt +=
-    '                <li class="sub-menu"><a href="../html/temp/KP_5-5-2T-0.html">서식</a></li>';
-  txt += '              </ul>';
+  // txt += '              <ul class="sub-menu-list">';
+  // txt +=
+  //   '                <li class="sub-menu"><a href="../html/temp/KP_5-5-2T-0.html">서식</a></li>';
+  // txt += '              </ul>';
   txt += '            </li>';
   txt += '            <li>';
   txt +=
