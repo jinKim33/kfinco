@@ -60,7 +60,7 @@
       .sub-txt {
         display: block;
         margin-top: 2rem;
-        @include body2(500);
+        @include body2(400);
         color: $grayscale02;
       }
     }

@@ -6,6 +6,7 @@
 
 .list-video {
   @include flexDefault;
+  justify-content: flex-start;
   gap: 6rem 2rem;
   align-items: flex-start;
   .item-video {
