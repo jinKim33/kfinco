@@ -300,7 +300,7 @@
                   <!-- // table -->
                 </div>
               </div>
-              <div class="section-sub02">
+              <div class="section-sub02 wheel">
                 <div class="section-inner">
                   <div class="page-sub-title">
                     <h3 class="title">의사결정기구</h3>
@@ -676,20 +676,97 @@
     <!-- top 메뉴 -->
     <a href="#top" class="btn-top"></a>
     <!-- // top 메뉴 -->
+    <script>
+      // 2025.10.13 [임시]스크롤 휠 탭 test ->
+      function tabWheel() {
+        const tabWraps = document.querySelectorAll('.tab-wrap.type02');
+
+        tabWraps.forEach((wrap) => {
+          const tabs = wrap.querySelectorAll('.tab');
+          const contents = wrap.querySelectorAll('.tab-content');
+
+          let currentIndex = 0;
+          let isScrolling = false;
+          let wheelDelta = 0;
+          const threshold = 100;
+
+          function showTab(idx) {
+            if (idx < 0 || idx >= tabs.length) return;
+            currentIndex = idx;
+
+            tabs.forEach((tab, i) => {
+              tab.classList.toggle('active', i === idx);
+              tab.setAttribute('aria-selected', i === idx);
+            });
+
+            contents.forEach((c, i) => {
+              if (i === idx) {
+                c.classList.add('active');
+                c.hidden = false;
+              } else {
+                c.classList.remove('active');
+                c.hidden = true;
+              }
+            });
+
+            // Lenis 높이값 리사이징
+            if (window.lenis) {
+              lenis.resize();
+            }
+          }
+
+          // 휠 이벤트
+          wrap.addEventListener(
+            'wheel',
+            (e) => {
+              if (!lenis) return;
+
+              const rect = wrap.getBoundingClientRect();
+              const inView = rect.top < window.innerHeight && rect.bottom > 0; // 화면에 들어왔을 때
+
+              if (!inView) return;
+
+              e.preventDefault(); // Lenis 스크롤 잠시 막기
+              wheelDelta += e.deltaY;
+
+              if (isScrolling) return;
+
+              if (wheelDelta >= threshold) {
+                if (currentIndex < tabs.length - 1) {
+                  isScrolling = true;
+                  showTab(currentIndex + 1);
+                  setTimeout(() => (isScrolling = false), 300);
+                } else {
+                  // 마지막 탭일 시 Lenis 재개
+                  lenis.start();
+                }
+                wheelDelta = 0;
+              }
+
+              // 위로 스크롤
+              if (wheelDelta <= -threshold) {
+                if (currentIndex > 0) {
+                  isScrolling = true;
+                  showTab(currentIndex - 1);
+                  setTimeout(() => (isScrolling = false), 300);
+                }
+                wheelDelta = 0;
+              }
+            },
+            { passive: false }
+          );
+
+          // wrap 들어오면 Lenis stop
+          wrap.addEventListener('mouseenter', () => lenis?.stop());
+          wrap.addEventListener('mouseleave', () => lenis?.start());
+
+          showTab(0);
+        });
+      }
+
+      tabWheel();
+    </script>
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
-    <script>
-      const tabs = document.querySelectorAll('.tab');
-
-      tabs.forEach((tab) => {
-        tab.addEventListener('click', () => {
-          const url = tab.dataset.url;
-          if (url) {
-            // 실제 페이지 이동
-            window.location.href = url;
-          }
-        });
-      });
-    </script>
   </body>
 </html>
