@@ -629,9 +629,8 @@
   position: relative;
   border-radius: 2.4rem;
   overflow: hidden;
-  // height: calc(100vh - 6rem - 9.8rem);
-  width: calc(100% - 4.8rem);
-  margin: 3rem auto;
+  width: calc(100% - 6rem);
+  margin: 0 auto;
   .main-visual-item {
     position: absolute;
     bottom: 0;
@@ -653,6 +652,16 @@
   & + .section-main {
     margin-top: 2.4rem;
   }
+}
+
+#mainKv[data-wide='false'] {
+  margin: 0 auto 3rem;
+  transition: all 0.5s ease;
+}
+
+#mainKv[data-wide='true'] {
+  width: 100%;
+  transition: all 0.5s ease;
 }
 
 /* 2025.09.09 서브페이지 gsap */
