@@ -1,0 +1,27 @@
+/*개인정보처리방침 v6.1*/
+.terms {
+  .page-title {
+    margin-bottom: 10rem;
+  }
+  .terms-blue-box {
+    padding: 3rem 4rem;
+    background: $bluesky01;
+    dl {
+      display: flex;
+      justify-content: end;
+      align-items: center;
+      dt {
+        label {
+          @include label(400);
+          margin-right: 4rem;
+        }
+      }
+      dd {
+        .terms-select {
+          width: 40rem;
+          background-color: $white;
+        }
+      }
+    }
+  }
+}

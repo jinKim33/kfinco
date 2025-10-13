@@ -735,7 +735,10 @@ component
     margin-top: 4rem;
   }
   &:has(.desc) + * {
-    margin-top: 6rem;
+    margin-top: 10rem;
+  }
+  & + .list-num-circle {
+    margin-top: 3.2rem;
   }
   .title {
     @include page-sub-title02(700);
@@ -748,6 +751,9 @@ component
     margin-top: 3.2rem;
     @include body1(400);
     line-height: 1.6;
+    & + .list-num {
+      margin-top: 1.6rem;
+    }
     .desc-box {
       margin-top: 2.4rem;
       display: block;
@@ -2000,6 +2006,9 @@ component
           border: 0;
         }
       }
+      .popup-body {
+        padding-bottom: 4rem;
+      }
       .pop-txt {
         padding-top: 4rem;
         @include body1(500);
@@ -2711,6 +2720,7 @@ component
   line-height: 1.6;
   color: #222;
   max-width: 900px;
+  @include body1(400);
   > li {
     display: flex;
     gap: 0.8rem;
@@ -2722,11 +2732,11 @@ component
       margin-bottom: 0;
     }
     &::before {
-      margin-top: 0.7rem;
+      margin-top: 0.5rem;
       content: counter(term); /* 1,2,3 ... */
-      min-width: 1.5rem; /* 원의 가로/세로 크기 조정 */
-      height: 1.5rem;
-      line-height: 1.3rem; /* 숫자 수직 가운데 정렬 */
+      min-width: 1.8rem; /* 원의 가로/세로 크기 조정 */
+      height: 1.8rem;
+      line-height: 1.8rem; /* 숫자 수직 가운데 정렬 */
       text-align: center;
       border-radius: 50%;
       color: #000;
@@ -3437,8 +3447,11 @@ fieldset {
 .terms {
   .terms-txt {
     margin-top: 3.2rem;
-    .bold {
+    &.bold {
       font-weight: 700;
+    }
+    & + .table-wrap {
+      margin-top: 2.4rem;
     }
   }
 }
