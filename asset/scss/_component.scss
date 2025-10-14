@@ -2739,6 +2739,7 @@ component
     margin-bottom: 0.04rem;
     counter-increment: term;
     line-height: 2.9rem;
+
     &:last-child {
       margin-bottom: 0;
     }
@@ -2752,6 +2753,8 @@ component
       border-radius: 50%;
       color: #000;
       border: 1px solid $black;
+      font-size: 1.3rem;
+      font-weight: 700;
     }
   }
 }

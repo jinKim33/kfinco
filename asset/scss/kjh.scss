@@ -25,3 +25,23 @@
     }
   }
 }
+
+/* 푸터 약관 페이지 */
+.terms-depth {
+  > li {
+    flex-wrap: wrap;
+    .terms-depth2 {
+      flex-basis: 100%;
+      padding-left: 2rem;
+      &.pd0 {
+        padding-left: 0;
+      }
+    }
+    .terms-depth3 {
+      padding-left: 2rem;
+      &.pd0 {
+        padding-left: 0;
+      }
+    }
+  }
+}

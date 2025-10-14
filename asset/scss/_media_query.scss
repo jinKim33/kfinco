@@ -32,6 +32,13 @@
       }
     }
   }
+  .section {
+    .section-main {
+      .section_inner {
+        padding: clamp(5.5rem, 16.67vw, 8rem) clamp(1.8rem, 5.558vw, 2.4rem);
+      }
+    }
+  }
   .section-main {
     .section_inner {
       padding: clamp(5.5rem, 16.67vw, 8rem) clamp(1.8rem, 5.558vw, 2.4rem);
@@ -40,6 +47,10 @@
 }
 
 @media (max-width: 767px) {
+  hr.line {
+    border-top: 0.8rem solid $grayscale-line02;
+    width: 100%;
+  }
   .main-visual {
     margin: min(5.56vw, 2rem);
     .main-visual-item {
@@ -66,24 +77,46 @@
     }
   }
   .section-main {
-    .box-title {
-      flex-direction: column;
-      align-items: start;
-      margin-bottom: 2.5em;
-      .column-right {
-        margin: 1.5em 0 0 0;
-      }
-      .title02 {
-        font-size: 2.4rem;
-      }
-    }
-
     &.type01 {
       .section_inner {
+        .box-title {
+          flex-direction: column;
+          align-items: start;
+          margin-bottom: 2.5em;
+          .column-right {
+            margin: 1.5em 0 0 0;
+          }
+          .title02 {
+            font-size: 2.4rem;
+          }
+        }
         .summary-stats {
           ul {
             flex-direction: column;
             align-items: center;
+            border: 0;
+            border-top: 1px solid rgba($color: $white, $alpha: 0.2);
+            border-bottom: 1px solid rgba($color: $white, $alpha: 0.2);
+            li {
+              border-left: 0;
+            }
+          }
+          .comment.pos {
+            position: relative;
+            display: block;
+            right: auto;
+            text-align: right;
+            margin-bottom: 1.6rem;
+            color: rgba($color: $white, $alpha: 1);
+          }
+        }
+      }
+    }
+    &.type02 {
+      .section_inner {
+        .column-left {
+          .title02 {
+            font-size: 2.4rem;
           }
         }
       }
@@ -101,9 +134,17 @@
       }
     }
     &.notice {
+      .box-title {
+        margin-bottom: 2.5em;
+        .column-left {
+          .title01 {
+            font-size: clamp(1.8rem, 5.56vw, 2.2rem);
+          }
+        }
+      }
       .default-swiper02 {
         .thumb-img {
-          aspect-ratio: 248 / 160;
+          height: 16rem;
         }
         .item-ceo-act {
           min-height: auto;
@@ -119,11 +160,9 @@
         }
       }
       .direct-swiper {
-        border-top: 0.8rem solid $grayscale-line02;
         .main-banner {
           height: clamp(16.9rem, 47.78vw, 18rem);
           margin-top: clamp(5.5rem, 16.67vw, 8rem);
-
           .banner-content {
             padding: 3.8rem 3.2rem;
             .banner-title {
@@ -139,6 +178,17 @@
     }
   }
   .wrap-ceo-swiper {
+    position: relative;
+    &:after {
+      content: '';
+      display: block;
+      position: absolute;
+      bottom: 0;
+      left: clamp(-3.6rem, -11.116vw, -4.8rem);
+      width: calc(100% + clamp(3.6rem, 11.116vw, 4.8rem));
+      height: 0.8rem;
+      background-color: $grayscale-line02;
+    }
     .item-ceo-act {
       .wrap-info-txt {
         .ctn-title {
@@ -162,7 +212,7 @@
       padding: clamp(25px, 6.94vw, 53px) clamp(32px, 8.89vw, 68px);
       &.inactive-hover {
         align-items: start;
-        background: url("../images/sub/ico_plus.svg") no-repeat center right
+        background: url('../images/sub/ico_plus.svg') no-repeat center right
           3.2rem/ 2.4rem auto;
         &::before {
           background-color: rgba(0, 0, 0, 0.6);
@@ -189,8 +239,9 @@
           backdrop-filter: blur(8px);
           align-items: start;
           min-height: auto;
+          max-height: 5.6rem;
           padding: clamp(16px, 4.44vw, 20px);
-          background: url("../images/common/ico_arrow_right__white_24.svg")
+          background: url('../images/common/ico_arrow_right__white_24.svg')
             no-repeat center right 1.6rem / 2.4rem auto;
           .link-service {
             .title {
