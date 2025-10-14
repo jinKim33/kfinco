@@ -496,15 +496,22 @@
     margin-top: 2.4rem;
   }
   .gray-item {
+    flex: 1;
     padding: 4rem;
-    width: calc(50% - 1rem);
     background: $grayscale06;
-    strong {
+    .title02 {
       color: $black;
       @include sub-title02(700);
     }
+    .title01 {
+      @include page-sub-title02(700);
+      & + .gray-txt {
+        margin-top: 3.2rem;
+      }
+    }
     .gray-txt {
       margin-top: 1.6rem;
+      line-height: 1.6;
       @include label(400);
     }
     .small-txt {
@@ -928,5 +935,15 @@
 .tab-content {
   > .page-sub-title02:nth-child(1) {
     margin-top: 6rem;
+  }
+}
+
+.wrap-agreement-acco {
+  margin-top: 16rem;
+}
+
+.wrap-capital {
+  .gray-box {
+    margin-top: 10rem;
   }
 }

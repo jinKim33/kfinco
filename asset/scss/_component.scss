@@ -1732,7 +1732,24 @@ component
             }
           }
         }
+        .list-num {
+          > li {
+            position: relative;
+            min-height: 3.2rem;
+            .file-actions {
+              margin-left: auto;
+            }
+            .list-num02 {
+              padding-left: 3.2rem;
+              margin-top: 2rem;
+            }
+          }
+        }
         .file-actions {
+          position: absolute;
+          right: 0;
+          top: 50%;
+          transform: translateY(-50%);
           display: flex;
           align-items: center;
         }
@@ -1753,9 +1770,29 @@ component
       }
     }
     &.gray {
+      .accordion-title {
+        .label {
+          @include sub-title02(700);
+        }
+      }
       .accordion-cont {
         padding: 4rem 6rem;
         background-color: $grayscale06;
+        .txt-cont {
+          @include body1(400);
+          & + .list-num02 {
+            padding-left: 3.2rem;
+            margin-top: 2rem;
+          }
+        }
+        .refer {
+          margin-top: 1.2rem;
+          @include body2(400);
+          color: $grayscale05;
+          & + .refer {
+            margin-top: 0.8rem;
+          }
+        }
       }
     }
   }
@@ -2651,7 +2688,6 @@ component
 .list-num {
   counter-reset: num;
   > li {
-    display: flex;
     counter-increment: num;
     position: relative;
     padding-left: 2rem;
@@ -2666,6 +2702,27 @@ component
       content: counter(num) '. ';
       position: absolute;
       left: 0;
+    }
+  }
+  &.flex {
+    > li {
+      display: flex;
+    }
+  }
+}
+
+.list-num02 {
+  counter-reset: item;
+  > li {
+    counter-increment: item;
+    position: relative;
+    @include body1(400);
+    &::before {
+      content: '(' counter(item) ')';
+      padding-right: 0.2rem;
+    }
+    & + li {
+      margin-top: 1.2rem;
     }
   }
 }
@@ -5030,7 +5087,6 @@ select {
   }
 }
 
-
 @media (max-width: 767px) {
   // 페이지 서브 타이틀
   .page-sub-title {
@@ -5095,7 +5151,8 @@ select {
       padding: 2.4rem 0;
       li {
         dl {
-          dt, dd {
+          dt,
+          dd {
             @include body2;
           }
           dt {
@@ -5179,9 +5236,9 @@ select {
           @include body2(500);
         }
       }
-      th, td {
+      th,
+      td {
         padding: 1.6rem;
-
       }
       td {
         @include body2(400);
@@ -5196,7 +5253,8 @@ select {
       .question {
         padding: 2.4rem 1.6rem;
         @include body2(700);
-        .ico-que, .label {
+        .ico-que,
+        .label {
           display: none;
         }
         .more_view::before,

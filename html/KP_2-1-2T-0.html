@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>사업 > 가입 및 출자 > 자본금 확인서</title>
+    <script src="../asset/js/head.js"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+  </head>
+
+  <body>
+    <script src="../asset/js/header.js"></script>
+
+    <main class="container" id="app">
+      <div class="section-wrap">
+        <div class="section-title">
+          <div class="section-inner">
+            <div class="title-area">
+              <div class="page-title">
+                <i class="ico-page-tag"></i>
+                <h2 class="title">가입 및 출자</h2>
+              </div>
+              <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                  <li class="breadcrumb-item depth-1 home">
+                    <a href="javascript:void(0);" class="link-bread">
+                      <span class="blind">홈</span>
+                    </a>
+                  </li>
+                  <li class="breadcrumb-item depth-2">
+                    <a href="javascript:void(0);" class="link-bread">사업</a>
+                  </li>
+                  <li class="breadcrumb-item depth-3" aria-current="page">
+                    가입 및 출자
+                  </li>
+                  <li
+                    class="breadcrumb-item depth-4 active"
+                    aria-current="page">
+                    자본금 확인서
+                  </li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </div>
+        <div class="section-sub">
+          <div class="tab-wrap">
+            <div class="tab-inner">
+              <div class="tabs tab-underline" id="">
+                <button
+                  class="tab"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="tab01"
+                  data-tab="tab1"
+                  data-tabnumb="tab01"
+                  id="tab1">
+                  가입 및 출자
+                </button>
+                <button
+                  class="tab active"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="tab02"
+                  id="tab2"
+                  data-tab="tab2"
+                  data-tabnumb="tab02">
+                  자본금 확인서
+                </button>
+              </div>
+            </div>
+            <div
+              id="tab01"
+              class="tab-content"
+              role="tabpanel"
+              aria-labelledby="tab1"
+              hidden="true">
+              가입 및 출자
+            </div>
+            <div
+              id="tab02"
+              class="tab-content active"
+              role="tabpanel"
+              aria-labelledby="tab2"
+              hidden="true">
+              <div class="visual-pin">
+                <div class="wrap-visual-sub">
+                  <div class="visual-sub-bg">
+                    <div class="overlay"></div>
+                    <img
+                      src="../asset/images/sub/@img_Investment.jpg"
+                      alt=""
+                      class="img-bg" />
+                    <div class="visual-sub-txt">
+                      <strong class="title"
+                        >전문건설공제조합에 가입하고 <br />
+                        다양한 금융서비스와 혜택을 누리세요.</strong
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="wrap-capital">
+                <div class="section-sub pb0">
+                  <div class="section-inner">
+                    <div class="page-sub-title02">
+                      <h3 class="title">자본금확인서 제도</h3>
+                      <div class="desc">
+                        국가유산수리업 등을 등록 하고자 하는 자는 국가유산수리
+                        등에 관한 법률 시행령 제12조제1항제2호의 규정에 의하여
+                        다음 각 목의 어느 하나에 해당하는 기관이 업종별 자본금
+                        기준금액의 100분의 20 이상에 해당하는 금액의 담보를
+                        제공받거나 현금을 예치 또는 출자받은 사실을 증명하여
+                        발행하는 확인서를 제출하여야 합니다.
+                      </div>
+                    </div>
+                    <ol class="list-num">
+                      <li>법 제42조에 따른 국가유산수리협회</li>
+                      <li>「은행법」에 따른 은행</li>
+                      <li>「보험업법」에 따른 보험회사</li>
+                      <li>
+                        「건설산업기본법」 제54조에 따른 공제조합
+                        (국가유산수리업등을 등록하려는 자가 조합원인 경우로
+                        한정한다)
+                      </li>
+                    </ol>
+                    <div class="gray-box">
+                      <div class="gray-item">
+                        <strong class="title01">발급대상</strong>
+                        <div class="gray-txt">
+                          전문건설업을 등록하고 우리조합에 가입된 조합원 중
+                          국가유산수리업을 등록한자와 등록하고자 하는자를
+                          대상으로 발급합니다.
+                        </div>
+                      </div>
+                      <div class="gray-item">
+                        <strong class="title01">발급처</strong>
+                        <div class="gray-txt">전문건설공제조합 각 지점</div>
+                      </div>
+                      <div class="gray-item">
+                        <strong class="title01">필요서류</strong>
+                        <div class="gray-txt">
+                          <ol class="list-num">
+                            <li>자본금확인 신청서</li>
+                            <li>기타 조합이 요구하는 서류</li>
+                          </ol>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="section-sub03">
+                  <div class="section-inner">
+                    <div class="box-title">
+                      <div class="column-left">
+                        <div class="page-sub-title02">
+                          <h3 class="title">현금예치 기준</h3>
+                        </div>
+                      </div>
+                      <div class="column-right">
+                        <button class="btn-line secondary medium">
+                          현금 예치표
+                        </button>
+                      </div>
+                    </div>
+                    <ul class="list-bullet">
+                      <li>
+                        확인서를 발급 받기 위해서는 업종별 법정자본금의 100분의
+                        20이상에 해당하는 예치금을 납부하여야 합니다.
+                      </li>
+                      <li>
+                        조합에 가입되어 있는 업체의 조합 출자금은 예치금으로
+                        간주하며, 출자지분액이 변동되어 출자금액이 예치금 기준에
+                        미달하는 경우에는 추가로 예치(출자)금을 납부하여야
+                        합니다.
+                      </li>
+                      <li>
+                        확인서 발급에 필요한 기준좌수는 업종별 법정자본금의
+                        20%를 최근 결산 또는 가결산지분액으로 나누어 산출하며,
+                        1좌 미만의 좌수는 1좌로 계산합니다.
+                      </li>
+                      <li>
+                        예치금은 문화재수리업의 등록처분을 받은 경우 출자금으로
+                        전환하여야 합니다.
+                      </li>
+                    </ul>
+                    <div class="wrap-agreement-acco">
+                      <div class="accordion-area type-line gray">
+                        <div class="accordion-box faq_box active">
+                          <div class="accordion-title alink">
+                            <span class="label">자본금확인서 효력해지</span>
+                            <button
+                              class="btn-more"
+                              id="accordian-01"
+                              aria-controls="cont12"
+                              aria-expanded="true"></button>
+                          </div>
+                          <div
+                            class="accordion-cont"
+                            id="cont01"
+                            role="region"
+                            aria-labelledby="accordian-01"
+                            hidden=""
+                            style="display: block">
+                            <ol class="list-num">
+                              <li>
+                                확인서 발급 이후 신청인이 다음 각 호의 1에
+                                해당하는 사유가 발생한 경우에는 확인서의 효력이
+                                해지되며, 이 경우 1월 이내에 문화재수리업 등록에
+                                관한 권한을 위임받은 행정기관으로 서면 또는
+                                전자적으로 통보합니다. 다만, (5), (6), (7),
+                                (10)의 사유로 확인서 발급기준에 미달하게 된
+                                때에는 사유 발생일로부터 20일의 기한을 주어
+                                보완할 것을 통보하고 보완이 되지 않았을 때 그
+                                효력을 해지합니다.
+                                <ol class="list-num02">
+                                  <!-- prettier-ignore -->
+                                  <li>
+                    조합원이 그 지분 전부를 양도함으로써 조합을 탈퇴한 때
+                  </li>
+                                  <!-- prettier-ignore -->
+                                  <li>
+                    문화재수리업등록이 말소되거나 그 효력이 상실된 때
+                  </li>
+                                  <li>
+                                    피성년후견, 피한정후견 또는 파산선고를
+                                    받거나 조합에서 제명된 때
+                                  </li>
+                                  <li>
+                                    문화재수리 등에 관한 법률 제17조의 규정에
+                                    의한 문화재수리업을 양도하는 때 (단, 동법
+                                    시행규칙 제11조제6항에 해당되는 경우에는
+                                    그러하지 아니함)
+                                  </li>
+                                  <li>
+                                    예치금에 압류·가압류가 집행되어 확인서
+                                    발급기준에 미달하게 된 때
+                                  </li>
+                                  <li>
+                                    조합채권확보를 위하여 조합원에 대한 담보권을
+                                    실행함으로써 확인서 발급기준에 미달하게 된
+                                    때
+                                  </li>
+                                  <li>
+                                    신용평가등급 하락으로 확인서 발급기준에
+                                    미달하게 된 때
+                                  </li>
+                                  <li>
+                                    확인서가 부당하게 발급되었음을 확인한 때
+                                  </li>
+                                  <li>
+                                    법령, 정관, 제규정에서 정한 의무를
+                                    불이행하거나, 기타 사유로 보증가능금액확인
+                                    부적격으로 인정되는 때
+                                  </li>
+                                  <!-- prettier-ignore -->
+                                  <li>
+                    건설업의 등록이 전부 말소된 때
+                  </li>
+                                </ol>
+                              </li>
+                              <li>
+                                신청인은 조합이 당해 확인서에 대한 효력상실을
+                                통보함으로 인하여 문화재수리업 등록말소 등
+                                손해가 발생한 경우에도 조합에 이의를 제기할 수
+                                없습니다.
+                              </li>
+                            </ol>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="accordion-area type-line gray">
+                        <div class="accordion-box faq_box active">
+                          <div class="accordion-title alink">
+                            <span class="label">기타사항</span>
+                            <button
+                              class="btn-more"
+                              id="accordian-02"
+                              aria-controls="cont02"
+                              aria-expanded="true"></button>
+                          </div>
+                          <div
+                            class="accordion-cont"
+                            id="cont02"
+                            role="region"
+                            aria-labelledby="accordian-02"
+                            hidden=""
+                            style="display: block">
+                            <ol class="list-num">
+                              <li>
+                                신청인의 예치(출자)금이 건설업과 문화재수리업
+                                전부에 대한 확인서 발급기준에 미달하는 때에는
+                                전문공사를 시공하는 업종을 우선 발급하고,
+                                문화재수리업에 대해서만 확인서를 신청하는
+                                경우에는 확인서를 발급할 수 없습니다. 다만, 하나
+                                이상의 전문공사를 시공하는 업종(기계설비 제외)에
+                                대한 보증가능금액확인서와 함께 문화재수리업에
+                                대한 확인서를 신청하는 경우 신청한 일부 업종에
+                                대해 확인서를 발급할 수 있습니다.
+                              </li>
+                              <li>
+                                확인서는 예치(출자)금액을 기재하여 발급합니다.
+                              </li>
+                              <li>
+                                확인서는 업종별 법정자본금을 보증가능금액으로
+                                기재하여 발급합니다.
+                              </li>
+                              <li>
+                                조합이 확인서를 발급한 경우에는 발급사실 및
+                                내용을 문화재수리업 등록에 관한 권한을 위임 받은
+                                행정기관으로 서면 또는 전자적으로 통보하고
+                                조합홈페이지에 게시합니다.
+                              </li>
+                              <li>
+                                확인서의 유효기간은 발급일로부터 효력해지
+                                전일까지로 합니다.
+                              </li>
+                              <li>
+                                확인서의 오손, 분실 등의 사유로 재발급을
+                                신청하는 경우에는 당초 발급한 확인서를
+                                재발급하여 드립니다.
+                              </li>
+                              <li>
+                                확인서 발급 신청인의 허위서류 제출 등으로
+                                확인서가 부당하게 발급된 사실이 확인된 경우에는
+                                확인서의 효력을 즉시 해지시키고 이 사실을 관할
+                                등록관청에 통보합니다.
+                              </li>
+                              <li>
+                                기타 자세한 사항은 우리 조합 영업기획팀 또는 각
+                                지점에 문의하시기 바랍니다.
+                              </li>
+                            </ol>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="box-line mt100">
+                      <div class="box-line-img">
+                        <img
+                          src="../asset/images/sub/ico_location.svg"
+                          alt="" />
+                      </div>
+                      <div class="box-line-txt">
+                        <p class="tit">
+                          전문건설공제조합과 함께 사업 안정과 신뢰를 실현하세요.
+                        </p>
+                        <p class="txt">
+                          지금 바로, 가까운 지점에서 보증 상담을 받아보세요.
+                        </p>
+                      </div>
+                      <div class="box-line-right">
+                        <a
+                          href="javascript:void(0);"
+                          class="btn gray large"
+                          role="button">
+                          가까운 지점 찾기
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer-wrap">
+        <div class="corp-area">
+          <div class="top-area">
+            <span class="logo"><a href="/" class="link-home"></a></span>
+            <div class="wrap-corp-info">
+              <div class="info">
+                <address class="corp-address">
+                  서울시 동작구 보라매로5길 15 (신대방동, 전문건설회관)
+                </address>
+                <span class="tel">
+                  대표전화
+                  <a href="tel:0232842000">02-3284-2000</a>
+                </span>
+              </div>
+              <span class="copy">
+                Copyright 2025. KFINCO, all rights reserved.
+              </span>
+            </div>
+          </div>
+          <div class="bottom-area">
+            <div class="family-site">
+              <button
+                class="btn-family-site"
+                aria-expanded="false"
+                aria-controls="familySiteList">
+                관련 사이트
+              </button>
+              <ul id="familySiteList" role="listbox" class="family-site-list">
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">대한건설정책연구원</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">국토교통부</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">코스카컨트리클럽</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">KISCON</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site"
+                    >건문건설공제조합 기술교육원</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">재난안전정보시스템</a>
+                </li>
+              </ul>
+            </div>
+            <div class="group-mark">
+              <span class="mark wa"
+                ><img src="../asset/images/common/@img_web_access.png" alt=""
+              /></span>
+              <span class="mark isms"
+                ><img src="../asset/images/common/@img_isms.png" alt=""
+              /></span>
+              <span class="mark fitch"
+                ><img src="../asset/images/common/@img_fitch.png" alt=""
+              /></span>
+              <span class="mark moodys"
+                ><img src="../asset/images/common/@img_moodys.png" alt=""
+              /></span>
+            </div>
+          </div>
+        </div>
+        <div class="footer-link-area">
+          <ul class="list-footer-link">
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer">
+                <em class="accent">개인정보처리방침</em>
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer">
+                신용정보활용체제
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer">
+                영상정보처리기기운영 관리방침
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer"> 클린센터 </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <!-- Quick menu -->
+    <nav class="quick-menu" aria-label="퀵 메뉴">
+      <ul class="quick-list">
+        <li>
+          <a href="javascript:void(0);" class="quick-link">인터넷 창구</a>
+          <ul class="list-user">
+            <li class="item-user union">
+              <a href="javascript:void(0);" class="quick-link">조합원용</a>
+            </li>
+            <li class="item-user operator">
+              <a href="javascript:void(0);" class="quick-link">기계업자용</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link">지점찾기</a>
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link">통합게시판</a>
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link"
+            >발급사실/<br />진행현황</a
+          >
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link">원격지원</a>
+        </li>
+      </ul>
+    </nav>
+    <!-- top 메뉴 -->
+    <a href="#top" class="btn-top"></a>
+    <!-- // top 메뉴 -->
+    <div
+      id="layer_popup_01"
+      class="popup-box dimmed"
+      tabindex="0"
+      style="display: none">
+      <div class="popup-container xl">
+        <div class="popup-header">
+          <strong class="popup_tit">출자금 예치표</strong>
+        </div>
+        <div class="popup-body">
+          <div>
+            <div class="title-box">
+              <div class="title-sec">
+                <strong class="title-left">좌당 출자지분액 951,294원</strong>
+              </div>
+              <div class="title-sec">
+                <div class="title-item">
+                  <span class="title-dd">2025. 7. 28. 기준 적용</span>
+                  <span class="title-dd">
+                    조합의 가결산, 결산결과에 따라 변동
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <table class="pop-table">
+              <caption>
+                출자금 예치표
+              </caption>
+              <colgroup>
+                <col style="width: 10%" />
+                <col style="width: 22%" />
+                <col style="width: auto" />
+                <col style="width: 13%" />
+                <col style="width: 13%" />
+                <col style="width: auto" />
+                <col style="width: auto" />
+                <col style="width: auto" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th id="division" rowspan="2" colspan="2">구분</th>
+                  <th id="corp" colspan="3">법인</th>
+                  <th id="person" colspan="3">개인</th>
+                </tr>
+                <tr>
+                  <th id="corp-capital">법정 자본금</th>
+                  <th id="corp-cc">CC등급이상</th>
+                  <th id="corp-c">C등급</th>
+                  <th id="person-capital">법정 자본금</th>
+                  <th id="person-cc">CC등급이상</th>
+                  <th id="person-c">C등급</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td rowspan="4" headers="division">전문</td>
+                  <td headers="division">
+                    지반포장, 실내건축, 금속지붕, 도장방수석공, 조경식재시설,
+                    철콘, 비계, 상하, 수중준설, 승강기삭도, 가스설비
+                  </td>
+                  <td headers="corp corp-capital">1.5억원</td>
+                  <td headers="corp corp-cc">43좌</td>
+                  <td headers="corp corp-c">53좌</td>
+                  <td colspan="3" headers="person">법인과 동일</td>
+                </tr>
+                <tr>
+                  <td headers="division">철도궤도, 철강구조</td>
+                  <td headers="corp corp-capital">1.5억원</td>
+                  <td headers="corp corp-cc">43좌</td>
+                  <td headers="corp corp-c">53좌</td>
+                  <td headers="person person-capital">3억원</td>
+                  <td headers="person person-cc">85좌</td>
+                  <td headers="person person-c">106좌</td>
+                </tr>
+                <tr>
+                  <td headers="division">시설물</td>
+                  <td headers="corp corp-capital">2억원</td>
+                  <td headers="corp corp-cc">64좌</td>
+                  <td headers="corp corp-c">79좌</td>
+                  <td colspan="3" headers="person">법인과 동일</td>
+                </tr>
+                <tr>
+                  <td headers="division">가스난방</td>
+                  <td headers="corp corp-capital">법정자본금 없음</td>
+                  <td colspan="2" headers="corp corp-cc corp-c">43좌</td>
+                  <td colspan="3" headers="person">법인과 동일</td>
+                </tr>
+                <tr>
+                  <td rowspan="3" headers="division">종합</td>
+                  <td headers="division">토건, 산업 설비</td>
+                  <td headers="corp corp-capital">8.5억원</td>
+                  <td headers="corp corp-cc">253좌</td>
+                  <td headers="corp corp-c">316좌</td>
+                  <td headers="person person-capital">17억원</td>
+                  <td headers="person person-cc">505좌</td>
+                  <td headers="person person-c">631좌</td>
+                </tr>
+                <tr>
+                  <td headers="division">건축</td>
+                  <td headers="corp corp-capital">3.5억원</td>
+                  <td headers="corp corp-cc">106좌</td>
+                  <td headers="corp corp-c">132좌</td>
+                  <td headers="person person-capital">7억원</td>
+                  <td headers="person person-cc">211좌</td>
+                  <td headers="person person-c">263좌</td>
+                </tr>
+                <tr>
+                  <td headers="division">토목, 조경</td>
+                  <td headers="corp corp-capital">5억원</td>
+                  <td headers="corp corp-cc">148좌</td>
+                  <td headers="corp corp-c">184좌</td>
+                  <td headers="person person-capital">10억원</td>
+                  <td headers="person person-cc">295좌</td>
+                  <td headers="person person-c">368좌</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="reference">
+              <span class="tit">[예시]</span>
+              <div>
+                철근콘크리트 공사업을 등록하고자 하는 경우 좌수 및 출자금액
+                <ul class="list-dash">
+                  <li>- CC등급 이상 : 43좌 x 951,294 = 40,905,642원</li>
+                  <li>- C등급 : 53좌 x951,294 = 50,418,582원</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="popup_footer">
+          <a
+            href="javascript:void(0);"
+            class="modal_off"
+            tabindex="-1"
+            onclick="layerPopupFn.closeFn('layer_popup_01');"
+            ><span class="blind">닫기</span></a
+          >
+        </div>
+      </div>
+      <!-- popup_container 영역 종료 -->
+    </div>
+    <!-- // Quick menu -->
+    <script src="../asset/js/swiper-10.3.1.min.js"></script>
+    <script src="../asset/js/common.js"></script>
+    <!-- 팝업  영역 END -->
+    <!-- <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const btn = document.querySelector('#btn');
+
+        btn.addEventListener('click', function () {
+          const popupBody = document.querySelector('.popup_container');
+          const popup = document.getElementById('layer_popup_01');
+
+          if (popup) {
+            popup.style.display = 'block'; // show()
+            document.body.style.overflow = 'hidden';
+            const closeBtn = popupBody.querySelector('.modal_off');
+            if (closeBtn) {
+              closeBtn.focus(); // 포커스 이동
+              document.body.style.overflow = 'visible';
+            }
+          }
+        });
+      });
+    </script> -->
+
+    <!-- vue 영역-->
+    <script>
+      const { createApp, ref } = Vue;
+
+      const vueData = {
+        debug: false,
+        subscription: {
+          businessSelect: '',
+          businessTypeList: [
+            {
+              code: '0',
+              name: '지반포장 외',
+            },
+            {
+              code: '1',
+              name: '철도, 강구조',
+            },
+            /*{
+              code: '2',
+              name: '시설물',
+            },*/
+            {
+              code: '3',
+              name: '가스난방',
+            },
+          ],
+          corporationSelect: '',
+          corporationList: [],
+          ratingSelect: '',
+          ratingList: [],
+          resultMap: new Map(),
+          resultSelect: {
+            needCount: '',
+            eachPrice: '',
+            deposit: '',
+          },
+        },
+        resultList: [],
+        total: 0,
+      };
+
+      createApp({
+        data() {
+          return vueData;
+        },
+        mixins: [],
+        mounted() {
+          const $this = this;
+
+          $this.makeResult();
+          $this.resetResult();
+
+          setTimeout(function () {}, 1);
+        },
+        methods: {
+          addCommas(value) {
+            if (!value) {
+              return '';
+            }
+
+            return parseFloat(value).toLocaleString('en-US', {
+              minimumFractionDigits: 0,
+              maximumFractionDigits: 0,
+            });
+          },
+          makeResult: function () {
+            const $this = this;
+
+            $this.subscription.resultMap.set('0217', {
+              //지반포장, 공통, CC
+              needCount: 43,
+              eachPrice: '951,294',
+              deposit: 40905642,
+            });
+            $this.subscription.resultMap.set('0218', {
+              //지반포장, 공통, C
+              needCount: 53,
+              eachPrice: '951,294',
+              deposit: 50419582,
+            });
+            $this.subscription.resultMap.set('1017', {
+              //철도, 개인, CC
+              needCount: 85,
+              eachPrice: '951,294',
+              deposit: 80859990,
+            });
+            $this.subscription.resultMap.set('1018', {
+              //철도, 개인, C
+              needCount: 106,
+              eachPrice: '951,294',
+              deposit: 100837164,
+            });
+            $this.subscription.resultMap.set('1117', {
+              //철도, 법인, CC
+              needCount: 43,
+              eachPrice: '951,294',
+              deposit: 40905642,
+            });
+            $this.subscription.resultMap.set('1118', {
+              //철도, 법인, C
+              needCount: 53,
+              eachPrice: '951,294',
+              deposit: 50419582,
+            });
+            $this.subscription.resultMap.set('2217', {
+              //시설물, 공통, CC
+              needCount: 64,
+              eachPrice: '951,294',
+              deposit: 60882816,
+            });
+            $this.subscription.resultMap.set('2218', {
+              //시설물, 공통, C
+              needCount: 79,
+              eachPrice: '951,294',
+              deposit: 75152226,
+            });
+            $this.subscription.resultMap.set('3299', {
+              //가스난방, 공통, -
+              needCount: 43,
+              eachPrice: '951,294',
+              deposit: 40905642,
+            });
+          },
+          resetBusinessType: function () {
+            const $this = this;
+
+            $this.subscription.businessSelect = '';
+
+            $this.resetCorporation();
+          },
+          getCorporationList: function () {
+            const $this = this;
+
+            $this.resetCorporation();
+
+            if (!$this.subscription.businessSelect) {
+              return;
+            }
+
+            if ($this.subscription.businessSelect.code == '0') {
+              //지반포장 외
+              $this.subscription.corporationList = [
+                {
+                  code: '2',
+                  name: '법인/개인',
+                },
+              ];
+            } else if ($this.subscription.businessSelect.code == '1') {
+              //철도, 강구조
+              $this.subscription.corporationList = [
+                {
+                  code: '0',
+                  name: '개인',
+                },
+                {
+                  code: '1',
+                  name: '법인',
+                },
+              ];
+            } else if ($this.subscription.businessSelect.code == '2') {
+              //시설물
+              $this.subscription.corporationList = [
+                {
+                  code: '2',
+                  name: '법인/개인',
+                },
+              ];
+            } else if ($this.subscription.businessSelect.code == '3') {
+              //가스난방
+              $this.subscription.corporationList = [
+                {
+                  code: '2',
+                  name: '법인/개인',
+                },
+              ];
+            }
+
+            if ($this.subscription.corporationList.length == 1) {
+              $this.subscription.corporationSelect =
+                $this.subscription.corporationList[0];
+              //한개 밖에 없는것은 자동 선택
+              this.$nextTick(function () {
+                this.$refs.corporationSelect.dispatchEvent(new Event('change'));
+              });
+            }
+          },
+          resetCorporation: function () {
+            const $this = this;
+
+            $this.subscription.corporationSelect = '';
+            $this.subscription.corporationList = [];
+            $this.resetRating();
+          },
+          getRating: function () {
+            const $this = this;
+
+            $this.resetRating();
+
+            if ($this.subscription.businessSelect.code == '0') {
+              //지반포장 외
+              if ($this.subscription.corporationSelect.code == '2') {
+                $this.subscription.ratingList = [
+                  {
+                    code: '17',
+                    name: 'CC 이상',
+                  },
+                  {
+                    code: '18',
+                    name: 'C',
+                  },
+                ];
+              }
+            } else if ($this.subscription.businessSelect.code == '1') {
+              //철도, 강구조
+              if ($this.subscription.corporationSelect.code == '0') {
+                //개인
+                $this.subscription.ratingList = [
+                  {
+                    code: '17',
+                    name: 'CC 이상',
+                  },
+                  {
+                    code: '18',
+                    name: 'C',
+                  },
+                ];
+              } else if ($this.subscription.corporationSelect.code == '1') {
+                //법인
+                $this.subscription.ratingList = [
+                  {
+                    code: '17',
+                    name: 'CC 이상',
+                  },
+                  {
+                    code: '18',
+                    name: 'C',
+                  },
+                ];
+              }
+            } else if ($this.subscription.businessSelect.code == '2') {
+              //시설물
+              $this.subscription.ratingList = [
+                {
+                  code: '17',
+                  name: 'CC 이상',
+                },
+                {
+                  code: '18',
+                  name: 'C',
+                },
+              ];
+            } else if ($this.subscription.businessSelect.code == '3') {
+              //가스난방
+              $this.subscription.ratingList = [
+                {
+                  code: '99',
+                  name: '-',
+                },
+              ];
+            }
+
+            if ($this.subscription.ratingList.length == 1) {
+              $this.subscription.ratingSelect =
+                $this.subscription.ratingList[0];
+
+              //한개 밖에 없는것은 자동 선택
+              this.$nextTick(function () {
+                this.$refs.ratingSelect.dispatchEvent(new Event('change'));
+              });
+            }
+          },
+          resetRating: function () {
+            const $this = this;
+
+            $this.subscription.ratingSelect = '';
+            $this.subscription.ratingList = [];
+
+            $this.resetResult();
+          },
+          getResult: function () {
+            const $this = this;
+
+            const key =
+              $this.subscription.businessSelect.code +
+              $this.subscription.corporationSelect.code +
+              $this.subscription.ratingSelect.code;
+            const selectItem = $this.subscription.resultMap.get(key);
+
+            $this.subscription.resultSelect = selectItem;
+          },
+          resetResult: function () {
+            const $this = this;
+
+            $this.subscription.resultSelect = {
+              needCount: '',
+              eachPrice: '',
+              deposit: '',
+            };
+          },
+          stackAdd: function () {
+            //업종 추가
+            const $this = this;
+
+            if (!$this.subscription.resultSelect.needCount) {
+              return;
+            } else if ($this.resultList.length == 3) {
+              return;
+            }
+
+            const resultClone = _.cloneDeep($this.subscription);
+
+            $this.resultList.push(resultClone);
+
+            $this.evaluateSum();
+
+            $this.resetResult();
+            $this.resetBusinessType();
+          },
+          evaluateSum: function () {
+            const $this = this;
+            $this.total = 0;
+            for (i = 0; i < $this.resultList.length; i++) {
+              $this.total += $this.resultList[i].resultSelect.deposit;
+            }
+          },
+          stackDelete: function (item) {
+            //업종 추가
+            const $this = this;
+
+            $this.resultList.splice($this.resultList.indexOf(item), 1);
+            $this.evaluateSum();
+          },
+        },
+      }).mount('#app');
+    </script>
+  </body>
+</html>
