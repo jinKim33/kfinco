@@ -791,3 +791,10 @@ document.querySelectorAll('.calendar').forEach((box) => {
     calendar.open();
   });
 });
+
+/* 언어선택 */
+const langBtn = document.querySelector('.btn-lang');
+const langList = document.querySelector('.lang-list');
+langBtn.addEventListener('click', () => {
+  langList.style.display = langList.style.display === 'none' ? 'block' : 'none';
+});
