@@ -975,6 +975,9 @@ component
       background-color: $white;
       height: 2.9rem;
       color: $grayscale02;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       &.pdlr0 {
         padding: 3.2rem 0rem;
       }
@@ -1749,6 +1752,12 @@ component
         margin-top: 0;
       }
     }
+    &.gray {
+      .accordion-cont {
+        padding: 4rem 6rem;
+        background-color: $grayscale06;
+      }
+    }
   }
   &.type-list {
     border-top: 0.1rem solid $black;
@@ -2034,21 +2043,26 @@ component
     .pop-line-box {
       display: flex;
       justify-content: space-between;
+      align-items: stretch;
       gap: 2rem;
       width: 100%;
       .box-item {
-        padding: 3.2rem 2rem;
+        display: flex;
+        flex-direction: column;
+        height: inherit;
+        padding: 3.2rem 2.4rem;
         flex: 1;
         border: 1px solid $grayscale-line04;
         .box-title {
           @include label(700);
         }
         .box-txt {
-          @include body1();
+          @include body1(400);
           margin-top: 1.6rem;
         }
         .btn-area {
-          margin-top: 2.4rem;
+          margin-top: auto;
+          padding-top: 2.4rem;
           button {
             flex: 1;
             padding: 1.2rem 1rem;
@@ -2638,7 +2652,6 @@ component
   counter-reset: num;
   > li {
     display: flex;
-    align-items: center;
     counter-increment: num;
     position: relative;
     padding-left: 2rem;
@@ -2653,8 +2666,6 @@ component
       content: counter(num) '. ';
       position: absolute;
       left: 0;
-      top: 50%;
-      transform: translateY(-50%);
     }
   }
 }

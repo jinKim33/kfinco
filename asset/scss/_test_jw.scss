@@ -202,6 +202,16 @@
           align-items: flex-start;
           padding: 3.95rem 2rem;
           border-top: 0.1rem solid #ddd;
+          &[data-img]:not([data-img='']) {
+            &:hover {
+              background-color: $primary;
+              color: $white;
+              .ico-gallery {
+                background: url(../images/common/ico_gallery_24_white.svg)
+                  no-repeat center / cover;
+              }
+            }
+          }
           .date {
             @include label(700);
           }
@@ -812,6 +822,9 @@
     background-position: 50% 50%;
     background-repeat: no-repeat;
     background-size: cover;
+    .support-txt {
+      text-align: center;
+    }
     .ico-employment {
       display: block;
       width: 4.4rem;
