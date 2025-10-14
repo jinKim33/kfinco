@@ -21,7 +21,6 @@ window.addEventListener('load', function () {
   serviceHover(); // 메인 Service Box Hover Action
   tabMenu(); //탭메뉴
   faq();
-  historyScroll();
   anchor();
   initAncWrapSticky();
   defaultSwiper();
@@ -448,93 +447,6 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
-
-// 연혁
-function historyScroll() {
-  const years = document.querySelectorAll('.list-year .year');
-  const items = document.querySelectorAll('.list-history .item-history');
-  const anchorImages = document.querySelectorAll('.box-anchor-img img');
-
-  // range 데이터 파싱
-  const parseRange = (range) => {
-    const [start, end] = range.split('-').map(Number);
-    return { start, end };
-  };
-  const yearRanges = Array.from(years).map((y) => ({
-    el: y,
-    ...parseRange(y.dataset.range),
-  }));
-
-  let lastImgSrc = ''; // 이전 이미지 src
-  let lastActiveImgIndex = 0;
-  // 디버깅: 현재 뷰포트에서 anchor-area 최상단 기준 마킹
-  // const debugLine = document.createElement("div");
-  // debugLine.style.position = "fixed";
-  // const anchorRect = anchorArea.getBoundingClientRect();
-  // debugLine.style.top = `${anchorRect.top}px`;
-  // debugLine.style.left = "0";
-  // debugLine.style.width = "100%";
-  // debugLine.style.height = "0";
-  // debugLine.style.borderTop = "2px dashed blue";
-  // debugLine.style.zIndex = "9999";
-  // document.body.appendChild(debugLine);
-
-  window.addEventListener('scroll', () => {
-    const anchorTop = window.innerHeight * 0.35; // 뷰포트 중앙 기준으로 계산...
-
-    let closestItem = null;
-    let minDistance = Infinity;
-
-    items.forEach((item) => {
-      const rect = item.getBoundingClientRect();
-      const itemCenter = rect.top + rect.height / 2;
-      const distance = Math.abs(itemCenter - anchorTop);
-
-      // 디버깅: 현재 active 되는 item 마킹
-      // item.style.border = distance < rect.height / 2 ? '2px solid red' : 'none';
-
-      if (distance < minDistance) {
-        minDistance = distance;
-        closestItem = item;
-      }
-    });
-
-    if (closestItem) {
-      const year = parseInt(closestItem.dataset.year);
-      const targetRange = yearRanges.find(
-        (r) => year >= r.start && year <= r.end
-      );
-      if (targetRange) {
-        years.forEach((y) => y.classList.remove('active'));
-        targetRange.el.classList.add('active');
-      }
-    }
-
-    // active 시 이미지 매칭
-    const imgSrc = closestItem.dataset.img;
-
-    // 이전과 동일한 src면 처리하지 않음
-    if (imgSrc === lastImgSrc) return;
-    lastImgSrc = imgSrc;
-
-    const currentImg = anchorImages[lastActiveImgIndex];
-    const nextImgIndex = (lastActiveImgIndex + 1) % anchorImages.length;
-    const nextImg = anchorImages[nextImgIndex];
-
-    if (imgSrc) {
-      // fade-out 후 fade-in
-      currentImg.classList.remove('active');
-      setTimeout(() => {
-        nextImg.src = imgSrc;
-        nextImg.classList.add('active');
-        lastActiveImgIndex = nextImgIndex;
-      }, 30);
-    } else {
-      // data-img 없으면 현재 이미지만 fade-out
-      currentImg.classList.remove('active');
-    }
-  });
-}
 
 // function anchor() {
 //   const items = document.querySelectorAll('.anc-item');
