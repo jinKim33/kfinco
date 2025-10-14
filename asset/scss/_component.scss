@@ -1752,6 +1752,12 @@ component
         margin-top: 0;
       }
     }
+    &.gray {
+      .accordion-cont {
+        padding: 4rem 6rem;
+        background-color: $grayscale06;
+      }
+    }
   }
   &.type-list {
     border-top: 0.1rem solid $black;
