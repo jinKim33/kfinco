@@ -604,3 +604,27 @@
     justify-content: center;
   }
 }
+
+
+@media (max-width: 767px) {
+  .list-qna {
+    border-width: 0.1rem;
+    &.mt100 {
+      margin-top: 4rem !important;
+    }
+    > li {
+      padding: 2.4rem 1.6rem;
+      align-items: flex-start;
+      .wrap-list-title {
+        margin-left: 0;
+      }
+      .link-qna {
+        width: auto;
+      }
+    }
+
+    .order-num {
+      display: none;
+    }
+  }
+}

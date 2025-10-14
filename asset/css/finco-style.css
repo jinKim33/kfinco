@@ -15,7 +15,6 @@ reset 공통
 :after,
 :before {
   box-sizing: border-box;
-  flex-shrink: 0;
 }
 
 :root {
@@ -435,10 +434,11 @@ header .header-tools .lang-switch-drop-down .btn-lang.active::after {
   transform: rotate(180deg);
 }
 header .header-tools .lang-switch-drop-down .lang-list {
+  display: none;
   position: absolute;
-  min-width: 7.3rem;
-  left: 0;
-  top: 0;
+  min-width: 9.3rem;
+  left: 7px;
+  top: 38px;
   background: #fff;
   padding: 0.8rem 1.6rem;
   border: 1px solid #ddd;
@@ -447,15 +447,20 @@ header .header-tools .lang-switch-drop-down .lang-list {
 header .header-tools .lang-switch-drop-down .lang-list .lang-item {
   width: 100%;
   text-align: center;
-  padding-top: 1.6rem;
+  padding-top: 0.5rem;
 }
 header .header-tools .lang-switch-drop-down .lang-list .lang-item:first-child {
   padding-top: 0;
 }
 header .header-tools .lang-switch-drop-down .lang-list .lang-item > a {
+  display: block;
   text-align: center;
   padding: 0.5rem;
   width: 100%;
+}
+header .header-tools .lang-switch-drop-down .lang-list .lang-item > a:hover {
+  color: #1065ff;
+  font-weight: 700;
 }
 header .header-tools .search-wrap .btn-area .btn-search-toggle {
   display: block;
@@ -924,6 +929,26 @@ footer .footer-link-area .list-footer-link {
   /*section - 메인*/
   .section-wrap {
     padding: 2rem 0 6rem;
+  }
+}
+@media (max-width: 767px) {
+  /*section - 서브*/
+  .section-sub .section-inner {
+    padding: 6rem 2rem;
+  }
+  .section-sub02 .section-inner {
+    padding: 3rem 2rem;
+    /* KP_1-3F-0-0 프로필 */
+  }
+  .section-sub02 .section-inner.flex-50 {
+    display: block;
+  }
+  /* footer */
+  footer .footer-wrap {
+    padding-bottom: 14rem;
+  }
+  footer .bottom-area {
+    margin-top: 4rem;
   }
 }
 /* ************************************************************************************
@@ -3379,6 +3404,13 @@ main
   font-weight: 400;
 }
 
+@media (max-width: 767px) {
+  /*설립목적*/
+  .purpose .box-title .title {
+    font-size: 1.8rem;
+    font-weight: 700;
+  }
+}
 /* ************************************************************************************
 
 고객지원
@@ -3977,6 +4009,27 @@ main
   justify-content: center;
 }
 
+@media (max-width: 767px) {
+  .list-qna {
+    border-width: 0.1rem;
+  }
+  .list-qna.mt100 {
+    margin-top: 4rem !important;
+  }
+  .list-qna > li {
+    padding: 2.4rem 1.6rem;
+    align-items: flex-start;
+  }
+  .list-qna > li .wrap-list-title {
+    margin-left: 0;
+  }
+  .list-qna > li .link-qna {
+    width: auto;
+  }
+  .list-qna .order-num {
+    display: none;
+  }
+}
 /* ************************************************************************************
 
 공시
@@ -9230,6 +9283,211 @@ select.small {
     background: url(../images/common/ico_delete.png) no-repeat center/1.8rem auto;
   }
 }
+@media (max-width: 767px) {
+  .page-sub-title + * {
+    margin-top: 1.6rem;
+  }
+  .page-sub-title:has(.desc) + * {
+    margin-top: 3.2rem;
+  }
+  .page-sub-title .desc {
+    margin-top: 1.6rem;
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+  .page-sub-title .desc02 {
+    margin-top: 1.6rem;
+    font-size: 2rem;
+    font-weight: 500;
+  }
+  .page-sub-title .title + .desc02 {
+    font-size: 1.6rem;
+    font-weight: 400;
+    /* KP_1-5-2T-0 */
+  }
+  .page-sub-title02 + * {
+    margin-top: 1.6rem;
+  }
+  .page-sub-title02 .title {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  .page-sub-title02 .desc {
+    margin-top: 1.6rem;
+    font-size: 1.6rem;
+    font-weight: 400;
+  }
+  .page-sub-title02:has(.desc) + * {
+    margin-top: 3.2rem;
+  }
+  .box-title:has(.page-sub-title02) + * {
+    margin-top: 4rem !important;
+  }
+  .coop-goal,
+  .coop-task,
+  .coop-innovation {
+    margin-top: 4rem;
+  }
+  .headquarters {
+    padding-bottom: 6rem;
+  }
+  .headquarters .page-sub-title + .page-sub-title02 {
+    margin-top: 1.2rem;
+  }
+  .headquarters .page-sub-title02 .title {
+    font-size: 1.6rem;
+    font-weight: 400;
+  }
+  .headquarters ul {
+    margin: 4rem 0 6rem;
+    padding: 2.4rem 0;
+  }
+  .headquarters ul li dl dt, .headquarters ul li dl dd {
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+  .headquarters ul li dl dt {
+    margin-right: 4rem;
+    min-width: 5.6rem;
+  }
+  .box-title {
+    display: block;
+  }
+  .box-title .column-right {
+    margin-top: 2.4rem;
+  }
+  /* button */
+  .btn.large,
+  .btn-line.large,
+  .btn-round.large,
+  .btn-line-round.large {
+    padding: 1.05rem 1.6rem;
+    min-height: 4rem;
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+  .btn.large.download,
+  .btn-line.large.download,
+  .btn-round.large.download,
+  .btn-line-round.large.download {
+    gap: 0.8rem;
+  }
+  .btn.large.download::before,
+  .btn-line.large.download::before,
+  .btn-round.large.download::before,
+  .btn-line-round.large.download::before {
+    width: 1.6rem;
+    height: 1.6rem;
+  }
+  .btn ~ .btn,
+  .btn ~ .btn-line,
+  .btn ~ .btn-round,
+  .btn ~ .btn-line-round,
+  .btn-line ~ .btn,
+  .btn-line ~ .btn-line,
+  .btn-line ~ .btn-round,
+  .btn-line ~ .btn-line-round,
+  .btn-round ~ .btn,
+  .btn-round ~ .btn-line,
+  .btn-round ~ .btn-round,
+  .btn-round ~ .btn-line-round,
+  .btn-line-round ~ .btn,
+  .btn-line-round ~ .btn-line,
+  .btn-line-round ~ .btn-round,
+  .btn-line-round ~ .btn-line-round {
+    margin-left: 0.8rem;
+  }
+  .btn-line.white.large.search {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(2px);
+  }
+  .btn-line.white.large.search::before {
+    width: 16px;
+    height: 16px;
+  }
+  .ci-box {
+    display: block;
+  }
+  .ci-box ~ .ci-box {
+    margin-top: 4rem;
+  }
+  .ci-box .ci-box-cont {
+    margin-top: 1.6rem;
+    width: 100%;
+  }
+  .table-wrap.mt60 {
+    margin-top: 1.6rem !important; /* KP_1-2-1T-0 - 다른페이지 확인필요 */
+  }
+  .table-wrap.scroll {
+    overflow-x: auto;
+    white-space: nowrap;
+    margin: 0 -2rem;
+    padding: 0 2rem;
+  }
+  .table-wrap .table thead th {
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+  .table-wrap .table th, .table-wrap .table td {
+    padding: 1.6rem;
+  }
+  .table-wrap .table td {
+    font-size: 1.6rem;
+    font-weight: 400;
+  }
+  /*FAQ*/
+  .faq_area {
+    border-width: 0.1rem;
+  }
+  .faq_area .faq_box .question {
+    padding: 2.4rem 1.6rem;
+    font-size: 1.6rem;
+    font-weight: 700;
+  }
+  .faq_area .faq_box .question .ico-que, .faq_area .faq_box .question .label {
+    display: none;
+  }
+  .faq_area .faq_box .question .more_view::before,
+  .faq_area .faq_box .question .more_view::after {
+    width: 1.4rem;
+    height: 0.2rem;
+    right: 1.6rem;
+  }
+  .faq_area .faq_box .question .question_txt {
+    padding-right: 4rem;
+  }
+  .faq_area .faq_box .answer {
+    padding: 2.4rem 1.6rem;
+  }
+  .faq_area .faq_box .answer .answer-box .ico-answer {
+    display: none;
+  }
+  .faq_area .faq_box .answer .answer-box .answer-txt {
+    font-size: 1.6rem;
+    font-weight: 400;
+  }
+  .faq_area .faq_box .attach {
+    margin-top: 2.4rem;
+    padding-top: 2.4rem;
+  }
+  .faq_area .faq_box .attach ul li {
+    display: flex;
+    flex-direction: column;
+  }
+  .faq_area .faq_box .attach ul li .txt {
+    margin-right: 0;
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: #464555;
+  }
+  .faq_area .faq_box .attach ul li .txt + span {
+    margin-top: 1.2rem;
+  }
+  .faq_area + .pagination {
+    display: none;
+  }
+}
 /* ************************************************************************************
 
 eng
@@ -10234,6 +10492,24 @@ eng
   object-fit: cover;
 }
 
+@media (max-width: 767px) {
+  .sc-history .page-sub-title {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 3.2rem;
+  }
+  .sc-history .column-left .list-year .year {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  .sc-history .column-left .list-year .year.active {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  .sc-history .column-left .list-year .year + .year {
+    margin-top: 2.4rem;
+  }
+}
 .calendar {
   position: relative;
 }

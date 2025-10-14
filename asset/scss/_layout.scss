@@ -737,3 +737,33 @@ footer {
     padding: 2rem 0 6rem;
   }
 }
+
+
+@media (max-width: 767px) {
+  /*section - 서브*/
+  .section-sub {
+    .section-inner {
+      padding: 6rem 2rem;
+    }
+  }
+  .section-sub02 {
+    .section-inner {
+      padding: 3rem 2rem;
+
+      /* KP_1-3F-0-0 프로필 */
+      &.flex-50 {
+        display: block;
+      }
+    }
+  }
+
+  /* footer */
+  footer {
+    .footer-wrap {
+      padding-bottom: 14rem;
+    }
+    .bottom-area {
+      margin-top: 4rem;
+    }
+  }
+}

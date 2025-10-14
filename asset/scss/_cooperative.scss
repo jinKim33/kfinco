@@ -681,3 +681,15 @@
     }
   }
 }
+
+
+@media (max-width: 767px) {
+  /*설립목적*/
+  .purpose {
+    .box-title {
+      .title {
+        @include body1(700);
+      }
+    }
+  }
+}
