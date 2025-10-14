@@ -169,11 +169,10 @@ header {
         }
       }
       .lang-list {
-        display: none;
         position: absolute;
-        min-width: 9.3rem;
-        left: 7px;
-        top: 38px;
+        min-width: 7.3rem;
+        left: 0;
+        top: 0;
         background: $white;
         padding: 0.8rem 1.6rem;
         border: 1px solid $grayscale-line04;
@@ -181,16 +180,11 @@ header {
         .lang-item {
           width: 100%;
           text-align: center;
-          padding-top: 0.5rem;
+          padding-top: 1.6rem;
           &:first-child {
             padding-top: 0;
           }
           > a {
-            display: block;
-            &:hover {
-              color: $primary;
-              font-weight: 700;
-            }
             text-align: center;
             padding: 0.5rem;
 
