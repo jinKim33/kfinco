@@ -1799,6 +1799,11 @@ component
         }
       }
     }
+    & + .type-line {
+      .accordion-box {
+        border-top-width: 0;
+      }
+    }
   }
   &.type-list {
     border-top: 0.1rem solid $black;
@@ -4131,6 +4136,13 @@ select {
   // 메인 타이틀 박스
   .box-title {
     display: block;
+    .column-left {
+      .desc {
+        .small-txt {
+          @include body3(400);
+        }
+      }
+    }
     .column-right {
       margin-top: 2.4rem;
     }
@@ -4216,6 +4228,44 @@ select {
         }
         .attach-icon {
           display: none;
+        }
+      }
+    }
+  }
+
+  /*아코디언faq - 가입및 출자*/
+  .accFaq-area {
+    .accFaq-box {
+      .accFaq-title {
+        padding: 2.4rem 5.6rem 2.4rem 1.6rem;
+        .label {
+          margin-right: 1.2rem;
+          flex-shrink: 0;
+          width: 2rem;
+          height: 2rem;
+          background-size: 1.4rem auto;
+        }
+        .accFaq-txt {
+          @include body2(700);
+        }
+        .more {
+          &::after {
+            right: 0rem;
+          }
+        }
+      }
+      .accFaq-cont {
+        padding: 2.4rem 1.6rem;
+        .answer {
+          width: 2rem;
+          height: 2rem;
+          margin-right: 1.2rem;
+          background-size: 1.6rem auto;
+        }
+        .accFaq-txt {
+          @include body3(400);
+          width: calc(100% - 3.2rem);
+          line-height: 1.5;
         }
       }
     }
@@ -4787,6 +4837,13 @@ select {
     &:has(.desc) + * {
       margin-top: 3.2rem;
     }
+    &:has(.desc) + div[class^='page'] {
+      margin-top: 4rem; /* KP_2-1-0-0 */
+    }
+    & + .page-sub-title02,
+    & + .box-title:has(.page-sub-title02) {
+      margin-top: 4rem;
+    }
     .desc {
       @include body2(400);
       margin-top: 1.6rem;
@@ -5215,6 +5272,39 @@ select {
   .accordion-area {
     .accordion-box {
       .accordion-title {
+        padding: 2.4rem 1.6rem;
+      }
+    }
+    &.type-line {
+      display: block; //KP_2-1-0-0 방문약정시 필요서류
+      .accordion-box {
+        .accordion-title {
+          padding: 2.4rem 5.6rem 2.4rem 1.6rem;
+          .label {
+            @include body2(700);
+          }
+          .btn-more {
+            &::after {
+              right: 1.6rem;
+            }
+          }
+        }
+        .accordion-cont {
+          padding: 2.4rem 1.6rem;
+          .list-num {
+            > li {
+              @include body3();
+              display: block;
+              min-height: auto;
+              .file-actions {
+                margin-top: 1.2rem;
+              }
+            }
+          }
+        }
+        & + .accordion-box {
+          border-top-width: 0;
+        }
       }
     }
   }
