@@ -631,13 +631,18 @@ footer {
   .section-sub {
     .section-inner {
       max-width: 100%;
-      padding: 16rem 0;
+      padding: 6rem 2rem;
     }
   }
   .section-sub02 {
     .section-inner {
       max-width: 100%;
-      padding: 8rem 0;
+      padding: 3rem 2rem;
+
+      /* KP_1-3F-0-0 프로필 */
+      &.flex-50 {
+        display: block;
+      }
     }
   }
   .section-sub03 {
@@ -654,7 +659,7 @@ footer {
       max-width: 100%;
       margin: 0 auto;
       display: block;
-      padding: 6rem 2rem;
+      padding: 6rem 2rem 14rem 2rem;
       color: $white;
     }
     &::before {
@@ -702,7 +707,7 @@ footer {
     }
     .bottom-area {
       display: block;
-      margin-top: 5.6rem;
+      margin-top: 4rem;
       .family-site {
         position: relative;
         width: 100%;
@@ -735,35 +740,5 @@ footer {
   /*section - 메인*/
   .section-wrap {
     padding: 2rem 0 6rem;
-  }
-}
-
-
-@media (max-width: 767px) {
-  /*section - 서브*/
-  .section-sub {
-    .section-inner {
-      padding: 6rem 2rem;
-    }
-  }
-  .section-sub02 {
-    .section-inner {
-      padding: 3rem 2rem;
-
-      /* KP_1-3F-0-0 프로필 */
-      &.flex-50 {
-        display: block;
-      }
-    }
-  }
-
-  /* footer */
-  footer {
-    .footer-wrap {
-      padding-bottom: 14rem;
-    }
-    .bottom-area {
-      margin-top: 4rem;
-    }
   }
 }

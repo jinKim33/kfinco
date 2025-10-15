@@ -4017,6 +4017,11 @@ select {
 
 // mobile(76.7rem), tablet(102.3rem)
 @media (max-width: 102.3rem) {
+  *:not([class^='page']) + .box-title:has(.page-sub-title02),
+  *:not([class^='page']) + .page-sub-title02 {
+    margin-top: 4rem;
+  }
+
   /* 퀵 메뉴 */
   .quick-menu {
     top: auto;
@@ -4118,6 +4123,99 @@ select {
     }
   }
 
+  // 메인 타이틀 박스
+  .box-title {
+    display: block;
+    .column-right {
+      margin-top: 2.4rem;
+    }
+  }
+
+  .table-wrap {
+    &.mt60 {
+      margin-top: 1.6rem !important; /* KP_1-2-1T-0 - 다른페이지 확인필요 */
+    }
+    &.scroll {
+      overflow-x: auto;
+      white-space: nowrap;
+      margin: 0 -2rem;
+      padding: 0 2rem;
+    }
+    .table {
+      thead {
+        th {
+          @include body2(500);
+        }
+      }
+      th,
+      td {
+        padding: 1.6rem;
+      }
+      td {
+        @include body2(400);
+      }
+    }
+  }
+
+  /*FAQ*/
+  .faq_area {
+    border-width: 0.1rem;
+    .faq_box {
+      .question {
+        padding: 2.4rem 1.6rem;
+        @include body2(700);
+        .ico-que,
+        .label {
+          display: none;
+        }
+        .more_view::before,
+        .more_view::after {
+          width: 1.4rem;
+          height: 0.2rem;
+          right: 1.6rem;
+        }
+        .question_txt {
+          padding-right: 4rem;
+        }
+      }
+      .answer {
+        padding: 2.4rem 1.6rem;
+        .answer-box {
+          .ico-answer {
+            display: none;
+          }
+          .answer-txt {
+            @include body2(400);
+          }
+        }
+      }
+    }
+    & + .pagination {
+      display: none;
+    }
+  }
+  .attach {
+    margin-top: 2.4rem;
+    padding-top: 2.4rem;
+    ul {
+      li {
+        display: flex;
+        flex-direction: column;
+        .txt {
+          margin-right: 0;
+          @include body3(400);
+          color: $grayscale03;
+          & + span {
+            margin-top: 1.2rem;
+          }
+        }
+        .attach-icon {
+          display: none;
+        }
+      }
+    }
+  }
+
   /*앵커 포인트 영역*/
   .anc-wrap {
     .anc-box {
@@ -4133,6 +4231,9 @@ select {
         white-space: nowrap;
         &.pdlr0 {
           padding: 0rem 2rem;
+          br {
+            display: none;
+          }
         }
         &.active {
           font-size: 1.6rem;
@@ -4675,42 +4776,45 @@ select {
   // 페이지 서브 타이틀
   .page-sub-title {
     & + * {
-      margin-top: 4rem;
+      margin-top: 1.6rem;
     }
     &:has(.desc) + * {
-      margin-top: 6rem;
+      margin-top: 3.2rem;
     }
-    &:has(.desc) + .page-sub-sub-title {
-      margin-top: 10rem;
+    .desc {
+      @include body2(400);
+      margin-top: 1.6rem;
     }
-    &:has(.desc) + div[class^='page'] {
-      margin-top: 10rem;
-    }
-    & + .page-sub-title02,
-    & + .box-title:has(.page-sub-title02) {
-      margin-top: 6rem;
+    .desc02 {
+      @include label(500);
+      margin-top: 1.6rem;
     }
     .title {
       font-size: 2.4rem;
+      & + .desc02 {
+        @include body2(400); /* KP_1-5-2T-0 */
+      }
+    }
+  }
+
+  // 페이지 서브 - 서브 타이틀
+  .page-sub-title02 {
+    & + * {
+      margin-top: 1.6rem;
+    }
+    .title {
+      @include label(700);
     }
     .desc {
-      @include label(400);
-      margin-top: 4rem;
-      line-height: 1.6;
+      @include body2(400);
+      margin-top: 1.6rem;
     }
-    .desc02 {
-      margin-top: 4rem;
-      @include page-sub-title02(700);
-      line-height: 1.3;
+    &:has(.desc) + * {
+      margin-top: 3.2rem;
     }
-    &:has(.supplement) {
-      .title {
-        display: inline-block;
-      }
-      .supplement {
-        @include sub-title02(600);
-      }
-    }
+  }
+  .box-title:has(.page-sub-title02) + * {
+    margin-top: 4rem !important; //_cooperative.scss
   }
 
   /* button */
@@ -4738,17 +4842,16 @@ select {
   .btn-round,
   .btn-line-round {
     & ~ & {
-      margin-left: 1.6rem;
+      margin-left: 0.8rem;
     }
-    @include button();
     &.large {
-      @include button-medium();
+      @include button-small();
       min-width: auto;
       &.download {
-        gap: 1.2rem;
+        gap: 0.8rem;
         &::before {
-          width: 2.4rem;
-          height: 2.4rem;
+          width: 1.6rem;
+          height: 1.6rem;
         }
       }
     }
@@ -4838,6 +4941,22 @@ select {
       &.go-direct::before {
         width: 1.8rem;
         height: 1.8rem;
+      }
+    }
+  }
+  .btn-line {
+    &.white {
+      &.large {
+        gap: 0.8rem;
+        &.search {
+          width: 100%;
+          background: rgba(255, 255, 255, 0.1);
+          backdrop-filter: blur(2px);
+          &::before {
+            width: 16px;
+            height: 16px;
+          }
+        }
       }
     }
   }
@@ -5085,220 +5204,11 @@ select {
       }
     }
   }
-}
 
-@media (max-width: 767px) {
-  // 페이지 서브 타이틀
-  .page-sub-title {
-    & + * {
-      margin-top: 1.6rem;
-    }
-    &:has(.desc) + * {
-      margin-top: 3.2rem;
-    }
-    .desc {
-      margin-top: 1.6rem;
-      @include body2;
-    }
-    .desc02 {
-      margin-top: 1.6rem;
-      @include label(500);
-    }
-    .title {
-      & + .desc02 {
-        @include body2(400); /* KP_1-5-2T-0 */
-      }
-    }
-  }
-
-  // 페이지 서브 - 서브 타이틀
-  .page-sub-title02 {
-    & + * {
-      margin-top: 1.6rem;
-    }
-    .title {
-      @include label(700);
-    }
-    .desc {
-      margin-top: 1.6rem;
-      @include body2(400);
-    }
-    &:has(.desc) + * {
-      margin-top: 3.2rem;
-    }
-  }
-
-  .box-title:has(.page-sub-title02) + * {
-    margin-top: 4rem !important; //_cooperative.scss
-  }
-
-  // 조합
-  .coop-goal,
-  .coop-task,
-  .coop-innovation {
-    margin-top: 4rem;
-  }
-  .headquarters {
-    padding-bottom: 6rem;
-    .page-sub-title + .page-sub-title02 {
-      margin-top: 1.2rem;
-    }
-    .page-sub-title02 .title {
-      @include body2(400);
-    }
-    ul {
-      margin: 4rem 0 6rem;
-      padding: 2.4rem 0;
-      li {
-        dl {
-          dt,
-          dd {
-            @include body2;
-          }
-          dt {
-            margin-right: 4rem;
-            min-width: 5.6rem;
-          }
-        }
-      }
-    }
-  }
-
-  // 메인 타이틀 박스
-  .box-title {
-    display: block;
-    .column-right {
-      margin-top: 2.4rem;
-    }
-  }
-
-  /* button */
-  .btn,
-  .btn-line,
-  .btn-round,
-  .btn-line-round {
-    &.large {
-      padding: 1.05rem 1.6rem;
-      min-height: 4rem;
-      @include body2;
-      &.download {
-        gap: 0.8rem;
-        &::before {
-          width: 1.6rem;
-          height: 1.6rem;
-        }
-      }
-    }
-    & ~ & {
-      margin-left: 0.8rem;
-    }
-  }
-  .btn-line {
-    &.white {
-      &.large {
-        &.search {
-          width: 100%;
-          background: rgba(255, 255, 255, 0.1);
-          backdrop-filter: blur(2px);
-          &::before {
-            width: 16px;
-            height: 16px;
-          }
-        }
-      }
-    }
-  }
-
-  .ci-box {
-    & ~ & {
-      margin-top: 4rem;
-    }
-    display: block;
-    .ci-box-cont {
-      margin-top: 1.6rem;
-      width: 100%;
-    }
-  }
-
-  .table-wrap {
-    &.mt60 {
-      margin-top: 1.6rem !important; /* KP_1-2-1T-0 - 다른페이지 확인필요 */
-    }
-    &.scroll {
-      overflow-x: auto;
-      white-space: nowrap;
-      margin: 0 -2rem;
-      padding: 0 2rem;
-    }
-    .table {
-      thead {
-        th {
-          @include body2(500);
-        }
-      }
-      th,
-      td {
-        padding: 1.6rem;
-      }
-      td {
-        @include body2(400);
-      }
-    }
-  }
-
-  /*FAQ*/
-  .faq_area {
-    border-width: 0.1rem;
-    .faq_box {
-      .question {
-        padding: 2.4rem 1.6rem;
-        @include body2(700);
-        .ico-que,
-        .label {
-          display: none;
-        }
-        .more_view::before,
-        .more_view::after {
-          width: 1.4rem;
-          height: 0.2rem;
-          right: 1.6rem;
-        }
-        .question_txt {
-          padding-right: 4rem;
-        }
-      }
-      .answer {
-        padding: 2.4rem 1.6rem;
-        .answer-box {
-          .ico-answer {
-            display: none;
-          }
-          .answer-txt {
-            @include body2(400);
-          }
-        }
-      }
-      .attach {
-        margin-top: 2.4rem;
-        padding-top: 2.4rem;
-        ul {
-          li {
-            display: flex;
-            flex-direction: column;
-            .txt {
-              margin-right: 0;
-              @include body3(400);
-              color: $grayscale03;
-              & + span {
-                margin-top: 1.2rem;
-              }
-            }
-          }
-        }
-      }
-    }
-    & + .pagination {
-      display: none;
+  /*아코디언 메뉴*/
+  .accordion-area {
+    .accordion-box {
+      .accordion-title {}
     }
   }
 }

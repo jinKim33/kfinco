@@ -683,7 +683,51 @@
 }
 
 
-@media (max-width: 767px) {
+// mobile(76.7rem), tablet(102.3rem)
+@media (max-width: 102.3rem) {
+  .coop-goal,
+  .coop-task,
+  .coop-innovation {
+    margin-top: 4rem;
+  }
+
+  .headquarters {
+    padding-bottom: 6rem;
+    .page-sub-title + .page-sub-title02 {
+      margin-top: 1.2rem;
+    }
+    .page-sub-title02 .title {
+      @include body2(400);
+    }
+    ul {
+      margin: 4rem 0 6rem;
+      padding: 2.4rem 0;
+      li {
+        dl {
+          dt,
+          dd {
+            @include body2;
+          }
+          dt {
+            margin-right: 4rem;
+            min-width: 5.6rem;
+          }
+        }
+      }
+    }
+  }
+
+  .ci-box {
+    & ~ & {
+      margin-top: 4rem;
+    }
+    display: block;
+    .ci-box-cont {
+      margin-top: 1.6rem;
+      width: 100%;
+    }
+  }
+
   /*설립목적*/
   .purpose {
     .box-title {
@@ -691,5 +735,9 @@
         @include body1(700);
       }
     }
+  }
+
+  .map {
+    margin-top: 6rem;
   }
 }
