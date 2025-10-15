@@ -4457,14 +4457,20 @@ select {
         display: block;
         padding: 1.6rem;
         margin-top: 2.4rem;
+        &:first-child {
+          margin-top: 0; // KP_2-1-1P-0
+        }
         .title-left {
           color: $black;
-          @include label(700);
+          @include body2(700);
         }
         .title-sec {
           display: block;
           .title-item {
             display: flex;
+            &:not(:has(.title-dt)) { //KP_2-1-1P-0
+              flex-direction: column;
+            }
           }
           .title-item ~ .title-item {
             margin: 0.8rem 0 0 0;
@@ -4481,7 +4487,18 @@ select {
           }
           .title-dd {
             font-size: 1.4rem;
-            flex-shrink: revert;
+            // flex-shrink: revert;
+            &:not(:last-child) {
+              &::after {
+                content: none;
+              }
+            }
+            &::after {
+              content: none;
+            }
+            & + .title-dd {
+              margin-top: 0.4rem;
+            }
           }
         }
       }
