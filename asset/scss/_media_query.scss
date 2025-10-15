@@ -10,6 +10,15 @@
 .mo-only {
   display: none;
 }
+
+.context {
+  margin-top: 2.4rem;
+  .context-line {
+    & + .context-line {
+      margin-top: 1.2rem;
+    }
+  }
+}
 /* main */
 @media (max-width: 1023px) {
   .top-banner {
@@ -470,16 +479,23 @@
   /*조직소개*/
   .list-organization {
     flex-wrap: wrap;
-    .title {
-      @include body1(700);
-      margin-top: 0.7rem;
-    }
-
     .item-organization {
       padding: 3.2rem 1.6rem;
       width: 50%;
       min-height: 20.2rem;
       flex: none;
+      .branch {
+        @include body3(500);
+      }
+      .wrap-txt {
+        .title {
+          @include body1(700);
+          margin-top: 0.7rem;
+          .title-sm {
+            @include body3(400);
+          }
+        }
+      }
       &:nth-child(1),
       &:nth-child(2) {
         border-bottom: 1px solid $grayscale-line04;
@@ -507,6 +523,119 @@
               margin-top: 0;
             }
           }
+        }
+      }
+    }
+  }
+  .wrap-box-line-flex {
+    flex-direction: column;
+    .box-line-flex {
+      display: flex;
+      padding: 3.2rem 1.6rem;
+      width: 100%;
+      gap: 2.4rem;
+      border-right: 0;
+      &:not(:last-child) {
+        border-right: 0;
+        border-bottom: 1px solid $grayscale-line04;
+      }
+      .ico-round-60 {
+        width: 4.8rem;
+        height: 4.8rem;
+      }
+      .list-bullet {
+        margin-top: 1.2rem;
+        li {
+          @include body2();
+          line-height: 1.4;
+          padding-left: 1.4rem;
+          &:before {
+            top: 0.8rem;
+            left: 0;
+          }
+          & + li {
+            margin-top: 0.4rem;
+          }
+        }
+      }
+      .txt-box {
+        flex: 1;
+        margin-top: 0;
+        .list-title {
+          margin-top: 1.2rem;
+        }
+      }
+    }
+  }
+  .tab-wrap.type02 {
+    .tabs ~ .tab-content {
+      flex: none;
+    }
+  }
+  .text01 {
+    @include body2(400);
+  }
+  .org-chart {
+    margin-top: 3.2rem;
+    .level1 {
+      padding: 3.2rem 0.8rem;
+      border-radius: 2rem;
+      border: 1px solid $grayscale12;
+      .item-level1 {
+        border-radius: 0.8rem;
+      }
+    }
+    .level2 {
+      width: 100%;
+      .item-level2 {
+        .node {
+        }
+      }
+    }
+    .node {
+      &.highest {
+        border-radius: 6rem;
+        width: 100%;
+        height: 6rem;
+        @include body2(700);
+      }
+      &.mo-w50p {
+        width: 50%;
+      }
+    }
+  }
+  .branch-info {
+    .branch-row {
+      flex-direction: column;
+      gap: 2rem;
+      padding: 3.2rem 2.4rem;
+
+      .group-flex {
+        flex-wrap: wrap;
+        .btn-alink {
+          width: calc(50% - 1rem);
+          min-width: 5rem;
+        }
+      }
+    }
+  }
+  .greeting {
+    flex-direction: column;
+    gap: 3.2rem;
+    .ceo-img {
+      width: 100%;
+      height: auto;
+    }
+    .txt-greeting {
+      .title {
+        @include sub-title02(600);
+      }
+    }
+    .context {
+      margin-top: 2.4rem;
+      .context-line {
+        & + .context-line {
+          margin-top: 1.2rem;
         }
       }
     }
