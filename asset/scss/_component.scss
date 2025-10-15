@@ -134,6 +134,13 @@ component
   font-size: 0;
   display: flex;
   align-items: center;
+  &.column {
+    flex-direction: column;
+    gap: 1.6rem;
+    [class^='btn'] {
+      margin: 0;
+    }
+  }
 }
 .btn-area .large ~ .large {
   margin-left: 2rem;
@@ -1238,8 +1245,8 @@ component
       .tooltip {
         display: none;
         position: absolute;
-        top: 60px;
-        left: 10px;
+        top: 6.5rem;
+        left: 2rem;
         width: max-content;
         color: $white;
         padding: 3.2rem 4rem;
@@ -1249,7 +1256,7 @@ component
         &:after {
           position: absolute;
           content: '';
-          top: -4px;
+          top: -0.4rem;
           left: 8rem;
           display: block;
           background-color: $secondary01;
@@ -1259,7 +1266,7 @@ component
           border-top: 5px solid $secondary01;
           border-left: 5px solid $secondary01;
           border-right: 5px solid $secondary01;
-          transform: rotate(-145deg);
+          transform: rotate(-135deg);
         }
       }
       .label {
@@ -1746,10 +1753,7 @@ component
           }
         }
         .file-actions {
-          position: absolute;
-          right: 0;
-          top: 50%;
-          transform: translateY(-50%);
+          flex-shrink: 0;
           display: flex;
           align-items: center;
         }
@@ -1854,7 +1858,7 @@ component
     line-height: 1.6;
   }
   & + .box-title {
-    margin-top: 2.4rem;
+    margin-top: 8rem;
   }
 }
 
@@ -2707,6 +2711,7 @@ component
   &.flex {
     > li {
       display: flex;
+      align-items: center;
     }
   }
 }
@@ -4746,6 +4751,7 @@ select {
     .popup_footer {
       position: fixed;
       bottom: 0;
+      left: 0;
       float: left;
       width: 100%;
       background: #fff;
@@ -5208,7 +5214,8 @@ select {
   /*아코디언 메뉴*/
   .accordion-area {
     .accordion-box {
-      .accordion-title {}
+      .accordion-title {
+      }
     }
   }
 }

@@ -341,6 +341,14 @@
       }
       & + .box-blue {
         margin-top: 6rem;
+        padding: 4rem;
+        .btn-area {
+          .btn-line {
+            flex: 1;
+            min-width: 20rem;
+            background-color: $white;
+          }
+        }
       }
     }
     ul {
@@ -945,5 +953,17 @@
 .wrap-capital {
   .gray-box {
     margin-top: 10rem;
+  }
+}
+
+.box-line-regular {
+  margin-top: 2.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 0.1rem solid $grayscale-line04;
+  padding: 1.6rem 2.4rem;
+  .title {
+    @include body1(500);
   }
 }
