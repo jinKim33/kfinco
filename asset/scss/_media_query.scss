@@ -34,6 +34,7 @@
   }
   .section {
     .section-main {
+      height: auto;
       .section_inner {
         padding: clamp(5.5rem, 16.67vw, 8rem) clamp(1.8rem, 5.558vw, 2.4rem);
       }
@@ -114,6 +115,33 @@
     }
     &.type02 {
       .section_inner {
+        .credit-stats {
+          ul {
+            border: 0;
+            flex-direction: column;
+            li {
+              width: 100%;
+              &:not(.first) {
+                padding-bottom: 0;
+              }
+              &.first {
+                padding: 0;
+                border: 0;
+                width: 100%;
+                dl {
+                  dt {
+                    strong {
+                      font-size: clamp(1.5rem, 13.33vw, 4.8rem);
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        .box-title {
+          margin-bottom: 3.8em;
+        }
         .column-left {
           .title02 {
             font-size: 2.4rem;
@@ -274,6 +302,36 @@
     }
     .column-right {
       margin: 1.5em 0 0 0;
+    }
+  }
+
+  /*조합소개*/
+  .coop-service {
+    ul {
+      gap: 1rem;
+      flex-wrap: wrap;
+      li {
+        padding: 2.8rem 0;
+        width: calc(50% - 0.5rem);
+        border: 1px solid $grayscale-line04;
+        .img {
+          display: block;
+          width: 8.2rem;
+          margin: 0 auto;
+        }
+        .coop-txt {
+          margin-top: 1.5rem;
+          font-size: 1.6rem;
+          @include textOverflowAuto();
+        }
+      }
+    }
+  }
+  .list-basic-box {
+    gap: 0;
+    .item-basic-box {
+      width: 100%;
+      flex: none;
     }
   }
 }
