@@ -1,3 +1,15 @@
+.br-mo {
+  display: none;
+}
+.br-pc {
+  display: block;
+}
+.img-mo {
+  display: none !important;
+}
+.mo-only {
+  display: none;
+}
 /* main */
 @media (max-width: 1023px) {
   .top-banner {
@@ -48,6 +60,24 @@
 }
 
 @media (max-width: 767px) {
+  .br-mo {
+    display: block !important;
+  }
+  .br-pc {
+    display: none;
+  }
+  .img-mo {
+    display: block !important;
+  }
+  .img-pc {
+    display: none !important;
+  }
+  .pc-only {
+    display: none;
+  }
+  .mo-only {
+    display: block;
+  }
   hr.line {
     border-top: 0.8rem solid $grayscale-line02;
     width: 100%;
@@ -321,17 +351,199 @@
         }
         .coop-txt {
           margin-top: 1.5rem;
-          font-size: 1.6rem;
+          @include body2(700);
           @include textOverflowAuto();
         }
       }
     }
   }
   .list-basic-box {
-    gap: 0;
+    gap: 1rem;
+    flex-direction: column;
     .item-basic-box {
       width: 100%;
       flex: none;
+      padding: 3.2rem 4rem;
+      .cnt-txt {
+        margin-top: 2.4rem;
+        @include label(500);
+      }
+      .sub-txt {
+        margin-top: 0.4rem;
+      }
+      .accent {
+        @include sub-title02(700);
+      }
+    }
+  }
+  .coop-goal {
+    ul {
+      flex-wrap: wrap;
+      gap: 1rem;
+      li {
+        width: calc(50% - 0.5rem);
+        padding: 3.2rem 2.4rem;
+        height: 18.4rem;
+        &:after {
+          width: 4rem;
+          height: 4rem;
+          background-size: 4rem auto;
+          right: 2.4rem;
+          bottom: 3.2rem;
+        }
+        p {
+          @include body2(700);
+        }
+      }
+    }
+  }
+  .coop-task {
+    .task-wrap {
+      gap: 1rem;
+      flex-direction: column;
+      .task-item {
+        width: 100%;
+        border-radius: 1.2rem;
+        padding: 2.4rem;
+        &:nth-child(2),
+        &:nth-child(3),
+        &:nth-child(4) {
+          border-radius: 1.2rem;
+        }
+        ul {
+          li {
+            @include body2(700);
+          }
+        }
+      }
+    }
+  }
+
+  .coop-innovation {
+    .innovation-chart {
+      .chart-item {
+        padding: 2.4rem 1rem;
+        @include body2(700);
+        border: 2px solid #1065ff;
+        &.primary {
+          padding: 2.4rem 2.5rem;
+        }
+      }
+      .chart-line {
+        position: relative;
+        img {
+          display: none;
+        }
+        height: 2rem;
+        &::after {
+          content: '';
+          display: block;
+          position: absolute;
+          left: 50%;
+          width: 1px;
+          height: 100%;
+          background: $grayscale12;
+        }
+      }
+    }
+  }
+  .coop-innovation {
+    .innovation-chart {
+      .chart-wrap {
+        flex-direction: column;
+        padding: 2.4rem 1.6rem;
+        border: 1px solid $grayscale-line04;
+        border-radius: 2rem;
+        gap: 1.2rem;
+      }
+    }
+  }
+  .ci {
+    .box-title {
+      .column-left {
+        .desc {
+          color: $black;
+        }
+      }
+    }
+  }
+  /*조직소개*/
+  .list-organization {
+    flex-wrap: wrap;
+    .title {
+      @include body1(700);
+      margin-top: 0.7rem;
+    }
+
+    .item-organization {
+      padding: 3.2rem 1.6rem;
+      width: 50%;
+      min-height: 20.2rem;
+      flex: none;
+      &:nth-child(1),
+      &:nth-child(2) {
+        border-bottom: 1px solid $grayscale-line04;
+      }
+      &:nth-child(2) {
+        border-right: 0;
+      }
+      .ico-organization {
+        width: 4.8rem;
+        height: 4.8rem;
+      }
+    }
+  }
+  .tab-wrap {
+    &.type02 {
+      flex-direction: column;
+      gap: 2.4rem;
+      .tabs {
+        &.tab-text {
+          flex-direction: row;
+          gap: 2.4rem;
+          .tab {
+            @include label(700);
+            & + .tab {
+              margin-top: 0;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 345px) {
+  .list-basic-box {
+    .item-basic-box {
+      .cnt-txt {
+        font-size: 1.8rem;
+      }
+    }
+  }
+  .coop-goal {
+    ul {
+      li {
+        padding: 3rem 2rem;
+        height: 17rem;
+        p {
+          font-size: 1.5rem;
+        }
+      }
+    }
+  }
+  .coop-innovation {
+    .innovation-chart {
+      .chart-wrap {
+        padding: 2.2rem 1.3rem;
+      }
+      .chart-item {
+        padding: 2rem 0.8rem;
+        font-size: 1.5rem;
+        .chart-item.primary {
+          font-size: 1.5rem;
+        }
+      }
     }
   }
 }
