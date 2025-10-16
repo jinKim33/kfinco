@@ -3425,7 +3425,7 @@ fieldset {
 .input-upload {
   float: right;
   position: relative;
-  width: 93rem;
+  max-width: 93rem;
 
   em {
     position: absolute;
