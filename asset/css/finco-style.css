@@ -9609,21 +9609,6 @@ select.small {
     font-size: 1.6rem;
     font-weight: 500;
   }
-  .radio-box:has(select) {
-    display: flex;
-    flex-grow: 1;
-    align-items: center;
-  }
-  .radio-box:has(select) label {
-    flex-shrink: 0;
-  }
-  .radio-box:has(select) input[type=radio] + label {
-    min-width: auto;
-  }
-  .radio-box:has(select) select {
-    width: calc(100% - 1.6rem);
-    margin-left: 1.6rem;
-  }
   /*input email */
   .email-area {
     display: flex;

@@ -5294,25 +5294,6 @@ select {
         font-weight: 500;
       }
     }
-
-    //KP_5-1-1-1 radio + select
-    &:has(select) {
-      display: flex;
-      flex-grow: 1;
-      align-items: center;
-      label {
-        flex-shrink: 0;
-      }
-      input[type=radio] {
-        & + label {
-          min-width: auto;
-        }
-      }
-      select {
-        width: calc(100% - 1.6rem);
-        margin-left: 1.6rem;
-      }
-    }
   }
   /*input email */
   .email-area {
