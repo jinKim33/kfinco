@@ -4028,6 +4028,10 @@ main
   justify-content: center;
 }
 
+.cs-terms-txt-m {
+  display: none;
+}
+
 @media (max-width: 102.3rem) {
   .list-qna {
     border-width: 0.1rem;
@@ -4083,7 +4087,41 @@ main
   .list-qna .order-num {
     display: none;
   }
+  .wrap-visual-sub02 .visual-sub-bg {
+    height: inherit;
+  }
+  .wrap-visual-sub02 .visual-sub-bg img {
+    height: 100%;
+  }
+  .wrap-visual-sub02 .banner-txt {
+    font-size: 1.6rem;
+    font-weight: 400;
+  }
 }
+.chk-area {
+  display: flex;
+  align-items: center;
+}
+.chk-area .chk-box label {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  position: relative;
+  cursor: pointer;
+  font-size: 2.4rem;
+  font-weight: 500;
+}
+.chk-area .chk-box label::before {
+  content: "";
+  display: inline-block;
+  width: 2.4rem;
+  height: 2.4rem;
+  background: url(../images/common/ico_chkbox_off_20.svg) no-repeat center/cover;
+}
+.chk-area .chk-box input:checked + label::before {
+  background: url(../images/common/ico_chkbox_on_20.svg) no-repeat center/cover;
+}
+
 /* ************************************************************************************
 
 공시
@@ -5475,9 +5513,11 @@ component
   overflow: hidden;
 }
 .wrap-visual-sub02 img {
+  position: absolute;
   width: 100%;
   height: auto;
   object-fit: cover;
+  object-position: center top;
 }
 .wrap-visual-sub02 .banner-txt {
   position: absolute;
@@ -7776,7 +7816,7 @@ fieldset {
 .input-upload {
   float: right;
   position: relative;
-  width: 93rem;
+  max-width: 93rem;
 }
 .input-upload em {
   position: absolute;
@@ -7951,24 +7991,9 @@ select.small {
   color: #000;
 }
 
-.cs-terms-area .box-line-gray + .radio-area {
+.cs-terms-area .box-line-gray + .chk-area {
   justify-content: flex-end;
   margin: 2rem 0 8rem;
-}
-.cs-terms-area .box-line-gray + .radio-area .radio-box input[type=radio] + label {
-  font-size: 2.4rem;
-  font-weight: 600;
-  line-height: 3.4rem;
-}
-.cs-terms-area .box-line-gray + .radio-area .radio-box input[type=radio] + label:before {
-  line-height: 3.4rem;
-  top: 0.5rem;
-}
-.cs-terms-area .box-line-gray + .radio-area .radio-box input[type=radio]:checked + label:before {
-  line-height: 3.4rem;
-}
-.cs-terms-area .box-line-gray + .radio-area .radio-box:last-child {
-  margin-right: 0;
 }
 .cs-terms-area .txt {
   margin-bottom: 6rem;
@@ -8318,6 +8343,102 @@ select.small {
   left: 0;
   right: 0;
   background-color: rgba(0, 0, 0, 0.75);
+}
+
+.box-rough-line .box-gray {
+  padding: 2.4rem;
+  border-radius: 0;
+  text-align: center;
+}
+.box-rough-line .box-gray .title {
+  display: inline-block;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.box-rough-line .txt-area {
+  flex-shrink: 1;
+}
+.box-rough-line .txt-area .top {
+  padding-bottom: 3.2rem;
+  border-bottom: 0.1rem solid #ddd;
+}
+.box-rough-line .txt-area .top .manage-rule-txt {
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+.box-rough-line .txt-area .top .desc {
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.6;
+  margin-top: 2rem;
+}
+.box-rough-line .txt-area .bottom {
+  margin-top: 3.2rem;
+}
+.box-rough-line .txt-area .bottom .wrap-sign {
+  margin-top: 3.2rem;
+}
+.box-rough-line .txt-area .bottom .wrap-sign span {
+  display: block;
+  text-align: right;
+  color: #666;
+}
+.box-rough-line .txt-area .bottom .wrap-sign .date {
+  margin-top: 0.8rem;
+}
+.box-rough-line .img-area {
+  width: 36rem;
+  border-radius: 1.2rem;
+  overflow: hidden;
+}
+.box-rough-line .img-area img {
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+}
+.box-rough-line .title-blue {
+  text-align: center;
+  color: #1065ff;
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+.box-rough-line .txt02 {
+  text-align: center;
+  margin-top: 1.6rem;
+  color: #464555;
+}
+.box-rough-line:has(.box-gray) .row {
+  padding: 4rem 0;
+}
+.box-rough-line .row {
+  padding: 4rem 0;
+}
+.box-rough-line .row:not(:last-child) {
+  border-bottom: 0.1rem dashed #ccc;
+}
+.box-rough-line .row:last-child {
+  padding-bottom: 0;
+}
+.box-rough-line .row:first-child {
+  padding-top: 0;
+}
+.box-rough-line .row .list-area {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+.box-rough-line .row .list-area .list-bullet {
+  flex-shrink: 1;
+}
+.box-rough-line .row .list-area .list-title {
+  min-width: 21.6rem;
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+.box-rough-line .row .list-area .list-refer {
+  margin-top: 1.6rem;
+  color: #666;
 }
 
 @media (max-width: 102.3rem) {
@@ -9488,6 +9609,21 @@ select.small {
     font-size: 1.6rem;
     font-weight: 500;
   }
+  .radio-box:has(select) {
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+  }
+  .radio-box:has(select) label {
+    flex-shrink: 0;
+  }
+  .radio-box:has(select) input[type=radio] + label {
+    min-width: auto;
+  }
+  .radio-box:has(select) select {
+    width: calc(100% - 1.6rem);
+    margin-left: 1.6rem;
+  }
   /*input email */
   .email-area {
     display: flex;
@@ -9511,7 +9647,7 @@ select.small {
   .input-upload {
     float: right;
     position: relative;
-    width: 93rem;
+    max-width: 93rem;
   }
   .input-upload em {
     position: absolute;
@@ -9582,6 +9718,66 @@ select.small {
   }
   .accordion-area.type-line .accordion-box + .accordion-box {
     border-top-width: 0;
+  }
+  .cs-terms-area .box-line-gray {
+    margin-top: 3.2rem;
+    padding: 3.2rem 2.4rem;
+  }
+  .cs-terms-area .box-line-gray .tit {
+    font-size: 1.8rem;
+    font-weight: 700;
+  }
+  .cs-terms-area .box-line-gray .cont-txt {
+    font-size: 1.6rem;
+    font-weight: 400;
+  }
+  .cs-terms-area .box-line-gray + .chk-area {
+    justify-content: flex-start;
+    margin: 1.6rem 0 3.2rem;
+  }
+  .cs-terms-area .box-line-gray + .chk-area .chk-box label {
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+  .cs-terms-area .txt {
+    display: none;
+  }
+  .box-rough-line {
+    padding: 3.2rem 2.4rem;
+  }
+  .box-rough-line > .box-gray {
+    display: none;
+  }
+  .box-rough-line > .box-gray + .row {
+    padding-top: 0;
+  }
+  .box-rough-line .row .list-area {
+    flex-direction: column;
+  }
+  .box-rough-line .row .list-area .list-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+  }
+  .box-rough-line .row .list-bullet > li {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+  .cs-terms-txt-m {
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-top: 1.6rem;
+  }
+}
+@media (max-width: 76.7rem) {
+  .wrap-visual-sub02 {
+    height: 15.2rem;
+  }
+  .wrap-visual-sub02 .banner-txt {
+    left: 4rem;
+    max-width: 28rem;
+    font-size: 1.6rem;
+    font-weight: 400;
   }
 }
 /* ************************************************************************************
@@ -10019,102 +10215,6 @@ eng
 .list-management-rule .item-management-rule .desc {
   margin-left: 3.2rem;
   font-weight: 500;
-}
-
-.box-rough-line .box-gray {
-  padding: 2.4rem;
-  border-radius: 0;
-  text-align: center;
-}
-.box-rough-line .box-gray .title {
-  display: inline-block;
-  text-align: center;
-  font-size: 2rem;
-  font-weight: 600;
-}
-.box-rough-line .txt-area {
-  flex-shrink: 1;
-}
-.box-rough-line .txt-area .top {
-  padding-bottom: 3.2rem;
-  border-bottom: 0.1rem solid #ddd;
-}
-.box-rough-line .txt-area .top .manage-rule-txt {
-  font-size: 3.2rem;
-  font-weight: 700;
-}
-.box-rough-line .txt-area .top .desc {
-  font-size: 1.8rem;
-  font-weight: 400;
-  line-height: 1.6;
-  margin-top: 2rem;
-}
-.box-rough-line .txt-area .bottom {
-  margin-top: 3.2rem;
-}
-.box-rough-line .txt-area .bottom .wrap-sign {
-  margin-top: 3.2rem;
-}
-.box-rough-line .txt-area .bottom .wrap-sign span {
-  display: block;
-  text-align: right;
-  color: #666;
-}
-.box-rough-line .txt-area .bottom .wrap-sign .date {
-  margin-top: 0.8rem;
-}
-.box-rough-line .img-area {
-  width: 36rem;
-  border-radius: 1.2rem;
-  overflow: hidden;
-}
-.box-rough-line .img-area img {
-  object-fit: cover;
-  width: 100%;
-  height: auto;
-}
-.box-rough-line .title-blue {
-  text-align: center;
-  color: #1065ff;
-  font-size: 2.4rem;
-  font-weight: 700;
-}
-.box-rough-line .txt02 {
-  text-align: center;
-  margin-top: 1.6rem;
-  color: #464555;
-}
-.box-rough-line:has(.box-gray) .row {
-  padding: 4rem 0;
-}
-.box-rough-line .row {
-  padding: 4rem 0;
-}
-.box-rough-line .row:not(:last-child) {
-  border-bottom: 0.1rem dashed #ccc;
-}
-.box-rough-line .row:last-child {
-  padding-bottom: 0;
-}
-.box-rough-line .row:first-child {
-  padding-top: 0;
-}
-.box-rough-line .row .list-area {
-  display: flex;
-  align-items: flex-start;
-  gap: 2rem;
-}
-.box-rough-line .row .list-area .list-bullet {
-  flex-shrink: 1;
-}
-.box-rough-line .row .list-area .list-title {
-  min-width: 21.6rem;
-  font-size: 2.4rem;
-  font-weight: 700;
-}
-.box-rough-line .row .list-area .list-refer {
-  margin-top: 1.6rem;
-  color: #666;
 }
 
 .list-deduction-prd .card-deduction-prd {
@@ -11113,8 +11213,97 @@ eng
   margin-top: 1.2rem;
 }
 
+.pc-only {
+  display: block;
+}
+
+/* 모바일 반응형 폰트& padding등 값 */
+@media (max-width: 1399px) {
+  .list-employment {
+    gap: 2rem;
+  }
+  .list-employment > li {
+    flex: inherit;
+    width: calc(50% - 1rem);
+  }
+  .list-employment .thumb-area {
+    width: 20rem;
+  }
+  .list-employment .txt-area {
+    padding: 3rem 0 3rem 2rem;
+  }
+  .list-employment .txt-area .desc {
+    font-size: 1.6rem;
+  }
+}
 /* main */
 @media (max-width: 1023px) {
+  .search-result {
+    padding: 6rem 0;
+  }
+  .search-result strong {
+    font-size: 1.8rem;
+    font-weight: 600;
+  }
+  .search-result .search-txt {
+    margin-top: 1.2rem;
+  }
+  .pc-only {
+    display: block;
+  }
+  .list-management-rule .item-management-rule .desc {
+    flex: 1;
+  }
+  .safety-management .page-sub-sub-title .title {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  .list-ideology {
+    flex-wrap: wrap;
+  }
+  .list-ideology .item-ideology {
+    width: calc(50% - 1rem);
+    flex: none;
+  }
+  .list-ideology .item-ideology .title {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  .list-basic-box {
+    gap: 1rem;
+    flex-direction: column;
+  }
+  .list-basic-box .item-basic-box {
+    width: 100%;
+    flex: none;
+    padding: 3.2rem 4rem;
+  }
+  .list-basic-box .item-basic-box .cnt-txt {
+    margin-top: 2.4rem;
+    font-size: 2rem;
+    font-weight: 500;
+  }
+  .list-basic-box .item-basic-box .sub-txt {
+    margin-top: 0.4rem;
+  }
+  .list-basic-box .item-basic-box .accent {
+    font-size: 2.4rem;
+    font-weight: 700;
+  }
+  .list-management-rule .item-management-rule {
+    padding: 4.4rem 1.6rem;
+  }
+  .list-management-rule .item-management-rule .accent {
+    font-size: 2rem;
+    font-weight: 700;
+    min-width: 4.8rem;
+  }
+  .list-management-rule .item-management-rule .desc {
+    flex: 1;
+    margin-left: 1.6rem;
+    font-size: 1.6rem;
+    font-weight: 400;
+  }
   .top-banner {
     display: none;
   }
@@ -11150,6 +11339,55 @@ eng
   .section-main .section_inner {
     padding: clamp(5.5rem, 16.67vw, 8rem) clamp(1.8rem, 5.558vw, 2.4rem);
   }
+  /*공통*/
+  .box-rough-line {
+    padding: 3.2rem 2rem;
+  }
+  .box-rough-line.flex {
+    flex-direction: column;
+    gap: 2.4rem;
+  }
+  .box-rough-line.flex .img-area {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 280/120;
+  }
+  .box-rough-line.flex.mt60 {
+    margin-top: 4rem !important;
+  }
+  .box-rough-line .txt-area .top .manage-rule-txt {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  .box-rough-line .txt-area .top .desc {
+    margin-top: 2.4rem;
+  }
+  .box-rough-line .txt-area .bottom .wrap-sign {
+    margin-top: 2.4rem;
+  }
+  /*인재채용*/
+  .list-employment li {
+    border: 0;
+  }
+  .list-employment li:has(.expert, .customer) .txt-area {
+    border: 0;
+  }
+  .list-employment li:last-child .txt-area {
+    padding-bottom: 0;
+  }
+  .list-employment li .thumb-area {
+    width: 100%;
+    height: 18rem;
+  }
+  .list-employment li .txt-area {
+    padding: 1.6rem 0 4rem 0;
+  }
+  .list-employment li .txt-area .accent {
+    font-size: 1.8rem;
+  }
+  .list-employment li .txt-area .desc {
+    margin-top: 0.8rem;
+  }
 }
 @media (max-width: 767px) {
   .br-mo {
@@ -11166,9 +11404,6 @@ eng
   }
   .pc-only {
     display: none;
-  }
-  .mo-only {
-    display: block;
   }
   hr.line {
     border-top: 0.8rem solid #eee;
@@ -11420,27 +11655,6 @@ eng
     word-break: keep-all;
     overflow-wrap: break-word;
   }
-  .list-basic-box {
-    gap: 1rem;
-    flex-direction: column;
-  }
-  .list-basic-box .item-basic-box {
-    width: 100%;
-    flex: none;
-    padding: 3.2rem 4rem;
-  }
-  .list-basic-box .item-basic-box .cnt-txt {
-    margin-top: 2.4rem;
-    font-size: 2rem;
-    font-weight: 500;
-  }
-  .list-basic-box .item-basic-box .sub-txt {
-    margin-top: 0.4rem;
-  }
-  .list-basic-box .item-basic-box .accent {
-    font-size: 2.4rem;
-    font-weight: 700;
-  }
   .coop-goal ul {
     flex-wrap: wrap;
     gap: 1rem;
@@ -11656,11 +11870,58 @@ eng
     font-size: 2.4rem;
     font-weight: 600;
   }
+  .greeting .txt-greeting .ceo-name {
+    margin-top: 0.8rem;
+    font-size: 1.8rem;
+    font-weight: 600;
+  }
+  .greeting .txt-greeting .ceo-title {
+    margin-top: 2.4rem;
+    font-size: 1.4rem;
+  }
   .greeting .context {
     margin-top: 2.4rem;
   }
   .greeting .context .context-line + .context-line {
     margin-top: 1.2rem;
+  }
+  .list-ideology {
+    flex-direction: column;
+    flex: none;
+    width: 100%;
+  }
+  .list-ideology .item-ideology {
+    position: relative;
+    padding: 2.4rem 2.4rem 2.4rem 8.4rem;
+    width: 100%;
+  }
+  .list-ideology .item-ideology .title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-top: 0;
+  }
+  .list-ideology .item-ideology .desc {
+    margin-top: 0.8rem;
+    font-size: 1.4rem;
+    font-weight: 500;
+  }
+  .list-ideology .item-ideology .ico-ide {
+    position: absolute;
+    left: 2.4rem;
+    width: 4rem;
+    height: 4rem;
+  }
+  .safety-management .page-sub-sub-title .title {
+    font-size: 1.6rem;
+    font-weight: 400;
+  }
+  .list-employment {
+    gap: 0;
+  }
+  .list-employment > li {
+    flex-direction: column;
+    flex: inherit;
+    width: 100%;
   }
 }
 @media (max-width: 345px) {
@@ -11682,6 +11943,11 @@ eng
     font-size: 1.5rem;
   }
   .coop-innovation .innovation-chart .chart-item .chart-item.primary {
+    font-size: 1.5rem;
+  }
+}
+@media (min-width: 767px) and (max-width: 1023px) {
+  .list-ideology .item-ideology .desc {
     font-size: 1.5rem;
   }
 }
