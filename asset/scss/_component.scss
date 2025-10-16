@@ -2694,7 +2694,7 @@ component
 }
 
 .list-note {
-  margin-top: 2rem;
+  padding-top: 2rem;
 }
 .list-num {
   counter-reset: num;
@@ -3425,7 +3425,7 @@ fieldset {
 .input-upload {
   float: right;
   position: relative;
-  max-width: 93rem;
+  // max-width: 93rem;
 
   em {
     position: absolute;
@@ -4097,6 +4097,76 @@ select {
       .list-refer {
         margin-top: 1.6rem;
         color: #666;
+      }
+    }
+  }
+  &.search {
+    .title {
+      display: block;
+      text-align: center;
+      @include sub-title02(700);
+    }
+    .wrap-filter {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      margin-top: 4rem;
+      .select-box {
+        width: 100%;
+        min-width: 24rem;
+        flex: 1 1 24rem;
+        select {
+          min-width: 24rem;
+          width: 100%;
+        }
+      }
+      .input-box {
+        flex-shrink: 1;
+        width: 100%;
+        .ipt-search {
+          width: 100%;
+        }
+      }
+      .btn {
+        flex-shrink: 0;
+        &.secondary {
+          &.medium {
+            width: 11.5rem;
+            height: 6rem;
+          }
+        }
+      }
+    }
+    .multi-calendar {
+      display: flex;
+      justify-content: start;
+      width: 100%;
+      gap: 0.8rem;
+      border: 0.1rem solid #ddd;
+      border-radius: 0.4rem;
+      span {
+        align-content: center;
+        @include sub-title02(400);
+        &.txt {
+          @include label(400);
+        }
+      }
+      .calendar {
+        flex: 1;
+        .inp-calender {
+          border: 0;
+        }
+      }
+    }
+  }
+}
+
+.tab-wrap {
+  &.integration-data-type {
+    margin-top: 8rem;
+    .tab-content {
+      .box-gray.flex {
+        margin: 6rem 0;
       }
     }
   }
@@ -5318,7 +5388,7 @@ select {
   .input-upload {
     float: right;
     position: relative;
-    max-width: 93rem;
+    // max-width: 93rem;
 
     em {
       position: absolute;
@@ -5450,6 +5520,22 @@ select {
         }
       }
     }
+    &.search {
+      .title {
+        text-align: left;
+        @include body2(700);
+      }
+      .wrap-filter {
+        margin-top: 2.4rem;
+        flex-direction: column;
+        .select-box {
+          flex: none;
+        }
+        .btn {
+          margin-top: 1.2rem;
+        }
+      }
+    }
   }
   .cs-terms-txt-m {
     // 2025.10.15 모바일&태블릿 only
@@ -5457,6 +5543,34 @@ select {
     font-size: 1.4rem;
     font-weight: 400;
     margin-top: 1.6rem;
+  }
+  .list-note {
+    border-top: 0.1rem solid $grayscale-line03;
+  }
+
+  .tab-wrap {
+    &.integration-data-type {
+      .tab-content {
+        .box-gray.flex {
+          margin: 3.2rem 0;
+        }
+      }
+    }
+  }
+
+  .box-gray {
+    padding: 2.4rem;
+    &.flex {
+      gap: 1.2rem;
+      flex-direction: column;
+      align-items: flex-start;
+      .info-title {
+        @include body2(700);
+      }
+      .btn-area {
+        margin: 0;
+      }
+    }
   }
 }
 
