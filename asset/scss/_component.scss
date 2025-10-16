@@ -5337,7 +5337,6 @@ select {
     font-weight: 500;
     &.small {
       width: calc(100% / 2.5);
-      margin-left: -5%;
     }
   }
   [type='text'],
@@ -5373,7 +5372,7 @@ select {
       label {
         flex-shrink: 0;
       }
-      input[type=radio] {
+      input[type='radio'] {
         & + label {
           min-width: auto;
         }
