@@ -344,6 +344,7 @@
     }
     .page-detail-date {
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       margin-top: 2.4rem;
@@ -388,7 +389,7 @@
     padding: 8rem 0;
     .page-deatil-txt {
       line-height: 1.6;
-      @include body1(400);
+      @include body2(400);
       + .attach {
         padding-bottom: 8rem;
         border-bottom: 0.1rem solid $grayscale-line04;
@@ -693,6 +694,7 @@
     }
     .page-detail-date {
       font-size: 1.4rem;
+      gap: 1.4rem 0;
     }
     .page-detail-content {
       padding: 4rem 0;
@@ -754,6 +756,12 @@
   .list-cs-center {
     .card-cs-center {
       flex: 1 1 calc((100% - 6rem) / 2);
+    }
+  }
+  .list-issued {
+    justify-content: center;
+    .item-issued {
+      width: calc((100% - 6rem) / 2);
     }
   }
 }

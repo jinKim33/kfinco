@@ -87,3 +87,28 @@
     background-position: center left;
   }
 }
+
+@media (max-width: 102.3rem) {
+  .list-video {
+    justify-content: center;
+    .item-video {
+      width: calc((100% - 4rem) / 2);
+    }
+  }
+}
+
+@media (max-width: 76.7rem) {
+  .list-video {
+    .item-video {
+      width: calc((100% - 4rem) / 1);
+    }
+    .link-video {
+      .wrap-txt-info {
+        min-height: auto;
+        .date {
+          margin-top: 2.4rem;
+        }
+      }
+    }
+  }
+}

@@ -1876,9 +1876,6 @@ component
 .accFaq-box ~ .accFaq-box {
   margin-top: 1.2rem;
 }
-.accFaq-area + .box-line {
-  margin-top: 10rem;
-}
 .accFaq-area {
   .accFaq-box {
     overflow: hidden;
@@ -2936,11 +2933,15 @@ component
 
 /* chart */
 .chart-box {
-  padding: 3.5rem;
   width: 100%;
   max-width: 1400px;
-  aspect-ratio: 1400 / 470; /* 2.9787:1 */
+  // aspect-ratio: 1400 / 470; /* 2.9787:1 */
+  height: auto;
   border-radius: 1.6rem;
+  overflow-x: auto;
+  canvas {
+    min-width: 133rem;
+  }
 }
 
 /*모달 슬라이드 팝업 */
@@ -4519,7 +4520,7 @@ select {
           font-size: 1.6rem;
           //line-height: 4.8rem;
           background-color: $white;
-          &:nth-child(n+4) {
+          &:nth-child(n + 4) {
             border-top-width: 0;
           }
           &:not(:nth-child(3n-2)) {
@@ -5618,6 +5619,25 @@ select {
       }
     }
   }
+
+  .wrap-business-performance {
+    padding-top: 6rem;
+  }
+  .box-institution {
+    margin-top: 4rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    .wrap-txt {
+      width: 100%;
+    }
+  }
+  .box-file-tool {
+    flex-direction: column;
+    .btn-area {
+      margin-top: 2.4rem;
+      margin-left: 0;
+    }
+  }
 }
 
 @media (max-width: 76.7rem) {
@@ -5627,6 +5647,55 @@ select {
       left: 4rem;
       max-width: 28rem;
       @include body2(400);
+    }
+  }
+  .box-line {
+    margin-top: 6rem;
+    padding: 3.2rem;
+    flex-wrap: wrap;
+    .box-line-img {
+      flex-shrink: 0;
+      width: 4.8rem;
+      height: 4.8rem;
+      margin-right: 1.6rem;
+      order: 1;
+    }
+    .box-line-txt {
+      width: calc(100% - 4.8rem - 1.6rem);
+      order: 2;
+      .tit {
+        display: none;
+      }
+      .txt {
+        font-size: 1.4rem;
+        font-weight: 700;
+        margin-top: 0;
+        color: $black;
+      }
+    }
+    .box-line-right {
+      width: 100%;
+      margin: 2rem 0 0;
+      text-align: center;
+      order: 3;
+    }
+  }
+  .list-issued {
+    .item-issued {
+      width: calc((100% - 6rem) / 1);
+    }
+  }
+  .wrap-business-regulation {
+    .box-business-regulation {
+      padding: 3rem;
+      flex-shrink: 1;
+      min-width: 0;
+      .year {
+        @include label(700);
+      }
+      .percentage {
+        @include title(700);
+      }
     }
   }
 }
