@@ -605,6 +605,10 @@
   }
 }
 
+.cs-terms-txt-m {
+  display: none;
+}
+
 // mobile(76.7rem), tablet(102.3rem)
 @media (max-width: 102.3rem) {
   .list-qna {
@@ -658,6 +662,47 @@
 
     .order-num {
       display: none;
+    }
+  }
+  .wrap-visual-sub02 {
+    .visual-sub-bg {
+      height: inherit;
+      img {
+        height: 100%;
+      }
+    }
+    .banner-txt {
+      @include body2(400);
+    }
+  }
+}
+
+// 2025.10.15 추후 component 로 이동 필요
+.chk-area {
+  display: flex;
+  align-items: center;
+  .chk-box {
+    label {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      position: relative;
+      cursor: pointer;
+      @include sub-title02();
+      &::before {
+        content: '';
+        display: inline-block;
+        width: 2.4rem;
+        height: 2.4rem;
+        background: url(../images/common/ico_chkbox_off_20.svg) no-repeat center /
+          cover;
+      }
+    }
+    input:checked {
+      & + label::before {
+        background: url(../images/common/ico_chkbox_on_20.svg) no-repeat center /
+          cover;
+      }
     }
   }
 }

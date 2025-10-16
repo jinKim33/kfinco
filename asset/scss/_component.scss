@@ -943,9 +943,11 @@ component
   height: 24rem;
   overflow: hidden;
   img {
+    position: absolute;
     width: 100%;
     height: auto;
     object-fit: cover;
+    object-position: center top;
   }
   .banner-txt {
     position: absolute;
@@ -3623,33 +3625,10 @@ select {
 // 고객지원 약관 하단 영역
 .cs-terms-area {
   .box-line-gray {
-    + .radio-area {
-      justify-content: flex-end;
-      margin: 2rem 0 8rem;
-      .radio-box {
-        input[type='radio'] {
-          + label {
-            font-size: 2.4rem;
-            font-weight: 600;
-            line-height: 3.4rem;
-
-            &:before {
-              line-height: 3.4rem;
-              top: 0.5rem;
-            }
-          }
-
-          &:checked {
-            + label {
-              &:before {
-                line-height: 3.4rem;
-              }
-            }
-          }
-        }
-        &:last-child {
-          margin-right: 0;
-        }
+    & + {
+      .chk-area {
+        justify-content: flex-end;
+        margin: 2rem 0 8rem;
       }
     }
   }
@@ -4022,6 +4001,104 @@ select {
     left: 0;
     right: 0;
     background-color: rgba($black, 0.75);
+  }
+}
+
+.box-rough-line {
+  .box-gray {
+    padding: 2.4rem;
+    border-radius: 0;
+    text-align: center;
+    .title {
+      display: inline-block;
+      text-align: center;
+      @include label(600);
+    }
+  }
+  .txt-area {
+    flex-shrink: 1;
+    .top {
+      padding-bottom: 3.2rem;
+      border-bottom: 0.1rem solid $grayscale-line04;
+      .manage-rule-txt {
+        @include page-sub-title02(700);
+      }
+      .desc {
+        @include body1(400);
+        line-height: 1.6;
+        margin-top: 2rem;
+      }
+    }
+    .bottom {
+      margin-top: 3.2rem;
+      .wrap-sign {
+        margin-top: 3.2rem;
+        span {
+          display: block;
+          text-align: right;
+
+          color: $grayscale05;
+        }
+        .date {
+          margin-top: 0.8rem;
+        }
+      }
+    }
+  }
+  .img-area {
+    width: 36rem;
+    border-radius: 1.2rem;
+    overflow: hidden;
+    img {
+      object-fit: cover;
+      width: 100%;
+      height: auto;
+    }
+  }
+  .title-blue {
+    text-align: center;
+    color: $primary;
+    @include sub-title02(700);
+  }
+  .txt02 {
+    text-align: center;
+    margin-top: 1.6rem;
+    color: $secondary01;
+  }
+  &:has(.box-gray) {
+    .row {
+      padding: 4rem 0;
+    }
+  }
+  .row {
+    padding: 4rem 0;
+
+    &:not(:last-child) {
+      border-bottom: 0.1rem dashed $grayscale12;
+    }
+    &:last-child {
+      padding-bottom: 0;
+    }
+    &:first-child {
+      padding-top: 0;
+    }
+    .list-area {
+      display: flex;
+      align-items: flex-start;
+      gap: 2rem;
+      .list-bullet {
+        flex-shrink: 1;
+      }
+      .list-title {
+        min-width: 21.6rem;
+        @include sub-title02(700);
+      }
+
+      .list-refer {
+        margin-top: 1.6rem;
+        color: #666;
+      }
+    }
   }
 }
 
@@ -4468,7 +4545,8 @@ select {
           display: block;
           .title-item {
             display: flex;
-            &:not(:has(.title-dt)) { //KP_2-1-1P-0
+            &:not(:has(.title-dt)) {
+              //KP_2-1-1P-0
               flex-direction: column;
             }
           }
@@ -5240,7 +5318,7 @@ select {
   .input-upload {
     float: right;
     position: relative;
-    width: 93rem;
+    max-width: 93rem;
 
     em {
       position: absolute;
@@ -5323,6 +5401,72 @@ select {
           border-top-width: 0;
         }
       }
+    }
+  }
+
+  .cs-terms-area {
+    .box-line-gray {
+      margin-top: 3.2rem;
+      padding: 3.2rem 2.4rem;
+      .tit {
+        @include body1(700);
+      }
+      .cont-txt {
+        @include body2(400);
+      }
+      & + .chk-area {
+        justify-content: flex-start;
+        margin: 1.6rem 0 3.2rem;
+        .chk-box {
+          label {
+            @include body2();
+          }
+        }
+      }
+    }
+    .txt {
+      display: none;
+    }
+  }
+  .box-rough-line {
+    padding: 3.2rem 2.4rem;
+    > .box-gray {
+      display: none;
+      & + .row {
+        padding-top: 0;
+      }
+    }
+    .row {
+      .list-area {
+        flex-direction: column;
+        .list-title {
+          @include body1(700);
+        }
+      }
+      .list-bullet {
+        > li {
+          flex-direction: column;
+          gap: 0.4rem;
+        }
+      }
+    }
+  }
+  .cs-terms-txt-m {
+    // 2025.10.15 모바일&태블릿 only
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-top: 1.6rem;
+  }
+}
+
+@media (max-width: 76.7rem) {
+  .wrap-visual-sub02 {
+    height: 15.2rem;
+    .banner-txt {
+      left: 4rem;
+      max-width: 28rem;
+      @include body2(400);
     }
   }
 }
