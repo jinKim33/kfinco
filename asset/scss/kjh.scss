@@ -45,3 +45,8 @@
     }
   }
 }
+.terms {
+  .terms-txt {
+    @include body1(400);
+  }
+}

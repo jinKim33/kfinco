@@ -19,7 +19,6 @@
     }
   }
 }
-
 .pc-only {
   display: block;
 }
@@ -71,6 +70,43 @@
 
 /* main */
 @media (max-width: 1023px) {
+  .step {
+    ul {
+      .step-item {
+        padding: 2rem 3rem;
+        .step-txt {
+          @include label(400);
+        }
+      }
+    }
+  }
+  .num-list {
+    ul {
+      li {
+        padding: 2rem 3rem;
+        .num-list-tit {
+          @include label(400);
+        }
+      }
+    }
+  }
+
+  .calculater {
+    .form-box {
+      &.col3 {
+        gap: 2rem;
+      }
+    }
+    .calc-wrap {
+      .calc-item {
+        .calc-box {
+          padding: 1rem;
+          @include body1(700);
+        }
+      }
+    }
+  }
+
   .search-result {
     padding: 6rem 0;
     strong {
@@ -116,8 +152,8 @@
       flex: none;
       padding: 3.2rem 4rem;
       .cnt-txt {
-        margin-top: 2.4rem;
-        @include label(500);
+        margin-top: 1.6rem;
+        font-size: 1.6rem;
       }
       .sub-txt {
         margin-top: 0.4rem;
@@ -222,6 +258,8 @@
   .list-employment {
     li {
       border: 0;
+      width: 100%;
+      gap: 2rem;
       &:has(.expert, .customer) {
         .txt-area {
           border: 0;
@@ -233,7 +271,7 @@
         }
       }
       .thumb-area {
-        width: 100%;
+        width: 50%;
         height: 18rem;
       }
       .txt-area {
@@ -247,8 +285,6 @@
       }
     }
   }
-}
-@media (max-width: 1023px) {
 }
 
 @media (max-width: 767px) {
@@ -267,10 +303,59 @@
   .pc-only {
     display: none;
   }
+  .mo-only {
+    display: block;
+  }
+
   hr.line {
     border-top: 0.8rem solid $grayscale-line02;
     width: 100%;
   }
+
+  /*본지점 안내*/
+  .print {
+    .table-wrap {
+      &.mo-only {
+        margin-top: 1.6rem;
+      }
+      .table {
+        td,
+        th {
+          padding: 4rem 1rem;
+        }
+      }
+    }
+  }
+
+  /*교통안내 팝업 */
+  .table-wrap {
+    .traffic-table {
+      &.align-left {
+        td,
+        th {
+          padding-left: 1.6rem;
+        }
+      }
+      td,
+      th {
+        ul {
+          li {
+            > div {
+              display: flex;
+              .label {
+                height: fit-content;
+              }
+              .txt {
+                flex: 1;
+              }
+            }
+          }
+        }
+        padding: 2.4rem 1.6rem;
+      }
+    }
+  }
+
   .main-visual {
     margin: min(5.56vw, 2rem);
     .main-visual-item {
@@ -847,6 +932,176 @@
       flex-direction: column;
       flex: inherit;
       width: 100%;
+      .thumb-area {
+        width: 100%;
+      }
+    }
+  }
+  /*가입및 출자*/
+  .num-list {
+    ul {
+      flex-direction: column;
+      li {
+        display: flex;
+        gap: 1.2rem;
+        width: 100%;
+        padding: 3.2rem 2.4rem;
+        border-right: 0;
+        & + li {
+          border-top: 0;
+        }
+        .num-list-count {
+          display: inline-block;
+          margin-right: 1.2rem;
+          @include page-sub-title02(700);
+          vertical-align: top;
+        }
+        .num-list-tit {
+          display: inline-block;
+          @include label(600);
+          margin-top: 0;
+          .small-txt {
+            margin-top: 0.3rem;
+          }
+        }
+      }
+    }
+  }
+  .calculater {
+    .form-box {
+      &.col3 {
+        flex-direction: column;
+        gap: 1.2rem;
+        .form-item {
+          width: 100%;
+          gap: 2rem;
+          label {
+            width: 7rem;
+            display: block;
+            text-align: left;
+            margin-right: 0;
+          }
+        }
+      }
+    }
+    .calc-wrap {
+      flex-direction: column;
+      margin-top: 1.1rem;
+      .calc-item {
+        flex: none;
+        width: 100%;
+        .calc-box {
+          padding: 1.6rem 0;
+          &.result {
+            border: 0;
+          }
+        }
+      }
+    }
+    .btn-line-round.add {
+      margin-top: 3.2rem;
+      width: 100%;
+      height: 4.8rem;
+    }
+  }
+  .reference02 {
+    &.end {
+      span {
+        display: block;
+        & + span {
+          margin-top: 1.2rem;
+        }
+      }
+    }
+  }
+  .box-blue {
+    &.summary {
+      padding: 3.2rem 2.4rem;
+      ul {
+        li {
+          .summary-tit {
+            justify-content: center;
+            font-size: 1.4rem;
+            .tit {
+              flex: none;
+            }
+          }
+        }
+      }
+      .sum-box {
+        .sum-txt {
+          margin-right: 0;
+          display: block;
+          font-size: 1.4rem;
+        }
+        .sum-num {
+          display: block;
+          margin-top: 0.4rem;
+          font-size: 1.6rem;
+        }
+      }
+    }
+  }
+  .step {
+    ul {
+      flex-direction: column;
+      gap: 4rem;
+      .step-item {
+        padding: 2.4rem;
+        min-height: auto;
+        .step-num {
+          font-size: 1.4rem;
+        }
+        .step-txt {
+          @include body2(700);
+          margin-top: 0.4rem;
+        }
+        &:after {
+          width: 2.4rem;
+          height: 2.4rem;
+          left: calc(50% - 1.2rem);
+          top: auto;
+          transform: rotate(90deg);
+          bottom: -3rem;
+        }
+      }
+    }
+  }
+  .gray-box {
+    flex-direction: column;
+    .gray-item {
+      padding: 3.2rem 2.4rem;
+      .title02 {
+        @include body1(700);
+      }
+      .gray-txt {
+        margin-top: 1.6rem;
+        @include body2();
+      }
+      .small-txt {
+        @include body3(400);
+        margin-top: 1.6rem;
+      }
+    }
+  }
+
+  /*보증소개*/
+  .object-guarante {
+    ul {
+      align-items: baseline;
+      li {
+        padding: 2.4rem 0;
+        width: 50%;
+        @include body2(700);
+        .img-box {
+          width: 4rem;
+          height: 4rem;
+          margin: 0 auto 1.6rem;
+        }
+        .sm-txt {
+          @include body3();
+        }
+      }
     }
   }
 }
@@ -855,7 +1110,7 @@
   .list-basic-box {
     .item-basic-box {
       .cnt-txt {
-        font-size: 1.8rem;
+        font-size: 1.6rem;
       }
     }
   }
