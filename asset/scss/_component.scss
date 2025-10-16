@@ -800,6 +800,9 @@ component
 
 //페이지 서브 - 서브 - 서브 -서브 타이틀
 .page-sub-sub-title02 {
+  & + * {
+    margin-top: 1.6rem;
+  }
   .title {
     @include label(700);
   }
@@ -4448,7 +4451,29 @@ select {
   /*탭*/
   .tab-wrap {
     .tab-inner {
-      padding: 0 2rem;
+      & > :has(.tab-underline) {
+        .tab-inner {
+          padding: 0 2rem;
+        }
+      }
+      &:has(.tab-square) {
+        .tab-inner {
+          border-bottom: none;
+        }
+      }
+    }
+    .tab-content {
+      margin-top: 4rem;
+      .section-sub02 {
+        .section-sub02 {
+          .section-inner {
+            padding: 0; //KP_5-5-3T-0
+          }
+        }
+        .section-inner {
+          padding-top: 0;
+        }
+      }
     }
     .tabs {
       max-width: 100%;
@@ -4475,7 +4500,8 @@ select {
           padding: 0 1.6rem;
           font-size: 1.8rem;
           font-weight: 500;
-          line-height: 4.8rem;
+          //line-height: 4.8rem;
+          white-space: nowrap;
           &.active {
             font-weight: 700;
             &::after {
@@ -4485,33 +4511,20 @@ select {
         }
       }
       &.tab-square {
-        position: relative;
-        flex-wrap: wrap;
-        width: calc(100% + 4rem);
-        max-width: calc(100% + 4rem);
-        margin: 0 -2rem;
         .tab {
           flex: none;
           width: calc(100% / 3);
-          height: 5.6rem;
-          padding: 0rem 0.2rem;
+          height: 4.8rem;
+          padding: 0rem 0.8rem;
           font-size: 1.6rem;
-          line-height: 5.6rem;
-          white-space: nowrap;
+          //line-height: 4.8rem;
           background-color: $white;
-          &:nth-child(n + 3) {
-            margin-top: -0.1rem;
+          &:nth-child(n+4) {
+            border-top-width: 0;
           }
-        }
-        &::after {
-          display: block;
-          position: absolute;
-          bottom: -0.1rem;
-          left: 0;
-          content: '';
-          width: 100%;
-          height: 0.1rem;
-          background-color: $white;
+          &:not(:nth-child(3n-2)) {
+            border-left-width: 0;
+          }
         }
       }
     }
@@ -4629,6 +4642,7 @@ select {
           .title-dt {
             padding-left: 0.8rem;
             font-size: 1.4rem;
+            white-space: nowrap;
             &::after {
               top: 0.8rem;
             }
@@ -4961,6 +4975,12 @@ select {
         width: 4.4rem;
         height: 4.4rem;
       }
+
+      .tab-square {
+        .tab {
+          height: 5.6rem;
+        }
+      }
     }
 
     .popup_footer {
@@ -5022,6 +5042,13 @@ select {
       & + .desc02 {
         @include body2(400); /* KP_1-5-2T-0 */
       }
+    }
+  }
+
+  //페이지 서브 - 서브 - 서브 타이틀
+  .page-sub-sub-title {
+    .title {
+      @include body1(700);
     }
   }
 
@@ -5569,6 +5596,7 @@ select {
 
   .tab-wrap {
     &.integration-data-type {
+      margin-top: 4rem;
       .tab-content {
         .box-gray.flex {
           margin: 3.2rem 0;
