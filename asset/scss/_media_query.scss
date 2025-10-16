@@ -19,8 +19,98 @@
     }
   }
 }
+
+.pc-only {
+  display: block;
+}
+/* 모바일 반응형 폰트& padding등 값 */
+@mixin mo-15px($font-weight: 400) {
+  font-size: min(4.166vw, 1.6rem);
+  font-weight: $font-weight;
+}
+@mixin mo-16px($font-weight: 400) {
+  font-size: min(4.44vw, 1.7rem);
+  font-weight: $font-weight;
+}
+
+@mixin mo-17px($font-weight: 400) {
+  font-size: min(4.72vw, 1.8rem);
+  font-weight: $font-weight;
+}
+
+@mixin mo-18px($font-weight: 400) {
+  font-size: min(5vw, 1.9rem);
+  font-weight: $font-weight;
+}
+
+@mixin mo-19px($font-weight: 400) {
+  font-size: min(5.28vw, 2rem);
+  font-weight: $font-weight;
+}
+
 /* main */
 @media (max-width: 1023px) {
+  .pc-only {
+    display: block;
+  }
+  .list-management-rule {
+    .item-management-rule {
+      .desc {
+        flex: 1;
+      }
+    }
+  }
+  .safety-management {
+    .page-sub-sub-title {
+      .title {
+        @include label(700);
+      }
+    }
+  }
+  .list-ideology {
+    flex-wrap: wrap;
+    .item-ideology {
+      width: calc(50% - 1rem);
+      flex: none;
+      .title {
+        @include label(700);
+      }
+    }
+  }
+
+  .list-basic-box {
+    gap: 1rem;
+    flex-direction: column;
+    .item-basic-box {
+      width: 100%;
+      flex: none;
+      padding: 3.2rem 4rem;
+      .cnt-txt {
+        margin-top: 2.4rem;
+        @include label(500);
+      }
+      .sub-txt {
+        margin-top: 0.4rem;
+      }
+      .accent {
+        @include sub-title02(700);
+      }
+    }
+  }
+  .list-management-rule {
+    .item-management-rule {
+      padding: 4.4rem 1.6rem;
+      .accent {
+        @include label(700);
+        min-width: 4.8rem;
+      }
+      .desc {
+        flex: 1;
+        margin-left: 1.6rem;
+        @include body2(400);
+      }
+    }
+  }
   .top-banner {
     display: none;
   }
@@ -66,6 +156,39 @@
       padding: clamp(5.5rem, 16.67vw, 8rem) clamp(1.8rem, 5.558vw, 2.4rem);
     }
   }
+  /*공통*/
+  .box-rough-line {
+    padding: 3.2rem 2rem;
+    &.flex {
+      flex-direction: column;
+      gap: 2.4rem;
+      .img-area {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 280/120;
+      }
+      &.mt60 {
+        margin-top: 4rem !important;
+      }
+    }
+    .txt-area {
+      .top {
+        .manage-rule-txt {
+          @include label(700);
+        }
+        .desc {
+          margin-top: 2.4rem;
+        }
+      }
+      .bottom {
+        .wrap-sign {
+          margin-top: 2.4rem;
+        }
+      }
+    }
+  }
+}
+@media (max-width: 1023px) {
 }
 
 @media (max-width: 767px) {
@@ -83,9 +206,6 @@
   }
   .pc-only {
     display: none;
-  }
-  .mo-only {
-    display: block;
   }
   hr.line {
     border-top: 0.8rem solid $grayscale-line02;
@@ -366,25 +486,7 @@
       }
     }
   }
-  .list-basic-box {
-    gap: 1rem;
-    flex-direction: column;
-    .item-basic-box {
-      width: 100%;
-      flex: none;
-      padding: 3.2rem 4rem;
-      .cnt-txt {
-        margin-top: 2.4rem;
-        @include label(500);
-      }
-      .sub-txt {
-        margin-top: 0.4rem;
-      }
-      .accent {
-        @include sub-title02(700);
-      }
-    }
-  }
+
   .coop-goal {
     ul {
       flex-wrap: wrap;
@@ -630,6 +732,14 @@
       .title {
         @include sub-title02(600);
       }
+      .ceo-name {
+        margin-top: 0.8rem;
+        @include body1(600);
+      }
+      .ceo-title {
+        margin-top: 2.4rem;
+        font-size: 1.4rem;
+      }
     }
     .context {
       margin-top: 2.4rem;
@@ -637,6 +747,38 @@
         & + .context-line {
           margin-top: 1.2rem;
         }
+      }
+    }
+  }
+  .list-ideology {
+    flex-direction: column;
+    flex: none;
+    width: 100%;
+    .item-ideology {
+      position: relative;
+      padding: 2.4rem 2.4rem 2.4rem 8.4rem;
+      width: 100%;
+      .title {
+        @include body1(700);
+        margin-top: 0;
+      }
+      .desc {
+        margin-top: 0.8rem;
+        @include body3(500);
+      }
+      .ico-ide {
+        position: absolute;
+        left: 2.4rem;
+        width: 4rem;
+        height: 4rem;
+      }
+    }
+  }
+
+  .safety-management {
+    .page-sub-sub-title {
+      .title {
+        @include body2(400);
       }
     }
   }
