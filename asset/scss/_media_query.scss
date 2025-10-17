@@ -10,7 +10,12 @@
 .mo-only {
   display: none;
 }
-
+.tablet-only {
+  display: none;
+}
+.pc-only {
+  display: block;
+}
 .context {
   margin-top: 2.4rem;
   .context-line {
@@ -19,9 +24,7 @@
     }
   }
 }
-.pc-only {
-  display: block;
-}
+
 /* 모바일 반응형 폰트& padding등 값 */
 @mixin mo-15px($font-weight: 400) {
   font-size: min(4.166vw, 1.6rem);
@@ -69,6 +72,12 @@
 }
 
 /* main */
+@media (min-width: 767px) and (max-width: 1023px) {
+  .tablet-only {
+    display: none;
+  }
+}
+
 @media (max-width: 1023px) {
   .step {
     ul {
@@ -331,6 +340,11 @@
   /*신용평가체계*/
   .img-group-chart {
     padding: 0;
+  }
+  .credit-list {
+    ul {
+      flex-direction: column;
+    }
   }
 }
 
@@ -598,7 +612,6 @@
           3.2rem/ 2.4rem auto;
         &::before {
           background-color: rgba(0, 0, 0, 0.6);
-          z-index: -1;
         }
       }
       .title-area {
@@ -1294,6 +1307,15 @@
       }
     }
   }
+  .credit-list {
+    ul {
+      li {
+        padding: 2.6rem 2.4rem;
+        @include body2(700);
+        line-height: 1.5;
+      }
+    }
+  }
 }
 
 @media (max-width: 345px) {
@@ -1329,6 +1351,7 @@
       }
     }
   }
+  /*신용평가 체계*/
 }
 
 @media (min-width: 767px) and (max-width: 1023px) {
