@@ -4477,7 +4477,7 @@ select {
       .section-sub02 {
         .section-sub02 {
           .section-inner {
-            padding: 0; //KP_5-5-3T-0
+            padding: 0;
           }
         }
         .section-inner {
@@ -5245,6 +5245,11 @@ select {
           }
         }
       }
+      .tab-area {
+        &:first-child {
+          padding-top:0;
+        }
+      }
     }
     .calendar {
       width: 100%;
@@ -5396,6 +5401,13 @@ select {
     select {
       height: 4rem;
       padding: 0.7rem 3.6rem 0.7rem 1.5rem;
+    }
+    &.col {
+      flex-direction: column;
+      .radio-box {
+        margin-right: 0;
+        width: 100%;
+      }
     }
   }
   .radio-box {
