@@ -786,10 +786,27 @@
 }
 
 .guarantee {
-  display: flex;
-  align-items: center;
-  width: 100%;
-  height: 50rem;
+  &.pc-only {
+    display: flex;
+    height: 50rem;
+    align-items: center;
+    width: 100%;
+    .guarantee-item {
+      .wrap-guarantee {
+        max-height: 38rem;
+      }
+      &:hover {
+        flex: 0 0 62.8%;
+        .wrap-guarantee {
+          top: 6rem;
+        }
+        .btn-area {
+          display: flex;
+        }
+      }
+    }
+  }
+
   .guarantee-item {
     position: relative;
     flex: 1 1 0;
@@ -831,7 +848,6 @@
       position: absolute;
       bottom: 6rem;
       left: 6rem;
-      max-height: 38rem;
       overflow: hidden;
     }
     .title-area {
@@ -876,15 +892,6 @@
         }
       }
     }
-    &:hover {
-      flex: 0 0 62.8%;
-      .wrap-guarantee {
-        top: 6rem;
-      }
-      .btn-area {
-        display: flex;
-      }
-    }
   }
 }
 
@@ -905,8 +912,58 @@
   }
 }
 
+.guarantee {
+  &.ta-mo {
+    margin-top: 1.6rem;
+    flex-direction: column;
+    .guarantee-item {
+      width: 100%;
+      padding: 3.2rem;
+      box-sizing: border-box;
+      transition: height 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+      .btn-area {
+        margin-top: 1.6rem;
+      }
+      .wrap-guarantee {
+        position: static;
+        .title-area {
+          @include body1();
+          padding: 0;
+        }
+        .btn-area {
+          flex-direction: column;
+          align-items: flex-start;
+          margin-bottom: 3.2rem;
+        }
+      }
+      &:not(:last-child) {
+        &::after {
+          width: 3.2rem;
+          height: 3.2rem;
+          top: auto;
+          bottom: -1.8rem;
+          left: 50%;
+          right: auto;
+          transform: translateX(-50%) rotate(90deg);
+        }
+      }
+      &.is-click {
+        .btn-area {
+          display: flex;
+        }
+      }
+    }
+  }
+}
+
+.ta-mo {
+  display: none;
+}
 // mobile(76.7rem), tablet(102.3rem)
 @media (max-width: $tablet) {
+  .ta-mo {
+    display: block;
+  }
   .sc-history {
     .page-sub-title {
       @include sub-title02(700);
@@ -987,6 +1044,11 @@
       }
     }
   }
+  .guarantee {
+    &.pc-only {
+      display: none;
+    }
+  }
 }
 
 @media (max-width: $mobile) {
@@ -1050,6 +1112,9 @@
         }
       }
     }
+  }
+  #mainKv[data-wide='false'] {
+    margin: 0 auto 2rem;
   }
 }
 

@@ -123,7 +123,108 @@
                 <div class="page-sub-title">
                   <h3 class="title">보증상품</h3>
                 </div>
-                <div class="guarantee">
+                <div class="guarantee pc-only">
+                  <div class="guarantee-item item01">
+                    <div class="wrap-guarantee">
+                      <div class="title-area">
+                        <h4>공사발주</h4>
+                      </div>
+                      <div class="btn-area">
+                        <button class="btn-line-round medium active">
+                          <span>입찰보증</span>
+                        </button>
+                        <button class="btn-line-round medium">
+                          <span>토지매매입찰보증</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="guarantee-item item02">
+                    <div class="wrap-guarantee">
+                      <div class="title-area">
+                        <h4>공사계약</h4>
+                      </div>
+                      <div class="btn-area">
+                        <button class="btn-line-round medium">
+                          <span>계약보증</span>
+                        </button>
+                        <button class="btn-line-round medium">
+                          <span>공사이행보증</span>
+                        </button>
+                        <button class="btn-line-round medium">
+                          <span>사업이행보증</span>
+                        </button>
+                        <button class="btn-line-round medium">
+                          <span>협약이행보증</span>
+                        </button>
+                        <button class="btn-line-round medium">
+                          <span>시공보증</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="guarantee-item item03">
+                    <div class="wrap-guarantee">
+                      <div class="title-area">
+                        <h4>공사진행</h4>
+                      </div>
+                      <div class="btn-area">
+                        <button class="btn-line-round medium">
+                          <span>선급금보증</span>
+                        </button>
+                        <button class="btn-line-round medium">
+                          <span>유보기성금보증</span>
+                        </button>
+                        <button class="btn-line-round medium">
+                          <span>지급보증의보증</span>
+                        </button>
+                        <button class="btn-line-round medium">
+                          <span>하도급대금지급보증</span>
+                        </button>
+                        <button class="btn-line-round medium">
+                          <span>인허가보증</span>
+                        </button>
+                        <button class="btn-line-round medium">
+                          <span>임시전력수용예납보증</span>
+                        </button>
+                        <button class="btn-line-round medium">
+                          <span>건설기계대여대금지급보증</span>
+                        </button>
+                        <button class="btn-line-round medium">
+                          <span>가설기자재대여대금지급보증</span>
+                        </button>
+                        <button class="btn-line-round medium">
+                          <span>민간발주자 공사대금지급보증</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="guarantee-item item04">
+                    <div class="wrap-guarantee">
+                      <div class="title-area">
+                        <h4>공사완공</h4>
+                      </div>
+                      <div class="btn-area">
+                        <button class="btn-line-round medium">
+                          <span>하자보증</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="guarantee-item item05">
+                    <div class="wrap-guarantee">
+                      <div class="title-area">
+                        <h4>기타</h4>
+                      </div>
+                      <div class="btn-area">
+                        <button class="btn-line-round medium">
+                          <span>납품보증</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="guarantee ta-mo">
                   <div class="guarantee-item item01">
                     <div class="wrap-guarantee">
                       <div class="title-area">
@@ -789,5 +890,28 @@
     <!-- // top 메뉴 -->
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+    <script>
+      const moGuaranteeItems = document.querySelectorAll(
+        '.guarantee.ta-mo .guarantee-item'
+      );
+
+      moGuaranteeItems.forEach((item) => {
+        item.style.height = '10rem';
+
+        item.addEventListener('click', () => {
+          if (item.classList.contains('is-click')) return;
+
+          moGuaranteeItems.forEach((i) => {
+            i.classList.remove('is-click');
+            i.style.height = '10rem';
+          });
+
+          item.classList.add('is-click');
+
+          const contentHeight = item.scrollHeight;
+          item.style.height = contentHeight + 'px';
+        });
+      });
+    </script>
   </body>
 </html>
