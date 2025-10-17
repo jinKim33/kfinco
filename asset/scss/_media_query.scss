@@ -306,6 +306,9 @@
   .mo-only {
     display: block;
   }
+  .mo-hide {
+    display: none;
+  } /*pc가 flex일경우*/
 
   hr.line {
     border-top: 0.8rem solid $grayscale-line02;
