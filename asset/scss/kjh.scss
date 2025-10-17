@@ -28,8 +28,43 @@
 
 /* 푸터 약관 페이지 */
 .terms-depth {
+  &.list-num-circle {
+    > li {
+      .list-num.terms-depth2 {
+        margin-top: 3.2rem;
+      }
+      &.nowrap {
+        flex-wrap: nowrap;
+        flex-direction: row;
+      }
+    }
+    & + .btn-area {
+      margin-top: 3.2rem;
+    }
+  }
+  &.list-num {
+    > li + li {
+      margin-top: 3.2rem;
+    }
+  }
   > li {
     flex-wrap: wrap;
+    // flex-direction: column;
+    margin-top: 3.2rem;
+    @include body1(400);
+    .table-wrap {
+      margin-top: 3.2rem;
+    }
+    > ul,
+    ol {
+      margin-top: 0.4rem;
+    }
+    .list-hyphen {
+      padding-left: 0;
+    }
+    & + .table-wrap {
+      margin-top: 2.4rem;
+    }
     .terms-depth2 {
       flex-basis: 100%;
       padding-left: 2rem;
@@ -46,7 +81,50 @@
   }
 }
 .terms {
+  .page-sub-title02 {
+    .terms-txt {
+      margin-top: 0.6rem;
+    }
+    .desc {
+      & + .table-wrap {
+        margin-top: 3.2rem;
+      }
+      & + .list-num-circle {
+        margin-top: 1.6rem;
+      }
+    }
+  }
   .terms-txt {
     @include body1(400);
   }
+  .list-hyphen {
+    li {
+      color: $black;
+    }
+  }
+  .table-wrap {
+    .table {
+      & + .table {
+        margin-top: 6rem;
+      }
+      td {
+        .terms-depth {
+          margin-top: 0;
+          > li {
+            gap: 0;
+          }
+        }
+      }
+    }
+  }
+  .list-num {
+    li {
+      margin-top: 0.8rem;
+    }
+  }
+}
+
+.email-area .input-email {
+  padding: 2rem 5rem;
+  box-sizing: border-box;
 }

@@ -285,6 +285,53 @@
       }
     }
   }
+  /*보증소개*/
+  .deposit-intro {
+    .box-blueGrey {
+      padding: 4rem 3rem;
+      .limited {
+        ul {
+          gap: 5rem;
+          li {
+            width: 28rem;
+            @include body2(700);
+            .icon {
+              right: -43px;
+            }
+            .limited-box {
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .deposit-intro {
+    .box-rough-line {
+      .title-blue {
+        @include label(700);
+      }
+      .txt02 {
+        @include body3();
+      }
+    }
+  }
+  .eguarantee {
+    ul {
+      align-items: stretch;
+      li {
+        padding: 2rem;
+        .eguarantee-txt {
+          @include body1(700);
+        }
+      }
+    }
+  }
+
+  /*신용평가체계*/
+  .img-group-chart {
+    padding: 0;
+  }
 }
 
 @media (max-width: 767px) {
@@ -1089,13 +1136,76 @@
   }
 
   /*보증소개*/
+  .deposit-intro {
+    .box-rough-line {
+      padding: 3.2rem 2.4rem;
+      .title-blue {
+        @include body2(700);
+      }
+      .txt02 {
+        @include body3(400);
+        text-align: left;
+        line-height: 1.5;
+      }
+    }
+    .box-blueGrey {
+      padding: 3.2rem 2.4rem;
+      .limited {
+        ul {
+          flex-direction: column;
+          gap: 4.2rem;
+          li {
+            width: 100%;
+            height: auto;
+            padding: 2.4rem 0;
+            .icon {
+              bottom: -3.8rem;
+              top: auto;
+              left: 50%;
+              transform: translateX(-50%) rotate(90deg);
+              &.plus.blue {
+                position: relative;
+                margin: 1rem auto;
+                left: 0;
+                transform: none;
+                top: 0;
+              }
+            }
+            &.box {
+              padding: 1.6rem;
+              border: 0.2rem dashed $primary;
+              .limited-box {
+                @include body2(700);
+                margin-bottom: 0;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
   .object-guarante {
     ul {
-      align-items: baseline;
+      align-items: stretch;
+      border-right: 1px solid $grayscale-line04;
       li {
         padding: 2.4rem 0;
         width: 50%;
         @include body2(700);
+        border: 0;
+        border-top: 1px solid $grayscale-line04;
+        border-left: 1px solid $grayscale-line04;
+        height: inherit;
+        &:first-child {
+          border-left: 1px solid $grayscale-line04;
+        }
+        &:nth-child(4) {
+          border-left: 1px solid $grayscale-line04;
+        }
+        &:nth-child(4) {
+          border-left: 1px solid $grayscale-line04;
+        }
+
         .img-box {
           width: 4rem;
           height: 4rem;
@@ -1103,6 +1213,83 @@
         }
         .sm-txt {
           @include body3();
+          width: 80%;
+          margin: 0 auto 0.3rem;
+        }
+      }
+    }
+  }
+  .map {
+    .map-area {
+      .btn-area {
+        .openBtn {
+          display: none;
+        }
+      }
+      .map-spot {
+        .box-flex {
+          flex-direction: column;
+          .box-col2 {
+            width: 100%;
+            padding: 2.4rem;
+            .map-cont {
+              padding-top: 2.4rem;
+              margin-top: 2.4rem;
+              flex-direction: column;
+              border-top: 1px solid $grayscale-line03;
+
+              ul {
+                > li {
+                  &:first-child {
+                    display: flex;
+                    .map-txt {
+                      flex: 1;
+                    }
+                  }
+                  &.flex1 {
+                    flex-direction: column;
+                  }
+                  .map-title {
+                    @include body2(700);
+                  }
+                  .map-txt {
+                    @include body2(500);
+                  }
+                }
+              }
+            }
+            .btn-area {
+              margin-top: 2.4rem;
+            }
+          }
+          .map-sec {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+  .eguarantee {
+    ul {
+      flex-wrap: wrap;
+      li {
+        padding: 2.5rem 1rem 3.6rem;
+        flex: none;
+        width: 50%;
+        &:first-child {
+          border-left: 1px solid $grayscale-line04;
+        }
+        &:last-child,
+        &:nth-child(2) {
+          border-right: 1px solid $grayscale-line04;
+        }
+        .img-box {
+          width: 3.7rem;
+          height: 3.7rem;
+        }
+        .eguarantee-txt {
+          margin-top: 1.3rem;
+          @include body2(700);
         }
       }
     }
