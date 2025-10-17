@@ -202,6 +202,16 @@ component
           cover;
       }
     }
+    &.download {
+      &:before {
+        content: '';
+        display: block;
+        width: 1.8rem;
+        height: 1.8rem;
+        background: url(../images/common/ico_download_18.svg) no-repeat
+          center / cover;
+      }
+    }
     &.secondary {
       &.print {
         &::before {
@@ -4177,10 +4187,16 @@ select {
 }
 
 // mobile(76.7rem), tablet(102.3rem)
-@media (max-width: 102.3rem) {
+@media (max-width: $tablet) {
   *:not([class^='page']) + .box-title:has(.page-sub-title02),
   *:not([class^='page']) + .page-sub-title02 {
     margin-top: 4rem;
+  }
+
+  // 공통
+  [type='text'],
+  [type='password'] {
+    padding: 1.6rem;
   }
 
   /* 퀵 메뉴 */
@@ -4452,15 +4468,8 @@ select {
   /*탭*/
   .tab-wrap {
     .tab-inner {
-      & > :has(.tab-underline) {
-        .tab-inner {
-          padding: 0 2rem;
-        }
-      }
       &:has(.tab-square) {
-        .tab-inner {
-          border-bottom: none;
-        }
+        border-bottom: none;
       }
     }
     .tab-content {
@@ -4495,6 +4504,7 @@ select {
         flex-wrap: nowrap;
         overflow-x: auto;
         margin-top: 4rem;
+        padding: 0 2rem;
         .tab {
           position: relative;
           height: 4.8rem;
@@ -4525,6 +4535,10 @@ select {
           }
           &:not(:nth-child(3n-2)) {
             border-left-width: 0;
+          }
+          &:nth-last-child(2):first-child,
+          &:nth-last-child(2):first-child ~ * {
+            width: 50%;
           }
         }
       }
@@ -5222,21 +5236,29 @@ select {
     border: 0;
     border-top: 2px solid $black;
 
+    &.pop-form {
+      & > .pop-form-box {
+        dl {
+          padding: 1.6rem 0;
+          dd {
+            padding: 0;
+          }
+        }
+      }
+    }
     .calendar {
-      position: relative;
+      width: 100%;
       .btn-calendar {
-        background: url('../images/common/ico_calendar.svg') no-repeat;
-        content: '';
-        display: block;
-        position: absolute;
-        top: 1.8rem;
-        right: 1.8rem;
-        width: 2.4rem;
-        height: 2.4rem;
+        top: 1.6rem;
+        right: 1.6rem;
+        width: 1.8rem;
+        height: 1.8rem;
+        background-color: $white;
+        background-size: 1.8rem auto;
       }
       .inp-calender {
         width: 100%;
-        padding-right: 4rem;
+        padding-right: 1.6rem;
       }
     }
 
@@ -5301,7 +5323,7 @@ select {
           align-content: center;
           @include sub-title02(400);
           &.txt {
-            @include label(400);
+            @include body2(500);
           }
         }
       }
@@ -5346,10 +5368,6 @@ select {
     margin: 1rem 0 2.4rem;
     font-size: 1.4rem;
     text-align: left;
-  }
-
-  .flatpickr-input {
-    border: 0;
   }
 
   /*input - select, text, password, radio */
@@ -5411,6 +5429,13 @@ select {
       }
     }
   }
+  .flatpickr-input {
+    max-height: 5.2rem;
+    padding: 1.6rem 4rem 1.6rem 1.6rem;
+    border: 0.1rem solid $grayscale-line04;
+  }
+
+
   /*input email */
   .email-area {
     display: flex;
@@ -5640,7 +5665,7 @@ select {
   }
 }
 
-@media (max-width: 76.7rem) {
+@media (max-width: $mobile) {
   .wrap-visual-sub02 {
     height: 15.2rem;
     .banner-txt {

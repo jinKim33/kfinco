@@ -682,7 +682,7 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: $mobile) {
   /*설립목적*/
   .purpose {
     .box-title {

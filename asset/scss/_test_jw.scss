@@ -906,7 +906,7 @@
 }
 
 // mobile(76.7rem), tablet(102.3rem)
-@media (max-width: 102.3rem) {
+@media (max-width: $tablet) {
   .sc-history {
     .page-sub-title {
       @include sub-title02(700);
@@ -989,7 +989,7 @@
   }
 }
 
-@media (max-width: 76.7rem) {
+@media (max-width: $mobile) {
   .credit-rating {
     ul {
       li {

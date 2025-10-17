@@ -612,7 +612,7 @@
 }
 
 // mobile(76.7rem), tablet(102.3rem)
-@media (max-width: 102.3rem) {
+@media (max-width: $tablet) {
   .list-qna {
     border-width: 0.1rem;
     &.mt100 {

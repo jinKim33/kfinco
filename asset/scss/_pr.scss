@@ -88,7 +88,7 @@
   }
 }
 
-@media (max-width: 102.3rem) {
+@media (max-width: $tablet) {
   .list-video {
     justify-content: center;
     .item-video {
@@ -97,7 +97,7 @@
   }
 }
 
-@media (max-width: 76.7rem) {
+@media (max-width: $mobile) {
   .list-video {
     .item-video {
       width: calc((100% - 4rem) / 1);

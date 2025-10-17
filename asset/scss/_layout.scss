@@ -538,7 +538,7 @@ footer {
   }
 }
 
-@media (max-width: 102.3rem) {
+@media (max-width: $tablet) {
   /* header */
   header {
     position: relative;
