@@ -30,7 +30,8 @@
                   </li>
                   <li
                     class="breadcrumb-item depth-3 active"
-                    aria-current="page">
+                    aria-current="page"
+                  >
                     CEO
                   </li>
                 </ol>
@@ -43,7 +44,8 @@
             <img
               src="../asset/images/sub/@img_sub_visual02.jpg"
               alt=""
-              class="img-bg" />
+              class="img-bg"
+            />
           </div>
         </div>
         <div class="anc-wrap">
@@ -64,7 +66,8 @@
               <figure class="ceo-img">
                 <img
                   src="../asset/images/sub/@img_ceo_history_profile.png"
-                  alt="" />
+                  alt=""
+                />
               </figure>
               <div class="txt-greeting">
                 <strong class="title">
@@ -146,7 +149,8 @@
                       <figure class="thumb-img">
                         <img
                           src="../asset/images/sub/@img_ceo_cnt01.png"
-                          alt="" />
+                          alt=""
+                        />
                       </figure>
                       <div class="wrap-info-txt">
                         <strong class="ctn-title">
@@ -161,7 +165,8 @@
                       <figure class="thumb-img">
                         <img
                           src="../asset/images/sub/@img_ceo_cnt02.png"
-                          alt="" />
+                          alt=""
+                        />
                       </figure>
                       <div class="wrap-info-txt">
                         <strong class="ctn-title">
@@ -177,7 +182,8 @@
                       <figure class="thumb-img">
                         <img
                           src="../asset/images/sub/@img_ceo_cnt03.png"
-                          alt="" />
+                          alt=""
+                        />
                       </figure>
                       <div class="wrap-info-txt">
                         <strong class="ctn-title">
@@ -192,7 +198,24 @@
                       <figure class="thumb-img">
                         <img
                           src="../asset/images/sub/@img_ceo_cnt01.png"
-                          alt="" />
+                          alt=""
+                        />
+                      </figure>
+                      <div class="wrap-info-txt">
+                        <strong class="ctn-title">
+                          충남 집중호우 피해 복구 지원 성금 1,000만원 전달
+                        </strong>
+                        <span class="date">2025-07-21</span>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="item-ceo-act swiper-slide">
+                    <a href="javascript:void(0);" class="link-detail">
+                      <figure class="thumb-img">
+                        <img
+                          src="../asset/images/sub/@img_ceo_cnt01.png"
+                          alt=""
+                        />
                       </figure>
                       <div class="wrap-info-txt">
                         <strong class="ctn-title">
@@ -238,7 +261,8 @@
               <button
                 class="btn-family-site"
                 aria-expanded="false"
-                aria-controls="familySiteList">
+                aria-controls="familySiteList"
+              >
                 관련 사이트
               </button>
               <ul id="familySiteList" role="listbox" class="family-site-list">
@@ -340,5 +364,22 @@
     <!-- // top 메뉴 -->
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+    <script>
+      const defaultSwiper = function () {
+        document.querySelectorAll(".default-swiper").forEach((el) => {
+          new Swiper(el, {
+            pagination: {
+              el: el.querySelector(".swiper-pagination"),
+              clickable: true,
+            },
+            navigation: {
+              nextEl: el.querySelector(".swiper-button-next"),
+              prevEl: el.querySelector(".swiper-button-prev"),
+            },
+          });
+        });
+      };
+      defaultSwiper();
+    </script>
   </body>
 </html>

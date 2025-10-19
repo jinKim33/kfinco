@@ -1,11 +1,11 @@
-window.addEventListener('load', function () {
+window.addEventListener("load", function () {
   initLenis();
 
   // familySite 드롭다운
   initDropdown({
-    buttonSelector: 'footer .family-site .btn-family-site',
-    listSelector: '#familySiteList',
-    outsideSelector: '.family-site',
+    buttonSelector: "footer .family-site .btn-family-site",
+    listSelector: "#familySiteList",
+    outsideSelector: ".family-site",
   });
 
   // language 드롭다운
@@ -60,29 +60,29 @@ function initDropdown({
 }) {
   const button = document.querySelector(buttonSelector);
   const list = document.querySelector(listSelector);
-  const items = list.querySelectorAll('a');
+  const items = list.querySelectorAll("a");
 
   function openDropdown() {
-    button.setAttribute('aria-expanded', 'true');
+    button.setAttribute("aria-expanded", "true");
     list.hidden = false;
-    button.classList.add('active');
+    button.classList.add("active");
   }
 
   function closeDropdown() {
-    button.setAttribute('aria-expanded', 'false');
+    button.setAttribute("aria-expanded", "false");
     list.hidden = true;
-    button.classList.remove('active');
+    button.classList.remove("active");
   }
 
   // 버튼 클릭
-  button.addEventListener('click', (e) => {
+  button.addEventListener("click", (e) => {
     e.preventDefault();
-    const expanded = button.getAttribute('aria-expanded') === 'true';
+    const expanded = button.getAttribute("aria-expanded") === "true";
     expanded ? closeDropdown() : openDropdown();
   });
 
   items.forEach((item) => {
-    item.addEventListener('click', () => {
+    item.addEventListener("click", () => {
       closeDropdown();
     });
   });
@@ -90,7 +90,7 @@ function initDropdown({
   // 옵션 텍스트 변경
   if (swapText) {
     items.forEach((item) => {
-      item.addEventListener('click', (e) => {
+      item.addEventListener("click", (e) => {
         e.preventDefault();
         const tempText = button.textContent;
         button.textContent = item.textContent;
@@ -102,7 +102,7 @@ function initDropdown({
   }
 
   // 외부 클릭 시 닫기
-  document.addEventListener('click', (e) => {
+  document.addEventListener("click", (e) => {
     if (!e.target.closest(outsideSelector)) {
       closeDropdown();
     }
@@ -113,88 +113,88 @@ function initDropdown({
 }
 
 function searchToggle() {
-  const searchBtn = document.querySelector('header .btn-search-toggle');
-  const searchInput = document.querySelector('header .search-wrap .input-area');
+  const searchBtn = document.querySelector("header .btn-search-toggle");
+  const searchInput = document.querySelector("header .search-wrap .input-area");
 
-  searchBtn.addEventListener('click', function () {
-    searchInput.classList.toggle('show');
+  searchBtn.addEventListener("click", function () {
+    searchInput.classList.toggle("show");
 
-    const expanded = searchInput.classList.contains('show');
-    searchBtn.setAttribute('aria-expanded', expanded);
+    const expanded = searchInput.classList.contains("show");
+    searchBtn.setAttribute("aria-expanded", expanded);
     if (expanded) {
-      inputArea.querySelector('input').focus();
+      inputArea.querySelector("input").focus();
     }
   });
 }
 
 function headerMenu() {
-  const depth1Items = document.querySelectorAll('.nav .menu');
+  const depth1Items = document.querySelectorAll(".nav .menu");
 
   depth1Items.forEach((depth1Item) => {
-    const depth2List = depth1Item.querySelector('.menu-depth2');
+    const depth2List = depth1Item.querySelector(".menu-depth2");
     if (!depth2List) return;
 
-    depth1Item.addEventListener('mouseenter', function () {
-      depth2List.classList.add('active');
+    depth1Item.addEventListener("mouseenter", function () {
+      depth2List.classList.add("active");
     });
 
-    depth1Item.addEventListener('mouseleave', function () {
-      depth2List.classList.remove('active');
+    depth1Item.addEventListener("mouseleave", function () {
+      depth2List.classList.remove("active");
     });
   });
 }
 
 function serviceHover() {
-  const services = document.querySelectorAll('.box-service > div');
+  const services = document.querySelectorAll(".box-service > div");
 
   services.forEach((service) => {
     const parent = service.parentElement;
-    service.addEventListener('mouseenter', () => {
-      parent.classList.add('change');
+    service.addEventListener("mouseenter", () => {
+      parent.classList.add("change");
       services.forEach((s) => {
         if (s === service) {
-          s.classList.add('active');
-          s.classList.remove('inactive-hover');
+          s.classList.add("active");
+          s.classList.remove("inactive-hover");
         } else {
-          s.classList.remove('active');
-          s.classList.add('inactive-hover');
+          s.classList.remove("active");
+          s.classList.add("inactive-hover");
         }
       });
     });
 
-    service.addEventListener('mouseleave', () => {
-      parent.classList.remove('change');
+    service.addEventListener("mouseleave", () => {
+      parent.classList.remove("change");
       services.forEach((s) => {
-        s.classList.remove('active');
-        s.classList.remove('inactive-hover');
+        s.classList.remove("active");
+        s.classList.remove("inactive-hover");
       });
     });
   });
 }
 
 /*popup*/
-document.querySelectorAll('.btn_move').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    const popup = document.getElementById('layer_popup_01');
-    const popupBody = document.querySelector('.popup_container');
+document.querySelectorAll(".btn_move").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    const popup = document.getElementById("layer_popup_01");
+    const popupBody = document.querySelector(".popup_container");
 
     // 보이게 처리
-    popup.style.display = 'block';
+    popup.style.display = "block";
 
     // 닫기 버튼으로 포커스 이동
-    const closeBtn = popupBody.querySelector('.modal_off');
+    const closeBtn = popupBody.querySelector(".modal_off");
     if (closeBtn) {
       closeBtn.focus();
     }
   });
 });
-document.addEventListener('DOMContentLoaded', function () {
+document.addEventListener("DOMContentLoaded", function () {
   // 레이어 팝업
-  if (document.querySelectorAll('.popup-box').length) {
+  if (document.querySelectorAll(".popup-box").length) {
     popupInit();
   }
 
-  if (typeof onPubInitCompleted === 'function') {
+  if (typeof onPubInitCompleted === "function") {
     onPubInitCompleted();
   }
 });
@@ -203,7 +203,7 @@ var layerPopupFn;
 
 function popupInit(popUpSelector) {
   if (!popUpSelector) {
-    popUpSelector = '.popup-container';
+    popUpSelector = ".popup-container";
   }
 
   const popupEl = document.querySelector(popUpSelector);
@@ -219,13 +219,13 @@ function popupInit(popUpSelector) {
         if (!popup) return;
 
         // 표시
-        popup.setAttribute('tabindex', '0');
-        popup.style.display = 'block';
+        popup.setAttribute("tabindex", "0");
+        popup.style.display = "block";
         popup.focus();
 
         // 팝업을 연 버튼 기억
         if (clickEle) {
-          clickEle.classList.add('openClickEle');
+          clickEle.classList.add("openClickEle");
         }
 
         // 첫 번째 자식 높이 확인
@@ -233,7 +233,7 @@ function popupInit(popUpSelector) {
           popup.children.length > 0 ? popup.children[0].offsetHeight : 0;
 
         // 스크롤 막기
-        document.body.style.overflow = 'hidden';
+        document.body.style.overflow = "hidden";
       },
 
       // 팝업 닫기
@@ -242,21 +242,21 @@ function popupInit(popUpSelector) {
         if (!popup) return;
 
         if (
-          popup.style.display !== 'none' &&
-          getComputedStyle(popup).display !== 'none'
+          popup.style.display !== "none" &&
+          getComputedStyle(popup).display !== "none"
         ) {
           // 열었던 버튼으로 포커스 복귀
-          const openClickEle = document.querySelector('.openClickEle');
+          const openClickEle = document.querySelector(".openClickEle");
           if (openClickEle) {
             openClickEle.focus();
-            openClickEle.classList.remove('openClickEle');
+            openClickEle.classList.remove("openClickEle");
           }
 
           // 팝업 닫기
-          popup.style.display = 'none';
+          popup.style.display = "none";
 
           // 스크롤 복원
-          document.body.style.overflow = '';
+          document.body.style.overflow = "";
         }
       },
     };
@@ -299,32 +299,32 @@ function popupInit(popUpSelector) {
 // }
 
 function tabMenu() {
-  const tabWraps = document.querySelectorAll('.tab-wrap');
+  const tabWraps = document.querySelectorAll(".tab-wrap");
 
   tabWraps.forEach((wrap) => {
-    const tabGroups = wrap.querySelectorAll('.tabs');
+    const tabGroups = wrap.querySelectorAll(".tabs");
 
     tabGroups.forEach((tabsContainer) => {
-      const tabs = tabsContainer.querySelectorAll('.tab');
+      const tabs = tabsContainer.querySelectorAll(".tab");
 
       tabs.forEach((tab) => {
-        tab.addEventListener('click', (e) => {
+        tab.addEventListener("click", (e) => {
           e.stopPropagation();
 
           const targetId = tab.dataset.tabnumb;
 
-          tabs.forEach((t) => t.classList.remove('active'));
-          tab.classList.add('active');
+          tabs.forEach((t) => t.classList.remove("active"));
+          tab.classList.add("active");
 
           const targetContent = document.getElementById(targetId);
           if (!targetContent) return;
 
           const siblingContents = Array.from(
             targetContent.parentElement.children
-          ).filter((el) => el.classList.contains('tab-content'));
+          ).filter((el) => el.classList.contains("tab-content"));
 
-          siblingContents.forEach((c) => c.classList.remove('active'));
-          targetContent.classList.add('active');
+          siblingContents.forEach((c) => c.classList.remove("active"));
+          targetContent.classList.add("active");
 
           if (window.lenis) {
             // 즉시
@@ -343,18 +343,18 @@ function tabMenu() {
 
 //tab메뉴 웹접근성
 
-document.addEventListener('DOMContentLoaded', function () {
+document.addEventListener("DOMContentLoaded", function () {
   const tabs = document.querySelectorAll('[role="tab"]');
   const tabList = document.querySelector('[role="tablist"]');
   let tabFocus = 0;
   // 키보드로 탭 이동 기능 구현
   if (tabList) {
-    tabList.addEventListener('keydown', function (e) {
+    tabList.addEventListener("keydown", function (e) {
       const keydownLeft = 37;
       const keydownRight = 39;
       // 왼쪽 화살표 키로 이동
       if (e.keyCode === keydownLeft) {
-        tabs[tabFocus].setAttribute('tabindex', -1);
+        tabs[tabFocus].setAttribute("tabindex", -1);
         if (tabFocus === 0) {
           tabFocus = tabs.length - 1;
         } else {
@@ -363,14 +363,14 @@ document.addEventListener('DOMContentLoaded', function () {
       }
       // 오른쪽 화살표 키로 이동
       else if (e.keyCode === keydownRight) {
-        tabs[tabFocus].setAttribute('tabindex', -1);
+        tabs[tabFocus].setAttribute("tabindex", -1);
         if (tabFocus === tabs.length - 1) {
           tabFocus = 0;
         } else {
           tabFocus++;
         }
       }
-      tabs[tabFocus].setAttribute('tabindex', 0);
+      tabs[tabFocus].setAttribute("tabindex", 0);
       tabs[tabFocus].focus();
     });
   }
@@ -378,7 +378,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // 탭 클릭 시 탭 변경
   if (tabs) {
     tabs.forEach((tab) => {
-      tab.addEventListener('click', changeTabs);
+      tab.addEventListener("click", changeTabs);
     });
   }
 
@@ -390,34 +390,34 @@ document.addEventListener('DOMContentLoaded', function () {
     // 현재 선택된 탭 제거
     parent
       .querySelectorAll('[aria-selected="true"]')
-      .forEach((t) => t.setAttribute('aria-selected', 'false'));
+      .forEach((t) => t.setAttribute("aria-selected", "false"));
     // 선택된 탭 설정
-    target.setAttribute('aria-selected', 'true');
+    target.setAttribute("aria-selected", "true");
     // 모든 탭 패널 숨기기
     grandparent.parentNode
       .querySelectorAll('[role="tabpanel"]')
-      .forEach((p) => p.setAttribute('hidden', 'true'));
+      .forEach((p) => p.setAttribute("hidden", "true"));
     // 선택된 탭 패널 보이기
     grandparent.parentNode
-      .querySelector(`#${target.getAttribute('aria-controls')}`)
-      .removeAttribute('hidden');
+      .querySelector(`#${target.getAttribute("aria-controls")}`)
+      .removeAttribute("hidden");
   }
 });
 //FAQ
 function faq() {
-  const questions = document.querySelectorAll('.alink');
+  const questions = document.querySelectorAll(".alink");
 
   questions.forEach(function (question) {
-    question.addEventListener('click', function () {
-      const faqBox = this.closest('.faq_box');
+    question.addEventListener("click", function () {
+      const faqBox = this.closest(".faq_box");
       const answer = this.nextElementSibling;
 
-      if (faqBox.classList.contains('active')) {
-        faqBox.classList.remove('active');
-        answer.style.display = 'none';
+      if (faqBox.classList.contains("active")) {
+        faqBox.classList.remove("active");
+        answer.style.display = "none";
       } else {
-        faqBox.classList.add('active');
-        answer.style.display = 'block';
+        faqBox.classList.add("active");
+        answer.style.display = "block";
       }
       lenis.resize();
     });
@@ -427,22 +427,22 @@ function faq() {
 
 //아코디언 웹접근성
 
-document.addEventListener('DOMContentLoaded', function () {
-  const triggers = document.querySelectorAll('.alink .more');
+document.addEventListener("DOMContentLoaded", function () {
+  const triggers = document.querySelectorAll(".alink .more");
 
   triggers.forEach((btn) => {
     // 초기 상태 동기화
-    const panel = document.getElementById(btn.getAttribute('aria-controls'));
-    if (btn.getAttribute('aria-expanded') === 'true') {
+    const panel = document.getElementById(btn.getAttribute("aria-controls"));
+    if (btn.getAttribute("aria-expanded") === "true") {
       panel.hidden = false;
     } else {
       panel.hidden = true;
     }
 
     // 클릭 이벤트
-    btn.addEventListener('click', () => {
-      const expanded = btn.getAttribute('aria-expanded') === 'true';
-      btn.setAttribute('aria-expanded', String(!expanded));
+    btn.addEventListener("click", () => {
+      const expanded = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", String(!expanded));
       panel.hidden = expanded;
     });
   });
@@ -463,16 +463,16 @@ document.addEventListener('DOMContentLoaded', function () {
 // }
 
 function anchor() {
-  const ancWraps = document.querySelectorAll('.anc-wrap');
+  const ancWraps = document.querySelectorAll(".anc-wrap");
 
   ancWraps.forEach((anc) => {
-    const ancItems = anc.querySelectorAll('.anc-item');
+    const ancItems = anc.querySelectorAll(".anc-item");
     const sections = [];
     let next = anc.nextElementSibling;
     while (next) {
       if (
-        next.classList.contains('section-sub') ||
-        next.classList.contains('section-sub02')
+        next.classList.contains("section-sub") ||
+        next.classList.contains("section-sub02")
       ) {
         sections.push(next);
       }
@@ -487,18 +487,18 @@ function anchor() {
       if (!targetSection) return;
 
       // 클릭 시 active 토글
-      item.addEventListener('click', (e) => {
+      item.addEventListener("click", (e) => {
         e.preventDefault();
         const sectionTop = targetSection.offsetTop;
 
-        ancItems.forEach((i) => i.classList.remove('active'));
-        item.classList.add('active');
+        ancItems.forEach((i) => i.classList.remove("active"));
+        item.classList.add("active");
 
         isClickScrolling = true;
 
         window.scrollTo({
           top: sectionTop - ancHeight,
-          behavior: 'smooth',
+          behavior: "smooth",
         });
 
         setTimeout(() => {
@@ -521,24 +521,24 @@ function anchor() {
         const sectionBottom = sectionTop + section.offsetHeight;
 
         if (scrollY >= sectionTop && scrollY < sectionBottom) {
-          ancItems.forEach((i) => i.classList.remove('active'));
-          ancItems[idx].classList.add('active');
+          ancItems.forEach((i) => i.classList.remove("active"));
+          ancItems[idx].classList.add("active");
           foundActive = true;
         }
       });
     }
-    window.addEventListener('scroll', () =>
+    window.addEventListener("scroll", () =>
       requestAnimationFrame(updateActive)
     );
 
     /* 페이지 리로드 시 현재 스크롤 위치 기준으로 active 초기화 */
-    window.addEventListener('load', updateActive);
+    window.addEventListener("load", updateActive);
     updateActive();
   });
 }
 
 function initAncWrapSticky() {
-  const ancWraps = document.querySelectorAll('.anc-wrap');
+  const ancWraps = document.querySelectorAll(".anc-wrap");
 
   ancWraps.forEach((anc) => {
     const ancOffsetTop = anc.offsetTop;
@@ -547,37 +547,37 @@ function initAncWrapSticky() {
       const scrollY = window.scrollY;
 
       if (scrollY >= ancOffsetTop) {
-        anc.classList.add('is-sticky');
+        anc.classList.add("is-sticky");
       } else {
-        anc.classList.remove('is-sticky');
+        anc.classList.remove("is-sticky");
       }
     }
-    window.addEventListener('scroll', () => requestAnimationFrame(onScroll));
+    window.addEventListener("scroll", () => requestAnimationFrame(onScroll));
     onScroll();
   });
 }
 
-window.addEventListener('load', function () {});
+window.addEventListener("load", function () {});
 
 const defaultSwiper = function () {
-  document.querySelectorAll('.default-swiper').forEach((el) => {
+  document.querySelectorAll(".default-swiper").forEach((el) => {
     new Swiper(el, {
       slidesPerView: 3,
       spaceBetween: 24,
       pagination: {
-        el: el.querySelector('.swiper-pagination'),
+        el: el.querySelector(".swiper-pagination"),
         clickable: true,
       },
       navigation: {
-        nextEl: el.querySelector('.swiper-button-next'),
-        prevEl: el.querySelector('.swiper-button-prev'),
+        nextEl: el.querySelector(".swiper-button-next"),
+        prevEl: el.querySelector(".swiper-button-prev"),
       },
     });
   });
 };
 
 const defaultSwiper02 = function () {
-  document.querySelectorAll('.default-swiper02').forEach((el) => {
+  document.querySelectorAll(".default-swiper02").forEach((el) => {
     new Swiper(el, {
       slidesPerView: 4,
       spaceBetween: 24,
@@ -620,17 +620,17 @@ const defaultSwiper02 = function () {
 
 function subVisual() {
   gsap.registerPlugin(ScrollTrigger);
-  const subVisual = document.querySelector('.wrap-visual-sub:not(.small)');
-  const subVisualPin = document.querySelector('.visual-pin');
+  const subVisual = document.querySelector(".wrap-visual-sub:not(.small)");
+  const subVisualPin = document.querySelector(".visual-pin");
 
   if (!subVisual) return;
 
   const subVisualTL = gsap.timeline({
     scrollTrigger: {
       trigger: subVisualPin,
-      start: 'top top',
-      end: '+=1000',
-      toggleActions: 'play none none none',
+      start: "top top",
+      end: "+=1000",
+      toggleActions: "play none none none",
       // markers: true,
       scrub: true,
       pin: true,
@@ -639,74 +639,74 @@ function subVisual() {
 
   subVisualTL
     .to(subVisual, {
-      width: '100%',
-      height: '100vh',
+      width: "100%",
+      height: "100vh",
       borderRadius: 0,
-      ease: 'power2.out',
+      ease: "power2.out",
     })
     .to(
-      '.visual-sub-bg .overlay',
+      ".visual-sub-bg .overlay",
       {
         opacity: 1,
       },
-      '<'
+      "<"
     )
-    .to('.visual-sub-txt', { top: '50%', opacity: 1 });
+    .to(".visual-sub-txt", { top: "50%", opacity: 1 });
 }
-const topBtn = document.querySelector('.btn-top');
+const topBtn = document.querySelector(".btn-top");
 
-window.addEventListener('scroll', () => {
+window.addEventListener("scroll", () => {
   if (window.scrollY > 300) {
-    topBtn.classList.add('show');
+    topBtn.classList.add("show");
   } else {
-    topBtn.classList.remove('show');
+    topBtn.classList.remove("show");
   }
 });
 
-topBtn.addEventListener('click', (e) => {
+topBtn.addEventListener("click", (e) => {
   e.preventDefault();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
 /*클리어버튼 클릭시 */
-const searchInput = document.getElementById('search-input');
-const clearBtn = document.querySelector('.btn-clear');
+const searchInput = document.getElementById("search-input");
+const clearBtn = document.querySelector(".btn-clear");
 // 입력 감지
 if (searchInput) {
-  searchInput.addEventListener('input', () => {
-    clearBtn.style.display = searchInput.value ? 'block' : 'none';
+  searchInput.addEventListener("input", () => {
+    clearBtn.style.display = searchInput.value ? "block" : "none";
   });
 }
 
 // clear 버튼 클릭 시 입력 초기화
 if (clearBtn) {
-  clearBtn.addEventListener('click', () => {
-    searchInput.value = '';
-    clearBtn.style.display = 'none';
+  clearBtn.addEventListener("click", () => {
+    searchInput.value = "";
+    clearBtn.style.display = "none";
     searchInput.focus();
   });
 }
 
 /* 달력 input */
-document.querySelectorAll('.calendar').forEach((box) => {
-  const input = box.querySelector('.inp-calender');
-  const button = box.querySelector('.btn-calendar');
+document.querySelectorAll(".calendar").forEach((box) => {
+  const input = box.querySelector(".inp-calender");
+  const button = box.querySelector(".btn-calendar");
 
   const calendar = flatpickr(input, {
-    dateFormat: 'Y-m-d',
-    minDate: 'today',
-    maxDate: '2025-12-31',
-    locale: 'ko',
+    dateFormat: "Y-m-d",
+    minDate: "today",
+    maxDate: "2025-12-31",
+    locale: "ko",
   });
 
-  button.addEventListener('click', () => {
+  button.addEventListener("click", () => {
     calendar.open();
   });
 });
 
 /* 언어선택 */
-const langBtn = document.querySelector('.btn-lang');
-const langList = document.querySelector('.lang-list');
-langBtn.addEventListener('click', () => {
-  langList.style.display = langList.style.display === 'none' ? 'block' : 'none';
+const langBtn = document.querySelector(".btn-lang");
+const langList = document.querySelector(".lang-list");
+langBtn.addEventListener("click", () => {
+  langList.style.display = langList.style.display === "none" ? "block" : "none";
 });

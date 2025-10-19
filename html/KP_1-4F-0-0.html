@@ -30,7 +30,8 @@
                   </li>
                   <li
                     class="breadcrumb-item depth-3 active"
-                    aria-current="page">
+                    aria-current="page"
+                  >
                     K-FINCO's way
                   </li>
                 </ol>
@@ -45,7 +46,8 @@
               <img
                 src="../asset/images/sub/@img_forest.jpg"
                 alt=""
-                class="img-bg" />
+                class="img-bg"
+              />
               <div class="visual-sub-txt">
                 <strong class="title">
                   고객의 성공을 지원하는 Best Business Partner
@@ -83,7 +85,7 @@
                 <strong class="title">서비스 像</strong>
                 <p class="desc">
                   오래된 친구와 같은 편안한 서비스
-                  <br />
+                  <br class="br-pc" />
                   충고도 아끼지 않는 진실된 서비스
                 </p>
               </li>
@@ -92,7 +94,7 @@
                 <strong class="title">직원의 像</strong>
                 <p class="desc">
                   건설금융에 대한 최고의 솔루션을
-                  <br />
+                  <br class="br-pc" />
                   제공하는 전문가
                 </p>
               </li>
@@ -101,7 +103,7 @@
                 <strong class="title">서비스 Goal</strong>
                 <p class="desc">
                   고객이 타 경쟁사에서 경험할 수
-                  <br />
+                  <br class="br-pc" />
                   없는 차별화된 서비스 제공
                 </p>
               </li>
@@ -110,7 +112,7 @@
                 <strong class="title">서비스 Mission</strong>
                 <p class="desc">
                   고객의 안정과 발전 및 성공을
-                  <br />
+                  <br class="br-pc" />
                   추구하는 것이 조합의 존재이유
                 </p>
               </li>
@@ -202,7 +204,8 @@
                     class="more"
                     id="acc01"
                     aria-controls="acc-cont01"
-                    aria-expanded="true"></button>
+                    aria-expanded="true"
+                  ></button>
                 </div>
                 <div
                   class="accordion-cont"
@@ -210,7 +213,8 @@
                   id="acc-cont01"
                   role="region"
                   aria-labelledby="acc01"
-                  hidden>
+                  hidden
+                >
                   <ul>
                     <li>
                       1. 고객의 입장에서 생각하고 행동하며, 투명하고 공정한
@@ -256,14 +260,16 @@
                     class="more"
                     id="acc02"
                     aria-controls="acc-cont02"
-                    aria-expanded="true"></button>
+                    aria-expanded="true"
+                  ></button>
                 </div>
                 <div
                   class="accordion-cont"
                   id="acc-cont02"
                   role="region"
                   aria-labelledby="acc02"
-                  hidden>
+                  hidden
+                >
                   <ul>
                     <li>
                       1. 조합은 끊임없는 경영혁신과 이윤창출경영을 통하여 기업
@@ -308,14 +314,16 @@
                     class="more"
                     id="acc03"
                     aria-controls="acc-cont03"
-                    aria-expanded="true"></button>
+                    aria-expanded="true"
+                  ></button>
                 </div>
                 <div
                   class="accordion-cont"
                   id="acc-cont03"
                   role="region"
                   aria-labelledby="acc03"
-                  hidden>
+                  hidden
+                >
                   <ul>
                     <li>
                       1. 전문건설공제조합 임직원으로서의 긍지와 자부심을 갖고
@@ -379,7 +387,8 @@
                 <a
                   href="javascript:void(0);"
                   class="btn-line small ico-download"
-                  role="button">
+                  role="button"
+                >
                   안전 신문고
                 </a>
               </div>
@@ -435,11 +444,13 @@
                 <img
                   src="../asset/images/sub/@img_management_rule.png"
                   alt=""
-                  class="pc-only" />
+                  class="pc-only"
+                />
                 <img
                   src="../asset/images/sub/@img_management_rule-mo.png"
                   alt=""
-                  class="mo-only" />
+                  class="mo-only"
+                />
               </div>
             </div>
           </div>
@@ -471,7 +482,8 @@
               <button
                 class="btn-family-site"
                 aria-expanded="false"
-                aria-controls="familySiteList">
+                aria-controls="familySiteList"
+              >
                 관련 사이트
               </button>
               <ul id="familySiteList" role="listbox" class="family-site-list">
@@ -578,7 +590,7 @@
     <script>
       AOS.init({
         once: true,
-        startEvent: 'DOMContentLoaded',
+        startEvent: "DOMContentLoaded",
       });
 
       const lenis = new Lenis({
@@ -597,18 +609,18 @@
       gsap.registerPlugin(ScrollTrigger);
       const tl = gsap.timeline({
         scrollTrigger: {
-          trigger: '.wrap-visual-sub',
-          start: 'top-=100 top',
-          end: '+=900',
+          trigger: ".wrap-visual-sub",
+          start: "top-=100 top",
+          end: "+=900",
           scrub: 1.2,
           pin: true,
           // markers: true
         },
       });
 
-      tl.to('.wrap-visual-sub', {
+      tl.to(".wrap-visual-sub", {
         scale: 1.6,
-        ease: 'none',
+        ease: "none",
         duration: 0.7,
       });
     </script>
