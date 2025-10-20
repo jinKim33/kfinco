@@ -419,16 +419,6 @@
     }
   }
 
-  .step {
-    ul {
-      .step-item {
-        padding: 2rem 3rem;
-        .step-txt {
-          @include label(400);
-        }
-      }
-    }
-  }
   .num-list {
     ul {
       li {
@@ -652,7 +642,93 @@
       }
     }
   }
-
+  .pagination {
+    ul {
+      justify-content: center;
+    }
+  }
+  .box-line.light {
+    padding: 1.6rem;
+    .box-line-txt {
+      width: 100%;
+      &.tit-block {
+        .tit {
+          display: block;
+          @include label(600);
+        }
+      }
+    }
+  }
+  .step {
+    ul {
+      .step-item {
+        padding: 2rem 3rem;
+        .step-txt {
+          @include label(400);
+        }
+      }
+    }
+    &.type02 {
+      &.big {
+        & + .box-blue {
+          padding: 2rem;
+          .group-flex {
+            flex-direction: column;
+            align-items: baseline;
+            gap: 1.5rem;
+            .info-title {
+              &:after {
+                display: none;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  .business {
+    .box-gray.flex {
+      margin-top: 3rem;
+    }
+  }
+  .box-gray {
+    &.flex {
+      .wrap-info-txt {
+        flex-direction: column;
+        > span:not(:last-child):after {
+          display: none;
+        }
+        .txt {
+          & + .txt {
+            margin-top: 0.3rem;
+          }
+        }
+      }
+    }
+  }
+  .table-wrap {
+    .table {
+      tr {
+        &:last-child {
+          th,
+          td {
+            .tooltip {
+              top: -6rem;
+              &::after {
+                top: auto;
+                bottom: -0.3rem;
+              }
+            }
+          }
+        }
+        th {
+          .tooltip {
+            padding: 1.5rem 2rem;
+          }
+        }
+      }
+    }
+  }
   /*인재채용*/
   .list-employment {
     li {
@@ -799,11 +875,11 @@
             }
             display: flex;
             .map-title {
-              @include mo-16px(700);
+              @include body2(700);
             }
             .map-txt {
               flex: 1;
-              @include mo-16px(500);
+              @include body2(500);
             }
           }
         }
@@ -859,6 +935,55 @@
       }
     }
   }
+
+  /*융자소개*/
+
+  .credit-limit {
+    ul {
+      li {
+        padding: 2rem 1.8rem;
+        .credit-title {
+          .text {
+            @include label(600);
+          }
+        }
+        .credit-amount {
+          .sub-txt {
+            @include body1(500);
+          }
+          .amount {
+            font-size: 3rem;
+            font-weight: 700;
+            .small {
+              display: block;
+              @include body2(400);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .visual-sub-box {
+    padding: 2rem 3rem;
+    height: 15rem;
+    .title {
+      font-size: 4.5rem;
+    }
+    .visual-sub-flex {
+      margin-top: 1rem;
+    }
+  }
+  .banner-blue {
+    padding: 2.83rem 4rem 2.83rem 10.53rem;
+    p {
+      @include body1(700);
+    }
+    .btn-line.white.large {
+      min-width: 18rem;
+    }
+  }
+  /*공제*/
 }
 
 @media (max-width: 767px) {
@@ -1160,10 +1285,12 @@
     flex-direction: column;
     .box-line-flex {
       display: flex;
+      flex-direction: column;
       padding: 3.2rem 1.6rem;
       width: 100%;
       gap: 2.4rem;
       border-right: 0;
+
       &:not(:last-child) {
         border-right: 0;
         border-bottom: 1px solid $grayscale-line04;
@@ -1192,6 +1319,26 @@
         margin-top: 0;
         .list-title {
           margin-top: 1.2rem;
+        }
+      }
+      .title {
+        @include label(700);
+      }
+      .btn-area {
+        flex-direction: column;
+        width: 100%;
+        .btn-line {
+          width: 100%;
+          & + .btn-line {
+            margin: 1rem 0 0 0;
+          }
+        }
+      }
+      .sub-txt,
+      .call {
+        margin-top: 0;
+        & + .btn-area {
+          margin-top: 0;
         }
       }
     }
@@ -1598,18 +1745,21 @@
         padding: 2rem;
         .resource-title {
           position: relative;
-          padding-left: 3.2rem;
+
           min-height: 2.4rem;
           align-content: center;
           @include body2(700);
-          .number {
-            position: absolute;
-            left: 0;
-            top: 0;
-            margin-right: 0.8rem;
-            width: 2.4rem;
-            height: 2.4rem;
-            line-height: 2.4rem;
+          &.pos {
+            padding-left: 3.2rem;
+            .number {
+              position: absolute;
+              left: 0;
+              top: 0;
+              margin-right: 0.8rem;
+              width: 2.4rem;
+              height: 2.4rem;
+              line-height: 2.4rem;
+            }
           }
         }
         .btn-area {
@@ -1620,6 +1770,92 @@
   }
   .resource-gray {
     @include body3(700);
+  }
+  /*융자소개*/
+  .credit-limit {
+    ul {
+      flex-direction: column;
+    }
+  }
+
+  /*공제*/
+  .visual-sub-box {
+    height: auto;
+    padding: 2rem 3rem;
+    .title {
+      font-size: 2.5rem;
+    }
+    .visual-sub-flex {
+      flex-direction: column;
+      margin-top: 0.5rem;
+      .note {
+        width: 100%;
+        @include body3(400);
+      }
+
+      .btn-area {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 2rem;
+
+        .btn-line {
+          width: 100%;
+          & + .btn-line {
+            margin: 0.7rem 0 0 0;
+          }
+        }
+      }
+    }
+  }
+  .banner-blue {
+    flex-direction: column;
+    padding: 3rem 2rem;
+    margin-top: 5rem;
+    p {
+      @include body2(700);
+    }
+    .btn-line.white.large {
+      margin-top: 2rem;
+      width: 100%;
+    }
+  }
+
+  /*임대 및 대관*/
+  .wrap-building-info {
+    flex-direction: column;
+  }
+  .accordion-area {
+    &.type-list {
+      .accordion-box {
+        .accordion-title {
+          padding: 1.6rem 2rem;
+          .title {
+            @include body2(700);
+          }
+
+          .more {
+            &:after,
+            &::before {
+              right: 3rem;
+            }
+          }
+        }
+        .accordion-cont {
+          padding: 2rem 0;
+          .cnt-detail {
+            flex-direction: column;
+            gap: 3rem;
+          }
+        }
+      }
+    }
+  }
+
+  /*경영실적*/
+  .chart-box {
+    canvas {
+      min-width: 70rem;
+    }
   }
 }
 
@@ -1656,7 +1892,6 @@
       }
     }
   }
-  /*신용평가 체계*/
 }
 
 @media (min-width: 767px) and (max-width: 1023px) {
