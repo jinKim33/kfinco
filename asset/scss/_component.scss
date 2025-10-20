@@ -1374,6 +1374,9 @@ component
     @include body2();
     margin-top: 2.4rem;
   }
+  .swipe-guide {
+    display: none;
+  }
 }
 
 .table-list {
@@ -4320,6 +4323,7 @@ select {
       margin-top: 1.6rem !important; /* KP_1-2-1T-0 - 다른페이지 확인필요 */
     }
     &.scroll {
+      position: relative;
       overflow-x: auto;
       white-space: nowrap;
       margin: 0 -2rem;
@@ -4337,6 +4341,34 @@ select {
       }
       td {
         @include body2(400);
+        .btn-area {
+          &.column {
+            gap: 0.8rem;
+          }
+          [class^="btn"] {
+            min-height: auto;
+          }
+        }
+      }
+    }
+
+    .swipe-guide {
+      display: block;
+      position: absolute;
+      top: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 80px;
+      background: url("../images/sub/ico-swipe.svg") no-repeat center center / 80px 80px;
+      pointer-events: none;
+      transition: opacity 0.4s ease, visibility 0.4s ease;
+      opacity: 1;
+      visibility: visible;
+
+      &.fade-out {
+        opacity: 0;
+        visibility: hidden;
       }
     }
   }
@@ -4373,6 +4405,11 @@ select {
           }
         }
       }
+      .attach {
+        .btn-line.xsmall {
+          @include body2(); //KP_1-5-1T-1
+        }
+      }
     }
     & + .pagination {
       display: none;
@@ -4392,9 +4429,6 @@ select {
           & + span {
             margin-top: 1.2rem;
           }
-        }
-        .attach-icon {
-          display: none;
         }
       }
     }
@@ -5065,6 +5099,10 @@ select {
     .title {
       @include body1(700);
     }
+    .desc {
+      @include body2(400);
+      margin-top: 1.6rem;
+    }
   }
 
   // 페이지 서브 - 서브 타이틀
@@ -5092,9 +5130,15 @@ select {
     font-size: 0;
     display: flex;
     align-items: center;
+    &.justify-center {
+      [class^="btn"] {
+        flex-grow: 1;
+        min-height: 4.8rem
+      }
+    }
   }
   .btn-area .large ~ .large {
-    margin-left: 2rem;
+    margin-left: 0.8rem;
   }
   .btn-area.flex1 {
     display: flex;
@@ -5160,6 +5204,9 @@ select {
     &.small {
       @include button-xsmall();
       gap: 0.8rem;
+      &.download, &.preview, &.go-direct {
+        @include body3();
+      }
       &.download {
         &::before {
           width: 1.4rem;
@@ -5208,6 +5255,7 @@ select {
       }
     }
     &.xsmall {
+      @include body3();
       &.go-direct::before {
         width: 1.8rem;
         height: 1.8rem;
@@ -5273,6 +5321,9 @@ select {
         display: block;
         padding: 1.6rem 0;
         min-height: 4rem;
+        &:has(.input-upload) {
+          padding-bottom: 2.4rem;
+        }
         dt {
           width: 100%;
           font-size: 1.4rem;
@@ -5293,6 +5344,7 @@ select {
           font-weight: 400;
         }
         .characters {
+          @include body3();
           .num {
             font-weight: 500;
           }
@@ -5322,7 +5374,7 @@ select {
         }
         input[type="text"],
         select {
-          flex: 1;
+          width: 100%;
         }
         span {
           align-content: center;
@@ -5356,7 +5408,7 @@ select {
       color: red;
     }
     & > .btn-area {
-      margin-top: 8rem;
+      margin-top: 4rem;
     }
   }
   .require {
@@ -5456,6 +5508,7 @@ select {
     input[type="text"] {
       flex: revert;
       width: calc(100% / 2 - 1.5rem);
+      padding: 1.6rem 2rem;
     }
     span {
       width: 3rem;
@@ -5489,11 +5542,15 @@ select {
       height: 100%;
     }
     p {
-      margin-top: 1.6rem;
+      margin-top: 0.8rem;
       color: $grayscale02;
+      @include body3(400);
     }
     .btn-area {
       margin-bottom: 1.6rem;
+      [class^="btn"] {
+        min-height: 4rem;
+      }
     }
   }
 
@@ -5504,12 +5561,13 @@ select {
       flex-direction: column;
       gap: 0.8rem;
       li {
-        padding: 1.1rem 5.2rem 1.1rem 1.6rem;
+        padding-right: 4.6rem;
+        @include body3(400);
         .btn-delete-file {
           width: 1.8rem;
           height: 1.8rem;
-          background: url(../images/common/ico_delete.png) no-repeat center /
-            1.8rem auto;
+          top: 1rem;
+          background: url(../images/common/ico_delete.png) no-repeat center / 1.8rem auto;
         }
       }
     }
@@ -5540,12 +5598,17 @@ select {
           padding: 2.4rem 1.6rem;
           .list-num {
             > li {
-              @include body3();
+              @include body2();
               display: block;
               min-height: auto;
               .file-actions {
                 margin-top: 1.2rem;
               }
+            }
+          }
+          .file-actions {
+            .btn-line.xsmall {
+              @include body2(); //kp_2-2-3T-0
             }
           }
         }
@@ -5615,7 +5678,20 @@ select {
         }
         .btn {
           margin-top: 1.2rem;
+          &.secondary {
+            &.medium {
+              width: 100%;
+              height: 4.8rem;
+            }
+          }
         }
+      }
+    }
+    & + .search-result {
+      padding-bottom: 1.6rem;
+      text-align: left;
+      &.none {
+        text-align: center;
       }
     }
   }
@@ -5627,6 +5703,8 @@ select {
     margin-top: 1.6rem;
   }
   .list-note {
+    padding-top: 1.6rem;
+    @include body3(400);
     border-top: 0.1rem solid $grayscale-line03;
   }
 
@@ -5701,6 +5779,24 @@ select {
         }
       }
     }
+  }
+
+  /* list */
+  .list-bullet {
+    > li {
+      @include body2(400);
+    }
+  }
+
+  .list-num {
+    > li {
+      @include body2();
+    }
+  }
+
+  /* 약관 */
+  .line-box-vertical {
+    padding: 2.4rem 1.6rem;
   }
 }
 

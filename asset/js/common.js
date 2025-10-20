@@ -710,3 +710,35 @@ const langList = document.querySelector(".lang-list");
 langBtn.addEventListener("click", () => {
   langList.style.display = langList.style.display === "none" ? "block" : "none";
 });
+
+
+/* 테이블 최초 로딩 시 스와이프 안내 아이콘 표시 */
+function tblSwipeGuide(containerSelector = ".table-wrap.scroll", iconSelector = ".swipe-guide") {
+  const tableWrapper = document.querySelector(containerSelector);
+  const guide = tableWrapper ? tableWrapper.querySelector(iconSelector) : null;
+  if (!tableWrapper || !guide) return;
+
+  const hideGuide = () => {
+    guide.classList.add("fade-out");
+    guide.setAttribute("aria-hidden", "true");
+  };
+  guide.classList.remove("fade-out");
+  guide.setAttribute("aria-hidden", "false");
+
+  // 테이블 화면 진입 감지
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const timer = setTimeout(hideGuide, 2500);
+        const onScroll = () => {
+          hideGuide();
+          clearTimeout(timer);
+          tableWrapper.removeEventListener("scroll", onScroll);
+        };
+        tableWrapper.addEventListener("scroll", onScroll);
+        observer.disconnect();
+      }
+    });
+  }, { threshold: 0.2 });
+  observer.observe(tableWrapper);
+}

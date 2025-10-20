@@ -239,7 +239,7 @@
                               class="ipt-search" />
                           </div>
                           <button class="btn secondary medium">검색</button>
-                        </div> 
+                        </div>
                         -->
                       </div>
                       <!-- [dev] 검색결과 노출시 -->
@@ -251,6 +251,9 @@
                       </div>
                       <!-- // [dev] 검색결과 노출시 -->
                       <div class="table-wrap scroll">
+                        <div class="swipe-guide" aria-hidden="false">
+                          <p class="blind">테이블 스크롤 안내</p>
+                        </div>
                         <table class="table">
                           <caption>
                             임원현황 테이블
@@ -1332,5 +1335,10 @@
     </script>
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        tblSwipeGuide();
+      });
+    </script>
   </body>
 </html>
