@@ -106,7 +106,11 @@
       .wrap-txt-info {
         min-height: auto;
         .date {
-          margin-top: 2.4rem;
+          margin-top: 1rem;
+          @include body3(500);
+        }
+        .title-video {
+          @include body1(700);
         }
       }
     }
