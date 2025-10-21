@@ -729,6 +729,12 @@
       }
     }
   }
+  .modal {
+    .modal-cont {
+      width: 100%;
+    }
+  }
+
   /*인재채용*/
   .list-employment {
     li {
@@ -1855,6 +1861,52 @@
   .chart-box {
     canvas {
       min-width: 70rem;
+    }
+  }
+
+  /*홍보영상 팝업*/
+  .modal {
+    .modal-cont {
+      width: 100%;
+      padding: 8rem 0 3.7rem;
+      .pop-detail-head {
+        position: relative;
+        padding: 0 2rem;
+        .pop-detail-title {
+          .right {
+            position: absolute;
+            right: 2rem;
+            bottom: 0;
+            .ico-share {
+              width: 2.4rem;
+              height: 2.4rem;
+              background-size: 2.4rem auto;
+            }
+          }
+        }
+        .pop-detail-date {
+          .date {
+            margin-top: 1.75rem;
+            @include body3(400);
+          }
+        }
+        .pop-detail-title {
+          .title {
+            margin-right: 0;
+          }
+        }
+      }
+      .pop-detail-body {
+        .modal-scroll {
+          max-height: 36rem;
+        }
+        .pop-detail-pd {
+          padding: 0 2rem;
+        }
+        .videoSwiper.swiper {
+          padding-bottom: 2rem;
+        }
+      }
     }
   }
 }
