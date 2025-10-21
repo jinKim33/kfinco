@@ -954,6 +954,9 @@
   .gray-box {
     margin-top: 10rem;
   }
+  .wrap-agreement-acco {
+    margin-top: 10rem;
+  }
 }
 
 .box-line-regular {
@@ -967,7 +970,6 @@
     @include body1(500);
   }
 }
-
 
 @media (max-width: $tablet) {
   .gray-box02 {
