@@ -2669,7 +2669,6 @@ component
   }
   &.gray {
     > li {
-      @include body1();
       color: $grayscale05;
       & + li {
         margin-top: 0.8rem;
@@ -5789,6 +5788,8 @@ select {
   .list-bullet {
     > li {
       @include body2(400);
+    }
+    &.gray {
     }
   }
 
