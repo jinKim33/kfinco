@@ -87,6 +87,15 @@
   }
 }
 
+@media (width: 1024px) {
+  .tab-wrap.type02 {
+    gap: 12rem;
+    .tabs.tab-text {
+      min-width: 15rem;
+    }
+  }
+}
+
 @media (max-width: 1023px) {
   .main-visual {
     margin: min(5.56vw, 2rem);
@@ -301,14 +310,33 @@
         .main-banner {
           height: clamp(16.9rem, 47.78vw, 18rem);
           margin-top: clamp(5.5rem, 16.67vw, 8rem);
+          .banner-img {
+            min-width: 9rem;
+            max-width: 10rem;
+            right: 2.4rem;
+          }
           .banner-content {
-            padding: 3.8rem 3.2rem;
+            padding: 3rem 2.7rem;
+            height: 100%;
+            .banner-sub-txt {
+              @include body3(600);
+              & + .banner-text {
+                margin-top: clamp(1.2rem, 4.17vw, 1.3rem);
+              }
+            }
             .banner-title {
+              margin-top: 1rem;
               font-size: min(5vw, 1.9rem);
             }
             .banner-text {
+              margin-top: 1.6rem;
               font-size: min(8.6vw, 1.4rem);
               color: rgba($color: $white, $alpha: 0.6);
+              display: -webkit-box;
+              -webkit-line-clamp: 2; /* 2줄까지 표시 */
+              -webkit-box-orient: vertical;
+              overflow: hidden;
+              text-overflow: ellipsis;
             }
           }
         }
@@ -321,7 +349,7 @@
           padding: 0 0.8rem;
           align-content: center;
           height: 2.3rem;
-          width: 5rem;
+          width: auto;
           font-size: 1.2rem;
         }
         .swiper-indicator {
@@ -582,7 +610,33 @@
       }
     }
   }
+  /*조직소개*/
+  .list-organization {
+    .ico-organization {
+      width: 4rem;
+      height: 4rem;
+    }
+    .item-organization {
+      padding: 2rem 2.5rem;
+      min-height: 20rem;
 
+      .title {
+        @include label(700);
+        .title-sm {
+          @include body2(500);
+        }
+      }
+    }
+  }
+  .tab-wrap.type02 {
+    gap: 5rem;
+    .tabs.tab-text {
+      min-width: 11rem;
+      .tab {
+        @include sub-title02(700);
+      }
+    }
+  }
   /*공통*/
   .box-rough-line {
     padding: 3.2rem 2rem;
@@ -1218,7 +1272,26 @@
       }
     }
   }
+  .business {
+    .section-sub02 {
+      .section-inner {
+        margin-top: 3rem;
+      }
+    }
+  }
   .ci {
+    .ci-box {
+      flex-direction: column;
+      .title {
+        margin-bottom: 1.6rem;
+      }
+      .ci-box-cont {
+        width: 100%;
+        .pc-only {
+          display: none;
+        }
+      }
+    }
     .box-title {
       .column-left {
         .desc {
@@ -1227,6 +1300,36 @@
       }
     }
   }
+
+  .headquarters {
+    padding-bottom: 6rem;
+    .page-sub-title {
+      & + .page-sub-title02 {
+        margin-top: 1.2rem;
+      }
+    }
+    .page-sub-title02 {
+      .title {
+        @include body2(400);
+      }
+    }
+    ul {
+      margin: 4rem 0;
+      li {
+        dl {
+          dt {
+            width: 20%;
+            margin-right: 4rem;
+            @include body2(500);
+          }
+          dd {
+            @include body2(500);
+          }
+        }
+      }
+    }
+  }
+
   /*조직소개*/
   .list-organization {
     flex-wrap: wrap;
