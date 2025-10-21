@@ -252,120 +252,120 @@
 }
 
 /* 의사결정기구 */
-.decision-making-chart {
-  position: relative;
-  max-width: 124rem;
-  height: 72rem;
-  @include label(700);
-  &::before {
-    content: '';
-    position: absolute;
-    top: 8.2rem;
-    left: 10.7rem;
-    display: block;
-    width: 102.6rem;
-    height: 56rem;
-    background: url(../images/sub/@decision_chart_line.png) no-repeat center /
-      cover;
-  }
-  .level1 {
-    width: 100%;
-    .item-level1 {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      &:nth-child(2) {
-        margin-left: 25.6rem;
-      }
-      .node {
-        &.highlight {
-          background-color: $primary;
-          color: $white;
-        }
-      }
-      > .node {
-        & + .node {
-          margin-top: 4rem;
-        }
-      }
-      &.seperate {
-        position: absolute;
-        &:has(.highlight) {
-          top: 0;
-          right: 0;
-        }
-        &:has(.border) {
-          top: 18rem;
-          left: 0;
-        }
-      }
-    }
-    .level2 {
-      position: absolute;
-      right: 0;
-      top: 12rem;
-      .item-level2 {
-        & + .item-level2 {
-          margin-top: 6rem;
-        }
-        .item-level5 {
-          margin-top: 16rem;
-        }
-      }
-    }
+// .decision-making-chart {
+//   position: relative;
+//   max-width: 124rem;
+//   height: 72rem;
+//   @include label(700);
+//   &::before {
+//     content: '';
+//     position: absolute;
+//     top: 8.2rem;
+//     left: 10.7rem;
+//     display: block;
+//     width: 102.6rem;
+//     height: 56rem;
+//     background: url(../images/sub/@decision_chart_line.png) no-repeat center /
+//       cover;
+//   }
+//   .level1 {
+//     width: 100%;
+//     .item-level1 {
+//       position: relative;
+//       display: flex;
+//       flex-direction: column;
+//       &:nth-child(2) {
+//         margin-left: 25.6rem;
+//       }
+//       .node {
+//         &.highlight {
+//           background-color: $primary;
+//           color: $white;
+//         }
+//       }
+//       > .node {
+//         & + .node {
+//           margin-top: 4rem;
+//         }
+//       }
+//       &.seperate {
+//         position: absolute;
+//         &:has(.highlight) {
+//           top: 0;
+//           right: 0;
+//         }
+//         &:has(.border) {
+//           top: 18rem;
+//           left: 0;
+//         }
+//       }
+//     }
+//     .level2 {
+//       position: absolute;
+//       right: 0;
+//       top: 12rem;
+//       .item-level2 {
+//         & + .item-level2 {
+//           margin-top: 6rem;
+//         }
+//         .item-level5 {
+//           margin-top: 16rem;
+//         }
+//       }
+//     }
 
-    .level3 {
-      .item-level3 {
-        &.node {
-        }
-      }
-    }
-    .level4 {
-      display: flex;
-      position: absolute;
-      top: 40rem;
-      left: -25.6rem;
-      gap: 4rem;
-      .item-level4 {
-        margin-top: auto;
-        &.node {
-          border: 0.2rem solid #aaa9bc;
-          background-color: #f6f6f6;
-          color: $black;
-          & + .node {
-            margin-top: 1.6rem;
-          }
-        }
-        &:first-child {
-          .item-level5 {
-            margin-top: 6.4rem;
-          }
-        }
-      }
-    }
+//     .level3 {
+//       .item-level3 {
+//         &.node {
+//         }
+//       }
+//     }
+//     .level4 {
+//       display: flex;
+//       position: absolute;
+//       top: 40rem;
+//       left: -25.6rem;
+//       gap: 4rem;
+//       .item-level4 {
+//         margin-top: auto;
+//         &.node {
+//           border: 0.2rem solid #aaa9bc;
+//           background-color: #f6f6f6;
+//           color: $black;
+//           & + .node {
+//             margin-top: 1.6rem;
+//           }
+//         }
+//         &:first-child {
+//           .item-level5 {
+//             margin-top: 6.4rem;
+//           }
+//         }
+//       }
+//     }
 
-    .item-level5 {
-      &.node {
-        border: 0.1rem solid $grayscale-line04;
-      }
-    }
-    .node {
-      background-color: $white;
-      width: 21.6rem;
-      height: 8rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 10rem;
-      color: $black;
-      &.border {
-        background-color: $white;
-        border: 0.2rem solid $primary;
-        color: $primary;
-      }
-    }
-  }
-}
+//     .item-level5 {
+//       &.node {
+//         border: 0.1rem solid $grayscale-line04;
+//       }
+//     }
+//     .node {
+//       background-color: $white;
+//       width: 21.6rem;
+//       height: 8rem;
+//       display: flex;
+//       align-items: center;
+//       justify-content: center;
+//       border-radius: 10rem;
+//       color: $black;
+//       &.border {
+//         background-color: $white;
+//         border: 0.2rem solid $primary;
+//         color: $primary;
+//       }
+//     }
+//   }
+// }
 
 .wrap-business-performance {
   padding-top: 10rem;

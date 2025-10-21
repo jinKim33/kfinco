@@ -983,52 +983,6 @@
         }
       }
     }
-    .list-fund-manage {
-      flex-direction: column;
-      border-bottom: none;
-      li {
-        display: flex;
-        align-items: flex-start;
-        justify-content: space-between;
-        gap: 2.4rem;
-        padding: 3.2rem 2.4rem;
-        &:not(:last-child) {
-          border-right: none;
-        }
-        border-bottom: 0.1rem solid $grayscale-line04;
-        .wrap-txt {
-          flex: 1 1 auto;
-        }
-        .ico-fund {
-          flex-shrink: 0;
-          width: 4rem;
-          height: 4rem;
-        }
-        .tit {
-          @include body1(700);
-          margin-top: 0;
-        }
-        .desc {
-          @include body2(400);
-          margin-top: 0.8rem;
-        }
-      }
-    }
-    .wrap-decision-making {
-      flex-wrap: wrap;
-      gap: 1rem;
-      .box-blue {
-        flex: 44rem 1 1;
-        padding: 3.2rem 2.4rem;
-        .tit {
-          @include body2(700);
-        }
-        .desc {
-          @include body2(400);
-          margin-top: 0.8rem;
-        }
-      }
-    }
   }
   .step {
     &.type02,
@@ -1047,6 +1001,52 @@
   .guarantee {
     &.pc-only {
       display: none;
+    }
+  }
+  .list-fund-manage {
+    flex-direction: column;
+    border-bottom: none;
+    li {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 2.4rem;
+      padding: 3.2rem 2.4rem;
+      &:not(:last-child) {
+        border-right: none;
+      }
+      border-bottom: 0.1rem solid $grayscale-line04;
+      .wrap-txt {
+        flex: 1 1 auto;
+      }
+      .ico-fund {
+        flex-shrink: 0;
+        width: 4rem;
+        height: 4rem;
+      }
+      .tit {
+        @include body1(700);
+        margin-top: 0;
+      }
+      .desc {
+        @include body2(400);
+        margin-top: 0.8rem;
+      }
+    }
+  }
+  .wrap-decision-making {
+    flex-wrap: wrap;
+    gap: 1rem;
+    .box-blue {
+      flex: 44rem 1 1;
+      padding: 3.2rem 2.4rem;
+      .tit {
+        @include body2(700);
+      }
+      .desc {
+        @include body2(400);
+        margin-top: 0.8rem;
+      }
     }
   }
 }
