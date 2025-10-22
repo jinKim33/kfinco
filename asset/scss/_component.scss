@@ -2085,6 +2085,9 @@ component
         line-height: 1.5;
         text-align: center;
       }
+      .pop-txt-info {
+        padding-top: 0.8rem;
+      }
       .btn-area {
         margin-top: 4rem;
         text-align: center;
@@ -2487,6 +2490,10 @@ component
     .pop-txt {
       @include body1();
       line-height: 1.6;
+    }
+    .pop-txt-info {
+      @include sub-title02();
+      line-height: 1.4;
     }
     .txt-gray {
       color: $secondary01;
@@ -4186,6 +4193,15 @@ select {
         margin: 6rem 0;
       }
     }
+  }
+}
+
+.qr-area {
+  margin-top: 3.2rem;
+  display: flex;
+  justify-content: center;
+  .qr-code {
+    width: 20rem;
   }
 }
 
