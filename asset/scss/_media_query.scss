@@ -1324,15 +1324,7 @@
       }
     }
   }
-  .box-rough-line {
-    &.flex {
-      .img-area {
-        aspect-ratio: 280 / 240;
-        img {
-        }
-      }
-    }
-  }
+
   /*본지점 안내*/
   .print {
     .table-wrap {
@@ -2085,6 +2077,18 @@
         .desc {
           color: $black;
         }
+      }
+    }
+  }
+  .box-rough-line {
+    padding: 3.2rem 2rem;
+    &.flex {
+      flex-direction: column;
+      gap: 2.4rem;
+      .img-area {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 280/120;
       }
     }
   }

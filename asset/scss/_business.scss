@@ -423,23 +423,23 @@
   }
 }
 
-// .step02 {
-//   .list-step {
-//     display: flex;
-//     align-items: center;
+.step02 {
+  .list-step {
+    display: flex;
+    align-items: center;
 
-//     .step-item {
-//       width: 18rem;
-//       height: 18rem;
-//       border-radius: 50%;
+    .step-item {
+      width: 18rem;
+      height: 18rem;
+      border-radius: 50%;
 
-//       .step-num {
-//         color: $primary;
-//         @include label(700);
-//       }
-//     }
-//   }
-// }
+      .step-num {
+        color: $primary;
+        @include label(700);
+      }
+    }
+  }
+}
 
 /*출자 계산*/
 .calculater {
@@ -980,4 +980,34 @@
       @include body3(400);
     }
   }
+  .wrap-capital {
+    .wrap-agreement-acco {
+      margin-top: 4rem;
+    }
+  }
+  .step {
+    &.type02,
+    &.type02.big {
+      .list-step {
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 1.6rem 0;
+        gap: 2rem;
+        .step-item {
+          width: calc((100% / 3) - 6.4rem);
+          height: auto;
+          aspect-ratio: 1 / 1;
+          &::after {
+            display: none;
+          }
+          .step-num {
+            margin-top: 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: $mobile) {
 }

@@ -720,8 +720,6 @@ component
     margin-top: 6rem;
   }
 
-
-
   .title {
     @include page-sub-title01();
   }
@@ -755,6 +753,10 @@ component
   }
   &:has(.desc) + * {
     margin-top: 10rem;
+  }
+  &:has(.desc) + .gray-box,
+  &:has(.desc) + .list-num {
+    margin-top: 3.2rem;
   }
 
   & + .list-num-circle {
@@ -4239,7 +4241,7 @@ select {
         justify-content: center;
         align-items: center;
         flex-direction: row;
-        width: 20%;
+        width: 25%;
         font-size: 1rem;
         a {
           color: $grayscale08;
@@ -5979,6 +5981,43 @@ select {
       }
       .percentage {
         @include title(700);
+      }
+    }
+  }
+
+  /*지도선택*/
+  .popup-box {
+    .popup-body {
+      .map-list {
+        margin-top: 1.6rem;
+        .map-item {
+          padding: 2rem 0 2rem 0;
+          img {
+            width: 3.4rem;
+            height: 3.4rem;
+          }
+          .map-item-txt {
+            margin-left: 1.2rem;
+            @include body2(500);
+          }
+        }
+      }
+    }
+  }
+  /*step*/
+  .step.type02 {
+    &,
+    &.big {
+      padding: 1.6rem;
+      .list-step {
+        flex-wrap: wrap;
+        gap: 2.4rem;
+        .step-item {
+          width: calc(50% - 1.2rem);
+          .step-num {
+            margin-top: 0;
+          }
+        }
       }
     }
   }

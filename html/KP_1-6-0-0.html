@@ -782,9 +782,6 @@
             >발급사실/<br />진행현황</a
           >
         </li>
-        <li>
-          <a href="javascript:void(0);" class="quick-link">원격지원</a>
-        </li>
       </ul>
     </nav>
     <!-- top 메뉴 -->
@@ -1040,17 +1037,17 @@
     </div>
     <!-- 팝업  영역 END -->
     <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const btns = document.querySelectorAll(".map-search");
+      document.addEventListener('DOMContentLoaded', function () {
+        const btns = document.querySelectorAll('.map-search');
 
         btns.forEach(function (btn) {
-          btn.addEventListener("click", function () {
-            const popupBody = document.querySelector(".popup_container");
-            const popup = document.getElementById("layer_popup_02");
+          btn.addEventListener('click', function () {
+            const popupBody = document.querySelector('.popup_container');
+            const popup = document.getElementById('layer_popup_02');
 
             if (popup) {
-              popup.style.display = "block"; // show()
-              const closeBtn = popupBody.querySelector(".modal_off");
+              popup.style.display = 'block'; // show()
+              const closeBtn = popupBody.querySelector('.modal_off');
               if (closeBtn) {
                 closeBtn.focus(); // 포커스 이동
               }
@@ -1058,14 +1055,14 @@
           });
         });
       });
-      const buttons = document.getElementsByClassName("openBtn");
+      const buttons = document.getElementsByClassName('openBtn');
 
       for (let i = 0; i < buttons.length; i++) {
-        buttons[i].addEventListener("click", function () {
+        buttons[i].addEventListener('click', function () {
           window.open(
-            "KP_1-6F-2P-0.html",
-            "popupWindow",
-            "width=1500,height=900,top=100,left=0,scrollbars=yes,resizable=yes"
+            'KP_1-6F-2P-0.html',
+            'popupWindow',
+            'width=1500,height=900,top=100,left=0,scrollbars=yes,resizable=yes'
           );
         });
       }

@@ -50,7 +50,7 @@
         position: absolute;
         right: 6rem;
         bottom: 4rem;
-        content: "";
+        content: '';
         display: block;
         width: 6rem;
         height: 6rem;
@@ -59,16 +59,16 @@
         background-size: 6rem auto;
       }
       &.goal-01::after {
-        background-image: url("../images/sub/ico_coop_goal01.svg");
+        background-image: url('../images/sub/ico_coop_goal01.svg');
       }
       &.goal-02::after {
-        background-image: url("../images/sub/ico_coop_goal02.svg");
+        background-image: url('../images/sub/ico_coop_goal02.svg');
       }
       &.goal-03::after {
-        background-image: url("../images/sub/ico_coop_goal03.svg");
+        background-image: url('../images/sub/ico_coop_goal03.svg');
       }
       &.goal-04::after {
-        background-image: url("../images/sub/ico_coop_goal04.svg");
+        background-image: url('../images/sub/ico_coop_goal04.svg');
       }
       p {
         @include sub-title02(500);
@@ -108,7 +108,7 @@
           padding-left: 2rem;
           &::after {
             position: absolute;
-            content: "";
+            content: '';
             display: block;
             background-color: $white;
             width: 0.4rem;
@@ -184,13 +184,16 @@
         width: calc(50% - 2rem);
       }
     }
+    .ci-img-mo {
+      display: none;
+    }
   }
 }
 
 .headquarters {
   position: relative;
   background: linear-gradient(70deg, rgba(0, 69, 166, 0.4)),
-    url("../images/sub/@img-headquarters-bottom.png") no-repeat center / cover;
+    url('../images/sub/@img-headquarters-bottom.png') no-repeat center / cover;
   padding-bottom: 22rem;
   //  &:after{
   //   position: absolute;
@@ -369,7 +372,7 @@
         display: block;
         padding-left: 2rem;
         &::after {
-          content: "";
+          content: '';
           position: absolute;
           display: block;
           left: 1rem;
@@ -390,7 +393,7 @@
       @include body1(400);
     }
     &::after {
-      content: "";
+      content: '';
       position: absolute;
       top: 0;
       left: 0;
@@ -564,7 +567,7 @@
   margin: 6rem auto 0;
 
   &::before {
-    content: "";
+    content: '';
     position: absolute;
     top: 14rem;
     left: 50%;
