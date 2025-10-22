@@ -1,3 +1,35 @@
+/*공통*/
+
+.modal {
+  .modal-cont {
+    padding: 9.2rem 0 3.7rem;
+    .pop-detail-head {
+      padding: 0 4rem;
+    }
+    .pop-detail-body {
+      .videoSwiper.swiper {
+        margin-top: 0;
+        .swiper-button-next {
+          position: fixed;
+          right: 4rem;
+        }
+        .swiper-button-prev {
+          position: fixed;
+          left: 4rem;
+        }
+      }
+      .modal-scroll {
+        overflow-y: auto;
+        overflow-x: hidden;
+        max-height: 56rem;
+      }
+      .pop-detail-pd {
+        margin-top: 4rem;
+        padding: 0 4rem;
+      }
+    }
+  }
+}
 /*개인정보처리방침 v6.1*/
 .terms {
   .page-title {

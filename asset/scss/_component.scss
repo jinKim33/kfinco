@@ -2669,7 +2669,6 @@ component
   }
   &.gray {
     > li {
-      @include body1();
       color: $grayscale05;
       & + li {
         margin-top: 0.8rem;
@@ -4361,7 +4360,8 @@ select {
       transform: translateX(-50%);
       width: 80px;
       height: 80px;
-      background: url("../images/sub/ico-swipe.svg") no-repeat center center / 80px 80px;
+      background: url("../images/sub/ico-swipe.svg") no-repeat center center /
+        80px 80px;
       pointer-events: none;
       transition: opacity 0.4s ease, visibility 0.4s ease;
       opacity: 1;
@@ -5134,7 +5134,7 @@ select {
     &.justify-center {
       [class^="btn"] {
         flex-grow: 1;
-        min-height: 4.8rem
+        min-height: 4.8rem;
       }
     }
   }
@@ -5205,7 +5205,9 @@ select {
     &.small {
       @include button-xsmall();
       gap: 0.8rem;
-      &.download, &.preview, &.go-direct {
+      &.download,
+      &.preview,
+      &.go-direct {
         @include body3();
       }
       &.download {
@@ -5568,7 +5570,8 @@ select {
           width: 1.8rem;
           height: 1.8rem;
           top: 1rem;
-          background: url(../images/common/ico_delete.png) no-repeat center / 1.8rem auto;
+          background: url(../images/common/ico_delete.png) no-repeat center /
+            1.8rem auto;
         }
       }
     }
@@ -5787,6 +5790,8 @@ select {
     > li {
       @include body2(400);
     }
+    &.gray {
+    }
   }
 
   .list-num {
@@ -5879,6 +5884,23 @@ select {
           }
         }
       }
+    }
+  }
+
+  .wrap-visual-sub {
+    width: 100%;
+    &.small {
+      .visual-sub-bg {
+        width: inherit;
+        height: inherit;
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+      height: 18rem;
+      margin-top: 4rem;
     }
   }
 }

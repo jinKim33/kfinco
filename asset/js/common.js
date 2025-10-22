@@ -618,41 +618,90 @@ const defaultSwiper02 = function () {
 //   // },
 // });
 
+// function subVisual() {
+//   gsap.registerPlugin(ScrollTrigger);
+//   const subVisual = document.querySelector(".wrap-visual-sub:not(.small)");
+//   const subVisualPin = document.querySelector(".visual-pin");
+
+//   if (!subVisual) return;
+
+//   const subVisualTL = gsap.timeline({
+//     scrollTrigger: {
+//       trigger: subVisualPin,
+//       start: "top top",
+//       end: "+=1000",
+//       toggleActions: "play none none none",
+//       // markers: true,
+//       scrub: true,
+//       pin: true,
+//       invalidateOnRefresh: true,
+//     },
+//   });
+
+//   subVisualTL
+//     .to(subVisual, {
+//       // width: "100%",
+//       height: "100vh",
+//       width: () => window.innerWidth,
+
+//       borderRadius: 0,
+//       ease: "power2.out",
+//     })
+//     .to(
+//       ".visual-sub-bg .overlay",
+//       {
+//         opacity: 1,
+//       },
+//       "<"
+//     )
+//     .to(".visual-sub-txt", { top: "50%", opacity: 1 });
+// }
+
 function subVisual() {
   gsap.registerPlugin(ScrollTrigger);
+
   const subVisual = document.querySelector(".wrap-visual-sub:not(.small)");
   const subVisualPin = document.querySelector(".visual-pin");
 
-  if (!subVisual) return;
+  if (!subVisual || !subVisualPin) return;
 
   const subVisualTL = gsap.timeline({
     scrollTrigger: {
       trigger: subVisualPin,
       start: "top top",
       end: "+=1000",
-      toggleActions: "play none none none",
-      // markers: true,
       scrub: true,
       pin: true,
+      invalidateOnRefresh: true,
     },
   });
 
-  subVisualTL
-    .to(subVisual, {
-      width: "100%",
-      height: "100vh",
-      borderRadius: 0,
+  subVisualTL.fromTo(
+    subVisual,
+    {
+      width: () => `calc(100% - 52rem)`,
       ease: "power2.out",
-    })
-    .to(
-      ".visual-sub-bg .overlay",
-      {
-        opacity: 1,
-      },
-      "<"
-    )
-    .to(".visual-sub-txt", { top: "50%", opacity: 1 });
+    },
+    {
+      height: "100dvh",
+      width: () => window.innerWidth,
+      borderRadius: 0,
+    }
+  );
+
+  subVisualTL.to(".visual-sub-bg .overlay", { opacity: 1 }, "<");
+
+  subVisualTL.fromTo(
+    ".visual-sub-txt",
+    { top: "60%", opacity: 0 },
+    { top: "50%", opacity: 1 }
+  );
+
+  window.addEventListener("resize", () => {
+    ScrollTrigger.refresh();
+  });
 }
+
 const topBtn = document.querySelector(".btn-top");
 
 window.addEventListener("scroll", () => {
@@ -711,9 +760,11 @@ langBtn.addEventListener("click", () => {
   langList.style.display = langList.style.display === "none" ? "block" : "none";
 });
 
-
 /* 테이블 최초 로딩 시 스와이프 안내 아이콘 표시 */
-function tblSwipeGuide(containerSelector = ".table-wrap.scroll", iconSelector = ".swipe-guide") {
+function tblSwipeGuide(
+  containerSelector = ".table-wrap.scroll",
+  iconSelector = ".swipe-guide"
+) {
   const tableWrapper = document.querySelector(containerSelector);
   const guide = tableWrapper ? tableWrapper.querySelector(iconSelector) : null;
   if (!tableWrapper || !guide) return;
@@ -726,19 +777,22 @@ function tblSwipeGuide(containerSelector = ".table-wrap.scroll", iconSelector = 
   guide.setAttribute("aria-hidden", "false");
 
   // 테이블 화면 진입 감지
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const timer = setTimeout(hideGuide, 2500);
-        const onScroll = () => {
-          hideGuide();
-          clearTimeout(timer);
-          tableWrapper.removeEventListener("scroll", onScroll);
-        };
-        tableWrapper.addEventListener("scroll", onScroll);
-        observer.disconnect();
-      }
-    });
-  }, { threshold: 0.2 });
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const timer = setTimeout(hideGuide, 2500);
+          const onScroll = () => {
+            hideGuide();
+            clearTimeout(timer);
+            tableWrapper.removeEventListener("scroll", onScroll);
+          };
+          tableWrapper.addEventListener("scroll", onScroll);
+          observer.disconnect();
+        }
+      });
+    },
+    { threshold: 0.2 }
+  );
   observer.observe(tableWrapper);
 }
