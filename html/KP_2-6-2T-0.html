@@ -98,6 +98,13 @@
                   </div>
                 </div>
               </div>
+
+              <div class="wrap-visual-mo">
+                <figure class="img-visual">
+                  <img src="../asset/images/sub/@img_sub_visual05.png" alt="" />
+                </figure>
+              </div>
+
               <div class="section-sub02 pb0">
                 <div class="section-inner">
                   <div class="page-sub-title">
@@ -778,11 +785,11 @@
     <script src="../asset/js/common.js"></script>
 
     <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        const tabs = document.querySelectorAll('.tab');
+      document.addEventListener("DOMContentLoaded", function () {
+        const tabs = document.querySelectorAll(".tab");
 
         tabs.forEach((tab) => {
-          tab.addEventListener('click', () => {
+          tab.addEventListener("click", () => {
             const url = tab.dataset.url;
             if (url) {
               // 실제 페이지 이동
@@ -792,7 +799,7 @@
         });
 
         // 썸네일 Swiper
-        const thumbsSwiper = new Swiper('.thumbs', {
+        const thumbsSwiper = new Swiper(".thumbs", {
           spaceBetween: 10,
           slidesPerView: 8,
           freeMode: true,
@@ -800,37 +807,37 @@
         });
 
         // 메인 Swiper
-        const mainSwiper = new Swiper('.mainSwiper', {
+        const mainSwiper = new Swiper(".mainSwiper", {
           spaceBetween: 10,
           navigation: {
-            nextEl: '.swiper-button-next',
-            prevEl: '.swiper-button-prev',
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
           },
           thumbs: {
             swiper: thumbsSwiper,
           },
         });
 
-        const swiper = new Swiper('.swiper-coronation', {
+        const swiper = new Swiper(".swiper-coronation", {
           slidesPerView: 3,
           spaceBetween: 16,
           pagination: {
-            el: '.swiper-pagination',
-            type: 'progressbar',
+            el: ".swiper-pagination",
+            type: "progressbar",
           },
         });
 
         // 모달 열기
-        document.querySelectorAll('.open-modal').forEach((el, index) => {
-          el.addEventListener('click', () => {
-            document.getElementById('modal').classList.add('active');
+        document.querySelectorAll(".open-modal").forEach((el, index) => {
+          el.addEventListener("click", () => {
+            document.getElementById("modal").classList.add("active");
             mainSwiper.slideTo(index, 0); // 해당 인덱스로 이동
           });
         });
 
         // 모달 닫기
-        document.querySelector('.close-btn').addEventListener('click', () => {
-          document.getElementById('modal').classList.remove('active');
+        document.querySelector(".close-btn").addEventListener("click", () => {
+          document.getElementById("modal").classList.remove("active");
         });
       });
     </script>

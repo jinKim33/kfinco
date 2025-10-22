@@ -90,6 +90,13 @@
                   </div>
                 </div>
               </div>
+
+              <div class="wrap-visual-mo">
+                <figure class="img-visual">
+                  <img src="../asset/images/sub/@img_Investment.jpg" alt="" />
+                </figure>
+              </div>
+
               <div class="anc-wrap">
                 <div class="anc-inner">
                   <div class="anc-box" id="">
@@ -1700,34 +1707,34 @@
       const vueData = {
         debug: false,
         subscription: {
-          businessSelect: '',
+          businessSelect: "",
           businessTypeList: [
             {
-              code: '0',
-              name: '지반포장 외',
+              code: "0",
+              name: "지반포장 외",
             },
             {
-              code: '1',
-              name: '철도, 강구조',
+              code: "1",
+              name: "철도, 강구조",
             },
             /*{
               code: '2',
               name: '시설물',
             },*/
             {
-              code: '3',
-              name: '가스난방',
+              code: "3",
+              name: "가스난방",
             },
           ],
-          corporationSelect: '',
+          corporationSelect: "",
           corporationList: [],
-          ratingSelect: '',
+          ratingSelect: "",
           ratingList: [],
           resultMap: new Map(),
           resultSelect: {
-            needCount: '',
-            eachPrice: '',
-            deposit: '',
+            needCount: "",
+            eachPrice: "",
+            deposit: "",
           },
         },
         resultList: [],
@@ -1750,10 +1757,10 @@
         methods: {
           addCommas(value) {
             if (!value) {
-              return '';
+              return "";
             }
 
-            return parseFloat(value).toLocaleString('en-US', {
+            return parseFloat(value).toLocaleString("en-US", {
               minimumFractionDigits: 0,
               maximumFractionDigits: 0,
             });
@@ -1761,65 +1768,65 @@
           makeResult: function () {
             const $this = this;
 
-            $this.subscription.resultMap.set('0217', {
+            $this.subscription.resultMap.set("0217", {
               //지반포장, 공통, CC
               needCount: 43,
-              eachPrice: '951,294',
+              eachPrice: "951,294",
               deposit: 40905642,
             });
-            $this.subscription.resultMap.set('0218', {
+            $this.subscription.resultMap.set("0218", {
               //지반포장, 공통, C
               needCount: 53,
-              eachPrice: '951,294',
+              eachPrice: "951,294",
               deposit: 50419582,
             });
-            $this.subscription.resultMap.set('1017', {
+            $this.subscription.resultMap.set("1017", {
               //철도, 개인, CC
               needCount: 85,
-              eachPrice: '951,294',
+              eachPrice: "951,294",
               deposit: 80859990,
             });
-            $this.subscription.resultMap.set('1018', {
+            $this.subscription.resultMap.set("1018", {
               //철도, 개인, C
               needCount: 106,
-              eachPrice: '951,294',
+              eachPrice: "951,294",
               deposit: 100837164,
             });
-            $this.subscription.resultMap.set('1117', {
+            $this.subscription.resultMap.set("1117", {
               //철도, 법인, CC
               needCount: 43,
-              eachPrice: '951,294',
+              eachPrice: "951,294",
               deposit: 40905642,
             });
-            $this.subscription.resultMap.set('1118', {
+            $this.subscription.resultMap.set("1118", {
               //철도, 법인, C
               needCount: 53,
-              eachPrice: '951,294',
+              eachPrice: "951,294",
               deposit: 50419582,
             });
-            $this.subscription.resultMap.set('2217', {
+            $this.subscription.resultMap.set("2217", {
               //시설물, 공통, CC
               needCount: 64,
-              eachPrice: '951,294',
+              eachPrice: "951,294",
               deposit: 60882816,
             });
-            $this.subscription.resultMap.set('2218', {
+            $this.subscription.resultMap.set("2218", {
               //시설물, 공통, C
               needCount: 79,
-              eachPrice: '951,294',
+              eachPrice: "951,294",
               deposit: 75152226,
             });
-            $this.subscription.resultMap.set('3299', {
+            $this.subscription.resultMap.set("3299", {
               //가스난방, 공통, -
               needCount: 43,
-              eachPrice: '951,294',
+              eachPrice: "951,294",
               deposit: 40905642,
             });
           },
           resetBusinessType: function () {
             const $this = this;
 
-            $this.subscription.businessSelect = '';
+            $this.subscription.businessSelect = "";
 
             $this.resetCorporation();
           },
@@ -1832,40 +1839,40 @@
               return;
             }
 
-            if ($this.subscription.businessSelect.code == '0') {
+            if ($this.subscription.businessSelect.code == "0") {
               //지반포장 외
               $this.subscription.corporationList = [
                 {
-                  code: '2',
-                  name: '법인/개인',
+                  code: "2",
+                  name: "법인/개인",
                 },
               ];
-            } else if ($this.subscription.businessSelect.code == '1') {
+            } else if ($this.subscription.businessSelect.code == "1") {
               //철도, 강구조
               $this.subscription.corporationList = [
                 {
-                  code: '0',
-                  name: '개인',
+                  code: "0",
+                  name: "개인",
                 },
                 {
-                  code: '1',
-                  name: '법인',
+                  code: "1",
+                  name: "법인",
                 },
               ];
-            } else if ($this.subscription.businessSelect.code == '2') {
+            } else if ($this.subscription.businessSelect.code == "2") {
               //시설물
               $this.subscription.corporationList = [
                 {
-                  code: '2',
-                  name: '법인/개인',
+                  code: "2",
+                  name: "법인/개인",
                 },
               ];
-            } else if ($this.subscription.businessSelect.code == '3') {
+            } else if ($this.subscription.businessSelect.code == "3") {
               //가스난방
               $this.subscription.corporationList = [
                 {
-                  code: '2',
-                  name: '법인/개인',
+                  code: "2",
+                  name: "법인/개인",
                 },
               ];
             }
@@ -1875,14 +1882,14 @@
                 $this.subscription.corporationList[0];
               //한개 밖에 없는것은 자동 선택
               this.$nextTick(function () {
-                this.$refs.corporationSelect.dispatchEvent(new Event('change'));
+                this.$refs.corporationSelect.dispatchEvent(new Event("change"));
               });
             }
           },
           resetCorporation: function () {
             const $this = this;
 
-            $this.subscription.corporationSelect = '';
+            $this.subscription.corporationSelect = "";
             $this.subscription.corporationList = [];
             $this.resetRating();
           },
@@ -1891,65 +1898,65 @@
 
             $this.resetRating();
 
-            if ($this.subscription.businessSelect.code == '0') {
+            if ($this.subscription.businessSelect.code == "0") {
               //지반포장 외
-              if ($this.subscription.corporationSelect.code == '2') {
+              if ($this.subscription.corporationSelect.code == "2") {
                 $this.subscription.ratingList = [
                   {
-                    code: '17',
-                    name: 'CC 이상',
+                    code: "17",
+                    name: "CC 이상",
                   },
                   {
-                    code: '18',
-                    name: 'C',
+                    code: "18",
+                    name: "C",
                   },
                 ];
               }
-            } else if ($this.subscription.businessSelect.code == '1') {
+            } else if ($this.subscription.businessSelect.code == "1") {
               //철도, 강구조
-              if ($this.subscription.corporationSelect.code == '0') {
+              if ($this.subscription.corporationSelect.code == "0") {
                 //개인
                 $this.subscription.ratingList = [
                   {
-                    code: '17',
-                    name: 'CC 이상',
+                    code: "17",
+                    name: "CC 이상",
                   },
                   {
-                    code: '18',
-                    name: 'C',
+                    code: "18",
+                    name: "C",
                   },
                 ];
-              } else if ($this.subscription.corporationSelect.code == '1') {
+              } else if ($this.subscription.corporationSelect.code == "1") {
                 //법인
                 $this.subscription.ratingList = [
                   {
-                    code: '17',
-                    name: 'CC 이상',
+                    code: "17",
+                    name: "CC 이상",
                   },
                   {
-                    code: '18',
-                    name: 'C',
+                    code: "18",
+                    name: "C",
                   },
                 ];
               }
-            } else if ($this.subscription.businessSelect.code == '2') {
+            } else if ($this.subscription.businessSelect.code == "2") {
               //시설물
               $this.subscription.ratingList = [
                 {
-                  code: '17',
-                  name: 'CC 이상',
+                  code: "17",
+                  name: "CC 이상",
                 },
                 {
-                  code: '18',
-                  name: 'C',
+                  code: "18",
+                  name: "C",
                 },
               ];
-            } else if ($this.subscription.businessSelect.code == '3') {
+            } else if ($this.subscription.businessSelect.code == "3") {
               //가스난방
               $this.subscription.ratingList = [
                 {
-                  code: '99',
-                  name: '-',
+                  code: "99",
+                  name: "-",
                 },
               ];
             }
@@ -1960,14 +1967,14 @@
 
               //한개 밖에 없는것은 자동 선택
               this.$nextTick(function () {
-                this.$refs.ratingSelect.dispatchEvent(new Event('change'));
+                this.$refs.ratingSelect.dispatchEvent(new Event("change"));
               });
             }
           },
           resetRating: function () {
             const $this = this;
 
-            $this.subscription.ratingSelect = '';
+            $this.subscription.ratingSelect = "";
             $this.subscription.ratingList = [];
 
             $this.resetResult();
@@ -1987,9 +1994,9 @@
             const $this = this;
 
             $this.subscription.resultSelect = {
-              needCount: '',
-              eachPrice: '',
-              deposit: '',
+              needCount: "",
+              eachPrice: "",
+              deposit: "",
             };
           },
           stackAdd: function () {
@@ -2026,7 +2033,7 @@
             $this.evaluateSum();
           },
         },
-      }).mount('#app');
+      }).mount("#app");
     </script>
   </body>
 </html>

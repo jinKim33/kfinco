@@ -90,6 +90,15 @@
                   </div>
                 </div>
               </div>
+
+              <div class="wrap-visual-mo">
+                <figure class="img-visual">
+                  <img
+                    src="../asset/images/sub/@img_sub_visual_group.jpg"
+                    alt="" />
+                </figure>
+              </div>
+
               <div class="anc-wrap">
                 <div class="anc-inner">
                   <div class="anc-box" id="">
@@ -560,6 +569,13 @@
                   </div>
                 </div>
               </div>
+
+              <div class="wrap-visual-mo">
+                <figure class="img-visual">
+                  <img src="../asset/images/sub/sub_visual10.jpg" alt="" />
+                </figure>
+              </div>
+
               <div
                 class="img-box"
                 style="
@@ -735,11 +751,11 @@
     <script>
       // 2025.10.13 [임시]스크롤 휠 탭 test ->
       function tabWheel() {
-        const tabWraps = document.querySelectorAll('.tab-wrap.type02');
+        const tabWraps = document.querySelectorAll(".tab-wrap.type02");
 
         tabWraps.forEach((wrap) => {
-          const tabs = wrap.querySelectorAll('.tab');
-          const contents = wrap.querySelectorAll('.tab-content');
+          const tabs = wrap.querySelectorAll(".tab");
+          const contents = wrap.querySelectorAll(".tab-content");
 
           let currentIndex = 0;
           let isScrolling = false;
@@ -751,16 +767,16 @@
             currentIndex = idx;
 
             tabs.forEach((tab, i) => {
-              tab.classList.toggle('active', i === idx);
-              tab.setAttribute('aria-selected', i === idx);
+              tab.classList.toggle("active", i === idx);
+              tab.setAttribute("aria-selected", i === idx);
             });
 
             contents.forEach((c, i) => {
               if (i === idx) {
-                c.classList.add('active');
+                c.classList.add("active");
                 c.hidden = false;
               } else {
-                c.classList.remove('active');
+                c.classList.remove("active");
                 c.hidden = true;
               }
             });
@@ -773,7 +789,7 @@
 
           // 휠 이벤트
           wrap.addEventListener(
-            'wheel',
+            "wheel",
             (e) => {
               if (!lenis) return;
 
@@ -813,8 +829,8 @@
           );
 
           // wrap 들어오면 Lenis stop
-          wrap.addEventListener('mouseenter', () => lenis?.stop());
-          wrap.addEventListener('mouseleave', () => lenis?.start());
+          wrap.addEventListener("mouseenter", () => lenis?.stop());
+          wrap.addEventListener("mouseleave", () => lenis?.start());
 
           showTab(0);
         });

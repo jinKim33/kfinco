@@ -54,6 +54,13 @@
             </div>
           </div>
         </div>
+
+        <div class="wrap-visual-mo">
+          <figure class="img-visual">
+            <img src="../asset/images/sub/@img_sub_visual_coop.jpg" alt="" />
+          </figure>
+        </div>
+
         <div class="anc-wrap">
           <div class="anc-inner">
             <div class="anc-box" id="">
@@ -626,20 +633,20 @@
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
     <script>
-      document.addEventListener('DOMContentLoaded', function () {
+      document.addEventListener("DOMContentLoaded", function () {
         historyScroll();
 
         gsap.registerPlugin(ScrollTrigger);
         const tl02 = gsap.timeline({
           scrollTrigger: {
-            trigger: '.purpose',
-            start: 'top -10%',
-            toggleActions: 'play none none none',
+            trigger: ".purpose",
+            start: "top -10%",
+            toggleActions: "play none none none",
           },
         });
         tl02
-          .from('.purpose .box-title', { y: -200, duration: 0.5, opacity: 0 })
-          .from('.purpose .coop-service', {
+          .from(".purpose .box-title", { y: -200, duration: 0.5, opacity: 0 })
+          .from(".purpose .coop-service", {
             y: -50,
             duration: 0.7,
             opacity: 0,
@@ -648,18 +655,18 @@
         // notice 섹션
         const tl03 = gsap.timeline({
           scrollTrigger: {
-            trigger: '.bg-gray',
-            start: 'top 0%',
-            toggleActions: 'play none none none',
+            trigger: ".bg-gray",
+            start: "top 0%",
+            toggleActions: "play none none none",
           },
         });
         tl03
-          .from('.bg-gray .page-sub-title', {
+          .from(".bg-gray .page-sub-title", {
             y: -200,
             duration: 0.5,
             opacity: 0,
           })
-          .from('.bg-gray .coop-vision', {
+          .from(".bg-gray .coop-vision", {
             y: -50,
             duration: 0.7,
             opacity: 0,
@@ -667,54 +674,54 @@
 
         const tl04 = gsap.timeline({
           scrollTrigger: {
-            trigger: '.coop-goal',
-            start: 'top 0%',
-            toggleActions: 'play none none none',
+            trigger: ".coop-goal",
+            start: "top 0%",
+            toggleActions: "play none none none",
           },
         });
         tl04
-          .from('.coop-goal .page-sub-title02', {
+          .from(".coop-goal .page-sub-title02", {
             y: -200,
             duration: 0.5,
             opacity: 0,
           })
-          .from('.coop-goal ul', {
+          .from(".coop-goal ul", {
             y: -50,
             duration: 0.7,
             opacity: 0,
           });
         const tl05 = gsap.timeline({
           scrollTrigger: {
-            trigger: '.coop-goal',
-            start: 'top 0%',
-            toggleActions: 'play none none none',
+            trigger: ".coop-goal",
+            start: "top 0%",
+            toggleActions: "play none none none",
           },
         });
         tl05
-          .from('.coop-task .page-sub-title02', {
+          .from(".coop-task .page-sub-title02", {
             y: -200,
             duration: 0.5,
             opacity: 0,
           })
-          .from('.coop-task ul', {
+          .from(".coop-task ul", {
             y: -50,
             duration: 0.7,
             opacity: 0,
           });
         const tl06 = gsap.timeline({
           scrollTrigger: {
-            trigger: '.coop-innovation',
-            start: 'top 0%',
-            toggleActions: 'play none none none',
+            trigger: ".coop-innovation",
+            start: "top 0%",
+            toggleActions: "play none none none",
           },
         });
         tl06
-          .from('.coop-innovation .page-sub-title02', {
+          .from(".coop-innovation .page-sub-title02", {
             y: -200,
             duration: 0.5,
             opacity: 0,
           })
-          .from('.coop-innovation .innovation-chart', {
+          .from(".coop-innovation .innovation-chart", {
             y: -50,
             duration: 0.7,
             opacity: 0,
@@ -738,13 +745,13 @@
 
       // 연혁
       function historyScroll() {
-        const years = document.querySelectorAll('.list-year .year');
-        const items = document.querySelectorAll('.list-history .item-history');
-        const anchorImages = document.querySelectorAll('.box-anchor-img img');
+        const years = document.querySelectorAll(".list-year .year");
+        const items = document.querySelectorAll(".list-history .item-history");
+        const anchorImages = document.querySelectorAll(".box-anchor-img img");
 
         // range 데이터 파싱
         const parseRange = (range) => {
-          const [start, end] = range.split('-').map(Number);
+          const [start, end] = range.split("-").map(Number);
           return { start, end };
         };
         const yearRanges = Array.from(years).map((y) => ({
@@ -752,7 +759,7 @@
           ...parseRange(y.dataset.range),
         }));
 
-        let lastImgSrc = ''; // 이전 이미지 src
+        let lastImgSrc = ""; // 이전 이미지 src
         let lastActiveImgIndex = 0;
         // 디버깅: 현재 뷰포트에서 anchor-area 최상단 기준 마킹
         // const debugLine = document.createElement("div");
@@ -768,7 +775,7 @@
 
         // 호버 시 이미지 나타나게
         items.forEach((item) => {
-          item.addEventListener('mouseenter', () => {
+          item.addEventListener("mouseenter", () => {
             const imgSrc = item.dataset.img;
             if (!imgSrc) return;
 
@@ -776,22 +783,22 @@
             const nextImgIndex = (lastActiveImgIndex + 1) % anchorImages.length;
             const nextImg = anchorImages[nextImgIndex];
 
-            currentImg.classList.remove('active');
+            currentImg.classList.remove("active");
             nextImg.src = imgSrc;
-            nextImg.classList.add('active');
+            nextImg.classList.add("active");
 
             lastActiveImgIndex = nextImgIndex;
           });
 
-          item.addEventListener('mouseleave', () => {
+          item.addEventListener("mouseleave", () => {
             anchorImages.forEach((img) => {
-              img.classList.remove('active');
-              img.src = '';
+              img.classList.remove("active");
+              img.src = "";
             });
           });
         });
 
-        window.addEventListener('scroll', () => {
+        window.addEventListener("scroll", () => {
           const anchorTop = window.innerHeight * 0.35; // 뷰포트 중앙 기준으로 계산...
 
           let closestItem = null;
@@ -817,8 +824,8 @@
               (r) => year >= r.start && year <= r.end
             );
             if (targetRange) {
-              years.forEach((y) => y.classList.remove('active'));
-              targetRange.el.classList.add('active');
+              years.forEach((y) => y.classList.remove("active"));
+              targetRange.el.classList.add("active");
             }
           }
 
