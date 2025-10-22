@@ -1,10 +1,5 @@
 /*공통*/
-.page-sub-title02:has(.desc) {
-  & + .gray-box,
-  & + .list-num {
-    margin-top: 3.2rem;
-  }
-}
+
 .modal {
   .modal-cont {
     padding: 9.2rem 0 3.7rem;
