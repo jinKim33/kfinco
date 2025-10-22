@@ -842,7 +842,9 @@
                 ><img src="../asset/images/common/@img_fitch.png" alt=""
               /></span>
               <span class="mark moodys"
-                ><img src="../asset/images/common/@img_moodys.png" alt=""
+                ><img
+                  src="/asset/images/common/@img_snpGlobal.png"
+                  alt="S&P  Global A+ stable"
               /></span>
             </div>
           </div>
@@ -1056,19 +1058,19 @@
     </div>
     <!-- 팝업  영역 END -->
     <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const popupBody = document.querySelector(".popup_container");
-        const popup01 = document.getElementById("layer_popup_01");
-        const popup02 = document.getElementById("layer_popup_02");
+      document.addEventListener('DOMContentLoaded', function () {
+        const popupBody = document.querySelector('.popup_container');
+        const popup01 = document.getElementById('layer_popup_01');
+        const popup02 = document.getElementById('layer_popup_02');
 
-        const btnMaps = document.querySelectorAll(".map-search");
-        const btnTraffic = document.querySelectorAll(".btn-line.traffic");
+        const btnMaps = document.querySelectorAll('.map-search');
+        const btnTraffic = document.querySelectorAll('.btn-line.traffic');
 
         function popupOpen(buttons, popup) {
           buttons.forEach((btn) => {
-            btn.addEventListener("click", () => {
-              popup.style.display = "block";
-              const closeBtn = popupBody.querySelector(".modal_off");
+            btn.addEventListener('click', () => {
+              popup.style.display = 'block';
+              const closeBtn = popupBody.querySelector('.modal_off');
               if (closeBtn) closeBtn.focus();
             });
           });
@@ -1077,14 +1079,14 @@
         popupOpen(btnMaps, popup02);
         popupOpen(btnTraffic, popup01);
       });
-      const buttons = document.getElementsByClassName("openBtn");
+      const buttons = document.getElementsByClassName('openBtn');
 
       for (let i = 0; i < buttons.length; i++) {
-        buttons[i].addEventListener("click", function () {
+        buttons[i].addEventListener('click', function () {
           window.open(
-            "KP_1-6F-2P-0.html",
-            "popupWindow",
-            "width=1500,height=900,top=100,left=0,scrollbars=yes,resizable=yes"
+            'KP_1-6F-2P-0.html',
+            'popupWindow',
+            'width=1500,height=900,top=100,left=0,scrollbars=yes,resizable=yes'
           );
         });
       }

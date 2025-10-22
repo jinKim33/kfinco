@@ -466,7 +466,9 @@
                 ><img src="../asset/images/common/@img_fitch.png" alt=""
               /></span>
               <span class="mark moodys"
-                ><img src="../asset/images/common/@img_moodys.png" alt=""
+                ><img
+                  src="/asset/images/common/@img_snpGlobal.png"
+                  alt="S&P  Global A+ stable"
               /></span>
             </div>
           </div>
@@ -533,20 +535,20 @@
     <script src="../asset/js/common.js"></script>
     <!-- 팝업  영역 END -->
     <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const btn = document.querySelector("#btn");
+      document.addEventListener('DOMContentLoaded', function () {
+        const btn = document.querySelector('#btn');
 
-        btn.addEventListener("click", function () {
-          const popupBody = document.querySelector(".popup_container");
-          const popup = document.getElementById("layer_popup_01");
+        btn.addEventListener('click', function () {
+          const popupBody = document.querySelector('.popup_container');
+          const popup = document.getElementById('layer_popup_01');
 
           if (popup) {
-            popup.style.display = "block"; // show()
-            document.body.style.overflow = "hidden";
-            const closeBtn = popupBody.querySelector(".modal_off");
+            popup.style.display = 'block'; // show()
+            document.body.style.overflow = 'hidden';
+            const closeBtn = popupBody.querySelector('.modal_off');
             if (closeBtn) {
               closeBtn.focus(); // 포커스 이동
-              document.body.style.overflow = "visible";
+              document.body.style.overflow = 'visible';
             }
           }
         });

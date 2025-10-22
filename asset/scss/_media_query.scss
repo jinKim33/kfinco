@@ -519,7 +519,7 @@
     .item-basic-box {
       width: 100%;
       flex: none;
-      padding: 3.2rem 4rem;
+      padding: 3.2rem;
       min-height: 22rem;
       .cnt-txt {
         margin-top: 1.6rem;
@@ -716,7 +716,6 @@
   .step {
     ul {
       .step-item {
-        padding: 2rem 3rem;
         .step-txt {
           @include label(400);
         }
@@ -1043,135 +1042,17 @@
       min-width: 18rem;
     }
   }
-  /*공제*/
-}
-
-@media (max-width: 767px) {
-  .br-mo {
-    display: block !important;
-  }
-  .br-pc {
-    display: none;
-  }
-  .pc-only {
-    display: none;
-  }
-  .mo-only {
-    display: block;
-  }
-  .mo-hide {
-    display: none;
-  } /*pc가 flex일경우*/
-
-  .mo-txt-left {
-    text-align: left !important;
-  }
-
-  hr.line {
-    border-top: 0.8rem solid $grayscale-line02;
-    width: 100%;
-  }
-  /*공통*/
-  .list-qna {
-    > li {
-      position: relative;
-      .link-qna {
-        margin-top: 1.2rem;
-        .qna-title {
-          margin-left: 0;
-          @include body2(500);
-        }
-      }
-      .text-badge {
-        padding: 0.8rem 1.2rem;
-        @include body3(500);
-      }
-      .state {
-        position: absolute;
-        top: 2.9rem;
-        right: 1.6rem;
-        @include body2(500);
-      }
-    }
-  }
-  .pagination {
-    margin-top: 4rem;
-    .list-pagination {
-      width: 100%;
-      justify-content: space-between;
-      gap: 0;
-      > li {
-        width: 3.2rem;
-        height: 3.2rem;
-        [class^='btn'] {
-          width: 3.2rem;
-          height: 3.2rem;
-        }
-        .btn-go-last {
-          margin-left: 0;
-        }
-        .page {
-          display: inline-block;
-          text-align: center;
-          width: 100%;
-          height: 100%;
-          line-height: 3.2rem;
-          &.active {
-            width: 3.2rem;
-            height: 3.2rem;
-            line-height: 3.2rem;
-            @include body3(700);
-          }
-        }
-      }
-    }
-  }
-
-  /*본지점 안내*/
-  .print {
-    .table-wrap {
-      &.mo-only {
-        margin-top: 1.6rem;
-      }
-      .table {
-        td,
-        th {
-          padding: 4rem 1rem;
-        }
-      }
-    }
-  }
-
-  /*교통안내 팝업 */
-  .table-wrap {
-    .traffic-table {
-      &.align-left {
-        td,
-        th {
-          padding-left: 1.6rem;
-        }
-      }
-      td,
-      th {
-        ul {
-          li {
-            > div {
-              display: flex;
-              .label {
-                height: fit-content;
-              }
-              .txt {
-                flex: 1;
-              }
-            }
-          }
-        }
-        padding: 2.4rem 1.6rem;
-      }
-    }
-  }
-
   /*조합소개*/
+  .purpose {
+    .box-title {
+      .column-right {
+        .download {
+          margin-top: 1.8rem;
+        }
+      }
+    }
+  }
+
   .coop-service {
     ul {
       gap: 1rem;
@@ -1290,6 +1171,15 @@
         .pc-only {
           display: none;
         }
+        .ci-img-pc {
+          display: block;
+        }
+        .ci-img-mo {
+          display: none;
+        }
+        .col3 {
+          gap: 1rem;
+        }
       }
     }
     .box-title {
@@ -1326,6 +1216,163 @@
             @include body2(500);
           }
         }
+      }
+    }
+  }
+
+  /*가입및 출자*/
+  .wrap-capital {
+    .gray-box {
+      .gray-item {
+        padding: 3.2rem 2.4rem;
+        .title01 {
+          @include label(700);
+          & + .gray-txt {
+            margin-top: 1.2rem;
+            @include body2(400);
+          }
+        }
+        .list-num {
+          li {
+            & + li {
+              margin-top: 0.6rem;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .br-mo {
+    display: block !important;
+  }
+  .br-pc {
+    display: none;
+  }
+  .pc-only {
+    display: none;
+  }
+  .mo-only {
+    display: block;
+  }
+  .mo-hide {
+    display: none;
+  } /*pc가 flex일경우*/
+
+  .mo-txt-left {
+    text-align: left !important;
+  }
+
+  hr.line {
+    border-top: 0.8rem solid $grayscale-line02;
+    width: 100%;
+  }
+  /*공통*/
+  .list-qna {
+    > li {
+      position: relative;
+      .link-qna {
+        margin-top: 1.2rem;
+        .qna-title {
+          margin-left: 0;
+          @include body2(500);
+        }
+      }
+      .text-badge {
+        padding: 0.8rem 1.2rem;
+        @include body3(500);
+      }
+      .state {
+        position: absolute;
+        top: 2.9rem;
+        right: 1.6rem;
+        @include body2(500);
+      }
+    }
+  }
+  .pagination {
+    margin-top: 4rem;
+    .list-pagination {
+      width: 100%;
+      justify-content: space-between;
+      gap: 0;
+      > li {
+        width: 3.2rem;
+        height: 3.2rem;
+        [class^='btn'] {
+          width: 3.2rem;
+          height: 3.2rem;
+        }
+        .btn-go-last {
+          margin-left: 0;
+        }
+        .page {
+          display: inline-block;
+          text-align: center;
+          width: 100%;
+          height: 100%;
+          line-height: 3.2rem;
+          &.active {
+            width: 3.2rem;
+            height: 3.2rem;
+            line-height: 3.2rem;
+            @include body3(700);
+          }
+        }
+      }
+    }
+  }
+  .box-rough-line {
+    &.flex {
+      .img-area {
+        aspect-ratio: 280 / 240;
+        img {
+        }
+      }
+    }
+  }
+  /*본지점 안내*/
+  .print {
+    .table-wrap {
+      &.mo-only {
+        margin-top: 1.6rem;
+      }
+      .table {
+        td,
+        th {
+          padding: 4rem 1rem;
+        }
+      }
+    }
+  }
+
+  /*교통안내 팝업 */
+  .table-wrap {
+    .traffic-table {
+      &.align-left {
+        td,
+        th {
+          padding-left: 1.6rem;
+        }
+      }
+      td,
+      th {
+        ul {
+          li {
+            > div {
+              display: flex;
+              .label {
+                height: fit-content;
+              }
+              .txt {
+                flex: 1;
+              }
+            }
+          }
+        }
+        padding: 2.4rem 1.6rem;
       }
     }
   }
@@ -1687,9 +1734,11 @@
     flex-direction: column;
     .gray-item {
       padding: 3.2rem 2.4rem;
+
       .title02 {
         @include body1(700);
       }
+
       .gray-txt {
         margin-top: 1.6rem;
         @include body2();
@@ -1701,6 +1750,11 @@
     }
   }
 
+  .wrap-capital {
+    .gray-box {
+      margin-top: 5.8rem;
+    }
+  }
   /*보증소개*/
   .deposit-intro {
     .img-box {
@@ -2008,6 +2062,28 @@
         }
         .videoSwiper.swiper {
           padding-bottom: 2rem;
+        }
+      }
+    }
+  }
+
+  /*조합소개*/
+  .ci {
+    .ci-box {
+      .ci-box-cont {
+        width: 100%;
+        .ci-img-pc {
+          display: none;
+        }
+        .ci-img-mo {
+          display: block;
+        }
+      }
+    }
+    .box-title {
+      .column-left {
+        .desc {
+          color: $black;
         }
       }
     }
