@@ -3829,6 +3829,7 @@ select {
 
 // 전체메뉴
 .all-menu-wrap {
+  visibility: hidden;
   position: fixed;
   top: 0;
   left: 0;
@@ -5797,6 +5798,88 @@ select {
   /* 약관 */
   .line-box-vertical {
     padding: 2.4rem 1.6rem;
+  }
+
+
+  // 전체메뉴 - 임시 작업(수정필요)
+  .all-menu-wrap {
+    height: 100%;
+    &.active {
+      visibility: visible;
+      .all-menu-container {
+        right: 0;
+      }
+    }
+    .all-menu-container {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      bottom: 0;
+      left: 0;
+      padding-bottom: 0;
+      background-color: #fff;
+      transition: right 0.3s ease;
+    }
+    .header-wrap {
+      //display: none;
+    }
+    .nav {
+      display: block;
+      width: 100%;
+      height: 100%;
+      position: relative;
+      &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 12rem;
+        width: 1px;
+        height: 100%;
+        background-color: #e5e5e5;
+      }
+    }
+    .all-menu {
+      width: 12rem;
+      display: block;
+      .menu {
+        width: auto;
+        &:last-child {
+          width: auto;
+          .menu-flex {
+            display: none;
+          }
+        }
+        .depth1-tit {
+          cursor: pointer;
+          border-bottom: none;
+        }
+        .all-menu-depth2, .menu-flex {
+          display: none;
+          position: absolute;
+          top: 0;
+          right: 0;
+          width: calc(100% - 12rem);
+          height: 100%;
+          overflow-x: hidden;
+          overflow-y: auto;
+          padding: 20px;
+          &.active {
+            display: block;
+          }
+        }
+        .menu-flex {
+          justify-content: flex-start;
+          .all-menu-depth2 {
+            &.active {
+              display: block;
+              position: static;
+              width: auto;
+              padding: 0;
+            }
+          }
+        }
+      }
+    }
   }
 }
 
