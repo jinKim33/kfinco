@@ -1812,8 +1812,8 @@ component
         .txt-cont {
           @include body1(400);
           & + .list-num02 {
-            padding-left: 3.2rem;
-            margin-top: 2rem;
+            padding-left: 1.6rem;
+            margin-top: 1.6rem;
           }
         }
         .refer {
@@ -5680,12 +5680,21 @@ select {
           padding: 2.4rem 1.6rem;
           .list-num {
             > li {
-              @include body2();
+              @include body2(400);
               display: block;
               min-height: auto;
               .file-actions {
                 margin-top: 1.2rem;
                 margin-left: -2rem;
+              }
+              .list-num02 {
+                padding-left: 0;
+                margin-top: 1.6rem;
+              }
+            }
+            &:has(.file-actions) {
+              > li {
+                font-weight: 500;
               }
             }
           }
@@ -5695,11 +5704,7 @@ select {
             }
           }
           .txt-cont {
-            @include body2();
-            & + .list-num02 {
-              margin-top: 2rem;
-              padding-left: 0.8rem;
-            }
+            @include body2(400);
           }
         }
         & + .accordion-box {
@@ -5895,6 +5900,11 @@ select {
   .list-num {
     > li {
       @include body2();
+    }
+  }
+  .list-num02 {
+    > li {
+      @include body2(400);
     }
   }
 
