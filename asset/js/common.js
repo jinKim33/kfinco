@@ -796,3 +796,106 @@ function tblSwipeGuide(
   );
   observer.observe(tableWrapper);
 }
+
+/* 전체메뉴 */
+function allMenu() {
+  const isMobile = window.innerWidth <= 1024;
+  const depth1Tits = document.querySelectorAll('.depth1-tit');
+  const allMenuWrap = document.querySelector('.all-menu-wrap');
+  const btnMobileMenu = document.querySelector('.btn-mobile-menu');
+  const btnAllMenuClose = document.querySelector('.btn-allmenu-close');
+
+  // 전체메뉴 열기
+  if (btnMobileMenu) {
+    btnMobileMenu.addEventListener('click', () => {
+      allMenuWrap.classList.add('active');
+      btnMobileMenu.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    });
+  }
+
+  // 전체메뉴 닫기
+  if (btnAllMenuClose) {
+    btnAllMenuClose.addEventListener('click', () => {
+      allMenuWrap.classList.remove('active');
+      btnMobileMenu.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    });
+  }
+
+  depth1Tits.forEach(h2 => {
+    const nextEl = h2.nextElementSibling;
+    let subMenus;
+
+    if (nextEl.classList.contains('menu-flex')) {
+      subMenus = nextEl.querySelectorAll('.all-menu-depth2');
+    } else {
+      subMenus = [nextEl];
+    }
+
+    const existingBtn = h2.querySelector('button');
+    if (isMobile) {
+      if (!existingBtn) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'depth1-btn';
+        btn.innerHTML = h2.textContent;
+        btn.setAttribute('aria-expanded', 'false');
+
+        h2.textContent = '';
+        h2.appendChild(btn);
+
+        btn.addEventListener('click', () => {
+          const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!isExpanded));
+
+          // 다른 형제 메뉴 닫기
+          depth1Tits.forEach(otherH2 => {
+            const otherBtn = otherH2.querySelector('button');
+            let otherSubMenus;
+            const otherNext = otherH2.nextElementSibling;
+            if (otherNext.classList.contains('menu-flex')) {
+              otherSubMenus = otherNext.querySelectorAll('.all-menu-depth2');
+            } else {
+              otherSubMenus = [otherNext];
+            }
+
+            if (otherBtn && otherBtn !== btn) {
+              otherBtn.setAttribute('aria-expanded', 'false');
+              otherSubMenus.forEach(sm => {
+                sm.classList.remove('active');
+                sm.setAttribute('aria-hidden', 'true');
+              });
+            }
+          });
+
+          // 클릭한 메뉴 토글
+          subMenus.forEach(sm => {
+            if (!isExpanded) {
+              sm.classList.add('active');
+              sm.setAttribute('aria-hidden', 'false');
+            } else {
+              sm.classList.remove('active');
+              sm.setAttribute('aria-hidden', 'true');
+            }
+          });
+        });
+
+        subMenus.forEach(sm => {
+          sm.classList.remove('active');
+          sm.setAttribute('aria-hidden', 'true');
+        });
+      }
+    } else {
+      if (existingBtn) {
+        h2.textContent = existingBtn.textContent;
+        existingBtn.remove();
+      }
+
+      subMenus.forEach(sm => {
+        sm.classList.remove('active');
+        sm.setAttribute('aria-hidden', 'true');
+      });
+    }
+  });
+}

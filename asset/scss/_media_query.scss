@@ -1669,6 +1669,7 @@
           margin-top: 0;
           .small-txt {
             margin-top: 0.3rem;
+            @include body3();
           }
         }
       }
@@ -1712,6 +1713,8 @@
     }
   }
   .reference02 {
+    @include body3(400);
+    margin-top: 1.6rem;
     &.end {
       span {
         display: block;
@@ -1754,6 +1757,7 @@
 
   .gray-box {
     flex-direction: column;
+    gap: 1rem;
     .gray-item {
       padding: 3.2rem 2.4rem;
 
@@ -1763,7 +1767,7 @@
 
       .gray-txt {
         margin-top: 1.6rem;
-        @include body2();
+        @include body2(400);
       }
       .small-txt {
         @include body3(400);
