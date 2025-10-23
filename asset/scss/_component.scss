@@ -731,7 +731,7 @@ component
   .desc02 {
     margin-top: 4rem;
     @include page-sub-title02(700);
-    line-height: 1.3;
+    line-height: 1.5;
   }
   &:has(.supplement) {
     .title {
@@ -1194,7 +1194,6 @@ component
 
 .table-wrap {
   .table {
-    background: $white;
     &.border-top01 {
       border-top: 1px solid;
     }
@@ -2682,6 +2681,7 @@ component
   &.gray {
     > li {
       color: $grayscale05;
+      @include body1(400);
       & + li {
         margin-top: 0.8rem;
       }
@@ -4586,6 +4586,9 @@ select {
           font-size: 1.6rem;
           //line-height: 4.8rem;
           background-color: $white;
+          display: flex;
+          align-items: center;
+          justify-content: center;
           &:nth-child(n + 4) {
             border-top-width: 0;
           }
@@ -5103,6 +5106,7 @@ select {
     .desc {
       @include body2(400);
       margin-top: 1.6rem;
+      line-height: 1.5;
     }
     .desc02 {
       @include label(500);
@@ -5111,7 +5115,7 @@ select {
     .title {
       font-size: 2.4rem;
       & + .desc02 {
-        @include body2(400); /* KP_1-5-2T-0 */
+        @include body2(500); /* KP_1-5-2T-0 */
       }
     }
   }
@@ -5818,6 +5822,12 @@ select {
       @include body2(400);
     }
     &.gray {
+      > li {
+        @include body2(400);
+        &.bold {
+          @include body2(600);
+        }
+      }
     }
   }
 
@@ -5945,6 +5955,7 @@ select {
     margin-top: 6rem;
     padding: 3.2rem;
     flex-wrap: wrap;
+    align-items: flex-start;
     .box-line-img {
       flex-shrink: 0;
       width: 4.8rem;
@@ -5956,13 +5967,10 @@ select {
       width: calc(100% - 4.8rem - 1.6rem);
       order: 2;
       .tit {
-        display: none;
+        @include body2(700);
       }
       .txt {
         font-size: 1.4rem;
-        font-weight: 700;
-        margin-top: 0;
-        color: $black;
       }
     }
     .box-line-right {
