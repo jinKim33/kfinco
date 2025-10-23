@@ -793,6 +793,7 @@
     li {
       border: 0;
       width: 100%;
+      gap: 1.5rem;
 
       &:has(.expert, .customer) {
         .txt-area {
@@ -874,7 +875,17 @@
       }
     }
   }
-
+  /*신용평가 등급*/
+  .box-institution {
+    .wrap-txt {
+      .tit {
+        font-size: 2.2rem;
+      }
+      .sub-txt {
+        font-size: 1.7rem;
+      }
+    }
+  }
   /*신용평가체계*/
   .img-group-chart {
     padding: 0;
@@ -1153,13 +1164,7 @@
       }
     }
   }
-  .business {
-    .section-sub02 {
-      .section-inner {
-        margin-top: 3rem;
-      }
-    }
-  }
+
   .ci {
     .ci-box {
       flex-direction: column;
@@ -1236,6 +1241,22 @@
           li {
             & + li {
               margin-top: 0.6rem;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  /*공통 componet css에 옮겨야한다*/
+  .tab-wrap {
+    .tab-content {
+      .section-sub02 {
+        & + .section-sub02 {
+          .section-inner {
+            > .page-sub-title,
+            .box-title .column-left .page-sub-title {
+              padding-top: 3rem;
             }
           }
         }
@@ -1429,6 +1450,14 @@
       }
     }
   }
+  .list-ceo-history {
+    .item-ceo-history {
+      padding: 2.4rem 1.6rem;
+      .desc {
+        @include body2(400);
+      }
+    }
+  }
   .wrap-box-line-flex {
     flex-direction: column;
     .box-line-flex {
@@ -1560,12 +1589,12 @@
         margin-top: 2.4rem;
         font-size: 1.4rem;
       }
-    }
-    .context {
-      margin-top: 2.4rem;
-      .context-line {
-        & + .context-line {
-          margin-top: 1.2rem;
+      .context {
+        margin-top: 2.4rem;
+        .context-line {
+          & + .context-line {
+            margin-top: 1.2rem;
+          }
         }
       }
     }
@@ -1609,6 +1638,7 @@
       flex-direction: column;
       flex: inherit;
       width: 100%;
+      gap: 0;
       .thumb-area {
         width: 100%;
       }
@@ -2088,8 +2118,16 @@
       .img-area {
         position: relative;
         width: 100%;
-        aspect-ratio: 280/120;
+        aspect-ratio: 280/240;
       }
+    }
+  }
+
+  /*신용평가 등급*/
+  .box-institution {
+    .institution-mark {
+      width: 23rem;
+      height: 23rem;
     }
   }
 }
@@ -2133,6 +2171,7 @@
   .list-ideology {
     .item-ideology {
       .desc {
+        margin-top: 1.5rem;
         font-size: 1.5rem;
       }
     }
