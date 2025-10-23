@@ -2049,7 +2049,7 @@
   .modal {
     .modal-cont {
       width: 100%;
-      padding: 8rem 0 3.7rem;
+      padding: 6rem 0 3.7rem;
       .pop-detail-head {
         position: relative;
         padding: 0 2rem;
@@ -2082,6 +2082,7 @@
           max-height: 36rem;
         }
         .pop-detail-pd {
+          margin-top: 1.6rem;
           padding: 0 2rem;
         }
         .videoSwiper.swiper {
@@ -2131,6 +2132,20 @@
       width: 23rem;
       height: 23rem;
     }
+  }
+  .page-sub-sub-title:has(.desc) + .page-sub-sub-title {
+    margin-top: 2.4rem;
+  }
+
+  .tab-content > .page-sub-title02:nth-child(1) {
+    margin-top: 3.2rem;
+  }
+
+  .page-sub-sub-title .desc {
+    margin-top: 1.6rem;
+  }
+  .page-sub-title02 + .page-sub-sub-title {
+    margin-top: 2.4rem;
   }
 }
 
