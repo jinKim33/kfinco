@@ -278,7 +278,7 @@
 
     <!-- 팝업 시작 -->
     <div
-      id="layer_popup_03"
+      id="layer_popup_01"
       class="popup-box dimmed"
       tabindex="0"
       style="display: block">
@@ -505,7 +505,7 @@
             href="javascript:void(0);"
             class="modal_off"
             tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_03');"
+            onclick="layerPopupFn.closeFn('layer_popup_01');"
             ><span class="blind">닫기</span></a
           >
         </div>
@@ -516,28 +516,5 @@
 
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
-
-    <script>
-      const tabs = document.querySelectorAll('.tab');
-
-      tabs.forEach((tab) => {
-        tab.addEventListener('click', () => {
-          const url = tab.dataset.url;
-          if (url) {
-            // 실제 페이지 이동
-            window.location.href = url;
-          }
-        });
-      });
-      document.querySelector('.btn').addEventListener('click', function () {
-        document.getElementById('layer_popup_01').style.display = 'block';
-      });
-      document.querySelector('.btn2').addEventListener('click', function () {
-        document.getElementById('layer_popup_02').style.display = 'block';
-      });
-      document.querySelector('.btn3').addEventListener('click', function () {
-        document.getElementById('layer_popup_03').style.display = 'block';
-      });
-    </script>
   </body>
 </html>
