@@ -1347,16 +1347,14 @@
   }
 
   /*본지점 안내*/
-  .print {
-    .table-wrap {
+  .table-wrap {
+    .table {
       &.mo-only {
         margin-top: 1.6rem;
       }
-      .table {
-        td,
-        th {
-          padding: 4rem 1rem;
-        }
+      td,
+      th {
+        padding: 4rem 1rem;
       }
     }
   }
