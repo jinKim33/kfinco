@@ -4595,6 +4595,13 @@ select {
           padding-top: 0;
         }
       }
+      .section-sub03 {
+        &:first-child {
+          .section-inner {
+            padding-top: 0;
+          }
+        }
+      }
     }
     .tabs {
       max-width: 100%;
