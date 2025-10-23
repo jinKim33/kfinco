@@ -125,8 +125,10 @@
 }
 
 .sc-history {
+  &.pc-only {
+    display: flex;
+  }
   position: relative;
-  display: flex;
   align-items: flex-start;
   .page-sub-title {
     @include page-sub-title01;
@@ -134,7 +136,7 @@
   }
   .column-left {
     position: relative;
-    padding-right: 19rem;
+    padding-right: 15rem;
     position: sticky;
     top: 16rem;
     height: calc(100vh - 8rem);
@@ -154,8 +156,8 @@
     }
     .box-anchor-img {
       position: relative;
-      width: 38rem;
-      height: 22.8rem;
+      width: 42rem;
+      height: 25.2rem;
       border-radius: 0 4rem 0 0;
       margin-top: 12.9rem;
       overflow: hidden;
@@ -179,6 +181,7 @@
     position: relative;
     padding-bottom: 48rem;
     margin-top: 7rem;
+    flex-grow: 1;
     &::before {
       content: "";
       position: absolute;
@@ -196,6 +199,7 @@
         position: relative;
         padding-left: 14rem;
         padding-bottom: 0;
+        width: 100%;
         .item-history {
           display: flex;
           gap: 6rem;
@@ -965,26 +969,113 @@
   display: none;
 }
 
+/* 조합소개 */
+@media (max-width: 1400px) {
+  .sc-history {
+    .column-left {
+      padding-right: 4rem;
+      .box-anchor-img {
+        width: 30rem;
+      }
+    }
+    .column-right {
+      .history-detail {
+        .list-history {
+          padding-left: 10rem;
+        }
+      }
+    }
+  }
+}
+
 // mobile(76.7rem), tablet(102.3rem)
 @media (max-width: $tablet) {
   .ta-mo {
     display: block;
   }
   .sc-history {
-    .page-sub-title {
-      @include sub-title02(700);
-      margin-bottom: 3.2rem;
+    &.pc-only {
+      display: none;
     }
-
-    .column-left {
-      .list-year {
-        .year {
-          @include label(700);
-          &.active {
-            @include label(700);
+    &.ta-mo {
+      .page-sub-title {
+        margin-bottom: 1.2rem;
+      }
+      .wrap-tab-history {
+        position: sticky;
+        padding: 2rem 0;
+        background-color: $white;
+        top: 5.6rem;
+        display: flex;
+        margin: 0 -2rem;
+        z-index: 10;
+        .tab-container {
+          overflow-x: scroll;
+          scrollbar-width: none;
+          padding-left: 2rem;
+        }
+        .list-tab-history {
+          display: flex;
+          align-items: center;
+          gap: 2.4rem;
+          li {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+            @include label(400);
+            color: #bbb;
+            .active {
+              color: #1a39bf;
+              font-weight: 700;
+            }
+            &:last-child {
+              &::after {
+                content: "";
+                display: block;
+                width: 2rem;
+                height: 2rem;
+                flex-shrink: 0;
+              }
+            }
           }
-          & + .year {
-            margin-top: 2.4rem;
+        }
+      }
+      .wrap-history-content {
+        // margin-top: 2rem;
+        .list-history {
+          display: flex;
+          flex-direction: column;
+          .item-history {
+            .date {
+              @include body1(700);
+            }
+            .info-txt {
+              @include body2(500);
+              margin-top: 0.8rem;
+            }
+            .wrap-history-img {
+              border-radius: 0 4rem 0 0;
+              min-height: 24rem;
+              overflow: hidden;
+              margin-top: 2rem;
+              img {
+                width: 100%;
+                min-height: inherit;
+                object-fit: cover;
+              }
+            }
+            padding: 2.4rem 0;
+            border-top: 0.1rem solid $grayscale-line04;
+            // &:first-child {
+            //   border-top: none;
+            // }
+          }
+        }
+        #historyCnt1 {
+          .list-history {
+            .item-history:first-child {
+              border-top: 0;
+            }
           }
         }
       }
