@@ -544,7 +544,8 @@
         background: $black;
         position: absolute;
         left: 0.5rem;
-        top: calc(50% - 0.25rem);
+        top: 0.5rem;
+        border-radius: 50%;
         content: '';
       }
     }

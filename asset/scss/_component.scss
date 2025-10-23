@@ -449,6 +449,11 @@ component
       }
     }
   }
+  &.gray {
+    border-color: $grayscale-line04;
+    background-color: $white;
+    color: $black;
+  }
 }
 
 .btn-round {
@@ -1825,6 +1830,23 @@ component
     & + .type-line {
       .accordion-box {
         border-top-width: 0;
+      }
+    }
+    //KP_2-1-1T-0
+    & + .bullet-list {
+      margin-top: 1.6rem;
+      & + .btn-area {
+        margin-top: 2.4rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.2rem;
+        [class^="btn"] {
+          height: 4rem;
+          @include body2();
+          & + [class^="btn"] {
+            margin-left: 0;
+          }
+        }
       }
     }
   }
@@ -3846,11 +3868,14 @@ select {
   left: 0;
   background-color: $white;
   width: 100%;
-  height: 85.5rem;
+  //height: 85.5rem;
   z-index: 100;
+  &.active {
+    visibility: visible;
+  }
   .all-menu-container {
     position: relative;
-    padding-bottom: 8rem;
+    padding-bottom: 6rem;
     background-color: #fff;
     z-index: 1;
   }
@@ -3860,7 +3885,7 @@ select {
     align-items: center;
     justify-content: space-between;
     width: inherit;
-    height: inherit;
+    height: 9.8rem;
     padding: 3.5rem 8rem;
     border-bottom: 0.1rem solid $grayscale-line02;
   }
@@ -3874,10 +3899,10 @@ select {
   }
   .nav {
     display: flex;
-    align-items: center;
     width: 140rem;
     margin: 0 auto;
     padding-top: 4rem;
+    position: relative;
   }
   .all-menu {
     display: flex;
@@ -3925,10 +3950,11 @@ select {
     position: relative;
     display: flex;
     align-items: center;
-    justify-content: start;
+    justify-content: end;
     gap: 1.6rem;
     height: fit-content;
     min-width: 17.4rem;
+    padding-right: 4rem;
     .lang-switch-drop-down {
       .btn-lang {
         display: inline-flex;
@@ -3959,10 +3985,14 @@ select {
       }
       .lang-list {
         position: absolute;
-        min-width: 7.3rem;
+        min-width: 9.3rem;
         background: $white;
-        top: 0;
-        left: 0;
+        left: 7px;
+        top: 38px;
+        background: $white;
+        padding: 0.8rem 1.6rem;
+        border: 1px solid $grayscale-line04;
+        border-radius: 1.6rem;
 
         .lang-item {
           width: 100%;
@@ -3973,6 +4003,9 @@ select {
             padding: 0.5rem;
 
             width: 100%;
+          }
+          &:first-child {
+            padding-top: 0;
           }
         }
       }
@@ -4013,7 +4046,7 @@ select {
   .btn-allmenu-close {
     display: block;
     position: absolute;
-    top: 4.2rem;
+    top: 3.7rem;
     right: 8rem;
     width: 2.4rem;
     height: 2.4rem;
@@ -4030,6 +4063,25 @@ select {
     left: 0;
     right: 0;
     background-color: rgba($black, 0.75);
+  }
+  .btns {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.2rem;
+      width: 45.2rem;
+      li {
+        flex: 1 1 calc(50% - 1.2rem);
+      }
+    }
+    .btn {
+      width: 100%;
+      text-align: center;
+    }
   }
 }
 
@@ -5612,6 +5664,7 @@ select {
           padding: 2.4rem 5.6rem 2.4rem 1.6rem;
           .label {
             @include body2(700);
+            line-height: 1.5;
           }
           .btn-more {
             &::after {
@@ -5628,12 +5681,20 @@ select {
               min-height: auto;
               .file-actions {
                 margin-top: 1.2rem;
+                margin-left: -2rem;
               }
             }
           }
           .file-actions {
             .btn-line.xsmall {
               @include body2(); //kp_2-2-3T-0
+            }
+          }
+          .txt-cont {
+            @include body2();
+            & + .list-num02 {
+              margin-top: 2rem;
+              padding-left: 0.8rem;
             }
           }
         }
@@ -5832,13 +5893,51 @@ select {
     padding: 2.4rem 1.6rem;
   }
 
-  // 전체메뉴 - 임시 작업(수정필요)
+  // 전체메뉴
   .all-menu-wrap {
-    height: 100%;
     &.active {
-      visibility: visible;
       .all-menu-container {
         right: 0;
+      }
+    }
+    .header-tools {
+      justify-content: flex-start;
+      .lang-switch-drop-down {
+        .lang-list {
+          position: relative;
+          display: flex;
+          left: 0;
+          top: 0;
+          min-width: auto;
+          border: none;
+          padding: 0;
+          .lang-item {
+            position: relative;
+            padding-top: 0;
+            width: auto;
+            > a {
+              padding: 0;
+              @include label();
+              color: $grayscale12;
+            }
+            & + .lang-item {
+              padding-left: 2rem;
+              &::before {
+                content: '';
+                position: absolute;
+                top: 50%;
+                left: 1rem;
+                width: 0.1rem;
+                height: 1.4rem;
+                transform: translateY(-50%);
+                background-color: #e5e5e5;
+              }
+            }
+          }
+        }
+        .btn-lang {
+          display: none;
+        }
       }
     }
     .all-menu-container {
@@ -5848,58 +5947,84 @@ select {
       bottom: 0;
       left: 0;
       padding-bottom: 0;
-      background-color: #fff;
       transition: right 0.3s ease;
     }
     .header-wrap {
       //display: none;
+      padding: 2.8rem 2rem;
+      height: auto;
+      border-bottom: none;
+      .logo, .search-wrap, .btn-lang {
+        display: none;
+      }
     }
     .nav {
       display: block;
       width: 100%;
-      height: 100%;
+      height: calc(100% - 8rem);
       position: relative;
-      &::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        left: 12rem;
-        width: 1px;
-        height: 100%;
-        background-color: #e5e5e5;
-      }
+      padding: 0 2rem 4rem 2rem;
+      overflow-y: auto;
     }
     .all-menu {
-      width: 12rem;
       display: block;
       .menu {
         width: auto;
+        border-bottom: 0.1rem solid $grayscale-line03;
         &:last-child {
           width: auto;
-          .menu-flex {
-            display: none;
-          }
-        }
-        .depth1-tit {
-          cursor: pointer;
           border-bottom: none;
-        }
-        .all-menu-depth2,
-        .menu-flex {
-          display: none;
-          position: absolute;
-          top: 0;
-          right: 0;
-          width: calc(100% - 12rem);
-          height: 100%;
-          overflow-x: hidden;
-          overflow-y: auto;
-          padding: 20px;
-          &.active {
+          .menu-flex {
             display: block;
           }
         }
+        .depth1-tit {
+          padding-bottom: 0;
+          cursor: pointer;
+          border-bottom: none;
+          .depth1-btn {
+            padding: 2rem 0;
+            width: 100%;
+            position: relative;
+            text-align: left;
+            @include sub-title02(700);
+            &::after {
+              content: "";
+              position: absolute;
+              right: 0;
+              top: 2.25rem;
+              width: 2.4rem;
+              height: 2.4rem;
+              background: url(../images/common/ico_arrow.svg) no-repeat 50% / 100%;
+              transition: all .3s ease;
+            }
+            &[aria-expanded="true"]::after {
+              transform: rotate(180deg);
+            }
+          }
+        }
+        .all-menu-depth2 {
+          display: none;
+          padding: 0 2rem 2rem 2rem;
+          &.active {
+            display: block;
+          }
+          .sub-menu-list {
+            padding-left: 1.6rem;
+            .sub-menu {
+              & + .sub-menu {
+                margin-top: 1rem;
+              }
+            }
+          }
+          > li {
+            &:first-child {
+              margin-top: 0;
+            }
+          }
+        }
         .menu-flex {
+          display: none;
           justify-content: flex-start;
           .all-menu-depth2 {
             &.active {
@@ -5908,9 +6033,32 @@ select {
               width: auto;
               padding: 0;
             }
+            & + .all-menu-depth2 {
+              margin-top: 2rem;
+            }
           }
         }
       }
+    }
+    .btns {
+      position: relative;
+      margin-top: 4rem;
+      ul {
+        width: 100%;
+        li {
+          flex-basis: 100%;
+          &:has(.pc-only) {
+            display: none;
+          }
+        }
+      }
+      .btn {
+        min-height: 4.8rem;
+      }
+    }
+    .btn-allmenu-close {
+      top: 2.8rem;
+      right: 2rem;
     }
   }
 
