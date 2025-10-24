@@ -2630,9 +2630,9 @@ component
   }
 
   .popup_footer {
-    position: fixed;
-    bottom: 0;
-    float: left;
+    // position: fixed;
+    // bottom: 0;
+    // float: left;
     width: 100%;
     background: #fff;
     border-bottom-left-radius: 1rem;
@@ -6298,6 +6298,7 @@ select {
   /*지도선택*/
   .popup-box {
     .popup-body {
+      padding-bottom: 9rem;
       .map-list {
         margin-top: 1.6rem;
         .map-item {
