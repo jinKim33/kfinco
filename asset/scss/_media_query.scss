@@ -387,6 +387,9 @@
     min-height: auto;
     flex-direction: column;
     margin-top: 0;
+    &.pc-only {
+      display: none;
+    }
     .finance-service,
     .public-service,
     .profitable-service {

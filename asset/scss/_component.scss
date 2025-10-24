@@ -163,6 +163,13 @@ component
   & ~ & {
     margin-left: 1.6rem;
   }
+  &[disabled],
+  &.disabled,
+  &[aria-disabled='true'] {
+    background-color: $grayscale14 !important;
+    color: $grayscale15 !important;
+    border: 1px solid $grayscale14 !important;
+  }
   // &:after{
   //   @include ico-after;
   //   position: absolute;
@@ -3393,9 +3400,13 @@ fieldset {
   justify-content: start;
   align-items: center;
   overflow: hidden;
+  min-height: 5.2rem;
 }
 .radio-box {
   margin-right: 4rem;
+  .location-select {
+    display: none;
+  }
 
   input[type='radio'] {
     display: inline-block;
@@ -4269,6 +4280,10 @@ select {
   *:not([class^='page']) + .page-sub-title02 {
     margin-top: 4rem;
   }
+  *:not([class^='page']) + .box-title:has(.page-sub-title),
+  *:not([class^='page']) + .page-sub-title {
+    margin-top: 4rem;
+  }
 
   // 공통
   [type='text'],
@@ -4301,33 +4316,50 @@ select {
           br {
             display: none;
           }
+          &.active {
+            color: $primary;
+          }
         }
         &:nth-child(1) {
           a {
-            color: $primary;
             background-image: url(../images/common/ico_mo_nav_pc.svg);
+            &.active {
+              background-image: url(../images/common/ico_mo_nav_pc_active.svg);
+            }
           }
         }
         &:nth-child(2) {
           a {
             background-image: url(../images/common/ico_mo_nav_map.svg);
+            &.active {
+              background-image: url(../images/common/ico_mo_nav_map_active.svg);
+            }
           }
         }
         &:nth-child(3) {
           a {
             background-image: url(../images/common/ico_mo_nav_data.svg);
+            &.active {
+              background-image: url(../images/common/ico_mo_nav_data_active.svg);
+            }
           }
         }
         &:nth-child(4) {
           a {
             background-image: url(../images/common/ico_mo_nav_file.svg);
+            &.active {
+              background-image: url(../images/common/ico_mo_nav_file_active.svg);
+            }
           }
         }
-        &:nth-child(5) {
-          a {
-            background-image: url(../images/common/ico_mo_nav_headset.svg);
-          }
-        }
+        // &:nth-child(5) {
+        //   a {
+        //     background-image: url(../images/common/ico_mo_nav_headset.svg);
+        //     &.active {
+        //       background-image: url(../images/common/ico_mo_nav_headset_active.svg);
+        //     }
+        //   }
+        // }
         &:first-child {
           margin-bottom: 0;
         }
@@ -5233,6 +5265,9 @@ select {
     &:has(.desc) + .page-sub-sub-title {
       margin-top: 2.4rem;
     }
+    .gray-box {
+      margin-top: 1.6rem;
+    }
     .title {
       @include body1(700);
     }
@@ -5263,6 +5298,9 @@ select {
     }
     .page-sub-sub-title {
       margin-top: 2.4rem;
+    }
+    .credit-rating {
+      margin-top: 1.6rem;
     }
   }
   .box-title:has(.page-sub-title02) + * {
@@ -5914,6 +5952,9 @@ select {
     }
   }
   .gray-box {
+    & + .list-bullet {
+      margin-top: 1.6rem;
+    }
     .gray-item {
       .title02 {
         @include label(700);

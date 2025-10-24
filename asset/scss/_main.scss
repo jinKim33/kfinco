@@ -98,6 +98,9 @@ main
       }
     }
   }
+  &.pc-only {
+    display: flex;
+  }
   .public-service,
   .finance-service,
   .profitable-service {

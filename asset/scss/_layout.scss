@@ -141,6 +141,7 @@ header {
     height: fit-content;
     min-width: 17.4rem;
     .lang-switch-drop-down {
+      position: relative;
       .btn-lang {
         display: inline-flex;
         gap: 0.5rem;
@@ -172,8 +173,9 @@ header {
         display: none;
         position: absolute;
         min-width: 9.3rem;
-        left: 7px;
+        left: 50%;
         top: 38px;
+        transform: translateX(-50%);
         background: $white;
         padding: 0.8rem 1.6rem;
         border: 1px solid $grayscale-line04;
@@ -210,19 +212,31 @@ header {
         }
       }
       .search-form {
+        position: relative;
         .input-area {
           display: none;
-          position: absolute;
-          top: 0;
-          left: 0;
+          // position: absolute;
+          // top: 0;
+          // left: 0;
+          padding: 1.2rem 5.2rem 1.2rem 2rem;
           align-items: center;
+          width: 24rem;
+          border: 1px solid $black;
+          border-radius: 6rem;
           &.show {
             display: flex;
           }
           .finco-input-text {
+            min-height: 2.8rem;
+            max-height: 2.9rem;
+            padding: 0.5rem;
+            border: 0;
+            width: 100%;
           }
           .btn-search {
             display: block;
+            position: absolute;
+            right: 2rem;
             width: 2.4rem;
             height: 2.4rem;
             background: url(../images/common/ico_search_24.svg) no-repeat center /
@@ -654,9 +668,9 @@ footer {
   .section-sub03 {
     .section-inner {
       max-width: 100%;
-      padding: 6rem 2rem;
+      padding: 4rem 2rem;
     }
-    &:has([class^="visual-"]) {
+    &:has([class^='visual-']) {
       .section-inner {
         padding: 4rem 2rem 3rem;
       }
@@ -751,5 +765,10 @@ footer {
   /*section - 메인*/
   .section-wrap {
     padding: 2rem 0 6rem;
+  }
+
+  /*통합검색 숨기기*/
+  .search-form {
+    display: none;
   }
 }
