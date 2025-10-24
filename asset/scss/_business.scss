@@ -155,6 +155,7 @@
       }
     }
     .btn-area {
+      flex-wrap: wrap;
       margin-left: auto;
     }
   }
@@ -656,6 +657,13 @@
   .table {
     &.gray {
       background-color: $grayscale06;
+      td,
+      th {
+        border: none;
+      }
+      tr {
+        border-top: 0.1rem solid $grayscale-line03;
+      }
     }
   }
   .btn-go-direct {
@@ -1014,6 +1022,37 @@
   }
   .swiper-coronation {
     margin-bottom: 6rem;
+  }
+  .box-blue {
+    .group-flex {
+      .info-title {
+        @include body2(700);
+        position: relative;
+        &::after {
+          content: '';
+          display: inline-block;
+          height: 1.6rem;
+          width: 0.1rem;
+          background-color: $grayscale-line04;
+          margin-left: 1.6rem;
+          margin-right: 1.6rem;
+        }
+      }
+      .wrap-info-txt {
+        .txt {
+          @include body2;
+        }
+      }
+      .btn-area {
+        justify-content: center;
+        align-items: center;
+        margin-left: 0;
+        gap: 0.8rem;
+        .btn-line {
+          margin-left: 0;
+        }
+      }
+    }
   }
 }
 
