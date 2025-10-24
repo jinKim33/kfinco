@@ -1185,6 +1185,8 @@
         setupStatsCounter('.credit-stats');
       }
 
+      counterNum();
+
       // main-visual 애니메이션
 
       function mainVisual() {
@@ -1269,6 +1271,8 @@
         ScrollTrigger.refresh();
       }
 
+      onePage();
+
       function slideUp() {
         const tl = gsap.timeline({
           scrollTrigger: {
@@ -1302,43 +1306,45 @@
             '-=0.6'
           );
 
-        const tl01 = gsap.timeline({
-          scrollTrigger: {
-            trigger: '.pride',
-            start: 'top 50%',
-            toggleActions: 'play none none none',
-            // markers: true, // 디버깅용
-          },
-        });
-        tl01
+        const t101 = gsap
+          .timeline({
+            scrollTrigger: {
+              trigger: '.pride .type01',
+              start: 'top 70%',
+              toggleActions: 'play none none none',
+            },
+          })
           .from('.pride .type01 .box-title', {
             y: 100,
-            duration: 0.8,
             opacity: 0,
+            duration: 0.8,
           })
           .from(
             '.pride .summary-stats',
-            {
-              y: 100,
-              duration: 0.8,
-              opacity: 0,
-            },
+            { y: 100, opacity: 0, duration: 0.8 },
             '-=0.4'
-          )
+          );
+
+        // pride type02
+        gsap
+          .timeline({
+            scrollTrigger: {
+              trigger: '.pride .type02',
+              start: 'top 70%',
+              toggleActions: 'play none none none',
+            },
+          })
           .from('.pride .type02 .box-title', {
             y: 100,
-            duration: 0.8,
             opacity: 0,
+            duration: 0.8,
           })
           .from(
             '.pride .credit-stats',
-            {
-              y: 100,
-              duration: 0.8,
-              opacity: 0,
-            },
+            { y: 100, opacity: 0, duration: 0.8 },
             '-=0.4'
           );
+
         // infomative 섹션
         const tl02 = gsap.timeline({
           scrollTrigger: {
@@ -1380,6 +1386,9 @@
           '-=0.4'
         );
       }
+
+      slideUp();
+
       const video = document.getElementById('mainVideo');
       const btn = document.getElementById('playPauseBtn');
 
@@ -1428,6 +1437,9 @@
           autoPlay = !autoPlay;
         });
       }
+
+      directSwiper();
+
       let creditSwiper;
       let countSwiper;
 
@@ -1475,12 +1487,20 @@
         }
       }
 
-      // 초기 실행
       initSwipers();
+      // 초기 실행
 
       // 화면 크기 변경 시 재실행
+
+      // window.addEventListener('load', function () {
+      //
+      //
+      //   slideUp();
+      //   onePage();
+      //
+      // });
+
       window.addEventListener('resize', initSwipers);
-      directSwiper();
     </script>
   </body>
 </html>
