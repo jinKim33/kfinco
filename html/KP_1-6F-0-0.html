@@ -146,7 +146,9 @@
                         </div>
                         <div class="map-cont-right">
                           <div class="btn-area">
-                            <button class="btn-line medium">길 찾기</button>
+                            <button class="btn-line medium map-search">
+                              길 찾기
+                            </button>
                             <button class="btn-line medium mo-only">
                               교통안내
                             </button>
@@ -299,7 +301,9 @@
                         </div>
                         <div class="map-cont-right">
                           <div class="btn-area">
-                            <button class="btn-line medium" role="button">
+                            <button
+                              class="btn-line medium map-search"
+                              role="button">
                               길 찾기
                             </button>
                             <button class="btn-line medium" role="button">
@@ -913,7 +917,7 @@
         <div class="popup-header">
           <strong class="popup_tit border-bottom0">교통안내</strong>
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <div class="table-wrap">
             <table class="table align-left">
               <caption>
@@ -1021,7 +1025,7 @@
         <div class="popup-header">
           <strong class="popup_tit">지도선택</strong>
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <div class="pop-txt text-left">
             길찾기에 이용하실 지도를 선택해주세요.
           </div>
@@ -1055,19 +1059,19 @@
     </div>
     <!-- 팝업  영역 END -->
     <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        const popupBody = document.querySelector('.popup_container');
-        const popup01 = document.getElementById('layer_popup_01');
-        const popup02 = document.getElementById('layer_popup_02');
+      document.addEventListener("DOMContentLoaded", function () {
+        const popupBody = document.querySelector(".popup_container");
+        const popup01 = document.getElementById("layer_popup_01");
+        const popup02 = document.getElementById("layer_popup_02");
 
-        const btnMaps = document.querySelectorAll('.map-search');
-        const btnTraffic = document.querySelectorAll('.btn-line.traffic');
+        const btnMaps = document.querySelectorAll(".map-search");
+        const btnTraffic = document.querySelectorAll(".btn-line.traffic");
 
         function popupOpen(buttons, popup) {
           buttons.forEach((btn) => {
-            btn.addEventListener('click', () => {
-              popup.style.display = 'block';
-              const closeBtn = popupBody.querySelector('.modal_off');
+            btn.addEventListener("click", () => {
+              popup.style.display = "block";
+              const closeBtn = popupBody.querySelector(".modal_off");
               if (closeBtn) closeBtn.focus();
             });
           });
@@ -1076,14 +1080,14 @@
         popupOpen(btnMaps, popup02);
         popupOpen(btnTraffic, popup01);
       });
-      const buttons = document.getElementsByClassName('openBtn');
+      const buttons = document.getElementsByClassName("openBtn");
 
       for (let i = 0; i < buttons.length; i++) {
-        buttons[i].addEventListener('click', function () {
+        buttons[i].addEventListener("click", function () {
           window.open(
-            'KP_1-6F-2P-0.html',
-            'popupWindow',
-            'width=1500,height=900,top=100,left=0,scrollbars=yes,resizable=yes'
+            "KP_1-6F-2P-0.html",
+            "popupWindow",
+            "width=1500,height=900,top=100,left=0,scrollbars=yes,resizable=yes"
           );
         });
       }

@@ -143,7 +143,7 @@
                             </div>
                             <div class="map-cont-right">
                                 <div class="btn-area">
-                                    <a href="javascript:void(0);" class="btn-line medium preview" role="button">
+                                    <a href="javascript:void(0);" class="btn-line medium map-search" role="button">
                                         길 찾기
                                     </a>
                                     <a href="javascript:void(0);" class="btn medium openBtn secondary print" role="button">
@@ -259,8 +259,8 @@
                                   </ul>
                                 </div>    
                                 <div class="btn-area flex1">
-                                    <button class="btn-line small search" > 길찾기
-                                    </button> 
+                                    <a href="javascript:void(0);" class="btn-line small map-search" role="button"> 길찾기
+                                    </a> 
                                     <button class="btn-line small"> 교통안내
                                     </button> 
                                     <a href="javascript:void(0);" class="btn-line small openBtn" role="button"> 인쇄하기
@@ -628,7 +628,7 @@
             <div class="popup-header">
                 <strong class="popup_tit border-botto ">교통안내</strong>
             </div>
-            <div class="popup-body">
+            <div class="popup-body" data-lenis-prevent>
               <div class="table-wrap">
                 <table class="table traffic-table align-left pc-only">
                   <caption>교통안내 테이블</caption>
@@ -775,7 +775,7 @@
             <div class="popup-header">
                 <strong class="popup_tit">지도선택</strong>
             </div>
-            <div class="popup-body">
+            <div class="popup-body" data-lenis-prevent>
               <div class="pop-txt text-left">
                 길찾기에 이용하실 지도를 선택해주세요.
               </div>

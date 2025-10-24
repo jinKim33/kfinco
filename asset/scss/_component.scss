@@ -2136,6 +2136,7 @@ component
       align-items: stretch;
       gap: 2rem;
       width: 100%;
+      flex-wrap: wrap;
       .box-item {
         display: flex;
         flex-direction: column;
@@ -4401,6 +4402,19 @@ select {
       white-space: nowrap;
       margin: 0 -2rem;
       padding: 0 2rem;
+      &::-webkit-scrollbar {
+        height: 0.8rem;
+      }
+
+      &::-webkit-scrollbar-track {
+        background: #f0f0f0;
+        border-radius: 0.4rem;
+      }
+
+      &::-webkit-scrollbar-thumb {
+        background: #c4c4c4;
+        border-radius: 0.4rem;
+      }
     }
     .table {
       thead {
@@ -4667,12 +4681,37 @@ select {
   }
 
   /*팝업*/
+
+  .pop-table-wrap {
+    &.scroll {
+      position: relative;
+      overflow-x: auto;
+      white-space: nowrap;
+      margin: 0 -2rem;
+      padding: 0 2rem;
+      &::-webkit-scrollbar {
+        height: 0.8rem;
+      }
+
+      &::-webkit-scrollbar-track {
+        background: #f0f0f0;
+        border-radius: 0.4rem;
+      }
+
+      &::-webkit-scrollbar-thumb {
+        background: #c4c4c4;
+        border-radius: 0.4rem;
+      }
+    }
+  }
+
   .popup-box {
     width: 100%;
     height: 100vh;
     .popup-container {
       &.xxl {
         width: 100%;
+        min-height: 100vh;
         .popup_footer {
           padding: 0;
           &:has(.btn-area) {
@@ -4869,6 +4908,10 @@ select {
           border-right: 0.1rem solid $grayscale-line03;
           border-bottom: 0.1rem solid $grayscale-line03;
         }
+        td[headers='division'] {
+          white-space: normal;
+          word-break: keep-all; /* 단어 단위로 줄바꿈 (한국어에 자연스러움) */
+        }
       }
 
       .table-title-area {
@@ -4925,11 +4968,13 @@ select {
         margin-top: 2.4rem;
         ol {
           display: flex;
+          flex-direction: column;
           counter-reset: step;
+          gap: 4.8rem;
           li {
             flex: 1;
             position: relative;
-            margin-right: 4.8rem;
+            margin-right: 0;
             display: flex;
             flex-direction: column;
             background: #fff;
@@ -4940,7 +4985,7 @@ select {
               counter-increment: step; // 1씩 증가
               content: counter(step); // 숫자 출력
               background: $primary;
-              margin-bottom: 2rem;
+              margin-bottom: 1rem;
               color: #fff;
               width: 2.4rem;
               height: 2.4rem;
@@ -4952,9 +4997,10 @@ select {
               content: '';
               display: block;
               position: absolute;
-              top: 50%;
-              transform: translateY(-50%);
-              right: -3.5rem;
+              left: 50%;
+              transform: translateX(-50%) rotate(90deg);
+              bottom: -3.4rem;
+              top: auto;
               width: 2.4rem;
               height: 2.4rem;
               background: url('../images/sub/step_arrow.svg') no-repeat center /
@@ -4971,7 +5017,7 @@ select {
               display: flex;
               flex-direction: column;
               justify-content: start; /* 수직 정렬 (옵션) */
-              padding: 1rem;
+              padding: 1rem 0;
 
               background: $white;
 

@@ -565,7 +565,7 @@
         <div class="popup-header border-bottom">
           <strong class="popup_tit">365 보증서 출력센터</strong>
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <div class="certi-img-area">
             <img src="../asset/images/sub/@img_certi_file.png" alt="" />
           </div>
@@ -589,11 +589,11 @@
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
     <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        flatpickr('#datepicker', {
-          dateFormat: 'Y-m-d', // 출력 포맷
-          defaultDate: 'today', // 오늘 날짜 기본 선택
-          locale: 'ko', // 한국어 설정 (언어 지원)
+      document.addEventListener("DOMContentLoaded", function () {
+        flatpickr("#datepicker", {
+          dateFormat: "Y-m-d", // 출력 포맷
+          defaultDate: "today", // 오늘 날짜 기본 선택
+          locale: "ko", // 한국어 설정 (언어 지원)
         });
       });
     </script>

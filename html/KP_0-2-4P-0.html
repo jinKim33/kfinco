@@ -863,7 +863,7 @@
             >공공기관/민간기업 제출용 신용평가 할인</strong
           >
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <ul class="list-bullet">
             <li>
               전문건설공제조합은 조합원의 신용평가 비용의 경감을 위해
@@ -890,94 +890,93 @@
             <p class="small-txt">(VAT포함, 단위:원)</p>
           </div>
 
-          <table class="pop-table">
-            <caption>
-              서비스별 수수료 및 할인율 안내 테이블
-            </caption>
-            <colgroup>
-              <col style="width: 25%" />
-              <col style="width: 20%" />
-              <col style="width: 20%" />
-              <col style="width: 15%" />
-              <col style="width: 20%" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th scope="col">서비스 구분</th>
-                <th scope="col">기업규모</th>
-                <th scope="col">표준 수수료</th>
-                <th scope="col">할인율</th>
-                <th scope="col">할인 수수료</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td rowspan="4">
-                  공공기관/민간기업 <br />제출용 신용평가<br />
-                  서비스(조달청/입찰참여 등록용 신용평가 서비스)
-                </td>
-                <td>개인사업자</td>
-                <td>220,000원</td>
-                <td rowspan="4">55%</td>
-                <td>99,000원</td>
-              </tr>
-              <tr>
-                <td>일반법인</td>
-                <td>385,000원</td>
-                <td>173,250원</td>
-              </tr>
-              <tr>
-                <td>외감법인</td>
-                <td>550,000원</td>
-                <td>247,500원</td>
-              </tr>
-              <tr>
-                <td>상장법인</td>
-                <td>1,650,000원</td>
-                <td>742,500원</td>
-              </tr>
-
-              <tr>
-                <td>공공 입찰용 기술평가 서비스</td>
-                <td>전체</td>
-                <td>440,000원</td>
-                <td>50%</td>
-                <td>220,000원</td>
-              </tr>
-
-              <tr>
-                <td rowspan="2">
-                  아파트 입찰용 신용평가<br />(주택관리업자 및 공사업자 선정용)
-                </td>
-                <td>개인법인</td>
-                <td>110,000원</td>
-                <td>55%</td>
-                <td>49,500원</td>
-              </tr>
-              <tr>
-                <td>법인</td>
-                <td>220,000원</td>
-                <td>55%</td>
-                <td>99,000원</td>
-              </tr>
-
-              <tr>
-                <td>ESG표준(일반) 보고서</td>
-                <td>전체</td>
-                <td>550,000원</td>
-                <td>40%</td>
-                <td>330,000원</td>
-              </tr>
-
-              <tr>
-                <td>ESG심화보고서</td>
-                <td>전체</td>
-                <td>1,650,000원</td>
-                <td>33%</td>
-                <td>1,100,000원</td>
-              </tr>
-            </tbody>
-          </table>
+          <div class="pop-table-wrap">
+            <table class="pop-table">
+              <caption>
+                서비스별 수수료 및 할인율 안내 테이블
+              </caption>
+              <colgroup>
+                <col style="width: 25%" />
+                <col style="width: 20%" />
+                <col style="width: 20%" />
+                <col style="width: 15%" />
+                <col style="width: 20%" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th scope="col">서비스 구분</th>
+                  <th scope="col">기업규모</th>
+                  <th scope="col">표준 수수료</th>
+                  <th scope="col">할인율</th>
+                  <th scope="col">할인 수수료</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td rowspan="4">
+                    공공기관/민간기업 <br />제출용 신용평가<br />
+                    서비스(조달청/입찰참여 등록용 신용평가 서비스)
+                  </td>
+                  <td>개인사업자</td>
+                  <td>220,000원</td>
+                  <td rowspan="4">55%</td>
+                  <td>99,000원</td>
+                </tr>
+                <tr>
+                  <td>일반법인</td>
+                  <td>385,000원</td>
+                  <td>173,250원</td>
+                </tr>
+                <tr>
+                  <td>외감법인</td>
+                  <td>550,000원</td>
+                  <td>247,500원</td>
+                </tr>
+                <tr>
+                  <td>상장법인</td>
+                  <td>1,650,000원</td>
+                  <td>742,500원</td>
+                </tr>
+                <tr>
+                  <td>공공 입찰용 기술평가 서비스</td>
+                  <td>전체</td>
+                  <td>440,000원</td>
+                  <td>50%</td>
+                  <td>220,000원</td>
+                </tr>
+                <tr>
+                  <td rowspan="2">
+                    아파트 입찰용 신용평가<br />(주택관리업자 및 공사업자
+                    선정용)
+                  </td>
+                  <td>개인법인</td>
+                  <td>110,000원</td>
+                  <td>55%</td>
+                  <td>49,500원</td>
+                </tr>
+                <tr>
+                  <td>법인</td>
+                  <td>220,000원</td>
+                  <td>55%</td>
+                  <td>99,000원</td>
+                </tr>
+                <tr>
+                  <td>ESG표준(일반) 보고서</td>
+                  <td>전체</td>
+                  <td>550,000원</td>
+                  <td>40%</td>
+                  <td>330,000원</td>
+                </tr>
+                <tr>
+                  <td>ESG심화보고서</td>
+                  <td>전체</td>
+                  <td>1,650,000원</td>
+                  <td>33%</td>
+                  <td>1,100,000원</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
           <div class="pop-sub-sub-title">
             <strong>이용방법</strong>
@@ -1074,14 +1073,14 @@
     <script src="../asset/js/common.js"></script>
     <script>
       function mainLoad() {
-        const mainVideo = document.getElementById('mainVideo');
+        const mainVideo = document.getElementById("mainVideo");
 
-        mainVideo.addEventListener('loadeddata', () => {
+        mainVideo.addEventListener("loadeddata", () => {
           const visualItem = document.querySelector(
-            '.main-visual .main-visual-item'
+            ".main-visual .main-visual-item"
           );
 
-          visualItem.classList.add('ready');
+          visualItem.classList.add("ready");
           mainVisual();
         });
       }
@@ -1094,16 +1093,16 @@
 
         async function rollingCount(el, duration = 2000, interval = 50) {
           const parts = el.textContent.split(/(\d[\d,]*)/); // 숫자와 텍스트 분리
-          el.textContent = '';
+          el.textContent = "";
 
           const targets = parts.map((part) => {
-            if (/\d/.test(part)) return Number(part.replace(/,/g, ''));
+            if (/\d/.test(part)) return Number(part.replace(/,/g, ""));
             else return part;
           });
 
           const spans = targets.map((t) => {
-            if (typeof t === 'number') {
-              const span = document.createElement('span');
+            if (typeof t === "number") {
+              const span = document.createElement("span");
               el.appendChild(span);
               return span;
             } else {
@@ -1114,7 +1113,7 @@
 
           const steps = Math.ceil(duration / interval);
           const counters = targets.map((t) =>
-            typeof t === 'number' ? Array(steps).fill(0) : null
+            typeof t === "number" ? Array(steps).fill(0) : null
           );
 
           counters.forEach((arr, i) => {
@@ -1149,22 +1148,22 @@
           function checkAndCount() {
             if (!counted && isInViewport(section)) {
               section
-                .querySelectorAll('.num')
+                .querySelectorAll(".num")
                 .forEach((el) => rollingCount(el, 1000, 50));
               counted = true;
             }
           }
 
-          window.addEventListener('scroll', checkAndCount);
-          window.addEventListener('resize', checkAndCount);
-          window.addEventListener('load', checkAndCount);
+          window.addEventListener("scroll", checkAndCount);
+          window.addEventListener("resize", checkAndCount);
+          window.addEventListener("load", checkAndCount);
         }
 
         // type01 summary-stats
-        setupStatsCounter('.summary-stats');
+        setupStatsCounter(".summary-stats");
 
         // type02 credit-stats
-        setupStatsCounter('.credit-stats');
+        setupStatsCounter(".credit-stats");
       }
 
       // main-visual 애니메이션
@@ -1172,9 +1171,9 @@
       function mainVisual() {
         const mainVisualTL = gsap.timeline({
           scrollTrigger: {
-            trigger: '.main-visual',
-            start: 'top 80%',
-            toggleActions: 'play none none none',
+            trigger: ".main-visual",
+            start: "top 80%",
+            toggleActions: "play none none none",
             // markers: true,
           },
           onComplete: function () {
@@ -1183,43 +1182,43 @@
         });
 
         mainVisualTL
-          .to('.main-visual .main-visual-item', {
-            height: '100%',
+          .to(".main-visual .main-visual-item", {
+            height: "100%",
             duration: 1.5,
-            ease: 'power2.out',
+            ease: "power2.out",
           })
           .fromTo(
-            '.main-visual .item-txt .shell > *',
+            ".main-visual .item-txt .shell > *",
             { yPercent: 100 },
             {
               yPercent: 0,
               duration: 1.5,
-              ease: 'power2.out',
+              ease: "power2.out",
               stagger: 0.1,
             },
-            '-=0.8'
+            "-=0.8"
           )
 
-          .to('.main-visual', {
+          .to(".main-visual", {
             scrollTrigger: {
-              trigger: '.main-visual',
-              start: 'top 5%',
-              end: 'bottom 70%',
+              trigger: ".main-visual",
+              start: "top 5%",
+              end: "bottom 70%",
               scrub: true,
               // markers: true,
               // pin: true,
             },
-            width: '100%',
+            width: "100%",
             height: () => window.innerHeight,
             borderRadius: 0,
             margin: 0,
           })
 
-          .to('.main-visual .item-txt', {
+          .to(".main-visual .item-txt", {
             scrollTrigger: {
-              trigger: '.main-visual',
-              start: 'top top',
-              end: 'bottom 50%',
+              trigger: ".main-visual",
+              start: "top top",
+              end: "bottom 50%",
               scrub: true,
               // markers: true,
             },
@@ -1229,14 +1228,14 @@
 
       function onePage() {
         const sections = document.querySelectorAll(
-          '.section.pride .section-main'
+          ".section.pride .section-main"
         );
 
         sections.forEach((section) => {
           ScrollTrigger.create({
             trigger: section,
-            start: 'top top',
-            end: 'bottom top',
+            start: "top top",
+            end: "bottom top",
             pin: true,
             pinSpacing: true,
             scrub: false,
@@ -1250,88 +1249,88 @@
       function slideUp() {
         const tl = gsap.timeline({
           scrollTrigger: {
-            trigger: '.our-service',
-            start: 'top 50%',
-            toggleActions: 'play none none none',
+            trigger: ".our-service",
+            start: "top 50%",
+            toggleActions: "play none none none",
             // markers: true, // 디버깅용
           },
         });
-        tl.from('.our-service .box-title', {
+        tl.from(".our-service .box-title", {
           y: 100,
           duration: 0.8,
           opacity: 0,
         })
           .from(
-            '.our-service .gray-background',
+            ".our-service .gray-background",
             {
               x: 100,
               duration: 0.5,
               opacity: 0,
             },
-            '-=0.4'
+            "-=0.4"
           )
           .from(
-            '.our-service .box-service',
+            ".our-service .box-service",
             {
               y: 100,
               duration: 0.8,
               opacity: 0,
             },
-            '-=0.6'
+            "-=0.6"
           );
 
         const tl01 = gsap.timeline({
           scrollTrigger: {
-            trigger: '.pride',
-            start: 'top 50%',
-            toggleActions: 'play none none none',
+            trigger: ".pride",
+            start: "top 50%",
+            toggleActions: "play none none none",
             // markers: true, // 디버깅용
           },
         });
         tl01
-          .from('.pride .type01 .box-title', {
+          .from(".pride .type01 .box-title", {
             y: 100,
             duration: 0.8,
             opacity: 0,
           })
           .from(
-            '.pride .summary-stats',
+            ".pride .summary-stats",
             {
               y: 100,
               duration: 0.8,
               opacity: 0,
             },
-            '-=0.4'
+            "-=0.4"
           )
-          .from('.pride .type02 .box-title', {
+          .from(".pride .type02 .box-title", {
             y: 100,
             duration: 0.8,
             opacity: 0,
           })
           .from(
-            '.pride .credit-stats',
+            ".pride .credit-stats",
             {
               y: 100,
               duration: 0.8,
               opacity: 0,
             },
-            '-=0.4'
+            "-=0.4"
           );
         // infomative 섹션
         const tl02 = gsap.timeline({
           scrollTrigger: {
-            trigger: '.infomative',
-            start: 'top 50%',
-            toggleActions: 'play none none none',
+            trigger: ".infomative",
+            start: "top 50%",
+            toggleActions: "play none none none",
           },
         });
         tl02
-          .from('.infomative .box-title', {
+          .from(".infomative .box-title", {
             y: 100,
             duration: 0.8,
             opacity: 0,
           })
-          .from('.infomative .info_cont', {
+          .from(".infomative .info_cont", {
             y: 10,
             duration: 0.8,
             opacity: 0,
@@ -1340,66 +1339,66 @@
         // notice 섹션
         const tl03 = gsap.timeline({
           scrollTrigger: {
-            trigger: '.notice',
-            start: 'top 50%',
-            toggleActions: 'play none none none',
+            trigger: ".notice",
+            start: "top 50%",
+            toggleActions: "play none none none",
           },
         });
         tl03
-          .from('.notice .box-title', { y: 100, duration: 0.8, opacity: 0 })
-          .from('.notice .wrap-ceo-swiper', {
+          .from(".notice .box-title", { y: 100, duration: 0.8, opacity: 0 })
+          .from(".notice .wrap-ceo-swiper", {
             y: 50,
             duration: 1,
             opacity: 0,
           });
         tl03.from(
-          '.direct-swiper',
+          ".direct-swiper",
           { y: 100, duration: 0.8, opacity: 0 },
-          '-=0.4'
+          "-=0.4"
         );
       }
-      const video = document.getElementById('mainVideo');
-      const btn = document.getElementById('playPauseBtn');
+      const video = document.getElementById("mainVideo");
+      const btn = document.getElementById("playPauseBtn");
 
-      btn.addEventListener('click', () => {
+      btn.addEventListener("click", () => {
         if (video.paused) {
           video.play();
         } else {
           video.pause();
         }
-        btn.classList.toggle('play');
+        btn.classList.toggle("play");
       });
 
-      document.querySelector('.close-btn').addEventListener('click', () => {
-        document.querySelector('.top-banner').classList.add('hidden');
+      document.querySelector(".close-btn").addEventListener("click", () => {
+        document.querySelector(".top-banner").classList.add("hidden");
       });
 
       function directSwiper() {
-        const swiper = new Swiper('.direct-swiper', {
+        const swiper = new Swiper(".direct-swiper", {
           loop: true,
           autoplay: { delay: 4000 },
           pagination: {
-            el: '.swiper-pagination',
+            el: ".swiper-pagination",
             clickable: true,
           },
         });
 
         // 일시정지/재생 버튼
-        const btnPause = document.querySelector('.btn-pause');
+        const btnPause = document.querySelector(".btn-pause");
         let autoPlay = true;
-        btnPause.addEventListener('click', function () {
+        btnPause.addEventListener("click", function () {
           if (autoPlay) {
             swiper.autoplay.stop();
-            this.classList.add('in-active');
+            this.classList.add("in-active");
           } else {
             swiper.autoplay.start();
-            this.classList.remove('in-active');
+            this.classList.remove("in-active");
           }
           autoPlay = !autoPlay;
         });
       }
 
-      window.addEventListener('load', () => {
+      window.addEventListener("load", () => {
         counterNum();
         slideUp();
         directSwiper();

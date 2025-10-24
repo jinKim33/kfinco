@@ -565,7 +565,7 @@
         <div class="popup-header">
           <strong class="popup_tit">현장별 기계보증 (계약등록 제한)</strong>
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <div class="form-write pop-form">
             <div class="pop-form-box scroll">
               <dl>
@@ -618,98 +618,101 @@
               </li>
             </ul>
           </div>
-          <table class="pop-table">
-            <caption>
-              현장별 기계보증 건설기계 등록제한 공고 현황 테이블
-            </caption>
-            <colgroup>
-              <col style="width: 15%" />
-              <col style="width: 30%" />
-              <col style="width: auto" />
-              <col style="width: auto" />
-              <col style="width: auto" />
-              <col style="width: 14%" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th>
-                  주채무자<br />
-                  (임차인)
-                </th>
-                <th>계약명</th>
-                <th>보증기간</th>
-                <th>보증금액</th>
-                <th>잔여 보증금액</th>
-                <th>상세정보</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>(주)티지종합건설</td>
-                <td>
-                  2016년 하수도 정비 중점관리지역 침수예방사업(수원시)중
-                  토공사,상하수도공사 및 포장공사(2)
-                </td>
-                <td>2019-07-15~2020-10-17</td>
-                <td>78,427,880</td>
-                <td>0</td>
-                <td><button class="btn-line small">상세</button></td>
-              </tr>
-              <tr>
-                <td>(주)티지종합건설</td>
-                <td>관내 교량 신축이음 교체공사</td>
-                <td>2019-11-21~2020-02-22</td>
-                <td>11,868,640</td>
-                <td>0</td>
-                <td><button class="btn-line small">상세</button></td>
-              </tr>
-              <tr>
-                <td>부건산업개발(주)</td>
-                <td>
-                  판교제2테크노밸리횡단연결교량및2구역단지조성공사 중 교량하부공
-                  및 단지조성공사
-                </td>
-                <td>2019-08-23~2020-12-30</td>
-                <td>37,444,880</td>
-                <td>150,000,000</td>
-                <td><button class="btn-line small">상세</button></td>
-              </tr>
-              <tr>
-                <td>윤강기업(주)</td>
-                <td>작전역외2개 역사 주변 하수관로 정비공사</td>
-                <td>2019-08-07~2020-03-08</td>
-                <td>25,248,030</td>
-                <td>0</td>
-                <td><button class="btn-line small">상세</button></td>
-              </tr>
-              <tr class="disabled">
-                <td>수신건설(주)</td>
-                <td>
-                  <span class="point">[철회]</span>
-                  <span class="bold"
-                    >2019년 부평구 2권역 하반기 도로재포장공사(연간 단가)</span
-                  >
-                </td>
-                <td>2019-07-15~2020-02-13</td>
-                <td>59,302,050</td>
-                <td>08</td>
-                <td><button class="btn-line small">상세</button></td>
-              </tr>
-              <tr class="disabled">
-                <td>수신건설(주)</td>
-                <td>
-                  <span class="point">[철회]</span>
-                  <span class="bold"
-                    >가좌동 염곡로 도로확장공사 중 배수 및 포장공사</span
-                  >
-                </td>
-                <td>2019-07-25~2020-09-15</td>
-                <td>60,000,000</td>
-                <td>0</td>
-                <td><button class="btn-line small">상세</button></td>
-              </tr>
-            </tbody>
-          </table>
+          <div class="pop-table-wrap scroll">
+            <table class="pop-table">
+              <caption>
+                현장별 기계보증 건설기계 등록제한 공고 현황 테이블
+              </caption>
+              <colgroup>
+                <col style="width: 15%" />
+                <col style="width: 30%" />
+                <col style="width: auto" />
+                <col style="width: auto" />
+                <col style="width: auto" />
+                <col style="width: 14%" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>
+                    주채무자<br />
+                    (임차인)
+                  </th>
+                  <th>계약명</th>
+                  <th>보증기간</th>
+                  <th>보증금액</th>
+                  <th>잔여 보증금액</th>
+                  <th>상세정보</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>(주)티지종합건설</td>
+                  <td>
+                    2016년 하수도 정비 중점관리지역 침수예방사업(수원시)중
+                    토공사,상하수도공사 및 포장공사(2)
+                  </td>
+                  <td>2019-07-15~2020-10-17</td>
+                  <td>78,427,880</td>
+                  <td>0</td>
+                  <td><button class="btn-line small">상세</button></td>
+                </tr>
+                <tr>
+                  <td>(주)티지종합건설</td>
+                  <td>관내 교량 신축이음 교체공사</td>
+                  <td>2019-11-21~2020-02-22</td>
+                  <td>11,868,640</td>
+                  <td>0</td>
+                  <td><button class="btn-line small">상세</button></td>
+                </tr>
+                <tr>
+                  <td>부건산업개발(주)</td>
+                  <td>
+                    판교제2테크노밸리횡단연결교량및2구역단지조성공사 중
+                    교량하부공 및 단지조성공사
+                  </td>
+                  <td>2019-08-23~2020-12-30</td>
+                  <td>37,444,880</td>
+                  <td>150,000,000</td>
+                  <td><button class="btn-line small">상세</button></td>
+                </tr>
+                <tr>
+                  <td>윤강기업(주)</td>
+                  <td>작전역외2개 역사 주변 하수관로 정비공사</td>
+                  <td>2019-08-07~2020-03-08</td>
+                  <td>25,248,030</td>
+                  <td>0</td>
+                  <td><button class="btn-line small">상세</button></td>
+                </tr>
+                <tr class="disabled">
+                  <td>수신건설(주)</td>
+                  <td>
+                    <span class="point">[철회]</span>
+                    <span class="bold"
+                      >2019년 부평구 2권역 하반기 도로재포장공사(연간
+                      단가)</span
+                    >
+                  </td>
+                  <td>2019-07-15~2020-02-13</td>
+                  <td>59,302,050</td>
+                  <td>08</td>
+                  <td><button class="btn-line small">상세</button></td>
+                </tr>
+                <tr class="disabled">
+                  <td>수신건설(주)</td>
+                  <td>
+                    <span class="point">[철회]</span>
+                    <span class="bold"
+                      >가좌동 염곡로 도로확장공사 중 배수 및 포장공사</span
+                    >
+                  </td>
+                  <td>2019-07-25~2020-09-15</td>
+                  <td>60,000,000</td>
+                  <td>0</td>
+                  <td><button class="btn-line small">상세</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <!-- pagination -->
           <nav class="pagination" aria-label="페이지 네비게이션">
             <ul class="list-pagination">
@@ -774,11 +777,11 @@
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
     <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        flatpickr('#datepicker', {
-          dateFormat: 'Y-m-d', // 출력 포맷
-          defaultDate: 'today', // 오늘 날짜 기본 선택
-          locale: 'ko', // 한국어 설정 (언어 지원)
+      document.addEventListener("DOMContentLoaded", function () {
+        flatpickr("#datepicker", {
+          dateFormat: "Y-m-d", // 출력 포맷
+          defaultDate: "today", // 오늘 날짜 기본 선택
+          locale: "ko", // 한국어 설정 (언어 지원)
         });
       });
     </script>

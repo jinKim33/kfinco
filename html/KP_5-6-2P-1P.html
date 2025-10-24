@@ -565,57 +565,59 @@
         <div class="popup-header">
           <strong class="popup_tit">기계보증 발급현황 결과</strong>
         </div>
-        <div class="popup-body">
-          <table class="pop-table">
-            <caption>
-              기계보증 발급현황 결과 테이블
-            </caption>
-            <colgroup>
-              <col style="width: 9%" />
-              <col style="width: 12%" />
-              <col style="width: 12%" />
-              <col style="width: 12%" />
-              <col style="width: auto" />
-              <col style="width: auto" />
-              <col style="width: auto" />
-              <col style="width: 10%" />
-              <col style="width: 9%" />
-              <col style="width: 9%" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th rowspan="2" class="border-right">보증종류</th>
-                <th colspan="3" class="border-right">계약명</th>
-                <th rowspan="2" class="border-right">
-                  계약금액<br />(보증금액)
-                </th>
-                <th rowspan="2">잔여<br />보증금액</th>
-                <th rowspan="2">보증기간</th>
-                <th rowspan="2">보증서 상태</th>
-                <th rowspan="2">보증 제한여부</th>
-                <th rowspan="2">해제일자</th>
-              </tr>
-              <tr>
-                <th>발주자</th>
-                <th>발급자<br />상호<br />(대표자)</th>
-                <th class="border-right">발급일자</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>현장별 기계</td>
-                <td colspan="3">
-                  창음가음4구역<br />주택건축정비 중 조적미장공사
-                </td>
-                <td>2,720,098,100 [15,196,070]</td>
-                <td>15,196,070</td>
-                <td>2025-08-21~2027-08-03</td>
-                <td>보증중</td>
-                <td>O</td>
-                <td>2025-08-21</td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="popup-body" data-lenis-prevent>
+          <div class="pop-table-wrap scroll">
+            <table class="pop-table">
+              <caption>
+                기계보증 발급현황 결과 테이블
+              </caption>
+              <colgroup>
+                <col style="width: 9%" />
+                <col style="width: 12%" />
+                <col style="width: 12%" />
+                <col style="width: 12%" />
+                <col style="width: auto" />
+                <col style="width: auto" />
+                <col style="width: auto" />
+                <col style="width: 10%" />
+                <col style="width: 9%" />
+                <col style="width: 9%" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th rowspan="2" class="border-right">보증종류</th>
+                  <th colspan="3" class="border-right">계약명</th>
+                  <th rowspan="2" class="border-right">
+                    계약금액<br />(보증금액)
+                  </th>
+                  <th rowspan="2">잔여<br />보증금액</th>
+                  <th rowspan="2">보증기간</th>
+                  <th rowspan="2">보증서 상태</th>
+                  <th rowspan="2">보증 제한여부</th>
+                  <th rowspan="2">해제일자</th>
+                </tr>
+                <tr>
+                  <th>발주자</th>
+                  <th>발급자<br />상호<br />(대표자)</th>
+                  <th class="border-right">발급일자</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>현장별 기계</td>
+                  <td colspan="3">
+                    창음가음4구역<br />주택건축정비 중 조적미장공사
+                  </td>
+                  <td>2,720,098,100 [15,196,070]</td>
+                  <td>15,196,070</td>
+                  <td>2025-08-21~2027-08-03</td>
+                  <td>보증중</td>
+                  <td>O</td>
+                  <td>2025-08-21</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <div class="pop-note">
             <p class="flex">
               <span>※</span>
@@ -647,11 +649,11 @@
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
     <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        flatpickr('#datepicker', {
-          dateFormat: 'Y-m-d', // 출력 포맷
-          defaultDate: 'today', // 오늘 날짜 기본 선택
-          locale: 'ko', // 한국어 설정 (언어 지원)
+      document.addEventListener("DOMContentLoaded", function () {
+        flatpickr("#datepicker", {
+          dateFormat: "Y-m-d", // 출력 포맷
+          defaultDate: "today", // 오늘 날짜 기본 선택
+          locale: "ko", // 한국어 설정 (언어 지원)
         });
       });
     </script>

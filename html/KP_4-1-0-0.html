@@ -770,7 +770,7 @@
         <div class="popup-header">
           <strong class="popup_tit">K-FINCO 홍보영상</strong>
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <!-- 영상 테스트 용 -->
           <div
             style="
@@ -823,12 +823,12 @@
 
     <script>
       function openVideo() {
-        const popupBody = document.querySelector('.popup_container');
-        const popup = document.getElementById('layer_popup_01');
+        const popupBody = document.querySelector(".popup_container");
+        const popup = document.getElementById("layer_popup_01");
 
         if (popup) {
-          popup.style.display = 'block'; // show()
-          document.body.style.overflow = 'hidden';
+          popup.style.display = "block"; // show()
+          document.body.style.overflow = "hidden";
         }
       }
     </script>

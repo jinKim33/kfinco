@@ -272,12 +272,12 @@
         <div class="popup-header">
           <strong class="popup_tit">보증금청구 진행상황</strong>
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <div class="table-title-area">
             <strong class="pop-sub-title">보증금 청구 정보</strong>
           </div>
           <!-- table -->
-          <div class="table-wrap">
+          <div class="table-wrap scroll">
             <table class="table type02">
               <caption>
                 보증금 청구 정보 테이블
@@ -338,61 +338,63 @@
           <div class="table-title-area">
             <strong class="pop-sub-title">보증금 청구 진행 상황</strong>
           </div>
-          <table class="pop-table td-left">
-            <caption>
-              보증가능금액확인서 발급사실 테이블
-            </caption>
-            <colgroup>
-              <col style="width: 30%" />
-              <col style="width: auto" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th>일자</th>
-                <th>진행상황</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>2024.08.27</td>
-                <td>보증금 청구건이 정상 접수 되었습니다.</td>
-              </tr>
-              <tr>
-                <td>2024.08.27</td>
-                <td>
-                  귀사에 보상심사에 필요한 자료의 제출을 요청하였으니 정해진
-                  기일내에 제출하여 주시기 바랍니다.
-                </td>
-              </tr>
-              <tr>
-                <td>2024.09.06</td>
-                <td>
-                  보상심사 자료가 접수되어 담당자가 해당 자료를 심사하고
-                  있습니다.
-                </td>
-              </tr>
-              <tr>
-                <td>2024.09.06</td>
-                <td>
-                  보상심시에 필요한 자료일부가 제출되지 않아, 귀사에 제1차
-                  자료보완 요청을 하였습니다. 자료보완이 되지 않을 경우,
-                  불필요한 심사지연이 발생되오니 정해진 기일내에 제출하여 주시기
-                  바랍니다.
-                </td>
-              </tr>
-              <tr>
-                <td>2024.10.11</td>
-                <td>
-                  보상심사 자료가 접수되어 담당자가 해당 자료를 심사하고
-                  있습니다.
-                </td>
-              </tr>
-              <tr>
-                <td>2024.10.30</td>
-                <td>보증금 청구건 관련으로 당사간 소송 중입니다.</td>
-              </tr>
-            </tbody>
-          </table>
+          <div class="pop-table-wrap scroll">
+            <table class="pop-table">
+              <caption>
+                보증가능금액확인서 발급사실 테이블
+              </caption>
+              <colgroup>
+                <col style="width: 30%" />
+                <col style="width: auto" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>일자</th>
+                  <th>진행상황</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>2024.08.27</td>
+                  <td>보증금 청구건이 정상 접수 되었습니다.</td>
+                </tr>
+                <tr>
+                  <td>2024.08.27</td>
+                  <td>
+                    귀사에 보상심사에 필요한 자료의 제출을 요청하였으니 정해진
+                    기일내에 제출하여 주시기 바랍니다.
+                  </td>
+                </tr>
+                <tr>
+                  <td>2024.09.06</td>
+                  <td>
+                    보상심사 자료가 접수되어 담당자가 해당 자료를 심사하고
+                    있습니다.
+                  </td>
+                </tr>
+                <tr>
+                  <td>2024.09.06</td>
+                  <td>
+                    보상심시에 필요한 자료일부가 제출되지 않아, 귀사에 제1차
+                    자료보완 요청을 하였습니다. 자료보완이 되지 않을 경우,
+                    불필요한 심사지연이 발생되오니 정해진 기일내에 제출하여
+                    주시기 바랍니다.
+                  </td>
+                </tr>
+                <tr>
+                  <td>2024.10.11</td>
+                  <td>
+                    보상심사 자료가 접수되어 담당자가 해당 자료를 심사하고
+                    있습니다.
+                  </td>
+                </tr>
+                <tr>
+                  <td>2024.10.30</td>
+                  <td>보증금 청구건 관련으로 당사간 소송 중입니다.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
         <div class="popup_footer">
           <div class="btn-area justify-center">

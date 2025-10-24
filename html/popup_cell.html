@@ -566,7 +566,7 @@
         <div class="popup-header">
           <strong class="popup_tit">보증서 발급사실 조회</strong>
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <div class="form-write pop-form">
             <div class="tab-area">
               <div class="radio-area">
@@ -684,11 +684,11 @@
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
     <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        flatpickr('#datepicker', {
-          dateFormat: 'Y-m-d', // 출력 포맷
-          defaultDate: 'today', // 오늘 날짜 기본 선택
-          locale: 'ko', // 한국어 설정 (언어 지원)
+      document.addEventListener("DOMContentLoaded", function () {
+        flatpickr("#datepicker", {
+          dateFormat: "Y-m-d", // 출력 포맷
+          defaultDate: "today", // 오늘 날짜 기본 선택
+          locale: "ko", // 한국어 설정 (언어 지원)
         });
       });
     </script>

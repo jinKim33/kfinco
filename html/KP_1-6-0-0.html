@@ -797,7 +797,7 @@
         <div class="popup-header">
           <strong class="popup_tit border-bottom">교통안내</strong>
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <div class="table-wrap">
             <!-- pc일경우 보여지는 테이블 -->
             <table class="table align-left pc-only">
@@ -1003,7 +1003,7 @@
         <div class="popup-header">
           <strong class="popup_tit">지도선택</strong>
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <div class="pop-txt text-left">
             길찾기에 이용하실 지도를 선택해주세요.
           </div>
@@ -1037,17 +1037,17 @@
     </div>
     <!-- 팝업  영역 END -->
     <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        const btns = document.querySelectorAll('.map-search');
+      document.addEventListener("DOMContentLoaded", function () {
+        const btns = document.querySelectorAll(".map-search");
 
         btns.forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            const popupBody = document.querySelector('.popup_container');
-            const popup = document.getElementById('layer_popup_02');
+          btn.addEventListener("click", function () {
+            const popupBody = document.querySelector(".popup_container");
+            const popup = document.getElementById("layer_popup_02");
 
             if (popup) {
-              popup.style.display = 'block'; // show()
-              const closeBtn = popupBody.querySelector('.modal_off');
+              popup.style.display = "block"; // show()
+              const closeBtn = popupBody.querySelector(".modal_off");
               if (closeBtn) {
                 closeBtn.focus(); // 포커스 이동
               }
@@ -1055,14 +1055,14 @@
           });
         });
       });
-      const buttons = document.getElementsByClassName('openBtn');
+      const buttons = document.getElementsByClassName("openBtn");
 
       for (let i = 0; i < buttons.length; i++) {
-        buttons[i].addEventListener('click', function () {
+        buttons[i].addEventListener("click", function () {
           window.open(
-            'KP_1-6F-2P-0.html',
-            'popupWindow',
-            'width=1500,height=900,top=100,left=0,scrollbars=yes,resizable=yes'
+            "KP_1-6F-2P-0.html",
+            "popupWindow",
+            "width=1500,height=900,top=100,left=0,scrollbars=yes,resizable=yes"
           );
         });
       }

@@ -565,7 +565,7 @@
         <div class="popup-header">
           <strong class="popup_tit">현장별 하도급대금 지급보증 현장조회</strong>
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <div class="table-title-area">
             <strong class="pop-sub-title">조회공사현장</strong>
             <div class="pop-small-txt">
@@ -640,36 +640,38 @@
               >현장별 하도급대금지급보증 공사현장 현황
             </strong>
           </div>
-          <table class="pop-table">
-            <caption>
-              현장별 하도급대금지급보증 공사현장 현황 테이블
-            </caption>
-            <colgroup>
-              <col style="width: 20%" />
-              <col style="width: 30%" />
-              <col style="width: 20%" />
-              <col style="width: auto" />
-              <col style="width: 15%" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th>원도급사(사업자번호)</th>
-                <th>공사(현장)명</th>
-                <th>공사기간</th>
-                <th>발주자명</th>
-                <th>비고</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>에이치디씨 현대산업개발(주) (334-86-00815)</td>
-                <td>김해도시계획도로(대로3-6호선)토목공사</td>
-                <td>2023.06.01 ~ 2027.06.30</td>
-                <td>주식회사 록인김해레스포타운</td>
-                <td><button class="btn-line small">상세</button></td>
-              </tr>
-            </tbody>
-          </table>
+          <div class="pop-table-wrap scroll">
+            <table class="pop-table">
+              <caption>
+                현장별 하도급대금지급보증 공사현장 현황 테이블
+              </caption>
+              <colgroup>
+                <col style="width: 20%" />
+                <col style="width: 30%" />
+                <col style="width: 20%" />
+                <col style="width: auto" />
+                <col style="width: 15%" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>원도급사(사업자번호)</th>
+                  <th>공사(현장)명</th>
+                  <th>공사기간</th>
+                  <th>발주자명</th>
+                  <th>비고</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>에이치디씨 현대산업개발(주) (334-86-00815)</td>
+                  <td>김해도시계획도로(대로3-6호선)토목공사</td>
+                  <td>2023.06.01 ~ 2027.06.30</td>
+                  <td>주식회사 록인김해레스포타운</td>
+                  <td><button class="btn-line small">상세</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <div class="table-title-area">
             <strong class="pop-sub-title"
               >현장별 하도급대금지급보증 공사현장 정보(상세)
@@ -717,59 +719,63 @@
           <div class="table-title-area">
             <strong class="pop-sub-title">계약현황 </strong>
           </div>
-          <table class="pop-table">
-            <caption>
-              계약현황 테이블
-            </caption>
-            <colgroup>
-              <col style="width: 25%" span="4" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th>하도급사명</th>
-                <th>하도급계약일</th>
-                <th>하도급금액</th>
-                <th>하도급공종</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>주식회사우성네이처</td>
-                <td>2024.12.12</td>
-                <td>34,320,000</td>
-                <td>2024.12.16 ~ 2024.12.31</td>
-              </tr>
-            </tbody>
-          </table>
+          <div class="pop-table-wrap scroll">
+            <table class="pop-table">
+              <caption>
+                계약현황 테이블
+              </caption>
+              <colgroup>
+                <col style="width: 25%" span="4" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>하도급사명</th>
+                  <th>하도급계약일</th>
+                  <th>하도급금액</th>
+                  <th>하도급공종</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>주식회사우성네이처</td>
+                  <td>2024.12.12</td>
+                  <td>34,320,000</td>
+                  <td>2024.12.16 ~ 2024.12.31</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <div class="table-title-area">
             <strong class="pop-sub-title"
               >현장별 하도급대금지급보증 상태
             </strong>
           </div>
-          <table class="pop-table">
-            <caption>
-              현장별 하도급대금지급보증 상태 테이블
-            </caption>
-            <colgroup>
-              <col style="width: 25%" span="4" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th>보증상태</th>
-                <th>보증상태 상세사유</th>
-                <th>보증상태 변경일자</th>
-                <th>비고</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>정상</td>
-                <td>유효한 보증</td>
-                <td>2023.08.07</td>
-                <td></td>
-              </tr>
-            </tbody>
-          </table>
+          <div class="pop-table-wrap scroll">
+            <table class="pop-table">
+              <caption>
+                현장별 하도급대금지급보증 상태 테이블
+              </caption>
+              <colgroup>
+                <col style="width: 25%" span="4" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>보증상태</th>
+                  <th>보증상태 상세사유</th>
+                  <th>보증상태 변경일자</th>
+                  <th>비고</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>정상</td>
+                  <td>유효한 보증</td>
+                  <td>2023.08.07</td>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <div class="table-title-area">
             <strong class="pop-sub-title"
               >[효력상실] 현장별 하도급대금지급보증
@@ -777,64 +783,66 @@
             >
             <button class="btn secondary medium search">조회</button>
           </div>
-          <table class="pop-table">
-            <caption>
-              [효력상실] 현장별 하도급대금지급보증 테이블
-            </caption>
-            <colgroup>
-              <col style="width: 20%" />
-              <col style="width: 20%" />
-              <col style="width: 20%" />
-              <col style="width: 20%" />
-              <col style="width: 20%" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th>원도급사</th>
-                <th>공사(현장)명</th>
-                <th>공사기간</th>
-                <th>발주자명</th>
-                <th>발급연월일</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>(주) 대림</td>
-                <td>김해대동A44블럭 물류센터 신축공사</td>
-                <td>2024.03.04 ~ 2026.04.04</td>
-                <td>레드우드로지스(주)</td>
-                <td>2024.03.26</td>
-              </tr>
-              <tr>
-                <td>(주)신일</td>
-                <td>금촌역신일해피트리 지역주택조합 주상복합 신축공사</td>
-                <td>2021.01.11 ~ 2023.12.09</td>
-                <td>금촌역신일해피트리 지역주택조합</td>
-                <td>2021.02.16</td>
-              </tr>
-              <tr>
-                <td>(주)신일</td>
-                <td>동원주택 가로주택 정비사업</td>
-                <td>2021.02.15 ~ 2022.10.13</td>
-                <td>동원주택 가로주택 정비사업 조합</td>
-                <td>2021.04.14</td>
-              </tr>
-              <tr>
-                <td>(주)신일</td>
-                <td>산곡동 근린생활시설 신축공사</td>
-                <td>2021.12.02 ~ 2023.01.30</td>
-                <td>산곡2-1 주택재개발정비사업조합</td>
-                <td>2021.12.20</td>
-              </tr>
-              <tr>
-                <td>(주)신일</td>
-                <td>제주외도지역주택조합 공동주택 신축공사</td>
-                <td>2021.12.15 ~ 2023.08.13</td>
-                <td>레드우드로지스(주)</td>
-                <td>2022.04.29</td>
-              </tr>
-            </tbody>
-          </table>
+          <div class="pop-table-wrap scroll">
+            <table class="pop-table">
+              <caption>
+                [효력상실] 현장별 하도급대금지급보증 테이블
+              </caption>
+              <colgroup>
+                <col style="width: 20%" />
+                <col style="width: 20%" />
+                <col style="width: 20%" />
+                <col style="width: 20%" />
+                <col style="width: 20%" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>원도급사</th>
+                  <th>공사(현장)명</th>
+                  <th>공사기간</th>
+                  <th>발주자명</th>
+                  <th>발급연월일</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>(주) 대림</td>
+                  <td>김해대동A44블럭 물류센터 신축공사</td>
+                  <td>2024.03.04 ~ 2026.04.04</td>
+                  <td>레드우드로지스(주)</td>
+                  <td>2024.03.26</td>
+                </tr>
+                <tr>
+                  <td>(주)신일</td>
+                  <td>금촌역신일해피트리 지역주택조합 주상복합 신축공사</td>
+                  <td>2021.01.11 ~ 2023.12.09</td>
+                  <td>금촌역신일해피트리 지역주택조합</td>
+                  <td>2021.02.16</td>
+                </tr>
+                <tr>
+                  <td>(주)신일</td>
+                  <td>동원주택 가로주택 정비사업</td>
+                  <td>2021.02.15 ~ 2022.10.13</td>
+                  <td>동원주택 가로주택 정비사업 조합</td>
+                  <td>2021.04.14</td>
+                </tr>
+                <tr>
+                  <td>(주)신일</td>
+                  <td>산곡동 근린생활시설 신축공사</td>
+                  <td>2021.12.02 ~ 2023.01.30</td>
+                  <td>산곡2-1 주택재개발정비사업조합</td>
+                  <td>2021.12.20</td>
+                </tr>
+                <tr>
+                  <td>(주)신일</td>
+                  <td>제주외도지역주택조합 공동주택 신축공사</td>
+                  <td>2021.12.15 ~ 2023.08.13</td>
+                  <td>레드우드로지스(주)</td>
+                  <td>2022.04.29</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <div class="pop-note">
             <p class="flex">
               <span>※</span

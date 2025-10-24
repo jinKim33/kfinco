@@ -1208,7 +1208,7 @@
         <div class="popup-header">
           <strong class="popup_tit">현금 예치표</strong>
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <div>
             <div class="title-box">
               <div class="title-sec">
@@ -1224,58 +1224,60 @@
               </div>
             </div>
 
-            <table class="pop-table">
-              <caption>
-                현금 예치표
-              </caption>
-              <colgroup>
-                <col style="width: 16%" />
-                <col style="width: 16%" />
-                <col style="width: auto" />
-                <col style="width: auto" />
-                <col style="width: auto" />
-                <col style="width: auto" />
-              </colgroup>
-              <thead>
-                <tr>
-                  <th id="th-division" rowspan="2" colspan="2">업종</th>
-                  <th id="th-corp" colspan="2">법인</th>
-                  <th id="th-person" colspan="2">개인</th>
-                </tr>
-                <tr>
-                  <th id="th-corp-capital">법정 자본금</th>
-                  <th id="th-corp-cc">기준좌수</th>
-                  <th id="th-person-capital">법정 자본금</th>
-                  <th id="th-person-cc">기준좌수</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td headers="th-division">종합국가 유산수리업</td>
-                  <td headers="th-division">보수단청업</td>
-                  <td headers="th-corp th-corp-capital">2억원</td>
-                  <td headers="th-corp th-corp-cc">43좌</td>
-                  <td colspan="2" headers="th-person">법인과 동일</td>
-                </tr>
-                <tr>
-                  <td headers="th-division">전문국가 유산수리업</td>
-                  <td headers="th-division">
-                    조경업, 보존과학업, 식물보호업, 목공사업, 단청공사업,
-                    석공사업, 번와공사업, 미장공사, 온돌공사업
-                  </td>
-                  <td headers="th-corp th-corp-capital">5천만원</td>
-                  <td headers="th-corp th-corp-cc">11좌</td>
-                  <td colspan="2" headers="th-person">법인과 동일</td>
-                </tr>
-                <tr>
-                  <td headers="th-division">국가유산감리업</td>
-                  <td headers="th-division">국가유산감리업</td>
-                  <td headers="th-corp th-corp-capital">5천만원</td>
-                  <td headers="th-corp th-corp-cc">11좌</td>
-                  <td colspan="2" headers="th-person">법인과 동일</td>
-                </tr>
-              </tbody>
-            </table>
+            <div class="pop-table-wrap scroll">
+              <table class="pop-table">
+                <caption>
+                  현금 예치표
+                </caption>
+                <colgroup>
+                  <col style="width: 16%" />
+                  <col style="width: 16%" />
+                  <col style="width: auto" />
+                  <col style="width: auto" />
+                  <col style="width: auto" />
+                  <col style="width: auto" />
+                </colgroup>
+                <thead>
+                  <tr>
+                    <th id="th-division" rowspan="2" colspan="2">업종</th>
+                    <th id="th-corp" colspan="2">법인</th>
+                    <th id="th-person" colspan="2">개인</th>
+                  </tr>
+                  <tr>
+                    <th id="th-corp-capital">법정 자본금</th>
+                    <th id="th-corp-cc">기준좌수</th>
+                    <th id="th-person-capital">법정 자본금</th>
+                    <th id="th-person-cc">기준좌수</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td headers="th-division">종합국가 유산수리업</td>
+                    <td headers="th-division">보수단청업</td>
+                    <td headers="th-corp th-corp-capital">2억원</td>
+                    <td headers="th-corp th-corp-cc">43좌</td>
+                    <td colspan="2" headers="th-person">법인과 동일</td>
+                  </tr>
+                  <tr>
+                    <td headers="th-division">전문국가 유산수리업</td>
+                    <td headers="th-division">
+                      조경업, 보존과학업, 식물보호업, 목공사업, 단청공사업,
+                      석공사업, 번와공사업, 미장공사, 온돌공사업
+                    </td>
+                    <td headers="th-corp th-corp-capital">5천만원</td>
+                    <td headers="th-corp th-corp-cc">11좌</td>
+                    <td colspan="2" headers="th-person">법인과 동일</td>
+                  </tr>
+                  <tr>
+                    <td headers="th-division">국가유산감리업</td>
+                    <td headers="th-division">국가유산감리업</td>
+                    <td headers="th-corp th-corp-capital">5천만원</td>
+                    <td headers="th-corp th-corp-cc">11좌</td>
+                    <td colspan="2" headers="th-person">법인과 동일</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
 
             <div class="reference">
               <span class="tit">[예시]</span>

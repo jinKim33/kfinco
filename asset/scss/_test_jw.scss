@@ -969,6 +969,21 @@
   display: none;
 }
 
+.wrap-line-context {
+  padding: 2rem 4rem;
+  border: 0.1rem solid $black;
+  border-width: 0.1rem 0;
+  .list-num {
+    > li {
+      height: 4.8rem;
+    }
+  }
+  .btn-area {
+    .btn-line {
+      @include body2(500);
+    }
+  }
+}
 /* 조합소개 */
 @media (max-width: 1400px) {
   .sc-history {
@@ -992,6 +1007,20 @@
 @media (max-width: $tablet) {
   .ta-mo {
     display: block;
+  }
+  .wrap-line-context {
+    padding: 2rem;
+    .list-num {
+      > li {
+        display: block;
+        min-height: auto;
+        height: auto;
+        .btn-area {
+          margin-top: 1.2rem;
+          margin-left: -1.2rem;
+        }
+      }
+    }
   }
   .sc-history {
     &.pc-only {

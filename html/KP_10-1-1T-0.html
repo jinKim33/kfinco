@@ -14,10 +14,12 @@
       tabindex="0"
       style="display: block">
       <div class="popup-container type-login">
-        <div class="popup-body">  
+        <div class="popup-body" data-lenis-prevent>
           <h1 class="login-tit">
             <strong>대한민국 대표 건설금융 파트너</strong>
-            <img src="../asset/images/sub/ci_white.svg" alt="전문건설공제조합 Korea Finance for Construction" />
+            <img
+              src="../asset/images/sub/ci_white.svg"
+              alt="전문건설공제조합 Korea Finance for Construction" />
           </h1>
           <div class="login-area">
             <h2 class="tit">
@@ -26,35 +28,52 @@
             </h2>
             <h3 class="sub-tit">조합 아이디 로그인</h3>
             <div class="form-box">
-              <div class="form-item">       
+              <div class="form-item">
                 <input
                   type="text"
                   id="iptId"
-                  placeholder="아이디(조합원번호)를 입력해 주세요." />    
+                  placeholder="아이디(조합원번호)를 입력해 주세요." />
               </div>
-              <div class="form-item pwd">     
+              <div class="form-item pwd">
                 <input
                   type="password"
                   id="iptPwd"
                   placeholder="비밀번호를 입력해 주세요." />
-                  <button type="button" class="ico-eye">비밀번호 보이기</button>
+                <button type="button" class="ico-eye">비밀번호 보이기</button>
               </div>
             </div>
             <div class="search-box">
               <a href="#none">조합원번호 찾기</a>
               <a href="#none">비밀번호 찾기</a>
             </div>
-            <button type="button" class="btn primary large" role="button">로그인</button>
+            <button type="button" class="btn primary large" role="button">
+              로그인
+            </button>
             <h3 class="sub-tit">조합 아이디 로그인</h3>
-            <button type="button" class="btn secondary large" role="button">인증서 로그인</button>
+            <button type="button" class="btn secondary large" role="button">
+              인증서 로그인
+            </button>
             <ul class="bottom-download">
               <li>
-                <span class="name">로그인이 안될 때 (설치 후 인터넷 재실행)</span>
-                <a href="javascript:void(0);" download="" class="download btn-line xsmall">다운로드</a>
+                <span class="name"
+                  >로그인이 안될 때 (설치 후 인터넷 재실행)</span
+                >
+                <a
+                  href="javascript:void(0);"
+                  download=""
+                  class="download btn-line xsmall"
+                  >다운로드</a
+                >
               </li>
               <li>
                 <span class="name">입찰정보/물가정보/일위대가제공서비스</span>
-                <a href="javascript:void(0);" download="" class="download btn-line xsmall">다운로드</a>
+                <a
+                  href="javascript:void(0);"
+                  download=""
+                  class="download btn-line xsmall"
+                  >다운로드</a
+                >
+              </li>
             </ul>
           </div>
         </div>
@@ -82,7 +101,7 @@
         <div class="popup-header">
           <strong class="popup_tit">간편인증 안내</strong>
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <img src="../asset/images/main/sign-key.png" alt="" />
         </div>
         <div class="popup_footer">
@@ -104,7 +123,9 @@
     <script>
       document.querySelectorAll(".ico-eye").forEach(function (eyeBtn) {
         eyeBtn.addEventListener("click", function () {
-          const passwordInput = this.parentElement.querySelector(".form-item.pwd input");
+          const passwordInput = this.parentElement.querySelector(
+            ".form-item.pwd input"
+          );
           const type = passwordInput.getAttribute("type");
 
           if (type === "password") {

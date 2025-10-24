@@ -567,7 +567,7 @@
             >현장별 하도급대금 지급 보증 현장조회</strong
           >
         </div>
-        <div class="popup-body">
+        <div class="popup-body" data-lenis-prevent>
           <div class="table-title-area">
             <strong class="pop-sub-title">조회공사현장 </strong>
             <div class="pop-small-txt">
@@ -640,38 +640,40 @@
             </strong>
             <button class="btn secondary medium search">조회</button>
           </div>
-          <table class="pop-table">
-            <caption>
-              현장별 하도급대금지급보증 공사현장 현황 테이블
-            </caption>
-            <colgroup>
-              <col style="width: 20%" />
-              <col style="width: 20%" />
-              <col style="width: 20%" />
-              <col style="width: 20%" />
-              <col style="width: 20%" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th>원도급사(사업자번호)</th>
-                <th>공사(현장)명</th>
-                <th>공사기간</th>
-                <th>발주자명</th>
-                <th>비고</th>
-              </tr>
-            </thead>
-            <tbody>
-              <td colspan="5">
-                <div class="search-box">
-                  조회 결과가 없습니다.<br />
-                  <span class="search-txt"
-                    >[건설산업정보망(KISCON)에 하도급계약 정보 등록된 경우에만,
-                    조회 가능합니다.!]</span
-                  >
-                </div>
-              </td>
-            </tbody>
-          </table>
+          <div class="pop-table-wrap scroll">
+            <table class="pop-table">
+              <caption>
+                현장별 하도급대금지급보증 공사현장 현황 테이블
+              </caption>
+              <colgroup>
+                <col style="width: 20%" />
+                <col style="width: 20%" />
+                <col style="width: 20%" />
+                <col style="width: 20%" />
+                <col style="width: 20%" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>원도급사(사업자번호)</th>
+                  <th>공사(현장)명</th>
+                  <th>공사기간</th>
+                  <th>발주자명</th>
+                  <th>비고</th>
+                </tr>
+              </thead>
+              <tbody>
+                <td colspan="5">
+                  <div class="search-box">
+                    조회 결과가 없습니다.<br />
+                    <span class="search-txt"
+                      >[건설산업정보망(KISCON)에 하도급계약 정보 등록된
+                      경우에만, 조회 가능합니다.]</span
+                    >
+                  </div>
+                </td>
+              </tbody>
+            </table>
+          </div>
           <div class="table-title-area">
             <strong class="pop-sub-title"
               >[효력상실] 현장별 하도급대금지급보증
@@ -679,28 +681,30 @@
             >
             <button class="btn secondary medium search">조회</button>
           </div>
-          <table class="pop-table">
-            <caption>
-              효력상실 현장별 하도급대금지급보증 테이블
-            </caption>
-            <colgroup>
-              <col style="width: 20%" />
-              <col style="width: 20%" />
-              <col style="width: 20%" />
-              <col style="width: 20%" />
-              <col style="width: 20%" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th>원도급사(사업자번호)</th>
-                <th>공사(현장)명</th>
-                <th>공사기간</th>
-                <th>발주자명</th>
-                <th>비고</th>
-              </tr>
-            </thead>
-            <tbody></tbody>
-          </table>
+          <div class="pop-table-wrap scroll">
+            <table class="pop-table">
+              <caption>
+                효력상실 현장별 하도급대금지급보증 테이블
+              </caption>
+              <colgroup>
+                <col style="width: 20%" />
+                <col style="width: 20%" />
+                <col style="width: 20%" />
+                <col style="width: 20%" />
+                <col style="width: 20%" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>원도급사(사업자번호)</th>
+                  <th>공사(현장)명</th>
+                  <th>공사기간</th>
+                  <th>발주자명</th>
+                  <th>비고</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
           <div class="pop-note">
             <p class="flex">
               <span>※</span
