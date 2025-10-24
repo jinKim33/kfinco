@@ -2131,6 +2131,27 @@ component
         }
       }
     }
+    &.tiny {
+      width: 42rem;
+    }
+    &.main-popup {
+      .popup-header {
+        .popup_tit {
+          @include sub-title02(700);
+          line-height: 1.375;
+        }
+      }
+      .pop-close {
+      }
+    }
+    .popup-footer {
+      .btn-area {
+        width: 100%;
+        .btn {
+          flex: 1;
+        }
+      }
+    }
     position: absolute;
     top: 50%;
     left: 50%;
@@ -4274,6 +4295,13 @@ select {
   }
 }
 
+@media (max-width: 102.4rem) {
+  header {
+    .gnb {
+      display: none;
+    }
+  }
+}
 // mobile(76.7rem), tablet(102.3rem)
 @media (max-width: $tablet) {
   *:not([class^='page']) + .box-title:has(.page-sub-title02),

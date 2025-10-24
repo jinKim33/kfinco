@@ -330,7 +330,7 @@ main
       position: absolute;
       left: initial;
       right: 4.6rem;
-      bottom: 6rem;
+      bottom: rem;
       border-radius: 2rem;
       width: 10rem;
       .swiper-pagination-bullet {
@@ -515,10 +515,11 @@ main
       align-items: center;
       gap: 2rem;
       position: absolute;
-      left: 8rem;
-      bottom: 6rem;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: 2.4rem;
       z-index: 1;
-      padding: 0.9rem 1.6rem;
+      padding: 0.4rem 1.6rem;
       background-color: rgba($color: $black, $alpha: 0.5);
       border-radius: 2rem;
       .swiper-pagination {
