@@ -19,6 +19,9 @@ header {
     height: inherit;
     padding: 3.5rem 8rem;
     border-bottom: 0.1rem solid $grayscale-line02;
+    &.terms-menu {
+      padding: 3.2rem 8rem;
+    }
   }
   &.active {
     .logo {
@@ -54,7 +57,7 @@ header {
         align-items: center;
         @include label(700);
         &::after {
-          content: '';
+          content: "";
           position: absolute;
           bottom: -3.8rem;
           left: 52%;
@@ -65,7 +68,8 @@ header {
           background-color: $primary;
           transition: width 0.3s ease;
         }
-        &:hover::after {
+        &:hover::after,
+        &.active:after {
           width: 152%;
         }
       }
@@ -154,7 +158,7 @@ header {
         @include body2(600);
         color: $grayscale03;
         &::after {
-          content: '';
+          content: "";
           display: block;
           width: 2.4rem;
           height: 2.4rem;
@@ -270,7 +274,7 @@ footer {
   }
   @include body2(400);
   &::before {
-    content: '';
+    content: "";
     display: block;
     position: absolute;
     top: 0;
@@ -310,7 +314,7 @@ footer {
           display: flex;
           align-items: center;
           &::before {
-            content: '';
+            content: "";
             display: block;
             width: 0.1rem;
             height: 1.2rem;
@@ -346,7 +350,7 @@ footer {
         border: 0.1rem solid rgba($color: $white, $alpha: 0.5);
         padding: 1.65rem 2rem;
         &::after {
-          content: '';
+          content: "";
           display: block;
           width: 1.8rem;
           height: 1.8rem;
@@ -459,7 +463,7 @@ footer {
 }
 .section-wrap {
   padding: 12rem 0 20rem;
-  div[class^='section-']:last-of-type {
+  div[class^="section-"]:last-of-type {
     > .section-inner {
       padding-bottom: 0;
     }
@@ -534,7 +538,7 @@ footer {
   line-height: 45px;
   text-align: center;
   border-radius: 50%;
-  background: url('../images/common/btn-top.png') no-repeat center center,
+  background: url("../images/common/btn-top.png") no-repeat center center,
     $white;
   color: #fff;
   font-size: 18px;
@@ -670,7 +674,7 @@ footer {
       max-width: 100%;
       padding: 4rem 2rem;
     }
-    &:has([class^='visual-']) {
+    &:has([class^="visual-"]) {
       .section-inner {
         padding: 4rem 2rem 3rem;
       }
@@ -688,7 +692,7 @@ footer {
       color: $white;
     }
     &::before {
-      content: '';
+      content: "";
       display: block;
       position: absolute;
       top: 0;
@@ -770,5 +774,13 @@ footer {
   /*통합검색 숨기기*/
   .search-form {
     display: none;
+  }
+}
+
+@media (max-width: 102.4rem) {
+  .section-main {
+    .section_inner {
+      padding: 10rem 0;
+    }
   }
 }

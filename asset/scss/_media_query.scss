@@ -94,6 +94,43 @@
       min-width: 15rem;
     }
   }
+  .section-main {
+    .section_inner {
+      padding: 10rem 2rem;
+    }
+  }
+  .box-title .column-left .title01 {
+    @include page-sub-title02(700);
+  }
+  .box-title .column-left .title02 {
+    @include page-sub-title02(700);
+  }
+  .section-main.infomative .info_cont ul li .info-item .info-title {
+    @include sub-title02(600);
+  }
+  .section-main.infomative .info_cont ul li .info-item::after {
+    width: 4rem;
+    height: 4rem;
+    background-size: 4rem auto;
+  }
+  .section-main.infomative .info_cont ul li.info-link p {
+    @include body2(700);
+  }
+  .section-main.infomative .info_cont ul li.info-link {
+    padding: 3rem;
+  }
+  .section-main.infomative .info_cont ul li.info-link .link-box {
+    flex-direction: column;
+    gap: 0;
+    margin-top: 1rem;
+    .pc-br {
+      display: none;
+    }
+  }
+  .section-main.infomative .info_cont ul li.info-link .link-box a {
+    padding: 1rem 2rem;
+    @include body2(700);
+  }
 }
 
 @media (max-width: 1023px) {
@@ -378,7 +415,7 @@
   .wrap-ceo-swiper {
     position: relative;
     &:after {
-      content: '';
+      content: "";
       display: block;
       position: absolute;
       bottom: 0;
@@ -404,9 +441,7 @@
     min-height: auto;
     flex-direction: column;
     margin-top: 0;
-    &.pc-only {
-      display: none;
-    }
+
     .finance-service,
     .public-service,
     .profitable-service {
@@ -414,7 +449,7 @@
 
       &.inactive-hover {
         align-items: start;
-        background: url('../images/sub/ico_plus.svg') no-repeat center right
+        background: url("../images/sub/ico_plus.svg") no-repeat center right
             3.2rem/ 2.4rem auto,
           rgba($color: #000000, $alpha: 0.6);
         .title-area {
@@ -450,7 +485,7 @@
           min-height: auto;
           max-height: 5.6rem;
           padding: clamp(16px, 4.44vw, 20px);
-          background: url('../images/common/ico_arrow_right__white_24.svg')
+          background: url("../images/common/ico_arrow_right__white_24.svg")
             no-repeat center right 1.6rem / 2.4rem auto;
           .link-service {
             .title {
@@ -734,13 +769,6 @@
     }
   }
   .step {
-    ul {
-      .step-item {
-        .step-txt {
-          @include label(400);
-        }
-      }
-    }
     &.type02 {
       &.big {
         & + .box-blue {
@@ -1173,7 +1201,7 @@
         }
         height: 2rem;
         &::after {
-          content: '';
+          content: "";
           display: block;
           position: absolute;
           left: 50%;
@@ -1229,7 +1257,7 @@
       }
     }
     ul {
-      margin: 4rem 0;
+      margin: 4rem 0 6rem;
       li {
         dl {
           dt {
@@ -1342,7 +1370,7 @@
       > li {
         width: 3.2rem;
         height: 3.2rem;
-        [class^='btn'] {
+        [class^="btn"] {
           width: 3.2rem;
           height: 3.2rem;
         }
@@ -1374,6 +1402,9 @@
       }
       td,
       th {
+        &.text-left {
+          padding: 4rem 1rem;
+        }
         padding: 4rem 1rem;
       }
     }
@@ -1443,13 +1474,7 @@
   }
 
   /*ceo*/
-  .wrap-ceo-swiper {
-    .default-swiper {
-      .control-box {
-        display: none;
-      }
-    }
-  }
+
   .tab-wrap {
     &.type02 {
       flex-direction: column;
@@ -2031,6 +2056,7 @@
       .pop-detail-head {
         position: relative;
         padding: 0 2rem;
+
         .pop-detail-title {
           .right {
             position: absolute;

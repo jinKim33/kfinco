@@ -10,7 +10,74 @@
   </head>
 
   <body>
-    <script src="../asset/js/header.js"></script>
+    <header class="header">
+      <div class="header-wrap terms-menu">
+        <h1 class="logo">
+          <a href="/html/main.html" class="link-home" aria-label="홈"></a>
+        </h1>
+        <nav class="nav" aria-label="메인메뉴">
+          <ul class="gnb">
+            <li class="menu">
+              <a href="KP_7-1P-0-0.html" class="link-menu">개인정보처리방침</a>
+            </li>
+            <li class="menu">
+              <a href="KP_7-2P-0-0.html" class="link-menu">신용정보활용체제</a>
+            </li>
+            <li class="menu">
+              <a href="KP_7-3P-0-0.html" class="link-menu active"
+                >영상정보처리기기 운영·관리방침</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="header-tools">
+          <div class="lang-switch-drop-down">
+            <button
+              class="btn-lang"
+              aria-expanded="false"
+              aria-controls="langList"
+            >
+              KR
+            </button>
+            <ul id="langList" role="listbox" class="lang-list">
+              <li role="option" class="lang-item"><a href="#">KOR</a></li>
+              <li role="option" class="lang-item"><a href="#">ENG</a></li>
+            </ul>
+          </div>
+          <div class="search-wrap">
+            <div class="btn-area">
+              <button
+                aria-label="검색"
+                aria-expanded="false"
+                aria-controls="site-search-area"
+                class="btn-search-toggle"
+              ></button>
+            </div>
+            <form class="search-form">
+              <div id="site-search-area" class="input-area">
+                <label for="site-search" class="blind">사이트 검색</label>
+                <input
+                  type="text"
+                  id="site-search"
+                  class="finco-input-text"
+                  placeholder="검색어 입력"
+                />
+                <button
+                  type="submit"
+                  aria-label="검색 실행"
+                  class="btn-search"
+                ></button>
+              </div>
+            </form>
+          </div>
+          <button
+            class="btn-mobile-menu"
+            aria-label="메뉴 열기"
+            aria-expanded="false"
+          ></button>
+        </div>
+      </div>
+    </header>
     <main class="container" id="app">
       <div class="section-wrap">
         <div class="terms">
@@ -94,7 +161,8 @@
                   <a
                     href="javascript:void(0);"
                     class="btn-line medium"
-                    role="button">
+                    role="button"
+                  >
                     자세히 보기
                   </a>
                 </li>
@@ -143,7 +211,8 @@
                   <a
                     href="javascript:void(0);"
                     class="btn-line medium"
-                    role="button">
+                    role="button"
+                  >
                     자세히 보기
                   </a>
                 </p>
@@ -209,7 +278,8 @@
                 <a
                   href="javascript:void(0);"
                   class="btn-line medium"
-                  role="button">
+                  role="button"
+                >
                   자세히 보기
                 </a>
               </p>
@@ -297,15 +367,16 @@
                     요구하였던 개인영상 정보에 대하여만 파기를 요구할 수
                     있습니다.
                   </li>
-                  <div class="btn-area">
-                    <button
-                      href="javascript:void(0);"
-                      download=""
-                      class="btn-line medium download">
-                      개인정보열람요구서
-                    </button>
-                  </div>
                 </ul>
+                <div class="btn-area">
+                  <button
+                    href="javascript:void(0);"
+                    download=""
+                    class="btn-line medium download"
+                  >
+                    개인정보열람요구서
+                  </button>
+                </div>
               </div>
             </div>
 
@@ -377,19 +448,21 @@
                   </li>
                 </ul>
               </div>
-              <p class="terms-txt">
-                영상정보처리기기 운영관리 방침 버전번호 : V4
-              </p>
-              <p class="terms-txt">
-                영상정보처리기기 운영관리 방침 시행일자 : 2022. 11. 22.
-              </p>
-              <p class="terms-txt">
-                영상정보처리기기 운영관리 방침 최종변경일자 : 2022. 11. 22.
-              </p>
-              <p class="terms-txt">
-                이전의 영상정보처리기기 운영·관리방침 은 아래에서 확인하실 수
-                있습니다.
-              </p>
+              <div class="version-txt-box">
+                <p class="terms-txt">
+                  영상정보처리기기 운영관리 방침 버전번호 : V4
+                </p>
+                <p class="terms-txt">
+                  영상정보처리기기 운영관리 방침 시행일자 : 2022. 11. 22.
+                </p>
+                <p class="terms-txt">
+                  영상정보처리기기 운영관리 방침 최종변경일자 : 2022. 11. 22.
+                </p>
+                <p class="terms-txt">
+                  이전의 영상정보처리기기 운영·관리방침 은 아래에서 확인하실 수
+                  있습니다.
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -420,7 +493,8 @@
               <button
                 class="btn-family-site"
                 aria-expanded="false"
-                aria-controls="familySiteList">
+                aria-controls="familySiteList"
+              >
                 관련 사이트
               </button>
               <ul id="familySiteList" role="listbox" class="family-site-list">

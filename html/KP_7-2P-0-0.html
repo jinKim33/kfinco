@@ -6,11 +6,80 @@
     <title>약관및 인증서 > 신용정보활용체제</title>
     <script src="../asset/js/head.js"></script>
     <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lod ash.min.js"></script>
   </head>
 
   <body>
-    <script src="../asset/js/header.js"></script>
+    <header class="header">
+      <div class="header-wrap terms-menu">
+        <h1 class="logo">
+          <a href="/html/main.html" class="link-home" aria-label="홈"></a>
+        </h1>
+        <nav class="nav" aria-label="메인메뉴">
+          <ul class="gnb">
+            <li class="menu">
+              <a href="KP_7-1P-0-0.html" class="link-menu">개인정보처리방침</a>
+            </li>
+            <li class="menu">
+              <a href="KP_7-2P-0-0.html" class="link-menu active"
+                >신용정보활용체제</a
+              >
+            </li>
+            <li class="menu">
+              <a href="KP_7-3P-0-0.html" class="link-menu"
+                >영상정보처리기기 운영·관리방침</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="header-tools">
+          <div class="lang-switch-drop-down">
+            <button
+              class="btn-lang"
+              aria-expanded="false"
+              aria-controls="langList"
+            >
+              KR
+            </button>
+            <ul id="langList" role="listbox" class="lang-list">
+              <li role="option" class="lang-item"><a href="#">KOR</a></li>
+              <li role="option" class="lang-item"><a href="#">ENG</a></li>
+            </ul>
+          </div>
+          <div class="search-wrap">
+            <div class="btn-area">
+              <button
+                aria-label="검색"
+                aria-expanded="false"
+                aria-controls="site-search-area"
+                class="btn-search-toggle"
+              ></button>
+            </div>
+            <form class="search-form">
+              <div id="site-search-area" class="input-area">
+                <label for="site-search" class="blind">사이트 검색</label>
+                <input
+                  type="text"
+                  id="site-search"
+                  class="finco-input-text"
+                  placeholder="검색어 입력"
+                />
+                <button
+                  type="submit"
+                  aria-label="검색 실행"
+                  class="btn-search"
+                ></button>
+              </div>
+            </form>
+          </div>
+          <button
+            class="btn-mobile-menu"
+            aria-label="메뉴 열기"
+            aria-expanded="false"
+          ></button>
+        </div>
+      </div>
+    </header>
     <main class="container" id="app">
       <div class="section-wrap">
         <div class="terms">
@@ -193,7 +262,6 @@
                 3. 보유 및 이용기간, 신용정보 파기절차 및 방법
               </h3>
             </div>
-
             <ol class="list-num terms-depth">
               <li>
                 보유 및 이용기간
@@ -226,6 +294,77 @@
               별도의 기간 동안 보유 및 이용이 필요한 정보에 한해서는 상기의 보유
               및 이용기간, 파기절차 및 방법이 달라질 수 있습니다.
             </p>
+            <div class="page-sub-title02">
+              <h3 class="title">4. 신용정보 관리·보호 담당자</h3>
+            </div>
+            <ol class="list-num terms-depth">
+              <li>
+                <p>본인신용정보 제공·열람청구권</p>
+                <ul>
+                  <li>
+                    신용정보주체는 본인의 신분을 나타내는 증표를 제시하고 조합이
+                    보유하고 있는 본인정보의 제공 또는 열람을 청구할 수 있음.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <p>본인신용정보 정정청구권</p>
+                <ul>
+                  <li>
+                    신용정보주체는 본인의 신용정보가 사실과 다른 경우에는 조합에
+                    정정을 청구할 수 있음.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <p>신용정보제공사실의 통보요구권</p>
+                <ul>
+                  <li>
+                    신용정보주체는 최근 1년간 본인에 관한 신용정보를 제공한
+                    내역을 통보하도록 요구할 수 있음.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <p>개인신용정보 제공·이용 동의 철회권</p>
+                <ul>
+                  <li>
+                    신용정보주체는 본인의 신용도 등을 평가하기 위한 목적 외의
+                    목적으로 제공동의를 한 경우 인터넷홈페이지, 유무선통신, 서면
+                    등을 통해 개인신용정보의 제공동의를 철회할 수 있음.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <p>영업목적 이용 동의 철회, 연락중지 요청권</p>
+                <ul>
+                  <li>
+                    신용정보주체는 새로운 금융상품의 소개 등 영업목적 또는
+                    서비스 제공목적으로 제공·이용에 대한 동의에 따라
+                    신용정보주체에게 연락하는 것을 중지하도록 청구할 수 있음.
+                  </li>
+                </ul>
+              </li>
+            </ol>
+            <div class="page-sub-title02">
+              <h3 class="title">5. 신용정보 관리·보호 담당자</h3>
+            </div>
+            <p>신용정보보호 책임자 : 경영기획본부장</p>
+            <div class="page-sub-title02">
+              <h3 class="title">6. 신용정보활용체제 처리방침의 변경</h3>
+              <div class="desc">
+                전문건설공제조합 신용정보활용체제 내용의 추가, 삭제 및 정정이
+                있는 경우에는 변경사항의 시행 7일 전부터 공지사항을 통하여
+                고지할 것입니다.
+              </div>
+              <p class="terms-txt">신용정보활용체제 처리방침 버전번호 : V2.0</p>
+              <p class="terms-txt">
+                신용정보활용체제 처리방침 시행일자 : 2020. 09. 08.
+              </p>
+              <p class="terms-txt">
+                신용정보활용체제 처리방침 최종변경일자 : 2020. 09. 08.
+              </p>
+            </div>
           </div>
         </div>
       </div>
@@ -255,7 +394,8 @@
               <button
                 class="btn-family-site"
                 aria-expanded="false"
-                aria-controls="familySiteList">
+                aria-controls="familySiteList"
+              >
                 관련 사이트
               </button>
               <ul id="familySiteList" role="listbox" class="family-site-list">

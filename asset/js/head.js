@@ -1,5 +1,5 @@
 (function () {
-  let str = '';
+  let str = "";
   str += '<link rel="stylesheet" href="../asset/css/swiper-10.3.1.min.css">';
   str += '<link rel="stylesheet" href="../asset/css/finco-style.css">';
   str += '<link rel="stylesheet" href="../asset/css/aos.css">';
