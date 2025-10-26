@@ -915,6 +915,9 @@ function allMenu() {
     }
   });
 }
+/*전체메뉴 리사이즈시*/
+window.addEventListener("resize", allMenu);
+
 //하단 퀵메뉴 활성화
 function setQuickLinkActive(selector) {
   const container = document.querySelector(selector);
