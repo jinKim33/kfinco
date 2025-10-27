@@ -176,7 +176,7 @@
                               <option value=""></option>
                             </select>
                           </div>
-                          <div class="multi-calendar">
+                          <div class="multi-calendar mo-type01">
                             <div class="calendar">
                               <label for="month" class="blind"
                                 >시작일 입력</label
@@ -1057,48 +1057,48 @@
     <script>
       // bar chart
       if (
-        typeof Chart !== 'undefined' &&
-        typeof ChartDataLabels !== 'undefined'
+        typeof Chart !== "undefined" &&
+        typeof ChartDataLabels !== "undefined"
       ) {
         Chart.register(ChartDataLabels);
       } else {
         console.error(
-          'Chart 또는 ChartDataLabels 불러오기 실패. 콘솔 확인 필요.'
+          "Chart 또는 ChartDataLabels 불러오기 실패. 콘솔 확인 필요."
         );
       }
 
       // 차트별 데이터와 라벨
       const chartData = [
         {
-          labels: ['2020', '2021', '2022', '2023', '2024'],
+          labels: ["2020", "2021", "2022", "2023", "2024"],
           values: [182703, 189371, 227462, 240654, 257509],
-          label: '보증실적',
-          color: '#0f6fff',
+          label: "보증실적",
+          color: "#0f6fff",
         },
         {
-          labels: ['2020', '2021', '2022', '2023', '2024'],
+          labels: ["2020", "2021", "2022", "2023", "2024"],
           values: [150000, 165000, 180000, 200000, 220000],
-          label: '보증실적',
-          color: '#0f6fff',
+          label: "보증실적",
+          color: "#0f6fff",
         },
         {
-          labels: ['2020', '2021', '2022', '2023', '2024'],
+          labels: ["2020", "2021", "2022", "2023", "2024"],
           values: [120000, 130000, 140000, 160000, 180000],
-          label: '보증실적',
-          color: '#0f6fff',
+          label: "보증실적",
+          color: "#0f6fff",
         },
         {
-          labels: ['2020', '2021', '2022', '2023', '2024'],
+          labels: ["2020", "2021", "2022", "2023", "2024"],
           values: [120000, 130000, 140000, 160000, 180000],
-          label: '교육실적',
-          color: '#0f6fff',
+          label: "교육실적",
+          color: "#0f6fff",
         },
       ];
 
       // 공통 옵션 생성 함수
       function createChart(ctx, dataObj) {
         return new Chart(ctx, {
-          type: 'bar',
+          type: "bar",
           data: {
             labels: dataObj.labels,
             datasets: [
@@ -1120,7 +1120,7 @@
             plugins: {
               legend: {
                 display: true,
-                position: 'top',
+                position: "top",
                 labels: { boxWidth: 12, padding: 12 },
               },
               tooltip: {
@@ -1128,27 +1128,27 @@
                   label: function (context) {
                     return (
                       context.dataset.label +
-                      ': ' +
+                      ": " +
                       context.raw.toLocaleString()
                     );
                   },
                 },
               },
               datalabels: {
-                anchor: 'end',
-                align: 'end',
+                anchor: "end",
+                align: "end",
                 offset: 0,
                 formatter: (v) => v.toLocaleString(),
                 color: dataObj.color,
-                font: { weight: '700', size: 12 },
+                font: { weight: "700", size: 12 },
               },
             },
             scales: {
-              x: { grid: { display: false }, ticks: { color: '#666' } },
+              x: { grid: { display: false }, ticks: { color: "#666" } },
               y: {
                 beginAtZero: true,
                 ticks: { callback: (v) => v.toLocaleString() },
-                grid: { color: '#eee' },
+                grid: { color: "#eee" },
               },
             },
           },
@@ -1158,45 +1158,45 @@
       // 차트 생성
       chartData.forEach((dataObj, index) => {
         const ctx = document
-          .getElementById('chart' + (index + 1))
-          .getContext('2d');
+          .getElementById("chart" + (index + 1))
+          .getContext("2d");
         createChart(ctx, dataObj);
       });
 
       // 데이터셋
       const labels = [
-        '전체',
-        '본부',
-        '부산',
-        '대구',
-        '인천',
-        '광주',
-        '대전',
-        '수원',
-        '강원',
-        '청주',
-        '충남',
-        '전국',
-        '전남',
-        '창원',
-        '울산',
-        '제주',
+        "전체",
+        "본부",
+        "부산",
+        "대구",
+        "인천",
+        "광주",
+        "대전",
+        "수원",
+        "강원",
+        "청주",
+        "충남",
+        "전국",
+        "전남",
+        "창원",
+        "울산",
+        "제주",
       ];
       const values = [
         95, 99, 99, 100, 100, 82, 100, 100, 85, 80, 100, 79, 84, 78, 75, 98,
       ];
 
-      const ctx02 = document.getElementById('chart6').getContext('2d');
+      const ctx02 = document.getElementById("chart6").getContext("2d");
 
       const myChart02 = new Chart(ctx02, {
-        type: 'bar',
+        type: "bar",
         data: {
           labels: labels,
           datasets: [
             {
-              label: '24년 평균',
+              label: "24년 평균",
               data: values,
-              backgroundColor: '#0f6fff',
+              backgroundColor: "#0f6fff",
               borderRadius: 3,
               borderSkipped: false,
               barThickness: 32,
@@ -1211,32 +1211,32 @@
           plugins: {
             legend: {
               display: true,
-              position: 'top',
-              align: 'start',
+              position: "top",
+              align: "start",
               labels: { boxWidth: 12, padding: 0 },
             },
             tooltip: {
               callbacks: {
                 label: function (context) {
-                  return context.dataset.label + ': ' + context.raw;
+                  return context.dataset.label + ": " + context.raw;
                 },
               },
             },
             datalabels: {
-              anchor: 'end',
-              align: 'start',
+              anchor: "end",
+              align: "start",
               offset: -15,
               formatter: (v) => v,
-              color: '#0f6fff',
-              font: { weight: '700', size: 12 },
+              color: "#0f6fff",
+              font: { weight: "700", size: 12 },
             },
           },
           scales: {
-            x: { grid: { display: false }, ticks: { color: '#000' } },
+            x: { grid: { display: false }, ticks: { color: "#000" } },
             y: {
               beginAtZero: true,
-              ticks: { stepSize: 20, color: '#666' },
-              grid: { color: '#eee' },
+              ticks: { stepSize: 20, color: "#666" },
+              grid: { color: "#eee" },
             },
           },
         },
@@ -1244,13 +1244,13 @@
 
       /*line chart */
       const linelabels = [
-        '7/12',
-        '8/12',
-        '9/12',
-        '10/12',
-        '11/12',
-        '12/12',
-        '13/12',
+        "7/12",
+        "8/12",
+        "9/12",
+        "10/12",
+        "11/12",
+        "12/12",
+        "13/12",
       ];
 
       const data1 = {
@@ -1258,14 +1258,14 @@
         datasets: [
           {
             data: [110, 190, 185, 200, 180, 240, 300],
-            borderColor: 'rgba(75, 0, 255, 1)',
-            backgroundColor: 'rgba(75, 0, 255, 0.1)',
+            borderColor: "rgba(75, 0, 255, 1)",
+            backgroundColor: "rgba(75, 0, 255, 0.1)",
             tension: 0,
           },
           {
             data: [50, 30, 100, 140, 220, 100, 130],
-            borderColor: 'rgba(0, 200, 255, 1)',
-            backgroundColor: 'rgba(0, 200, 255, 0.1)',
+            borderColor: "rgba(0, 200, 255, 1)",
+            backgroundColor: "rgba(0, 200, 255, 0.1)",
             tension: 0,
           },
         ],
@@ -1276,14 +1276,14 @@
         datasets: [
           {
             data: [120, 180, 220, 210, 170, 250, 310],
-            borderColor: 'rgba(75, 0, 255, 1)',
-            backgroundColor: 'rgba(75, 0, 255, 0.1)',
+            borderColor: "rgba(75, 0, 255, 1)",
+            backgroundColor: "rgba(75, 0, 255, 0.1)",
             tension: 0,
           },
           {
             data: [40, 60, 200, 150, 100, 270, 240],
-            borderColor: 'rgba(0, 200, 255, 1)',
-            backgroundColor: 'rgba(0, 200, 255, 0.1)',
+            borderColor: "rgba(0, 200, 255, 1)",
+            backgroundColor: "rgba(0, 200, 255, 0.1)",
             tension: 0,
           },
         ],
@@ -1295,7 +1295,7 @@
         plugins: {
           legend: {
             display: false,
-            position: 'top',
+            position: "top",
           },
           title: {
             display: false,
@@ -1312,30 +1312,30 @@
       };
 
       // 차트 생성
-      new Chart(document.getElementById('line-chart1'), {
-        type: 'line',
+      new Chart(document.getElementById("line-chart1"), {
+        type: "line",
         data: data1,
         options: options,
       });
 
-      new Chart(document.getElementById('line-chart2'), {
-        type: 'line',
+      new Chart(document.getElementById("line-chart2"), {
+        type: "line",
         data: data2,
         options: options,
       });
 
-      document.addEventListener('DOMContentLoaded', function () {
-        flatpickr('#datepicker', {
-          dateFormat: 'Y-m-d', // 출력 포맷
-          defaultDate: 'today', // 오늘 날짜 기본 선택
-          locale: 'ko', // 한국어 설정 (언어 지원)
+      document.addEventListener("DOMContentLoaded", function () {
+        flatpickr("#datepicker", {
+          dateFormat: "Y-m-d", // 출력 포맷
+          defaultDate: "today", // 오늘 날짜 기본 선택
+          locale: "ko", // 한국어 설정 (언어 지원)
         });
       });
     </script>
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
     <script>
-      document.addEventListener('DOMContentLoaded', () => {
+      document.addEventListener("DOMContentLoaded", () => {
         tblSwipeGuide();
       });
     </script>

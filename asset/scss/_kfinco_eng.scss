@@ -3,22 +3,26 @@
 eng
 
 ************************************************************************************ */
-.coop-vision {
-  &.eng {
-    .list-basic-box {
-      .cnt-txt {
-        @include label();
+
+.english {
+  // 영문페이지는 항상 최상단에 eng 클래스 추가
+  .coop-vision {
+    &.eng {
+      .list-basic-box {
+        .cnt-txt {
+          @include label();
+        }
       }
     }
   }
-}
 
-.coop-goal {
-  &.eng {
-    ul {
-      li {
-        p {
-          @include label();
+  .coop-goal {
+    &.eng {
+      ul {
+        li {
+          p {
+            @include label();
+          }
         }
       }
     }

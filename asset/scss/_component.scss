@@ -5819,6 +5819,12 @@ select {
           width: 20rem;
           flex: none;
         }
+        &.mo-type01 {
+          flex-direction: column;
+          .select-type01 {
+            width: 100%;
+          }
+        }
         .multi-calendar {
           flex: 1;
         }
@@ -5829,7 +5835,7 @@ select {
         }
         input[type="text"]::placeholder {
           color: $grayscale08;
-          @include label(400);
+          font-size: 1.4rem;
         }
         input[type="text"],
         select {

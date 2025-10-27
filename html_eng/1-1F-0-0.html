@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" class="english">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -604,30 +604,30 @@
       gsap.registerPlugin(ScrollTrigger);
       const tl02 = gsap.timeline({
         scrollTrigger: {
-          trigger: '.purpose',
-          start: 'top -10%',
-          toggleActions: 'play none none none',
+          trigger: ".purpose",
+          start: "top -10%",
+          toggleActions: "play none none none",
         },
       });
       tl02
-        .from('.purpose .box-title', { y: -200, duration: 0.5, opacity: 0 })
-        .from('.purpose .coop-service', { y: -50, duration: 0.7, opacity: 0 });
+        .from(".purpose .box-title", { y: -200, duration: 0.5, opacity: 0 })
+        .from(".purpose .coop-service", { y: -50, duration: 0.7, opacity: 0 });
 
       // notice 섹션
       const tl03 = gsap.timeline({
         scrollTrigger: {
-          trigger: '.bg-gray',
-          start: 'top 0%',
-          toggleActions: 'play none none none',
+          trigger: ".bg-gray",
+          start: "top 0%",
+          toggleActions: "play none none none",
         },
       });
       tl03
-        .from('.bg-gray .page-sub-title', {
+        .from(".bg-gray .page-sub-title", {
           y: -200,
           duration: 0.5,
           opacity: 0,
         })
-        .from('.bg-gray .coop-vision', {
+        .from(".bg-gray .coop-vision", {
           y: -50,
           duration: 0.7,
           opacity: 0,
@@ -635,54 +635,54 @@
 
       const tl04 = gsap.timeline({
         scrollTrigger: {
-          trigger: '.coop-goal',
-          start: 'top 0%',
-          toggleActions: 'play none none none',
+          trigger: ".coop-goal",
+          start: "top 0%",
+          toggleActions: "play none none none",
         },
       });
       tl04
-        .from('.coop-goal .page-sub-title02', {
+        .from(".coop-goal .page-sub-title02", {
           y: -200,
           duration: 0.5,
           opacity: 0,
         })
-        .from('.coop-goal ul', {
+        .from(".coop-goal ul", {
           y: -50,
           duration: 0.7,
           opacity: 0,
         });
       const tl05 = gsap.timeline({
         scrollTrigger: {
-          trigger: '.coop-goal',
-          start: 'top 0%',
-          toggleActions: 'play none none none',
+          trigger: ".coop-goal",
+          start: "top 0%",
+          toggleActions: "play none none none",
         },
       });
       tl05
-        .from('.coop-task .page-sub-title02', {
+        .from(".coop-task .page-sub-title02", {
           y: -200,
           duration: 0.5,
           opacity: 0,
         })
-        .from('.coop-task ul', {
+        .from(".coop-task ul", {
           y: -50,
           duration: 0.7,
           opacity: 0,
         });
       const tl06 = gsap.timeline({
         scrollTrigger: {
-          trigger: '.coop-innovation',
-          start: 'top 0%',
-          toggleActions: 'play none none none',
+          trigger: ".coop-innovation",
+          start: "top 0%",
+          toggleActions: "play none none none",
         },
       });
       tl06
-        .from('.coop-innovation .page-sub-title02', {
+        .from(".coop-innovation .page-sub-title02", {
           y: -200,
           duration: 0.5,
           opacity: 0,
         })
-        .from('.coop-innovation .innovation-chart', {
+        .from(".coop-innovation .innovation-chart", {
           y: -50,
           duration: 0.7,
           opacity: 0,
