@@ -1177,3 +1177,32 @@
     }
   }
 }
+
+.step-eclipse {
+  &.step {
+    &.type02 {
+      .list-step {
+        gap: 1.2rem;
+        .step-item {
+          width: 100%;
+          border-radius: 10rem;
+          height: fit-content;
+          padding: 1.6rem 2rem;
+          aspect-ratio: unset;
+          .step-num {
+            @include body2(700);
+          }
+          .step-txt {
+            font-size: 1.4rem;
+            font-weight: 700;
+          }
+          .step-sub-txt {
+            font-size: 1.4rem;
+            font-weight: 400;
+            margin-top: 0.4rem;
+          }
+        }
+      }
+    }
+  }
+}
