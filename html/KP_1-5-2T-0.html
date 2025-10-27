@@ -51,7 +51,8 @@
                   aria-controls="tab01"
                   data-tab="tab1"
                   data-tabnumb="tab01"
-                  id="tab1">
+                  id="tab1"
+                  data-url="KP_1-5-1T-0.html">
                   채용안내
                 </button>
                 <button
@@ -61,7 +62,8 @@
                   aria-controls="tab02"
                   id="tab2"
                   data-tab="tab2"
-                  data-tabnumb="tab02">
+                  data-tabnumb="tab02"
+                  data-url="KP_1-5-3T-0.html">
                   채용FAQ
                 </button>
                 <button
@@ -71,7 +73,8 @@
                   aria-controls="tab03"
                   id="tab3"
                   data-tab="tab2"
-                  data-tabnumb="tab03">
+                  data-tabnumb="tab03"
+                  data-url="KP_1-5-2T-0.html">
                   채용공고
                 </button>
               </div>
@@ -310,10 +313,10 @@
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
     <script>
-      const tabs = document.querySelectorAll(".tab");
+      const tabs = document.querySelectorAll('.tab');
 
       tabs.forEach((tab) => {
-        tab.addEventListener("click", () => {
+        tab.addEventListener('click', () => {
           const url = tab.dataset.url;
           if (url) {
             // 실제 페이지 이동

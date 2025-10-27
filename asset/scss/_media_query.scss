@@ -88,15 +88,19 @@
 }
 
 @media (width: 1024px) {
-  .tab-wrap.type02 {
+  .sde .tab-wrap.type02 {
     gap: 12rem;
     .tabs.tab-text {
       min-width: 15rem;
     }
   }
   .section-main {
-    .section_inner {
-      padding: 10rem 2rem;
+    &,
+    &.type01,
+    &.type02 {
+      .section_inner {
+        padding: 10rem 2rem;
+      }
     }
   }
   .box-title .column-left .title01 {
@@ -130,6 +134,24 @@
   .section-main.infomative .info_cont ul li.info-link .link-box a {
     padding: 1rem 2rem;
     @include body2(700);
+  }
+  .box-service {
+    .public-service,
+    .finance-service,
+    .profitable-service {
+      .title-area {
+        .title-service {
+          @include title(700);
+        }
+      }
+      .list-service {
+        .link-service {
+          .title {
+            @include sub-title01(700);
+          }
+        }
+      }
+    }
   }
 }
 
@@ -955,7 +977,7 @@
   }
   /*신용평가체계*/
   .img-group-chart {
-    padding: 0;
+    padding: 2rem;
   }
 
   .credit-list {

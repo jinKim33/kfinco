@@ -231,7 +231,6 @@
 
   txt += '  </div>';
   txt += '</header>';
-  txt += '<div id="gnb"></div>';
   txt += `    <div class="all-menu-wrap">
       <div class="all-menu-dim"></div>
       <div class="all-menu-container">

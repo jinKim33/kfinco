@@ -28,6 +28,7 @@ window.addEventListener('load', function () {
   subVisual();
   setQuickLinkActive('.quick-menu');
   allMenu();
+  tabUrl();
 });
 
 /* lenis body 스크롤 resize 적용 - 전역으로 변경 */
@@ -406,6 +407,19 @@ document.addEventListener('DOMContentLoaded', function () {
       .removeAttribute('hidden');
   }
 });
+
+//tab url 연결
+function tabUrl() {
+  document.querySelectorAll('.tab').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const url = btn.dataset.url; // data-url 읽기
+      if (url) {
+        window.location.href = url; // 페이지 이동
+      }
+    });
+  });
+}
+
 //FAQ
 function faq() {
   const questions = document.querySelectorAll('.alink');
