@@ -574,5 +574,46 @@
     <!-- // top 메뉴 -->
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+    <script>
+      window.addEventListener("load", function () {
+        const cards = document.querySelectorAll(
+          ".list-deduction-prd .card-deduction-prd"
+        );
+
+        function setCardEvent() {
+          if (window.innerWidth <= 1024) {
+            cards.forEach((card) => {
+              // hover 기능 제거 (모바일에서 버그 방지)
+              card.style.pointerEvents = "auto";
+
+              card.addEventListener("click", function () {
+                // 이미 활성화되어 있다면 닫기
+                if (card.classList.contains("active")) {
+                  card.classList.remove("active");
+                  return;
+                }
+
+                // 다른 카드들 비활성화
+                cards.forEach((c) => c.classList.remove("active"));
+
+                // 현재 카드 활성화
+                card.classList.add("active");
+              });
+            });
+          } else {
+            // 데스크탑에서는 hover로만 작동하게
+            cards.forEach((card) => card.classList.remove("active"));
+          }
+        }
+
+        // 초기 실행
+        setCardEvent();
+
+        // 화면 리사이즈 시 다시 체크
+        window.addEventListener("resize", function () {
+          setCardEvent();
+        });
+      });
+    </script>
   </body>
 </html>
