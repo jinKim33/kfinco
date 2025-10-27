@@ -731,5 +731,28 @@
     <!-- // top 메뉴 -->
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+    <script>
+      const moGuaranteeItems = document.querySelectorAll(
+        ".guarantee.ta-mo .guarantee-item"
+      );
+
+      moGuaranteeItems.forEach((item) => {
+        item.style.height = "10rem";
+
+        item.addEventListener("click", () => {
+          if (item.classList.contains("is-click")) return;
+
+          moGuaranteeItems.forEach((i) => {
+            i.classList.remove("is-click");
+            i.style.height = "10rem";
+          });
+
+          item.classList.add("is-click");
+
+          const contentHeight = item.scrollHeight;
+          item.style.height = contentHeight + "px";
+        });
+      });
+    </script>
   </body>
 </html>
