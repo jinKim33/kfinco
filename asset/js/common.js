@@ -569,7 +569,7 @@ const defaultSwiper = function () {
         200: {
           // 767px 이상
           slidesPerView: 2,
-          spaceBetween: 20,
+          spaceBetween: 10,
           grid: {
             rows: 2,
           },
@@ -577,7 +577,7 @@ const defaultSwiper = function () {
         1024: {
           // 1024px 이상
           slidesPerView: 3,
-          spaceBetween: 24,
+          spaceBetween: 20,
         },
       },
       pagination: {
@@ -596,7 +596,7 @@ const defaultSwiper02 = function () {
   document.querySelectorAll('.default-swiper02').forEach((el) => {
     new Swiper(el, {
       slidesPerView: 4,
-      spaceBetween: 24,
+      spaceBetween: 20,
       breakpoints: {
         200: {
           //200px 이상
@@ -611,7 +611,7 @@ const defaultSwiper02 = function () {
         1024: {
           // 1024px 이상
           slidesPerView: 4,
-          spaceBetween: 24,
+          spaceBetween: 20,
         },
       },
     });

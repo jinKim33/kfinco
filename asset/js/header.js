@@ -239,33 +239,44 @@
           <h1 class="logo">
             <a href="/" class="link-home" aria-label="홈"></a>
           </h1>
-          <div class="header-tools">
-            <!-- 검색 -->
-            <div class="search-wrap">
-              <div class="btn-area">
-                <button
-                  aria-label="검색"
-                  aria-expanded="false"
-                  aria-controls="site-search-area"
-                  class="btn-search-toggle"></button>
-              </div>
-              <form class="search-form">
-                <div id="site-search-area" class="input-area">
-                  <label for="site-search" class="blind">사이트 검색</label>
-                  <input
-                    type="text"
-                    id="site-search"
-                    class="finco-input-text"
-                    placeholder="검색어 입력" />
-                  <button
-                    type="submit"
-                    aria-label="검색 실행"
-                    class="btn-search"></button>
-                </div>
-              </form>
-            </div>
-            <!-- 검색 -->
+    <div class="header-tools">
+      <div class="lang-switch-drop-down">
+        <button class="btn-lang" aria-expanded="false" aria-controls="langList">
+          KR
+        </button>
+        <ul id="langList" role="listbox" class="lang-list">
+          <li role="option" class="lang-item"><a href="#">KOR</a></li>
+          <li role="option" class="lang-item"><a href="#">ENG</a></li>
+        </ul>
+      </div>
+      <div class="search-wrap">
+        <div class="btn-area">
+          <button
+            aria-label="검색"
+            aria-expanded="false"
+            aria-controls="site-search-area"
+            class="btn-search-toggle"></button>
+        </div>
+        <form class="search-form">
+          <div id="site-search-area" class="input-area">
+            <label for="site-search" class="blind">사이트 검색</label>
+            <input
+              type="text"
+              id="site-search"
+              class="finco-input-text"
+              placeholder="검색어 입력" />
+            <button
+              type="submit"
+              aria-label="검색 실행"
+              class="btn-search"></button>
           </div>
+        </form>
+      </div>
+      <button
+        class="btn-mobile-menu"
+        aria-label="메뉴 열기"
+        aria-expanded="false"></button>
+    </div>
         </div>
         <nav class="nav" aria-label="전체 메뉴">
           <ul class="all-menu">
