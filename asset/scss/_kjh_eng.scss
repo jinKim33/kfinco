@@ -1,0 +1,24 @@
+.english {
+  .section-main {
+    &.type01 {
+      .section-inner {
+        .summary-stats {
+          ul {
+            .first {
+              padding: 0 2rem;
+            }
+          }
+        }
+      }
+    }
+    &.type02 {
+      .section-inner {
+        .box-title {
+          .column-left {
+            flex: 1;
+          }
+        }
+      }
+    }
+  }
+}

@@ -5198,7 +5198,7 @@ select {
         justify-content: space-between;
         align-items: center;
         .pop-sub-title {
-          @include sub-title02(700);
+          @include label(700);
           .point {
             color: $warning;
             @include label(700);
