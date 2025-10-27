@@ -42,7 +42,7 @@
 
 .wrap-business-regulation {
   @include flexDefault;
-  align-items: flex-start;
+  align-items: stretch;
   .box-business-regulation {
     flex: 1 1 40rem;
     padding: 4rem;
@@ -151,7 +151,7 @@
           height: 0.8rem;
           border-right: 1px solid $grayscale05;
           border-top: 1px solid $grayscale05;
-          content: '';
+          content: "";
           display: block;
           position: absolute;
           top: 50%;

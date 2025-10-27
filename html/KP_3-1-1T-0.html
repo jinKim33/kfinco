@@ -752,25 +752,25 @@
     <a href="#top" class="btn-top"></a>
     <!-- // top 메뉴 -->
     <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        const ctx = document.getElementById('myChart').getContext('2d');
+      document.addEventListener("DOMContentLoaded", function () {
+        const ctx = document.getElementById("myChart").getContext("2d");
         const data = {
-          labels: ['2020', '2021', '2022', '2023', '2024'],
+          labels: ["2020", "2021", "2022", "2023", "2024"],
           datasets: [
             {
-              label: '수익합계',
+              label: "수익합계",
               data: [3853, 4283, 4216, 4726, 5100],
-              backgroundColor: '#1976ff',
+              backgroundColor: "#1976ff",
             },
             {
-              label: '비용합계',
+              label: "비용합계",
               data: [2147, 2213, 2992, 3181, 3014],
-              backgroundColor: '#7b2fff',
+              backgroundColor: "#7b2fff",
             },
             {
-              label: '당기순이익',
+              label: "당기순이익",
               data: [1231, 1451, 837, 1160, 1535],
-              backgroundColor: '#00b3b3',
+              backgroundColor: "#00b3b3",
             },
           ],
         };
@@ -779,7 +779,12 @@
           responsive: false,
           plugins: {
             legend: {
-              position: 'top',
+              position: "top",
+              align: "end",
+              labels: {
+                boxWidth: 20,
+                boxHeight: 20,
+              },
             },
             tooltip: {
               enabled: true,
@@ -799,7 +804,7 @@
         };
 
         new Chart(ctx, {
-          type: 'bar',
+          type: "bar",
           data: data,
           options: options,
         });

@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="ko" class="english">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>공시 > 경영실적 > 사업현황 및 실적</title>
+    <script src="../asset/js/head.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- datalabels 플러그인: 반드시 Chart.js 로드 뒤, 차트 생성 전에 로드 -->
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+  </head>
+  <body>
+    <script src="../asset/js/header_eng.js"></script>
+
+    <main class="container">
+      <div class="section-wrap">
+        <div class="section-title">
+          <div class="section-inner">
+            <div class="title-area">
+              <div class="page-title">
+                <i class="ico-page-tag"></i>
+                <h2 class="title">Business Performance</h2>
+              </div>
+              <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                  <li class="breadcrumb-item depth-1 home">
+                    <a href="javascript:void(0);" class="link-bread">
+                      <span class="blind">홈</span>
+                    </a>
+                  </li>
+                  <li class="breadcrumb-item depth-2">
+                    <a href="javascript:void(0);" class="link-bread"
+                      >Disclosures</a
+                    >
+                  </li>
+                  <li
+                    class="breadcrumb-item depth-3 active"
+                    aria-current="page">
+                    Business Performance
+                  </li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </div>
+        <div class="section-sub">
+          <div class="wrap-business-performance">
+            <div class="section-sub02 pt0">
+              <div class="section-inner">
+                <div class="box-title">
+                  <div class="column-left">
+                    <div class="page-sub-title">
+                      <h3 class="title">Statement of Financial Position</h3>
+                    </div>
+                  </div>
+                  <div class="column-right">
+                    <span class="sub-txt">(Unit: KRW)</span>
+                  </div>
+                </div>
+                <div class="table-wrap scroll">
+                  <table class="table">
+                    <caption>
+                      Statement of Financial Position (Unit: KRW)
+                    </caption>
+                    <colgroup>
+                      <col style="width: 20%" />
+                      <col style="width: 20%" />
+                      <col style="width: auto" />
+                      <col style="width: auto" />
+                    </colgroup>
+                    <thead>
+                      <tr>
+                        <th scope="col" id="category">Category</th>
+                        <th scope="col" id="sub-category">Sub-Category</th>
+                        <th scope="col" id="y2024">2024</th>
+                        <th scope="col" id="y2023">2023</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row" id="asset" rowspan="11">Assets</th>
+                        <th scope="row" id="current-asset">Current Assets</th>
+                        <td headers="asset current-asset y2024">
+                          2,228,336,287,571
+                        </td>
+                        <td headers="asset current-asset y2023">
+                          1,633,625,709,282
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="quick-asset">Quick Assets</th>
+                        <td headers="asset quick-asset y2024">
+                          1,161,242,163,582
+                        </td>
+                        <td headers="asset quick-asset y2023">
+                          1,390,208,580,763
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="cash1">Loans Receivable</th>
+                        <td headers="asset cash1 y2024">969,780,095,423</td>
+                        <td headers="asset cash1 y2023">143,165,371,006</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="etc-current">
+                          Other Current Assets
+                        </th>
+                        <td headers="asset etc-current y2024">
+                          97,313,028,566
+                        </td>
+                        <td headers="asset etc-current y2023">
+                          100,251,757,513
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="noncurrent-asset">
+                          Non-current Assets
+                        </th>
+                        <td headers="asset noncurrent-asset y2024">
+                          4,601,850,042,316
+                        </td>
+                        <td headers="asset noncurrent-asset y2023">
+                          4,888,742,044,965
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="cash2">Loans Receivable</th>
+                        <td headers="asset cash2 y2024">804,065,783,512</td>
+                        <td headers="asset cash2 y2023">1,468,196,197,781</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="investment">Investment Assets</th>
+                        <td headers="asset investment y2024">
+                          3,568,115,335,131
+                        </td>
+                        <td headers="asset investment y2023">
+                          3,176,573,871,185
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="tangible">Tangible Assets</th>
+                        <td headers="asset tangible y2024">127,785,629,815</td>
+                        <td headers="asset tangible y2023">131,869,872,005</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="intangible">Intangible Assets</th>
+                        <td headers="asset intangible y2024">1,760,048,955</td>
+                        <td headers="asset intangible y2023">617,314,325</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="etc-noncurrent">
+                          Other Non-current Assets
+                        </th>
+                        <td headers="asset etc-noncurrent y2024">
+                          100,123,244,903
+                        </td>
+                        <td headers="asset etc-noncurrent y2023">
+                          111,484,739,669
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="total-asset">Total Assets</th>
+                        <td headers="total-asset y2024">6,830,185,329,887</td>
+                        <td headers="total-asset y2023">6,522,367,574,247</td>
+                      </tr>
+
+                      <tr>
+                        <th scope="row" id="liability" rowspan="3">
+                          Liabilities
+                        </th>
+                        <th scope="row" id="current-liability">
+                          Current Liabilities
+                        </th>
+                        <td headers="liability current-liability y2024">
+                          265,655,648,365
+                        </td>
+                        <td headers="liability current-liability y2023">
+                          254,181,158,237
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="noncurrent-liability">
+                          Non-current Liabilities
+                        </th>
+                        <td headers="liability noncurrent-liability y2024">
+                          360,939,105,331
+                        </td>
+                        <td headers="liability noncurrent-liability y2023">
+                          373,210,619,234
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="total-liability">
+                          Total Liabilities
+                        </th>
+                        <td headers="total-liability y2024">626,594,753,696</td>
+                        <td headers="total-liability y2023">627,391,777,471</td>
+                      </tr>
+
+                      <tr>
+                        <th scope="row" id="equity" rowspan="2">Equity</th>
+                        <th scope="row" id="total-equity">Equity</th>
+                        <td headers="equity total-equity y2024">
+                          6,203,590,576,191
+                        </td>
+                        <td headers="equity total-equity y2023">
+                          5,894,975,796,776
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="liability-equity">
+                          Total Liabilities and Equity
+                        </th>
+                        <td headers="equity liability-equity y2024">
+                          6,830,185,329,887
+                        </td>
+                        <td headers="equity liability-equity y2023">
+                          6,522,367,574,247
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <p class="table-footnote">
+                    ※ Equity Amount KRW 950,392 (as of Mar. 27, 2025)
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="section-sub02">
+              <div class="section-inner">
+                <div class="box-title">
+                  <div class="column-left">
+                    <div class="page-sub-title">
+                      <h3 class="title">Income Statement</h3>
+                    </div>
+                  </div>
+                  <div class="column-right">
+                    <span class="sub-txt">(Unit: KRW)</span>
+                  </div>
+                </div>
+                <div class="table-wrap scroll">
+                  <table class="table">
+                    <caption>
+                      Income Statement (Unit: KRW)
+                    </caption>
+                    <colgroup>
+                      <col style="width: 30%" />
+                      <col style="width: 35%" />
+                      <col style="width: 35%" />
+                    </colgroup>
+                    <thead>
+                      <tr>
+                        <th scope="col" id="is-category">Category</th>
+                        <th scope="col" id="is-y2024">2024</th>
+                        <th scope="col" id="is-y2023">2023</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row" id="is-gross">Total Income</th>
+                        <td headers="is-gross is-y2024">510,057,957,001</td>
+                        <td headers="is-gross is-y2023">472,615,436,481</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="is-op-revenue">Operating Income</th>
+                        <td headers="is-op-revenue is-y2024">
+                          297,663,779,442
+                        </td>
+                        <td headers="is-op-revenue is-y2023">
+                          276,863,539,278
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="is-op-income">
+                          Non-operating Income
+                        </th>
+                        <td headers="is-op-income is-y2024">212,394,177,559</td>
+                        <td headers="is-op-income is-y2023">195,751,897,203</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="is-total-expense">
+                          Total Expenses
+                        </th>
+                        <td headers="is-total-expense is-y2024">
+                          301,387,177,352
+                        </td>
+                        <td headers="is-total-expense is-y2023">
+                          318,111,334,999
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="is-op-expense">
+                          Operating Expenses
+                        </th>
+                        <td headers="is-op-expense is-y2024">
+                          271,378,489,243
+                        </td>
+                        <td headers="is-op-expense is-y2023">
+                          262,779,783,195
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="is-non-op-expense">
+                          Non-operating Expenses
+                        </th>
+                        <td headers="is-non-op-expense is-y2024">
+                          30,008,688,109
+                        </td>
+                        <td headers="is-non-op-expense is-y2023">
+                          55,331,551,804
+                        </td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="is-pretax">
+                          Profit Before Corporate Tax
+                        </th>
+                        <td headers="is-pretax is-y2024">208,670,779,649</td>
+                        <td headers="is-pretax is-y2023">154,504,101,482</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="is-tax">Corporate Tax Expenses</th>
+                        <td headers="is-tax is-y2024">55,143,210,173</td>
+                        <td headers="is-tax is-y2023">38,543,301,092</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="is-net-income">
+                          Net Profit for the Period
+                        </th>
+                        <td headers="is-net-income is-y2024">
+                          153,527,569,476
+                        </td>
+                        <td headers="is-net-income is-y2023">
+                          115,960,800,390
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <p class="table-footnote">
+                    ※ Total expenses include valuation-related costs such as bad
+                    debt provisions, subrogation provisions, allowance for
+                    uncollectible receivables, and depreciation expenses.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="section-sub02">
+              <div class="section-inner">
+                <div class="box-title">
+                  <div class="column-left">
+                    <div class="page-sub-title">
+                      <h3 class="title">
+                        Operating Performance Over the Past 5 Years
+                      </h3>
+                    </div>
+                  </div>
+                  <div class="column-right">
+                    <span class="sub-txt">(단위 : 억원)</span>
+                  </div>
+                </div>
+                <div id="" class="chart-box">
+                  <canvas id="myChart"></canvas>
+                </div>
+                <div class="table-wrap scroll mt60">
+                  <table class="table">
+                    <caption>
+                      Operating Performance Over the Past 5 Years (Unit: KRW)
+                    </caption>
+                    <colgroup>
+                      <col style="width: 20%" />
+                      <col style="width: 16%" />
+                      <col style="width: 16%" />
+                      <col style="width: 16%" />
+                      <col style="width: 16%" />
+                      <col style="width: 16%" />
+                    </colgroup>
+                    <thead>
+                      <tr>
+                        <th scope="col" id="op-category">Category</th>
+                        <th scope="col" id="op-y2020">2020</th>
+                        <th scope="col" id="op-y2021">2021</th>
+                        <th scope="col" id="op-y2022">2022</th>
+                        <th scope="col" id="op-y2023">2023</th>
+                        <th scope="col" id="op-y2024">2024</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row" id="op-revenue">Total Income</th>
+                        <td headers="op-revenue op-y2020">3,853</td>
+                        <td headers="op-revenue op-y2021">4,283</td>
+                        <td headers="op-revenue op-y2022">4,216</td>
+                        <td headers="op-revenue op-y2023">4,726</td>
+                        <td headers="op-revenue op-y2024">5,100</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="op-expense">Total Expenses</th>
+                        <td headers="op-expense op-y2020">2,147</td>
+                        <td headers="op-expense op-y2021">2,213</td>
+                        <td headers="op-expense op-y2022">2,992</td>
+                        <td headers="op-expense op-y2023">3,181</td>
+                        <td headers="op-expense op-y2024">3,014</td>
+                      </tr>
+                      <tr>
+                        <th scope="row" id="op-net-income">
+                           Net Profit for the Period
+                        </th>
+                        <td headers="op-net-income op-y2020">1,231</td>
+                        <td headers="op-net-income op-y2021">1,451</td>
+                        <td headers="op-net-income op-y2022">837</td>
+                        <td headers="op-net-income op-y2023">1,160</td>
+                        <td headers="op-net-income op-y2024">1,535</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="section-sub02">
+              <div class="section-inner">
+                <div class="page-sub-title">
+                  <h3 class="title">Risk Management</h3>
+                  <p class="desc">
+                    K-FINCO comprehensively manages various risks associated
+                    with guarantees, credit, market fluctuations, interest
+                    rates, and business operations, while monitoring key
+                    indicators such as liquidity ratios, capital ratios, and
+                    guarantee limits to maintain asset soundness and stability.
+                     The results of this risk management are reported to the
+                    Risk Management Committee and the Ministry of Land,
+                    Infrastructure and Transport. Through this process, K-FINCO
+                    ensures transparent and stable operations.
+                  </p>
+                  <div class="box-file-tool space-between w100p">
+                    <span class="name"
+                      >Ministry of Land, Infrastructure and Transport Disclosure
+                      No. 2019-61 Supervision Standards for Construction-related
+                      Mutual Aid Associations</span
+                    >
+                    <div class="btn-area">
+                      <button type="button" class="btn xsmall preview gray">
+                        Preview
+                      </button>
+                      <a
+                        href="javascript:void(0);"
+                        download=""
+                        class="btn xsmall download gray">
+                        Download
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="section-sub02">
+              <div class="section-inner">
+                <div class="page-sub-title">
+                  <h3 class="title">Decision-making Body</h3>
+                </div>
+                <div class="page-sub-title02">
+                  <h4 class="title">Risk Management Committee</h4>
+                </div>
+                <div class="wrap-box-line-flex">
+                  <div class="box-line-flex">
+                    <i class="ico-round-60 people"></i>
+                    <div class="txt-box">
+                      <strong class="list-title">Organization </strong>
+                      <ul class="list-bullet">
+                        <li>Chair : CEO of K-FINCO</li>
+                        <li>
+                          Members : Up to two executives appointed by the chair,
+                          and three individuals recommended by the chair and
+                          appointed by the Minister of Land, Infrastructure and
+                          Transport.
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="box-line-flex">
+                    <i class="ico-round-60 baton"></i>
+                    <div class="txt-box">
+                      <strong class="list-title">Matters for Resolution</strong>
+                      <ul class="list-bullet">
+                        <li>
+                          Establishment of risk management policies and
+                          strategies
+                        </li>
+                        <li>
+                          Enactment and revision of risk management regulations
+                        </li>
+                        <li>
+                          Action planning and decision-making regarding various
+                          risk events
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="section-sub02">
+              <div class="section-inner">
+                <div class="page-sub-title">
+                  <h3 class="title">Regulatory Compliance</h3>
+                </div>
+                <div class="wrap-business-regulation">
+                  <div class="box-business-regulation">
+                    <span class="tit">Risk-based Capital Ratio (I/IIX100)</span>
+                    <div class="ratio-present">
+                      <em class="year">End of 2024</em>
+                      <strong class="percentage">485%</strong>
+                    </div>
+                    <div class="table-wrap">
+                      <table class="table">
+                        <caption>
+                          리스크 기준 자본 비율
+                        </caption>
+                        <colgroup>
+                          <col style="width: 33.3%" span="3" />
+                        </colgroup>
+                        <thead>
+                          <tr>
+                            <th scope="col">End of 2021</th>
+                            <th scope="col">End of 2022</th>
+                            <th scope="col">End of 2023</th>
+                          </tr>
+                        </thead>
+                        <thead></thead>
+                        <tbody>
+                          <tr>
+                            <td>538%</td>
+                            <td>508%</td>
+                            <td>501%</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                  <div class="box-business-regulation">
+                    <span class="tit">Liquidity Ratio (I/IIX100)</span>
+                    <div class="ratio-present">
+                      <em class="year">End of 2024</em>
+                      <strong class="percentage">2,053%</strong>
+                    </div>
+                    <div class="table-wrap">
+                      <table class="table">
+                        <caption>
+                          리스크 기준 자본 비율
+                        </caption>
+                        <colgroup>
+                          <col style="width: 33.3%" span="3" />
+                        </colgroup>
+                        <thead>
+                          <tr>
+                            <th scope="col">End of 2021</th>
+                            <th scope="col">End of 2022</th>
+                            <th scope="col">End of 2023</th>
+                          </tr>
+                        </thead>
+                        <thead></thead>
+                        <tbody>
+                          <tr>
+                            <td>3,698%</td>
+                            <td>2,877%</td>
+                            <td>2,944%</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer-wrap">
+        <div class="corp-area">
+          <div class="top-area">
+            <span class="logo"><a href="/" class="link-home"></a></span>
+            <div class="wrap-corp-info">
+              <div class="info">
+                <address class="corp-address">
+                  서울시 동작구 보라매로5길 15 (신대방동, 전문건설회관)
+                </address>
+                <span class="tel">
+                  대표전화
+                  <a href="tel:0232842000">02-3284-2000</a>
+                </span>
+              </div>
+              <span class="copy">
+                Copyright 2025. KFINCO, all rights reserved.
+              </span>
+            </div>
+          </div>
+          <div class="bottom-area">
+            <div class="family-site">
+              <button
+                class="btn-family-site"
+                aria-expanded="false"
+                aria-controls="familySiteList">
+                관련 사이트
+              </button>
+              <ul id="familySiteList" role="listbox" class="family-site-list">
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">대한건설정책연구원</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">국토교통부</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">코스카컨트리클럽</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">KISCON</a>
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site"
+                    >건문건설공제조합 기술교육원</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a href="#" class="link-family-site">재난안전정보시스템</a>
+                </li>
+              </ul>
+            </div>
+            <div class="group-mark">
+              <span class="mark wa"
+                ><img src="../asset/images/common/@img_web_access.png" alt=""
+              /></span>
+              <span class="mark isms"
+                ><img src="../asset/images/common/@img_isms.png" alt=""
+              /></span>
+              <span class="mark fitch"
+                ><img src="../asset/images/common/@img_fitch.png" alt=""
+              /></span>
+              <span class="mark moodys"
+                ><img
+                  src="/asset/images/common/@img_snpGlobal.png"
+                  alt="S&P  Global A+ stable"
+              /></span>
+            </div>
+          </div>
+        </div>
+        <div class="footer-link-area">
+          <ul class="list-footer-link">
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer">
+                <em class="accent">개인정보처리방침</em>
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer">
+                신용정보활용체제
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer">
+                영상정보처리기기운영 관리방침
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="javascript:void(0);" class="link-footer"> 클린센터 </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <!-- Quick menu -->
+    <nav class="quick-menu" aria-label="퀵 메뉴">
+      <ul class="quick-list">
+        <li>
+          <a href="javascript:void(0);" class="quick-link">인터넷 창구</a>
+          <ul class="list-user">
+            <li class="item-user union">
+              <a href="javascript:void(0);" class="quick-link">조합원용</a>
+            </li>
+            <li class="item-user operator">
+              <a href="javascript:void(0);" class="quick-link">기계업자용</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link">지점찾기</a>
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link">통합자료실</a>
+        </li>
+        <li>
+          <a href="javascript:void(0);" class="quick-link"
+            >발급사실/<br />진행현황</a
+          >
+        </li>
+      </ul>
+    </nav>
+    <!-- // Quick menu -->
+    <!-- top 메뉴 -->
+    <a href="#top" class="btn-top"></a>
+    <!-- // top 메뉴 -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const ctx = document.getElementById("myChart").getContext("2d");
+        const data = {
+          labels: ["2020", "2021", "2022", "2023", "2024"],
+          datasets: [
+            {
+              label: "Total Income",
+              data: [3853, 4283, 4216, 4726, 5100],
+              backgroundColor: "#1976ff",
+            },
+            {
+              label: "Total Expenses",
+              data: [2147, 2213, 2992, 3181, 3014],
+              backgroundColor: "#7b2fff",
+            },
+            {
+              label: "Net Profit for the Period",
+              data: [1231, 1451, 837, 1160, 1535],
+              backgroundColor: "#00b3b3",
+            },
+          ],
+        };
+
+        const options = {
+          responsive: false,
+          plugins: {
+            legend: {
+              position: "top",
+              align: "end",
+              labels: {
+                boxWidth: 20,
+                boxHeight: 20,
+              },
+            },
+            tooltip: {
+              enabled: true,
+            },
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+              ticks: {
+                stepSize: 500,
+              },
+            },
+            x: {
+              barThickness: 10, // px 단위 고정 두께
+            },
+          },
+        };
+
+        new Chart(ctx, {
+          type: "bar",
+          data: data,
+          options: options,
+        });
+      });
+    </script>
+    <script src="../asset/js/swiper-10.3.1.min.js"></script>
+    <script src="../asset/js/common.js"></script>
+  </body>
+</html>
