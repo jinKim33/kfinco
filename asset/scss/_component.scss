@@ -3866,6 +3866,7 @@ select {
   border: 1px solid $grayscale-line04;
   border-radius: 0.4rem;
   padding: 1.5rem 5.2rem 1.5rem 2rem;
+  @include body1(400);
   &.small {
     width: 24rem;
   }
