@@ -90,9 +90,8 @@
 
 @media (max-width: $tablet) {
   .list-video {
-    justify-content: center;
     .item-video {
-      width: calc((100% - 4rem) / 2);
+      width: calc((100% - 2rem) / 2);
     }
   }
 }
@@ -100,7 +99,7 @@
 @media (max-width: $mobile) {
   .list-video {
     .item-video {
-      width: calc((100% - 4rem) / 1);
+      width: calc((100%) / 1);
     }
     .link-video {
       .wrap-txt-info {

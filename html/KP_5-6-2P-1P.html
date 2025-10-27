@@ -585,39 +585,42 @@
               </colgroup>
               <thead>
                 <tr>
-                  <th rowspan="2" class="border-right">보증종류</th>
-                  <th colspan="3" class="border-right">계약명</th>
-                  <th rowspan="2" class="border-right">
+                  <th id="th-type" rowspan="2" class="border-right">
+                    보증종류
+                  </th>
+                  <th id="th-order" colspan="3" class="border-right">계약명</th>
+                  <th id="th-amount" rowspan="2" class="border-right">
                     계약금액<br />(보증금액)
                   </th>
-                  <th rowspan="2">잔여<br />보증금액</th>
-                  <th rowspan="2">보증기간</th>
-                  <th rowspan="2">보증서 상태</th>
-                  <th rowspan="2">보증 제한여부</th>
-                  <th rowspan="2">해제일자</th>
+                  <th id="th-remain" rowspan="2">잔여<br />보증금액</th>
+                  <th id="th-period" rowspan="2">보증기간</th>
+                  <th id="th-status" rowspan="2">보증서 상태</th>
+                  <th id="th-limit" rowspan="2">보증 제한여부</th>
+                  <th id="th-release" rowspan="2">해제일자</th>
                 </tr>
                 <tr>
-                  <th>발주자</th>
-                  <th>발급자<br />상호<br />(대표자)</th>
-                  <th class="border-right">발급일자</th>
+                  <th id="th-orderer">발주자</th>
+                  <th id="th-issuer">발급자<br />상호<br />(대표자)</th>
+                  <th id="th-issue-date" class="border-right">발급일자</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>현장별 기계</td>
-                  <td colspan="3">
+                  <td headers="th-type">현장별 기계</td>
+                  <td headers="th-order th-orderer" colspan="3">
                     창음가음4구역<br />주택건축정비 중 조적미장공사
                   </td>
-                  <td>2,720,098,100 [15,196,070]</td>
-                  <td>15,196,070</td>
-                  <td>2025-08-21~2027-08-03</td>
-                  <td>보증중</td>
-                  <td>O</td>
-                  <td>2025-08-21</td>
+                  <td headers="th-amount">2,720,098,100 [15,196,070]</td>
+                  <td headers="th-remain">15,196,070</td>
+                  <td headers="th-period">2025-08-21~2027-08-03</td>
+                  <td headers="th-status">보증중</td>
+                  <td headers="th-limit">O</td>
+                  <td headers="th-release">2025-08-21</td>
                 </tr>
               </tbody>
             </table>
           </div>
+
           <div class="pop-note">
             <p class="flex">
               <span>※</span>
