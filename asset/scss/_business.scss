@@ -939,6 +939,8 @@
 .img-group-chart {
   padding: 8rem;
   border: 6px solid $grayscale11;
+  display: flex;
+  justify-content: center;
 }
 
 .business {

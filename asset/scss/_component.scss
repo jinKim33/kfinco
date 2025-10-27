@@ -2860,6 +2860,7 @@ component
     align-items: flex-start;
     gap: 2rem;
     line-height: 1.6;
+    flex-wrap: wrap;
     @include body1(400);
     & + li {
       margin-top: 1.2rem;
