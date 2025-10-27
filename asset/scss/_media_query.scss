@@ -809,6 +809,12 @@
   }
   .table-wrap {
     .table {
+      &.align-left {
+        td,
+        th {
+          padding-left: 1.6rem;
+        }
+      }
       tr {
         &:last-child {
           th,
@@ -833,6 +839,19 @@
   .modal {
     .modal-cont {
       width: 100%;
+      &.medium {
+        width: 100%;
+        .pop-detail-body {
+          .pop-thumb-txt {
+            @include body2(400);
+          }
+        }
+        .popup_footer {
+          .modal_off {
+            top: 3rem;
+          }
+        }
+      }
     }
   }
 
@@ -1413,12 +1432,6 @@
   /*교통안내 팝업 */
   .table-wrap {
     .traffic-table {
-      &.align-left {
-        td,
-        th {
-          padding-left: 1.6rem;
-        }
-      }
       td,
       th {
         ul {

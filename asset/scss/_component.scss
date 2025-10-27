@@ -3164,7 +3164,7 @@ component
 .modal {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.9);
+  background: rgba(0, 0, 0, 0.8);
   z-index: 9999;
   justify-content: center;
   align-items: center;
@@ -3271,6 +3271,7 @@ component
         max-height: 73.2rem;
       }
       .pop-thumb {
+        width: 100%;
         img {
           width: 100%;
         }
