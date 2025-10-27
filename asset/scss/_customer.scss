@@ -696,6 +696,16 @@
     .page-detail-date {
       font-size: 1.4rem;
       gap: 1.4rem 0;
+      .right {
+        ul {
+          flex-direction: column;
+          .txt-department {
+          }
+          li {
+            margin-top: 0.3rem;
+          }
+        }
+      }
     }
     .page-detail-content {
       padding: 4rem 0;

@@ -724,6 +724,11 @@ component
 // 페이지 서브 타이틀
 
 .page-sub-title {
+  & + *,
+  &:has(.desc) + .img-level {
+    margin-top: 4rem;
+  }
+
   & + * {
     margin-top: 4rem;
   }
@@ -4188,6 +4193,7 @@ select {
         }
       }
       .lang-list {
+        display: none;
         position: absolute;
         min-width: 9.3rem;
         background: $white;
