@@ -414,8 +414,8 @@
   }
   .wrap-ceo-swiper {
     position: relative;
-    &:after {
-      content: "";
+    &:has(.default-swiper02)::after {
+      content: '';
       display: block;
       position: absolute;
       bottom: 0;
@@ -449,7 +449,7 @@
 
       &.inactive-hover {
         align-items: start;
-        background: url("../images/sub/ico_plus.svg") no-repeat center right
+        background: url('../images/sub/ico_plus.svg') no-repeat center right
             3.2rem/ 2.4rem auto,
           rgba($color: #000000, $alpha: 0.6);
         .title-area {
@@ -485,7 +485,7 @@
           min-height: auto;
           max-height: 5.6rem;
           padding: clamp(16px, 4.44vw, 20px);
-          background: url("../images/common/ico_arrow_right__white_24.svg")
+          background: url('../images/common/ico_arrow_right__white_24.svg')
             no-repeat center right 1.6rem / 2.4rem auto;
           .link-service {
             .title {
@@ -1201,7 +1201,7 @@
         }
         height: 2rem;
         &::after {
-          content: "";
+          content: '';
           display: block;
           position: absolute;
           left: 50%;
@@ -1370,7 +1370,7 @@
       > li {
         width: 3.2rem;
         height: 3.2rem;
-        [class^="btn"] {
+        [class^='btn'] {
           width: 3.2rem;
           height: 3.2rem;
         }
@@ -1571,35 +1571,7 @@
   .text01 {
     @include body2(400);
   }
-  .greeting {
-    flex-direction: column;
-    gap: 3.2rem;
-    .ceo-img {
-      width: 100%;
-      height: auto;
-    }
-    .txt-greeting {
-      .title {
-        @include sub-title02(600);
-      }
-      .ceo-name {
-        margin-top: 0.8rem;
-        @include body1(600);
-      }
-      .ceo-title {
-        margin-top: 2.4rem;
-        font-size: 1.4rem;
-      }
-      .context {
-        margin-top: 2.4rem;
-        .context-line {
-          & + .context-line {
-            margin-top: 1.2rem;
-          }
-        }
-      }
-    }
-  }
+
   .list-ideology {
     flex-direction: column;
     flex: none;
