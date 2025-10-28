@@ -831,3 +831,11 @@
     }
   }
 }
+
+.page-count {
+  margin-bottom: 2rem;
+  @include body2(400);
+  .total-num {
+    font-weight: 700;
+  }
+}

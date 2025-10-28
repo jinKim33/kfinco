@@ -65,6 +65,13 @@
                 </div>
               </fieldset>
             </div>
+            <!-- [dev] 2025.10.28 기획 변경 - 추가 -->
+            <div class="page-count">
+              총
+              <span class="total-num">197</span>
+              건
+            </div>
+            <!--//  [dev] 2025.10.28 기획 변경 - 추가 -->
             <ul class="list-video">
               <li class="item-video">
                 <a href="javascript:openVideo();" class="link-video">
@@ -250,6 +257,14 @@
               </ul>
             </nav>
             <!-- // pagination -->
+            <!-- <div class="search-result">
+              <strong>검색 결과가 없습니다.</strong>
+              <p class="search-txt">
+                필요한 정보가 있으시다면
+                <a href="KP_5-1-1-0.html" class="search-link">민원업무상담</a>을
+                이용해주세요.
+              </p>
+            </div> -->
           </div>
         </div>
       </div>
@@ -383,21 +398,21 @@
     <script src="../asset/js/common.js"></script>
 
     <script>
-      const mainSwiper = new Swiper('.videoSwiper', {
+      const mainSwiper = new Swiper(".videoSwiper", {
         spaceBetween: 10,
         navigation: {
-          nextEl: '.swiper-button-next',
-          prevEl: '.swiper-button-prev',
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
         },
       });
 
       function openVideo() {
-        const popupBody = document.querySelector('.popup_container');
-        const popup = document.getElementById('layer_popup_01');
+        const popupBody = document.querySelector(".popup_container");
+        const popup = document.getElementById("layer_popup_01");
 
         if (popup) {
-          popup.style.display = 'block'; // show()
-          document.body.style.overflow = 'hidden';
+          popup.style.display = "block"; // show()
+          document.body.style.overflow = "hidden";
         }
       }
 
