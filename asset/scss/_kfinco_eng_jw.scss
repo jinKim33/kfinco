@@ -40,7 +40,6 @@
   /* contact */
   .banner-contact {
     display: flex;
-
     align-items: center;
     gap: 6rem;
     position: relative;
@@ -52,7 +51,7 @@
         rgba(23, 35, 85, 1) 50%,
         rgba(255, 255, 255, 0) 88%
       ),
-      url("../images/sub/@img_eng_contact.jpg") no-repeat left / 50% auto;
+      url("../images/eng/sub/@img_eng_contact.jpg") no-repeat left / 50% auto;
     .banner-txt {
       position: relative;
       @include label(400);
@@ -73,6 +72,174 @@
   .form-write {
     margin-top: 4rem;
   }
+  /* 사업 */
+  .page-sub-title {
+    & + .img-level {
+      margin-top: 10rem;
+      & + .desc {
+        margin-top: 3.2rem;
+      }
+    }
+  }
+  .credit-rating-eng {
+    border-top: 0.1rem solid $black;
+    .list-rate {
+      > li {
+        display: flex;
+        align-items: center;
+        border-bottom: 0.1rem solid $grayscale-line03;
+      }
+      .wrap-ico {
+        padding: 5.35rem 6rem;
+        border-right: 0.1rem solid $grayscale-line03;
+      }
+      .ico-rate {
+        display: block;
+        background-repeat: no-repeat;
+        background-position: 50% 50%;
+        background-size: cover;
+        width: 6rem;
+        height: 6rem;
+
+        &.finger {
+          background-image: url(../images/eng/sub/ico_finger.svg);
+        }
+        &.securing {
+          background-image: url(../images/eng/sub/ico_securing.svg);
+        }
+        &.jewel {
+          background-image: url(../images/eng/sub/ico_jewel.svg);
+        }
+        &.analysis {
+          background-image: url(../images/eng/sub/ico_analysis.svg);
+        }
+      }
+      .rating-txt {
+        padding: 3.2rem;
+        .title {
+          @include sub-title02(700);
+        }
+        .list-bullet {
+          margin-top: 0.8rem;
+        }
+      }
+    }
+  }
+  .step-box {
+    ol {
+      display: flex;
+      counter-reset: step;
+      li {
+        flex: 1;
+        position: relative;
+        margin-right: 4.8rem;
+        display: flex;
+        flex-direction: column;
+        background: #fff;
+        border: 1px solid $grayscale-line03;
+        padding: 2rem 2.4rem;
+
+        &::before {
+          counter-increment: step; // 1씩 증가
+          content: counter(step); // 숫자 출력
+          background: $primary;
+          margin-bottom: 2rem;
+          color: #fff;
+          width: 2.4rem;
+          height: 2.4rem;
+          line-height: 2.5rem;
+          text-align: center;
+          border-radius: 0.4rem;
+        }
+        &::after {
+          content: "";
+          display: block;
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          right: -3.5rem;
+          width: 2.4rem;
+          height: 2.4rem;
+          background: url("../images/sub/step_arrow.svg") no-repeat center /
+            2.4rem auto;
+        }
+        &:last-child {
+          margin-right: 0;
+          &::after {
+            display: none;
+          }
+        }
+        .step-item {
+          flex: 1; /* li 안에서 높이를 채움 */
+          display: flex;
+          flex-direction: column;
+          justify-content: start; /* 수직 정렬 (옵션) */
+          padding: 1rem;
+
+          background: $white;
+
+          .step-title {
+            @include body1(600);
+          }
+          .step-txt {
+            margin-top: 1.2rem;
+          }
+        }
+      }
+    }
+    .list-bullet {
+      margin-top: 2.4rem;
+      color: $grayscale05;
+      li {
+        & + li {
+          margin-top: 0.4rem;
+        }
+        &:has(.list-none) {
+          flex-direction: column;
+          gap: 0;
+        }
+        .list-none {
+          margin-top: 1.2rem;
+        }
+      }
+    }
+  }
+  .step {
+    &.basic {
+      ul {
+        gap: 5.6rem;
+        .step-item {
+          padding: 4rem;
+          flex: 1;
+          min-width: 23.5rem;
+          .step-txt {
+            @include label(500);
+          }
+          .step-num {
+            @include body1(700);
+          }
+          &::after {
+            width: 2.4rem;
+            height: 2.4rem;
+            background: url(../images/sub/ico_step.svg) no-repeat center /
+              2.4rem auto;
+            right: -4.2rem;
+          }
+        }
+      }
+    }
+  }
+  .swiper-coronation {
+    margin-bottom: 3.2rem;
+    .thumb {
+      min-height: 53.2rem;
+      overflow: hidden;
+    }
+  }
+  .desc {
+    @include body1(400);
+    line-height: 1.6;
+  }
 }
 
 @media (max-width: 1200px) {
@@ -85,7 +252,7 @@
           rgba(23, 35, 85, 1) 50%,
           rgba(255, 255, 255, 0) 88%
         ),
-        url("../images/sub/@img_eng_contact.jpg") no-repeat left / cover;
+        url("../images/eng/sub/@img_eng_contact.jpg") no-repeat left / cover;
       .btn-line {
         margin-left: auto;
       }
