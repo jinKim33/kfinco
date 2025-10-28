@@ -1,7 +1,29 @@
 .english {
+  /*전체메뉴*/
+  .all-menu-wrap {
+    .all-menu {
+      .menu {
+        .depth1-tit {
+          @include sub-title02(700);
+        }
+      }
+    }
+  }
+
+  /*메인*/
+  .top-banner {
+    display: none;
+  }
   .section-main {
+    .section_inner {
+      .box-title {
+        .column-left {
+          flex: 1;
+        }
+      }
+    }
     &.type01 {
-      .section-inner {
+      .section_inner {
         .summary-stats {
           ul {
             .first {
@@ -11,13 +33,173 @@
         }
       }
     }
-    &.type02 {
-      .section-inner {
-        .box-title {
-          .column-left {
-            flex: 1;
+  }
+
+  .box-service {
+    &.change {
+      .public-service,
+      .finance-service,
+      .profitable-service {
+        .title-area {
+          .title-service {
+            .br {
+              display: inline;
+            }
           }
         }
+      }
+    }
+    .public-service,
+    .finance-service,
+    .profitable-service {
+      .title-area {
+        .title-service {
+          .br {
+            display: block;
+          }
+          @include title(700);
+          text-align: center;
+        }
+        .sub-txt {
+          text-align: center;
+        }
+      }
+    }
+  }
+
+  .public-relations {
+    .box-title {
+      margin-bottom: 9.2rem;
+    }
+    .public-box {
+      display: flex;
+      justify-content: space-between;
+
+      .e-cnt-card {
+        .list-cnt-card {
+          li {
+            max-width: 32rem;
+            flex: 1 1 32rem;
+            .tit {
+              min-height: 3rem;
+            }
+            .btn-area {
+              margin-top: 2.4rem;
+            }
+          }
+        }
+      }
+      .video-area {
+        width: 103rem;
+        border-radius: 1.2rem;
+        overflow: hidden;
+        video {
+          object-fit: cover;
+          width: 100%;
+          height: 100%;
+        }
+      }
+    }
+  }
+  .contact-us {
+    background: $navy02;
+    padding: 6rem 8rem;
+    border-radius: 1.2rem;
+    .box-title {
+      .column-left {
+        .title01 {
+          color: $white;
+        }
+        .desc {
+          margin-top: 3rem;
+          color: $white;
+          line-height: 1.4em;
+        }
+      }
+      margin-bottom: 6rem;
+    }
+    .contact-info {
+      ul {
+        display: flex;
+        justify-content: space-between;
+        li {
+          &:first-child {
+            dl {
+              padding-left: 0;
+            }
+          }
+          &:last-child {
+            dl {
+              padding-right: 0;
+            }
+          }
+          & + li {
+            border-left: 1px solid rgba(255, 255, 255, 0.3);
+          }
+          dl {
+            display: flex;
+            justify-content: start;
+            padding: 0 4.6rem;
+
+            dt {
+              @include body2(700);
+              margin-right: 1.2rem;
+              color: $white;
+            }
+            dd {
+              @include body2(400);
+              color: $white;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 140rem;
+    width: 100%;
+    background: #000;
+    color: #fff;
+    padding: 2.4rem 4rem;
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 100;
+
+    .cookie-content {
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2.5rem;
+      .cookie-text {
+        max-width: 97.6rem;
+        .cookie-desc {
+          @include body1(400);
+          line-height: 1.6;
+        }
+      }
+    }
+    .btn-area {
+      margin-left: auto;
+    }
+  }
+  @media screen and (max-width: 1024px) {
+    .cookie-banner {
+      .cookie-content {
+        flex-direction: column;
+        .cookie-text {
+          .cookie-desc {
+            @include body3(400);
+          }
+        }
+      }
+      .btn-area {
+        margin-right: auto;
+        margin-left: revert;
       }
     }
   }

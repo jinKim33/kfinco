@@ -675,6 +675,11 @@ component
     align-items: flex-start;
   }
 }
+.desc {
+  .color-primary {
+    color: $primary;
+  }
+}
 
 *:not([class^="page"]) + .box-title:has(.page-sub-title02),
 *:not([class^="page"]) + .page-sub-title02 {
