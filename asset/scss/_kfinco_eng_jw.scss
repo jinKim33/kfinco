@@ -1,12 +1,94 @@
-/* ************************************************************************************
-
-공시
-
-************************************************************************************ */
-
-/* 경영실적 */
 .english {
+  /* 공시 - 경영실적 */
   .wrap-business-performance {
     padding-top: 3rem;
+  }
+
+  /* 홍보영상 */
+  .videoSwiper {
+    &.swiper {
+      .swiper-button-next,
+      .swiper-button-prev {
+        span {
+          width: fit-content;
+          font-weight: 500;
+        }
+        &.swiper-button-disabled {
+          opacity: 1;
+        }
+      }
+    }
+  }
+  .page-detail {
+    .page-detail-content {
+      padding: 8rem 0 10rem;
+      .attach {
+        &.gray {
+          margin-top: 8rem;
+        }
+      }
+    }
+    .page-detail-footer {
+      dl {
+        dt {
+          flex: 0 0 12rem;
+          padding-right: 0;
+        }
+      }
+    }
+  }
+  /* contact */
+  .banner-contact {
+    display: flex;
+
+    align-items: center;
+    gap: 6rem;
+    position: relative;
+    width: 100%;
+    padding: 6rem 6rem 6rem 28rem;
+    border-radius: 1.2rem;
+    background: linear-gradient(
+        -90deg,
+        rgba(23, 35, 85, 1) 50%,
+        rgba(255, 255, 255, 0) 88%
+      ),
+      url("../images/sub/@img_eng_contact.jpg") no-repeat left / 50% auto;
+    .banner-txt {
+      position: relative;
+      @include label(400);
+      color: $white;
+      z-index: 1;
+    }
+    .btn-line {
+      position: relative;
+      z-index: 1;
+      flex-shrink: 0;
+      padding: 1.8rem 5.5rem;
+      height: 6rem;
+    }
+    & + .table-wrap {
+      margin-top: 10rem;
+    }
+  }
+  .form-write {
+    margin-top: 4rem;
+  }
+}
+
+@media (max-width: 1200px) {
+  .english {
+    .banner-contact {
+      flex-wrap: wrap;
+      padding: 3rem;
+      background: linear-gradient(
+          -90deg,
+          rgba(23, 35, 85, 1) 50%,
+          rgba(255, 255, 255, 0) 88%
+        ),
+        url("../images/sub/@img_eng_contact.jpg") no-repeat left / cover;
+      .btn-line {
+        margin-left: auto;
+      }
+    }
   }
 }
