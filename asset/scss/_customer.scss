@@ -240,24 +240,47 @@
   .card-cs-center {
     flex: 1 1 calc((100% - 6rem) / 4);
     min-width: 25rem;
+    .square-top {
+      position: relative;
+      .badge {
+        padding: 0.8rem 1.2rem;
+        background-color: $white;
+        border-radius: 2rem;
+        @include body2(700);
+        margin-left: auto;
+        position: absolute;
+        top: 2rem;
+        right: 2rem;
+      }
+    }
     &.counsel {
       .square-top {
         background-color: $primary;
+        color: $primary;
       }
     }
     &.law {
       .square-top {
         background-color: #632be9;
+        .badge {
+          color: #632be9;
+        }
       }
     }
     &.clean {
       .square-top {
         background-color: #74b914;
+        .badge {
+          color: #74b914;
+        }
       }
     }
     &.e-people {
       .square-top {
         background-color: #00b8c1;
+        .badge {
+          color: #00b8c1;
+        }
       }
     }
     .link-cs-center {
