@@ -155,7 +155,19 @@
       }
     }
   }
-
+  .box-blueGrey {
+    .limited {
+      ul {
+        li {
+          .limited-box {
+            display: flex;
+            justify-content: start;
+            align-items: center;
+          }
+        }
+      }
+    }
+  }
   .cookie-banner {
     position: fixed;
     bottom: 0;
@@ -187,6 +199,36 @@
       margin-left: auto;
     }
   }
+
+  /*kosca c.c*/
+  .visual-img-box {
+    margin-top: 8rem;
+    .visual-img-txt {
+      margin-top: 3.2rem;
+    }
+  }
+  .box-rough-line {
+    &.kosca {
+      margin-top: 6rem;
+    }
+  }
+  /*education*/
+  .edu-desc {
+    line-height: 1.6;
+    @include label(400);
+  }
+
+  /*Facilities*/
+
+  .facilities {
+    display: flex;
+    justify-content: start;
+    gap: 2rem;
+    .img-area {
+    }
+    .box-rough-line {
+    }
+  }
   @media screen and (max-width: 1024px) {
     .cookie-banner {
       .cookie-content {
@@ -201,6 +243,15 @@
         margin-right: auto;
         margin-left: revert;
       }
+    }
+    .facilities {
+      flex-direction: column;
+    }
+    .edu-desc {
+      @include body2(400);
+    }
+    .visual-img-box {
+      margin-top: 4rem;
     }
   }
 }
