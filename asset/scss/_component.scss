@@ -6095,18 +6095,6 @@ select {
               @include body2(400);
               display: block;
               min-height: auto;
-              &.flex {
-                > li {
-                  display: block;
-                  .btn-area {
-                    margin-top: 1.2rem;
-                    margin-left: -2rem;
-                    .btn-line {
-                      @include body2(500);
-                    }
-                  }
-                }
-              }
 
               .file-actions {
                 margin-top: 1.2rem;
@@ -6336,6 +6324,18 @@ select {
   .list-num {
     > li {
       @include body2();
+    }
+    &.flex {
+      > li {
+        display: block;
+        .btn-area {
+          margin-top: 1.2rem;
+          margin-left: -2rem;
+          .btn-line {
+            @include body2(500);
+          }
+        }
+      }
     }
   }
   .list-num02 {
