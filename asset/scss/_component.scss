@@ -4651,6 +4651,12 @@ select {
     display: block;
     &:has(.sub-txt) {
       display: flex;
+      .column-right {
+        margin-top: 0;
+      }
+    }
+    &:has(.page-sub-sub-title) + * {
+      margin-top: 2.4rem;
     }
     .column-left {
       .desc {
@@ -4672,7 +4678,8 @@ select {
       position: relative;
       overflow-x: auto;
       white-space: nowrap;
-      margin: 0 -2rem;
+      margin-right: -2rem;
+      margin-left: -2rem;
       padding: 0 2rem;
       &::-webkit-scrollbar {
         height: 0.8rem;

@@ -907,175 +907,52 @@
         </div>
       </div>
     </main>
-    <footer class="footer">
-      <div class="footer-wrap">
-        <div class="corp-area">
-          <div class="top-area">
-            <span class="logo"><a href="/" class="link-home"></a></span>
-            <div class="wrap-corp-info">
-              <div class="info">
-                <address class="corp-address">
-                  서울시 동작구 보라매로5길 15 (신대방동, 전문건설회관)
-                </address>
-                <span class="tel">
-                  대표전화
-                  <a href="tel:0232842000">02-3284-2000</a>
-                </span>
-              </div>
-              <span class="copy">
-                Copyright 2025. KFINCO, all rights reserved.
-              </span>
-            </div>
-          </div>
-          <div class="bottom-area">
-            <div class="family-site">
-              <button
-                class="btn-family-site"
-                aria-expanded="false"
-                aria-controls="familySiteList">
-                관련 사이트
-              </button>
-              <ul id="familySiteList" role="listbox" class="family-site-list">
-                <li role="option" class="family-site-item">
-                  <a href="#" class="link-family-site">대한건설정책연구원</a>
-                </li>
-                <li role="option" class="family-site-item">
-                  <a href="#" class="link-family-site">국토교통부</a>
-                </li>
-                <li role="option" class="family-site-item">
-                  <a href="#" class="link-family-site">코스카컨트리클럽</a>
-                </li>
-                <li role="option" class="family-site-item">
-                  <a href="#" class="link-family-site">KISCON</a>
-                </li>
-                <li role="option" class="family-site-item">
-                  <a href="#" class="link-family-site"
-                    >건문건설공제조합 기술교육원</a
-                  >
-                </li>
-                <li role="option" class="family-site-item">
-                  <a href="#" class="link-family-site">재난안전정보시스템</a>
-                </li>
-              </ul>
-            </div>
-            <div class="group-mark">
-              <span class="mark wa"
-                ><img src="../asset/images/common/@img_web_access.png" alt=""
-              /></span>
-              <span class="mark isms"
-                ><img src="../asset/images/common/@img_isms.png" alt=""
-              /></span>
-              <span class="mark fitch"
-                ><img src="../asset/images/common/@img_fitch.png" alt=""
-              /></span>
-              <span class="mark moodys"
-                ><img
-                  src="/asset/images/common/@img_snpGlobal.png"
-                  alt="S&P  Global A+ stable"
-              /></span>
-            </div>
-          </div>
-        </div>
-        <div class="footer-link-area">
-          <ul class="list-footer-link">
-            <li class="item-footer-link">
-              <a href="javascript:void(0);" class="link-footer">
-                <em class="accent">개인정보처리방침</em>
-              </a>
-            </li>
-            <li class="item-footer-link">
-              <a href="javascript:void(0);" class="link-footer">
-                신용정보활용체제
-              </a>
-            </li>
-            <li class="item-footer-link">
-              <a href="javascript:void(0);" class="link-footer">
-                영상정보처리기기운영 관리방침
-              </a>
-            </li>
-            <li class="item-footer-link">
-              <a href="javascript:void(0);" class="link-footer"> 클린센터 </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </footer>
-    <!-- Quick menu -->
-    <nav class="quick-menu" aria-label="퀵 메뉴">
-      <ul class="quick-list">
-        <li>
-          <a href="javascript:void(0);" class="quick-link">인터넷 창구</a>
-          <ul class="list-user">
-            <li class="item-user union">
-              <a href="javascript:void(0);" class="quick-link">조합원용</a>
-            </li>
-            <li class="item-user operator">
-              <a href="javascript:void(0);" class="quick-link">기계업자용</a>
-            </li>
-          </ul>
-        </li>
-        <li>
-          <a href="javascript:void(0);" class="quick-link">지점찾기</a>
-        </li>
-        <li>
-          <a href="javascript:void(0);" class="quick-link">통합자료실</a>
-        </li>
-        <li>
-          <a href="javascript:void(0);" class="quick-link"
-            >발급사실/<br />진행현황</a
-          >
-        </li>
-      </ul>
-    </nav>
-    <!-- // Quick menu -->
-    <!-- top 메뉴 -->
-    <a href="#top" class="btn-top"></a>
-    <!-- // top 메뉴 -->
+    <script src="../asset/js/footer.js"></script>
     <script>
       // bar chart
       if (
-        typeof Chart !== 'undefined' &&
-        typeof ChartDataLabels !== 'undefined'
+        typeof Chart !== "undefined" &&
+        typeof ChartDataLabels !== "undefined"
       ) {
         Chart.register(ChartDataLabels);
       } else {
         console.error(
-          'Chart 또는 ChartDataLabels 불러오기 실패. 콘솔 확인 필요.'
+          "Chart 또는 ChartDataLabels 불러오기 실패. 콘솔 확인 필요."
         );
       }
 
       // 차트별 데이터와 라벨
       const chartData = [
         {
-          labels: ['2020', '2021', '2022', '2023', '2024'],
+          labels: ["2020", "2021", "2022", "2023", "2024"],
           values: [182703, 189371, 227462, 240654, 257509],
-          label: '보증실적',
-          color: '#0f6fff',
+          label: "보증실적",
+          color: "#0f6fff",
         },
         {
-          labels: ['2020', '2021', '2022', '2023', '2024'],
+          labels: ["2020", "2021", "2022", "2023", "2024"],
           values: [150000, 165000, 180000, 200000, 220000],
-          label: '보증실적',
-          color: '#0f6fff',
+          label: "보증실적",
+          color: "#0f6fff",
         },
         {
-          labels: ['2020', '2021', '2022', '2023', '2024'],
+          labels: ["2020", "2021", "2022", "2023", "2024"],
           values: [120000, 130000, 140000, 160000, 180000],
-          label: '보증실적',
-          color: '#0f6fff',
+          label: "보증실적",
+          color: "#0f6fff",
         },
         {
-          labels: ['2020', '2021', '2022', '2023', '2024'],
+          labels: ["2020", "2021", "2022", "2023", "2024"],
           values: [120000, 130000, 140000, 160000, 180000],
-          label: '교육실적',
-          color: '#0f6fff',
+          label: "교육실적",
+          color: "#0f6fff",
         },
       ];
 
       // 공통 옵션 생성 함수
       function createChart(ctx, dataObj) {
         return new Chart(ctx, {
-          type: 'bar',
+          type: "bar",
           data: {
             labels: dataObj.labels,
             datasets: [
@@ -1097,7 +974,7 @@
             plugins: {
               legend: {
                 display: true,
-                position: 'top',
+                position: "top",
                 labels: { boxWidth: 12, padding: 12 },
               },
               tooltip: {
@@ -1105,27 +982,27 @@
                   label: function (context) {
                     return (
                       context.dataset.label +
-                      ': ' +
+                      ": " +
                       context.raw.toLocaleString()
                     );
                   },
                 },
               },
               datalabels: {
-                anchor: 'end',
-                align: 'end',
+                anchor: "end",
+                align: "end",
                 offset: 0,
                 formatter: (v) => v.toLocaleString(),
                 color: dataObj.color,
-                font: { weight: '700', size: 12 },
+                font: { weight: "700", size: 12 },
               },
             },
             scales: {
-              x: { grid: { display: false }, ticks: { color: '#666' } },
+              x: { grid: { display: false }, ticks: { color: "#666" } },
               y: {
                 beginAtZero: true,
                 ticks: { callback: (v) => v.toLocaleString() },
-                grid: { color: '#eee' },
+                grid: { color: "#eee" },
               },
             },
           },
@@ -1135,45 +1012,45 @@
       // 차트 생성
       chartData.forEach((dataObj, index) => {
         const ctx = document
-          .getElementById('chart' + (index + 1))
-          .getContext('2d');
+          .getElementById("chart" + (index + 1))
+          .getContext("2d");
         createChart(ctx, dataObj);
       });
 
       // 데이터셋
       const labels = [
-        '전체',
-        '본부',
-        '부산',
-        '대구',
-        '인천',
-        '광주',
-        '대전',
-        '수원',
-        '강원',
-        '청주',
-        '충남',
-        '전국',
-        '전남',
-        '창원',
-        '울산',
-        '제주',
+        "전체",
+        "본부",
+        "부산",
+        "대구",
+        "인천",
+        "광주",
+        "대전",
+        "수원",
+        "강원",
+        "청주",
+        "충남",
+        "전국",
+        "전남",
+        "창원",
+        "울산",
+        "제주",
       ];
       const values = [
         95, 99, 99, 100, 100, 82, 100, 100, 85, 80, 100, 79, 84, 78, 75, 98,
       ];
 
-      const ctx02 = document.getElementById('chart6').getContext('2d');
+      const ctx02 = document.getElementById("chart6").getContext("2d");
 
       const myChart02 = new Chart(ctx02, {
-        type: 'bar',
+        type: "bar",
         data: {
           labels: labels,
           datasets: [
             {
-              label: '24년 평균',
+              label: "24년 평균",
               data: values,
-              backgroundColor: '#0f6fff',
+              backgroundColor: "#0f6fff",
               borderRadius: 3,
               borderSkipped: false,
               barThickness: 32,
@@ -1188,32 +1065,32 @@
           plugins: {
             legend: {
               display: true,
-              position: 'top',
-              align: 'start',
+              position: "top",
+              align: "start",
               labels: { boxWidth: 12, padding: 0 },
             },
             tooltip: {
               callbacks: {
                 label: function (context) {
-                  return context.dataset.label + ': ' + context.raw;
+                  return context.dataset.label + ": " + context.raw;
                 },
               },
             },
             datalabels: {
-              anchor: 'end',
-              align: 'start',
+              anchor: "end",
+              align: "start",
               offset: -15,
               formatter: (v) => v,
-              color: '#0f6fff',
-              font: { weight: '700', size: 12 },
+              color: "#0f6fff",
+              font: { weight: "700", size: 12 },
             },
           },
           scales: {
-            x: { grid: { display: false }, ticks: { color: '#000' } },
+            x: { grid: { display: false }, ticks: { color: "#000" } },
             y: {
               beginAtZero: true,
-              ticks: { stepSize: 20, color: '#666' },
-              grid: { color: '#eee' },
+              ticks: { stepSize: 20, color: "#666" },
+              grid: { color: "#eee" },
             },
           },
         },
@@ -1221,13 +1098,13 @@
 
       /*line chart */
       const linelabels = [
-        '7/12',
-        '8/12',
-        '9/12',
-        '10/12',
-        '11/12',
-        '12/12',
-        '13/12',
+        "7/12",
+        "8/12",
+        "9/12",
+        "10/12",
+        "11/12",
+        "12/12",
+        "13/12",
       ];
 
       const data1 = {
@@ -1235,14 +1112,14 @@
         datasets: [
           {
             data: [110, 190, 185, 200, 180, 240, 300],
-            borderColor: 'rgba(75, 0, 255, 1)',
-            backgroundColor: 'rgba(75, 0, 255, 0.1)',
+            borderColor: "rgba(75, 0, 255, 1)",
+            backgroundColor: "rgba(75, 0, 255, 0.1)",
             tension: 0,
           },
           {
             data: [50, 30, 100, 140, 220, 100, 130],
-            borderColor: 'rgba(0, 200, 255, 1)',
-            backgroundColor: 'rgba(0, 200, 255, 0.1)',
+            borderColor: "rgba(0, 200, 255, 1)",
+            backgroundColor: "rgba(0, 200, 255, 0.1)",
             tension: 0,
           },
         ],
@@ -1253,14 +1130,14 @@
         datasets: [
           {
             data: [120, 180, 220, 210, 170, 250, 310],
-            borderColor: 'rgba(75, 0, 255, 1)',
-            backgroundColor: 'rgba(75, 0, 255, 0.1)',
+            borderColor: "rgba(75, 0, 255, 1)",
+            backgroundColor: "rgba(75, 0, 255, 0.1)",
             tension: 0,
           },
           {
             data: [40, 60, 200, 150, 100, 270, 240],
-            borderColor: 'rgba(0, 200, 255, 1)',
-            backgroundColor: 'rgba(0, 200, 255, 0.1)',
+            borderColor: "rgba(0, 200, 255, 1)",
+            backgroundColor: "rgba(0, 200, 255, 0.1)",
             tension: 0,
           },
         ],
@@ -1272,7 +1149,7 @@
         plugins: {
           legend: {
             display: false,
-            position: 'top',
+            position: "top",
           },
           title: {
             display: false,
@@ -1289,23 +1166,23 @@
       };
 
       // 차트 생성
-      new Chart(document.getElementById('line-chart1'), {
-        type: 'line',
+      new Chart(document.getElementById("line-chart1"), {
+        type: "line",
         data: data1,
         options: options,
       });
 
-      new Chart(document.getElementById('line-chart2'), {
-        type: 'line',
+      new Chart(document.getElementById("line-chart2"), {
+        type: "line",
         data: data2,
         options: options,
       });
 
-      document.addEventListener('DOMContentLoaded', function () {
-        flatpickr('#datepicker', {
-          dateFormat: 'Y-m-d', // 출력 포맷
-          defaultDate: 'today', // 오늘 날짜 기본 선택
-          locale: 'ko', // 한국어 설정 (언어 지원)
+      document.addEventListener("DOMContentLoaded", function () {
+        flatpickr("#datepicker", {
+          dateFormat: "Y-m-d", // 출력 포맷
+          defaultDate: "today", // 오늘 날짜 기본 선택
+          locale: "ko", // 한국어 설정 (언어 지원)
         });
       });
     </script>
