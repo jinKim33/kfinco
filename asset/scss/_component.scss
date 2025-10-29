@@ -4784,8 +4784,6 @@ select {
         flex-direction: column;
         .txt {
           margin-right: 0;
-          @include body3(400);
-          color: $grayscale03;
           & + span {
             margin-top: 1.2rem;
           }
@@ -4897,10 +4895,12 @@ select {
         .tab {
           height: 4rem;
           padding: 0 2.4rem;
-          font-size: 1.4rem;
-          font-weight: 700;
+          @include body2(500);
           line-height: 3.8rem;
           border-radius: 3rem;
+          &.active {
+            font-weight: 600;
+          }
         }
       }
 
@@ -5693,11 +5693,6 @@ select {
     &.small {
       @include button-xsmall();
       gap: 0.8rem;
-      &.download,
-      &.preview,
-      &.go-direct {
-        @include body3();
-      }
       &.download {
         &::before {
           width: 1.4rem;
@@ -5746,7 +5741,7 @@ select {
       }
     }
     &.xsmall {
-      @include body3();
+      @include body2();
       &.go-direct::before {
         width: 1.8rem;
         height: 1.8rem;
@@ -6100,6 +6095,19 @@ select {
               @include body2(400);
               display: block;
               min-height: auto;
+              &.flex {
+                > li {
+                  display: block;
+                  .btn-area {
+                    margin-top: 1.2rem;
+                    margin-left: -2rem;
+                    .btn-line {
+                      @include body2(500);
+                    }
+                  }
+                }
+              }
+
               .file-actions {
                 margin-top: 1.2rem;
                 margin-left: -2rem;

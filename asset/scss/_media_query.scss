@@ -1931,6 +1931,7 @@
         flex-direction: column;
         align-items: baseline;
         padding: 2rem;
+        width: 100%;
         .resource-title {
           position: relative;
 
@@ -1951,13 +1952,17 @@
           }
         }
         .btn-area {
+          width: inherit;
           margin-top: 2rem;
+          .btn-line {
+            flex: 1;
+          }
         }
       }
     }
   }
   .resource-gray {
-    @include body3(700);
+    @include body2(700);
   }
   /*융자소개*/
   .credit-limit {
