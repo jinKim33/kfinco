@@ -634,6 +634,58 @@
   display: none;
 }
 
+.list-counsel {
+  > li {
+    & + li {
+      margin-top: 4rem;
+    }
+    .desc {
+      margin-bottom: 1.6rem;
+    }
+  }
+  .tit {
+    display: block;
+    @include body1(700);
+    margin-bottom: 1.6rem;
+  }
+  .step-box {
+    display: flex;
+    gap: 5.6rem;
+    flex-wrap: wrap;
+    > li {
+      display: flex;
+      gap: 1.6rem;
+      position: relative;
+      background-color: $grayscale06;
+      padding: 2.4rem 1.75rem;
+      &:not(:last-child) {
+        &::after {
+          content: "";
+          display: block;
+          width: 2.4rem;
+          height: 2.4rem;
+          position: absolute;
+          transform: translateY(-50%);
+          top: 50%;
+          right: -4rem;
+          background: url(../images/common/ico_arrow_right_step_24.svg)
+            no-repeat center / cover;
+        }
+      }
+    }
+    .order {
+      border-radius: 0.4rem;
+      background-color: $primary;
+      padding: 0.25rem 0.7rem;
+      color: $white;
+      @include body2(500);
+    }
+    .txt {
+      @include body1(500);
+    }
+  }
+}
+
 // mobile(76.7rem), tablet(102.3rem)
 @media (max-width: $tablet) {
   .list-qna {
@@ -798,6 +850,22 @@
   .list-issued {
     .item-issued {
       width: calc((100% - 2rem) / 2);
+    }
+  }
+  .list-counsel {
+    .step-box {
+      flex-direction: column;
+      > li {
+        &:not(:last-child) {
+          &::after {
+            transform: rotate(90deg) translateX(-50%);
+            top: initial;
+            bottom: -5rem;
+            left: 46%;
+            right: initial;
+          }
+        }
+      }
     }
   }
 }
