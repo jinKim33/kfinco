@@ -133,9 +133,6 @@
 
 .search-box {
   line-height: 1.43;
-  .search-txt {
-    color: $grayscale05;
-  }
 }
 .list-issued {
   @include flexDefault;
@@ -611,6 +608,7 @@
   background: $grayscale13;
   @include label(700);
   text-align: center;
+  margin-top: 6rem !important;
 }
 
 /* 발급사실/진행현황 - popup */
@@ -755,6 +753,7 @@
   }
   .page-detail {
     .page-detail-head {
+      position: relative;
       padding-bottom: 2.4rem;
       .page-detail-label {
         font-size: 1.4rem;
@@ -767,20 +766,30 @@
           @include sub-title01();
         }
       }
+      .right {
+        .ico-share {
+          position: absolute;
+          bottom: 2rem;
+          right: 0.5rem;
+          width: 2.4rem;
+          height: 2.4rem;
+          background: url(../images/common/ico_ShareNetwork.svg) no-repeat
+            center / 2.4rem auto;
+        }
+      }
     }
     .page-detail-date {
       font-size: 1.4rem;
       gap: 1.4rem 0;
-      .right {
-        ul {
-          flex-direction: column;
-          .txt-department {
-          }
-          li {
-            margin-top: 0.3rem;
-          }
-        }
-      }
+      // .right {
+      //   ul {
+      //     .txt-department {
+      //     }
+      //     li {
+      //       margin-top: 0.3rem;
+      //     }
+      //   }
+      // }
     }
     .page-detail-content {
       padding: 4rem 0;
@@ -825,7 +834,11 @@
         }
       }
       .attach.gray {
-        padding: 3.2rem 2.4rem;
+        margin-top: 4rem;
+        padding: 2.4rem 0;
+        background: transparent;
+        border-bottom: 0.1rem solid #ddd;
+        border-top: 0.1rem solid #ddd;
       }
     }
   }
@@ -863,6 +876,36 @@
             bottom: -5rem;
             left: 46%;
             right: initial;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: $mobile) {
+  .page-detail {
+    .page-detail-head {
+      .page-detail-date {
+        font-size: 1.4rem;
+        gap: 1.4rem 0;
+        ul {
+          li {
+            padding-right: 0.8rem;
+            margin-right: 0.8rem;
+          }
+        }
+        .right {
+          ul {
+            display: block;
+            .txt-department {
+              display: block;
+              margin-bottom: 0.6rem;
+            }
+            li {
+              display: inline-block;
+              vertical-align: middle;
+            }
           }
         }
       }

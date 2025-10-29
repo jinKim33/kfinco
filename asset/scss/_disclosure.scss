@@ -134,11 +134,11 @@
       overflow: hidden;
       text-overflow: ellipsis;
       word-break: break-word;
+      @include label(400);
     }
     .search-date {
       margin-top: 2rem;
       color: $grayscale05;
-      font-weight: 700;
     }
     .search-category {
       margin-top: 3.2rem;
@@ -146,17 +146,19 @@
       .category-item {
         position: relative;
         padding-right: 2.2rem;
-        &:after {
-          width: 0.8rem;
-          height: 0.8rem;
-          border-right: 1px solid $grayscale05;
-          border-top: 1px solid $grayscale05;
-          content: "";
-          display: block;
-          position: absolute;
-          top: 50%;
-          right: 0.8rem;
-          transform: translateY(-50%) rotate(45deg);
+        &:not(:last-child) {
+          &::after {
+            width: 0.8rem;
+            height: 0.8rem;
+            border-right: 1px solid $grayscale05;
+            border-top: 1px solid $grayscale05;
+            content: "";
+            display: block;
+            position: absolute;
+            top: 50%;
+            right: 0.8rem;
+            transform: translateY(-50%) rotate(45deg);
+          }
         }
       }
     }
@@ -254,4 +256,29 @@
 
 .wrap-business-performance {
   padding-top: 10rem;
+}
+
+@media (max-width: $tablet) {
+  .search-box {
+    .search-title {
+      .small {
+        font-size: 1.4rem;
+      }
+    }
+    .search-cont {
+      .search-link {
+        @include body1(700);
+      }
+      .search-txt {
+        @include body2(400);
+      }
+      .search-category,
+      .search-date {
+        font-size: 1.4rem;
+      }
+    }
+    & + .search-box {
+      margin-top: 5rem;
+    }
+  }
 }
