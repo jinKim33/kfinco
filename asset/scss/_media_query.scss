@@ -1143,15 +1143,6 @@
     }
   }
   /*조합소개*/
-  .purpose {
-    .box-title {
-      .column-right {
-        .download {
-          margin-top: 1.8rem;
-        }
-      }
-    }
-  }
 
   .coop-service {
     ul {
@@ -1176,6 +1167,7 @@
   }
 
   .coop-goal {
+    margin-top: 4rem;
     ul {
       flex-wrap: wrap;
       gap: 1rem;
@@ -1197,6 +1189,7 @@
     }
   }
   .coop-task {
+    margin-top: 4rem;
     .task-wrap {
       gap: 1rem;
       flex-direction: column;
@@ -1219,6 +1212,7 @@
   }
 
   .coop-innovation {
+    margin-top: 4rem;
     .innovation-chart {
       .chart-item {
         padding: 2.4rem 1rem;
@@ -1752,12 +1746,12 @@
         .sum-txt {
           margin-right: 0;
           display: block;
-          font-size: 1.4rem;
+          @include body1(400);
         }
         .sum-num {
           display: block;
           margin-top: 0.4rem;
-          font-size: 1.6rem;
+          @include label(700);
         }
       }
     }

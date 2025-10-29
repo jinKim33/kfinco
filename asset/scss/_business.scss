@@ -932,8 +932,11 @@
 .img-level {
   padding: 6rem 3rem;
   background: $grayscale13;
+
   img {
     margin: 0 auto;
+    max-width: 52rem;
+    width: 100%;
   }
 }
 .img-group-chart {
@@ -1055,4 +1058,20 @@
 }
 
 @media (max-width: $mobile) {
+  .business {
+    .box-line-regular {
+      flex-direction: column;
+      align-items: baseline;
+      gap: 1rem;
+      .title {
+        @include body2(500);
+      }
+      .btn-area {
+        width: 100%;
+        .btn {
+          flex: 1;
+        }
+      }
+    }
+  }
 }

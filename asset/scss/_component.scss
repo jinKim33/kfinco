@@ -742,9 +742,6 @@ component
     margin-top: 4rem;
   }
 
-  & + * {
-    margin-top: 4rem;
-  }
   &:has(.desc) + * {
     margin-top: 6rem;
   }
@@ -4521,7 +4518,9 @@ select {
   *:not([class^="page"]) + .page-sub-sub-title {
     margin-top: 2.4rem;
   }
-
+  .page-sub-title:has(.desc) + .coop-vision {
+    margin-top: 3.2rem;
+  }
   // 공통
   [type="text"],
   [type="password"] {

@@ -989,6 +989,11 @@
       .title {
         @include body1(700);
       }
+      .column-right {
+        .download {
+          margin-top: 0;
+        }
+      }
     }
   }
   .branch-info {

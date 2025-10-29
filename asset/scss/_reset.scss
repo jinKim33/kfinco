@@ -32,6 +32,7 @@ body {
   height: 100%;
   line-height: 1.2;
 }
+
 img,
 picture,
 video,
@@ -108,4 +109,10 @@ body {
   font-feature-settings: "ss01" on;
   font-size: 1.6rem; /*1rem = 16px*/
   font-family: "Pretendard", "맑은 고딕", "Malgun Gothic", sans-serif;
+}
+
+@media screen and (max-width: 1023px) {
+  body {
+    word-break: keep-all;
+  }
 }
