@@ -678,13 +678,17 @@
   .guarantee-item {
     position: relative;
     flex: 1 1 0;
+    flex: 1 1 21.79%;
     height: 100%;
     position: relative;
     background-repeat: no-repeat;
     background-position: 50% 50%;
     background-size: cover;
     transition: all 0.6s cubic-bezier(0.25, 1, 0.5, 1);
-    &:not(:last-child)::after {
+    &:last-child {
+      flex: 1 1 12.86%;
+    }
+    &:not(:nth-last-child(-n + 2))::after {
       content: "";
       position: absolute;
       display: block;
@@ -714,13 +718,17 @@
     }
     .wrap-guarantee {
       position: absolute;
-      bottom: 6rem;
-      left: 6rem;
+      bottom: 8rem;
+      left: 4rem;
       overflow: hidden;
+      width: 100%;
     }
     .title-area {
       @include title;
       color: $white;
+      h4 {
+        white-space: nowrap;
+      }
     }
     .btn-area {
       align-items: center;
