@@ -142,12 +142,12 @@
             padding: 0 4.6rem;
 
             dt {
-              @include body2(700);
+              @include body1(700);
               margin-right: 1.2rem;
               color: $white;
             }
             dd {
-              @include body2(400);
+              @include body1(400);
               color: $white;
             }
           }
@@ -229,8 +229,35 @@
     .box-rough-line {
     }
   }
+  .footer {
+    .top-area {
+      .logo {
+        background: url(../images/eng/common/ico_ci_white-eng.svg) no-repeat
+          center / cover;
+      }
+    }
+    .corp-area {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      .top-area {
+        max-width: 55.3rem;
+        .wrap-corp-info {
+          .copy {
+            width: max-content;
+            margin-top: 0;
+          }
+        }
+      }
+    }
+    .bottom-area {
+      margin-top: 0;
+    }
+  }
   @media screen and (max-width: 1024px) {
     .cookie-banner {
+      width: 100%;
+      max-width: 100%;
       .cookie-content {
         flex-direction: column;
         .cookie-text {
@@ -252,6 +279,53 @@
     }
     .visual-img-box {
       margin-top: 4rem;
+    }
+    .public-relations {
+      .public-box {
+        flex-direction: column;
+        .video-area {
+          width: 100%;
+        }
+      }
+    }
+    .public-service,
+    .finance-service,
+    .profitable-service {
+      .title-area {
+        .title-service {
+          font-size: min(6.657vw, 2.5rem) !important;
+        }
+      }
+    }
+    .e-cnt-card {
+      display: none;
+    }
+    .contact-us {
+      padding: 3rem 4rem;
+      .box-title {
+        margin-bottom: 3rem;
+      }
+      .contact-info {
+        ul {
+          flex-direction: column;
+          li {
+            margin-top: 1.3rem;
+            & + li {
+              border: 0;
+            }
+            dl {
+              flex-direction: column;
+              padding: 0;
+              dt {
+                @include body2(500);
+              }
+              dd {
+                @include body2(500);
+              }
+            }
+          }
+        }
+      }
     }
   }
 }
