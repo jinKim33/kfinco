@@ -664,21 +664,19 @@
                           </thead>
                           <tbody>
                             <tr>
-                              <td></td>
-                              <td></td>
-                              <td></td>
-                              <td></td>
-                              <td></td>
-                              <td></td>
+                              <td>4층</td>
+                              <td>111.22m² (67,74m²)</td>
+                              <td>4,158,400</td>
+                              <td>373,250</td>
+                              <td>467,120</td>
+                              <td>업무시설</td>
+                            </tr>
+                            <tr>
+                              <td colspan="6">현재 공실이 없습니다.</td>
                             </tr>
                           </tbody>
                         </table>
                       </div>
-                      <p class="table-footnote mt10" tabindex="0">
-                        ※ 총비용은 대손상각비, 대여채권처분비,
-                        구상채권상각충당비, 평가충당비 등 평가성비용을 반영한
-                        결과임.
-                      </p>
                       <div class="box-gray flex">
                         <strong class="info-title">임대문의</strong>
                         <div class="wrap-info-txt">
@@ -1003,11 +1001,11 @@
     <script src="../asset/js/common.js"></script>
 
     <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        const tabs = document.querySelectorAll('.tab');
+      document.addEventListener("DOMContentLoaded", function () {
+        const tabs = document.querySelectorAll(".tab");
 
         tabs.forEach((tab) => {
-          tab.addEventListener('click', () => {
+          tab.addEventListener("click", () => {
             const url = tab.dataset.url;
             if (url) {
               // 실제 페이지 이동
@@ -1017,7 +1015,7 @@
         });
 
         // 썸네일 Swiper
-        const thumbsSwiper = new Swiper('.thumbs', {
+        const thumbsSwiper = new Swiper(".thumbs", {
           spaceBetween: 10,
           slidesPerView: 8,
           freeMode: true,
@@ -1025,11 +1023,11 @@
         });
 
         // 메인 Swiper
-        const mainSwiper = new Swiper('.mainSwiper', {
+        const mainSwiper = new Swiper(".mainSwiper", {
           spaceBetween: 10,
           navigation: {
-            nextEl: '.swiper-button-next',
-            prevEl: '.swiper-button-prev',
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
           },
           thumbs: {
             swiper: thumbsSwiper,
@@ -1037,16 +1035,16 @@
         });
 
         // 모달 열기
-        document.querySelectorAll('.open-modal').forEach((el, index) => {
-          el.addEventListener('click', () => {
-            document.getElementById('modal').classList.add('active');
+        document.querySelectorAll(".open-modal").forEach((el, index) => {
+          el.addEventListener("click", () => {
+            document.getElementById("modal").classList.add("active");
             mainSwiper.slideTo(index, 0); // 해당 인덱스로 이동
           });
         });
 
         // 모달 닫기
-        document.querySelector('.close-btn').addEventListener('click', () => {
-          document.getElementById('modal').classList.remove('active');
+        document.querySelector(".close-btn").addEventListener("click", () => {
+          document.getElementById("modal").classList.remove("active");
         });
       });
     </script>

@@ -144,11 +144,11 @@
                 </div>
                 <div class="img-group-chart">
                   <img
-                    src="../asset/images/sub/@img_group_chart.png"
+                    src="../asset/images/sub/@img_group_chart.svg"
                     class="pc-only"
                     alt="신용평가 시스템 정성평가 기준 흐름도. Backward는 신용평가모형을 재무모형, 비재무모형, 대표자 모형으로 평가 후 결합등급, 현금흐름모형과 필터링모형을 거쳐 등급조정 후 신용등급(AAA에서 D) 산출. Forward는 조기정보모형을 재무모형, 통계모형, 대표자 모형으로 평가 후 필터링을 거쳐 조기정보등급(관찰, 주의, 경계) 산출." />
                   <img
-                    src="../asset/images/sub/@img_group_chart-mo.jpg"
+                    src="../asset/images/sub/@img_group_chart-mo.svg"
                     alt="신용평가 시스템 정성평가 기준 흐름도. Backward는 신용평가모형을 재무모형, 비재무모형, 대표자 모형으로 평가 후 결합등급, 현금흐름모형과 필터링모형을 거쳐 등급조정 후 신용등급(AAA에서 D) 산출. Forward는 조기정보모형을 재무모형, 통계모형, 대표자 모형으로 평가 후 필터링을 거쳐 조기정보등급(관찰, 주의, 경계) 산출."
                     class="mo-only" />
                 </div>
@@ -530,20 +530,20 @@
     <script src="../asset/js/common.js"></script>
     <!-- 팝업  영역 END -->
     <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        const btn = document.querySelector('#btn');
+      document.addEventListener("DOMContentLoaded", function () {
+        const btn = document.querySelector("#btn");
 
-        btn.addEventListener('click', function () {
-          const popupBody = document.querySelector('.popup_container');
-          const popup = document.getElementById('layer_popup_01');
+        btn.addEventListener("click", function () {
+          const popupBody = document.querySelector(".popup_container");
+          const popup = document.getElementById("layer_popup_01");
 
           if (popup) {
-            popup.style.display = 'block'; // show()
-            document.body.style.overflow = 'hidden';
-            const closeBtn = popupBody.querySelector('.modal_off');
+            popup.style.display = "block"; // show()
+            document.body.style.overflow = "hidden";
+            const closeBtn = popupBody.querySelector(".modal_off");
             if (closeBtn) {
               closeBtn.focus(); // 포커스 이동
-              document.body.style.overflow = 'visible';
+              document.body.style.overflow = "visible";
             }
           }
         });
