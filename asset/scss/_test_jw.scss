@@ -523,8 +523,8 @@
     gap: 6rem 2rem;
     justify-content: flex-start;
     > li {
-      flex: 1 1 33.5rem;
-      max-width: 33.5rem;
+      flex: 1 1 24.8rem;
+      max-width: 24.8rem;
     }
     .thumb {
       height: 47.4rem;
@@ -536,13 +536,13 @@
       }
     }
     .wrap-info-txt {
-      padding: 2.4rem 2.8rem;
+      padding: 2.4rem 2rem;
       border: 0.1rem solid $grayscale-line03;
       border-width: 0 0.1rem 0.1rem 0.1rem;
     }
     .tit {
       min-height: 6.8rem;
-      @include sub-title02(600);
+      @include label(500);
       display: -webkit-box;
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
