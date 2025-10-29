@@ -427,6 +427,7 @@ component
 }
 .btn-line {
   border: 0.1rem solid;
+
   &.primary {
     border-color: $primary;
     color: $primary;
@@ -434,6 +435,19 @@ component
   &.secondary {
     border-color: $secondary01;
     color: $secondary01;
+  }
+  &.medium {
+    gap: 1.2rem;
+    &.traffic {
+      &::before {
+        content: "";
+        display: block;
+        width: 20px;
+        height: 20px;
+        background: url(../images/common/ico_traffic_18.svg) no-repeat center /
+          cover;
+      }
+    }
   }
   &.white {
     border-color: $white;
@@ -462,6 +476,7 @@ component
         }
       }
     }
+
     &.youtube {
       &::before {
         content: "";
@@ -523,23 +538,7 @@ component
     }
   }
 }
-// .fin-btn {
-//   display: inline-flex;
-//   align-items: center;
-//   width: fit-content;
-//   padding: 1.8rem 4rem;
-//   border-radius: 5rem;
-//   @include label(600);
-//   color: $white;
-//   background-color: $grayscale03;
-//   &.small {
-//     @include body2();
-//     padding: .8rem 1.6rem;
-//   }
-//   &.blue {
-//     background-color: $primary;
-//   }
-// }
+
 .fin-btn-plus {
   display: inline-flex;
   align-items: center;
@@ -1159,6 +1158,11 @@ component
       }
     }
     &.tab-square {
+      &.col1 {
+        .tab {
+          min-width: 13rem;
+        }
+      }
       .tab {
         text-align: center;
         flex: 1;
@@ -1750,6 +1754,7 @@ component
     align-items: flex-start;
     flex-wrap: wrap;
     gap: 2rem;
+
     .accordion-box {
       flex: 1 1 47rem;
       border-radius: 0;
@@ -1871,7 +1876,6 @@ component
     }
     //KP_2-1-1T-0
     & + .bullet-list {
-      margin-top: 1.6rem;
       & + .btn-area {
         margin-top: 2.4rem;
         display: flex;
@@ -4539,6 +4543,7 @@ select {
     padding: 1.6rem 0.8rem 2.4rem;
     border-radius: 0;
     border: none;
+    border-top: 1px solid $grayscale-line04;
     .quick-list {
       display: flex;
       > li {
@@ -4681,6 +4686,7 @@ select {
       margin-right: -2rem;
       margin-left: -2rem;
       padding: 0 2rem;
+      scrollbar-gutter: stable;
       &::-webkit-scrollbar {
         height: 0.8rem;
       }
@@ -4844,6 +4850,11 @@ select {
       flex-wrap: nowrap;
       overflow-x: auto;
       font-size: 1.6rem;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      &::-webkit-scrollbar {
+        display: none;
+      }
       .anc-item {
         padding: 0rem 2rem;
         min-height: 5.6rem;
@@ -4968,6 +4979,7 @@ select {
       white-space: nowrap;
       margin: 0 -2rem;
       padding: 0 2rem;
+      scrollbar-gutter: stable;
       &::-webkit-scrollbar {
         height: 0.8rem;
       }

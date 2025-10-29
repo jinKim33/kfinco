@@ -423,6 +423,11 @@
   &:first-child {
     margin-top: 0;
   }
+  &:has(.tab-round) {
+    .map-area {
+      border-top: 1px solid $black;
+    }
+  }
   &.print {
     .map-sec {
       margin-top: 4rem;
@@ -430,7 +435,7 @@
   }
   .map-area {
     padding-top: 6rem;
-    border-top: 1px solid $black;
+
     .map-cont {
       display: flex;
       justify-content: space-between;

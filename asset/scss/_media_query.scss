@@ -1049,6 +1049,9 @@
               flex: 1;
             }
           }
+          .print {
+            display: none;
+          }
         }
       }
       .map-traffic {
@@ -1428,25 +1431,16 @@
     }
   }
 
-  /*본지점 안내*/
-  .table-wrap {
-    .table {
-      &.mo-only {
-        margin-top: 1.6rem;
-      }
-      td,
-      th {
-        &.text-left {
-          padding: 4rem 1rem;
-        }
-        padding: 4rem 1rem;
-      }
-    }
-  }
-
   /*교통안내 팝업 */
   .table-wrap {
     .traffic-table {
+      border-top: 0;
+
+      tr:first-child {
+        th {
+          border-top: 0.2rem solid #000;
+        }
+      }
       td,
       th {
         ul {
