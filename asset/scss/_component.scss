@@ -648,6 +648,7 @@ component
 .box-title {
   display: flex;
   align-items: flex-end;
+
   .column-left {
     .label {
       @include body1(700);
@@ -4648,6 +4649,9 @@ select {
   // 메인 타이틀 박스
   .box-title {
     display: block;
+    &:has(.sub-txt) {
+      display: flex;
+    }
     .column-left {
       .desc {
         .small-txt {
@@ -6124,6 +6128,9 @@ select {
           border-top-width: 0;
         }
       }
+    }
+    & + .box-title {
+      margin-top: 2.4rem;
     }
   }
 

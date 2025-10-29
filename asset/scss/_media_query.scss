@@ -817,14 +817,11 @@
   .box-gray {
     &.flex {
       .wrap-info-txt {
-        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+
         > span:not(:last-child):after {
           display: none;
-        }
-        .txt {
-          & + .txt {
-            margin-top: 0.3rem;
-          }
         }
       }
     }
