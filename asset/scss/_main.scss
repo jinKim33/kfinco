@@ -622,7 +622,10 @@ main
         }
         .first {
           width: 32rem;
-          border-left: 0;
+          border-right: 1px solid rgba($color: $white, $alpha: 0.2);
+          & + li {
+            border-left: 0;
+          }
           dl {
             dt {
               @include sub-title01(600);

@@ -188,6 +188,14 @@ component
   // &.ico-download:after{
   //   background:url('../images/common/ico_download_white.svg') no-repeat center / 100% auto;
   // }
+  &.line-two {
+    flex-direction: column;
+    gap: 0.5rem !important;
+    .small-font {
+      display: block;
+      @include body3(400);
+    }
+  }
   @include button();
   &.large {
     @include button-large();
@@ -2501,6 +2509,9 @@ component
       margin-top: 3.2rem;
       th,
       td {
+        .line-through {
+          text-decoration: line-through;
+        }
         .table-link {
           color: $primary;
           @include body2(700);
@@ -6629,6 +6640,14 @@ select {
       & + .pop-small-txt,
       & + .btn {
         margin-top: 1.2rem;
+      }
+    }
+  }
+  .page-detail {
+    .page-detail-head {
+      .page-detail-date {
+        flex-direction: column;
+        align-items: baseline;
       }
     }
   }
