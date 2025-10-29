@@ -6151,6 +6151,11 @@ select {
     .txt {
       display: none;
     }
+    & + .btn-area {
+      .btn {
+        flex: 1;
+      }
+    }
   }
   .box-rough-line {
     padding: 3.2rem 2.4rem;
@@ -6648,6 +6653,16 @@ select {
       .page-detail-date {
         flex-direction: column;
         align-items: baseline;
+      }
+    }
+  }
+  .cs-terms-area {
+    & + .btn-area {
+      flex-direction: column;
+      gap: 0.8rem;
+      .btn {
+        width: 100%;
+        margin-left: 0;
       }
     }
   }
