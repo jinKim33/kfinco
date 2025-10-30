@@ -1051,6 +1051,13 @@
             button {
               flex: 1;
             }
+            .btn-line {
+              &.search {
+                &::before {
+                  background: none;
+                }
+              }
+            }
           }
           .print {
             display: none;
