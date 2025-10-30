@@ -3367,6 +3367,13 @@ component
         3.2rem auto;
     }
   }
+  &.h86 {
+    .modal-cont {
+      .pop-detail-body {
+        max-height: 69.2rem;
+      }
+    }
+  }
 }
 
 // Swiper
@@ -4958,6 +4965,9 @@ select {
             font-weight: 600;
           }
         }
+        &.center {
+          justify-content: flex-start;
+        }
       }
 
       &.tab-underline {
@@ -5071,6 +5081,8 @@ select {
         bottom: 0;
         left: 0;
         border-radius: 2.4rem 2.4rem 0 0;
+        // iphone safari 임시 테스트
+        padding-bottom: env(safe-area-inset-bottom);
         .popup-header {
           margin: 0;
           padding: 0 2rem;

@@ -336,7 +336,7 @@
       position: relative;
       gap: 2rem;
       align-items: center;
-      margin-top: 6rem;
+      margin-top: 3rem;
       color: $white;
       @include label(500);
       &::after {
@@ -1085,9 +1085,9 @@
   }
   .list-deduction-prd {
     .card-deduction-prd {
-      padding: 4rem;
+      padding: 2rem 4rem;
       &.active {
-        height: 38.9rem;
+        height: 32rem;
         .tit {
           @include page-sub-title01(700);
         }

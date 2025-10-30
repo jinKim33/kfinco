@@ -783,6 +783,7 @@
         }
       }
       .page-detail-title {
+        display: block;
         .ico-share {
           position: absolute;
           bottom: 4rem;
@@ -808,6 +809,11 @@
     .page-detail-date {
       font-size: 1.4rem;
       gap: 1.4rem 0;
+      .txt-department {
+        font-size: 1.4rem;
+        margin-right: 1.2rem;
+      }
+
       // .right {
       //   ul {
       //     .txt-department {
