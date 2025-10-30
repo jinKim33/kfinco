@@ -149,31 +149,56 @@ function headerMenu() {
 }
 
 function serviceHover() {
-  const services = document.querySelectorAll('.box-service > div');
+  pcVersion();
+  moVersion();
+  
+  function pcVersion(){
+    const services = document.querySelectorAll('.box-service.pc-flex > div');
+    services.forEach((service) => {
+      const parent = service.parentElement;
 
-  services.forEach((service) => {
-    const parent = service.parentElement;
-    service.addEventListener('mouseenter', () => {
-      parent.classList.add('change');
-      services.forEach((s) => {
-        if (s === service) {
-          s.classList.add('active');
-          s.classList.remove('inactive-hover');
-        } else {
+      parent.addEventListener('mouseleave', () => {
+        parent.classList.remove('change');
+        services.forEach((s) => {
           s.classList.remove('active');
-          s.classList.add('inactive-hover');
-        }
-      });
-    });
+          s.classList.remove('inactive-hover');
+        });
+      })
 
-    service.addEventListener('mouseleave', () => {
-      parent.classList.remove('change');
-      services.forEach((s) => {
-        s.classList.remove('active');
-        s.classList.remove('inactive-hover');
+      service.addEventListener('mouseenter', () => {
+        parent.classList.add('change');
+        services.forEach((s) => {
+          if (s === service) {
+            s.classList.add('active');
+            s.classList.remove('inactive-hover');
+          } else {
+            s.classList.remove('active');
+            s.classList.add('inactive-hover');
+          }
+        });
       });
-    });
-  });
+    })
+  }
+
+  function moVersion(){
+    const services = document.querySelectorAll('.box-service.mo-only > div');
+    services.forEach((service) => {
+      const parent = service.parentElement;
+
+      service.addEventListener('click', () => {
+        parent.classList.add('change');
+        services.forEach((s) => {
+          if (s === service) {
+            s.classList.add('active');
+            s.classList.remove('inactive-hover');
+          } else {
+            s.classList.remove('active');
+            s.classList.add('inactive-hover');
+          }
+        });
+      });
+    })
+  }
 }
 
 /*popup*/
