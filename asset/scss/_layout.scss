@@ -64,8 +64,10 @@ header {
           transform: translateX(-50%);
           display: block;
           width: 0;
-          height: 0.4rem;
-          background-color: $primary;
+          // height: 0.4rem;
+          height: 3.8rem;
+          // background-color: $primary;
+          background: linear-gradient(to top, $primary 0.4rem, transparent 0);
           transition: width 0.3s ease;
         }
         &:hover::after,
