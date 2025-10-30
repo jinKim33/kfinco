@@ -583,7 +583,7 @@
               <span class="mark fitch"
                 ><img src="../asset/images/common/@img_fitch.png" alt=""
               /></span>
-              <span class="mark moodys"
+              <span class="mark snpGlobal"
                 ><img src="../asset/images/common/@img_moodys.png" alt=""
               /></span>
             </div>
@@ -645,29 +645,29 @@
     </nav>
     <!-- // Quick menu -->
     <script>
-      window.addEventListener('load', function () {
-        const menuItems = document.querySelectorAll('.list-menu li');
-        const menuWrap = document.querySelector('.wrap-menu-cnt');
-        const header = document.querySelector('.header');
-        const selectBox = document.querySelector('.category-select');
-        const selectCnt = document.querySelector('.category-cnt');
-        const selectonImg = document.querySelector('.select-on');
-        const selectoffImg = document.querySelector('.select-off');
+      window.addEventListener("load", function () {
+        const menuItems = document.querySelectorAll(".list-menu li");
+        const menuWrap = document.querySelector(".wrap-menu-cnt");
+        const header = document.querySelector(".header");
+        const selectBox = document.querySelector(".category-select");
+        const selectCnt = document.querySelector(".category-cnt");
+        const selectonImg = document.querySelector(".select-on");
+        const selectoffImg = document.querySelector(".select-off");
 
         menuItems.forEach((item) => {
-          item.addEventListener('mouseenter', () => {
-            menuWrap.classList.add('active');
+          item.addEventListener("mouseenter", () => {
+            menuWrap.classList.add("active");
           });
         });
 
-        header.addEventListener('mouseleave', () => {
-          menuWrap.classList.remove('active');
+        header.addEventListener("mouseleave", () => {
+          menuWrap.classList.remove("active");
         });
       });
 
       AOS.init({
         once: true,
-        startEvent: 'DOMContentLoaded',
+        startEvent: "DOMContentLoaded",
       });
 
       const lenis = new Lenis({
@@ -692,47 +692,47 @@
 
       gsap.registerPlugin(ScrollTrigger);
 
-      gsap.set('.wrap-txt .title', { yPercent: 100, opacity: 0 });
-      gsap.set('.wrap-txt .btn-file-download', { yPercent: 100, opacity: 0 });
+      gsap.set(".wrap-txt .title", { yPercent: 100, opacity: 0 });
+      gsap.set(".wrap-txt .btn-file-download", { yPercent: 100, opacity: 0 });
 
       // 타임라인을 사용해서 scale → 텍스트 순서대로 실행
       const tl = gsap.timeline({
         scrollTrigger: {
-          trigger: '.wrap-visual-sub',
-          start: 'top-=100 top',
-          end: '+=900',
+          trigger: ".wrap-visual-sub",
+          start: "top-=100 top",
+          end: "+=900",
           scrub: 1.2,
           pin: true,
           // markers: true
         },
       });
 
-      tl.to('.visual-sub-bg .img-bg', {
+      tl.to(".visual-sub-bg .img-bg", {
         scale: 1.6,
-        ease: 'none',
+        ease: "none",
         duration: 0.7,
       });
 
       tl.to(
-        '.visual-sub-txt .title',
+        ".visual-sub-txt .title",
         {
           yPercent: 0,
           opacity: 1,
           duration: 1,
-          ease: 'power2.out',
+          ease: "power2.out",
         },
-        '>-0.3'
+        ">-0.3"
       );
 
       tl.to(
-        '.visual-sub-txt .btn-file-download',
+        ".visual-sub-txt .btn-file-download",
         {
           yPercent: 0,
           opacity: 1,
           duration: 1,
-          ease: 'power2.out',
+          ease: "power2.out",
         },
-        '>-0.6'
+        ">-0.6"
       );
     </script>
     <script src="../asset/js/swiper-10.3.1.min.js"></script>

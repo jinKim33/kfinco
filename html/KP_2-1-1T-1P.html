@@ -30,8 +30,7 @@
                   </li>
                   <li
                     class="breadcrumb-item depth-3 active"
-                    aria-current="page"
-                  >
+                    aria-current="page">
                     조합소개
                   </li>
                 </ol>
@@ -46,8 +45,7 @@
               <img
                 src="../asset/images/sub/@img_Investment.jpg"
                 alt=""
-                class="img-bg"
-              />
+                class="img-bg" />
               <div class="visual-sub-txt">
                 <strong class="title"
                   >조합에 가입하고<br />다양한 금융서비스와 혜택을
@@ -236,8 +234,7 @@
                   href="javascript:void(0);"
                   class="btn-line secondary medium"
                   role="button"
-                  onclick="layerPopupFn.openFn('layer_popup_01', this); return false;"
-                >
+                  onclick="layerPopupFn.openFn('layer_popup_01', this); return false;">
                   출자금 예치표
                 </a>
               </div>
@@ -257,13 +254,11 @@
                     name=""
                     id=""
                     v-model="subscription.businessSelect"
-                    @change="getCorporationList()"
-                  >
+                    @change="getCorporationList()">
                     <option value="">선택</option>
                     <option
                       v-for="business in subscription.businessTypeList"
-                      :value="business"
-                    >
+                      :value="business">
                       {{business.name}}
                     </option>
                   </select>
@@ -275,13 +270,11 @@
                     id=""
                     ref="corporationSelect"
                     v-model="subscription.corporationSelect"
-                    @change="getRating()"
-                  >
+                    @change="getRating()">
                     <option value="">선택</option>
                     <option
                       v-for="corporation in subscription.corporationList"
-                      :value="corporation"
-                    >
+                      :value="corporation">
                       {{corporation.name}}
                     </option>
                   </select>
@@ -293,13 +286,11 @@
                     id=""
                     ref="ratingSelect"
                     v-model="subscription.ratingSelect"
-                    @change="getResult()"
-                  >
+                    @change="getResult()">
                     <option value="">선택</option>
                     <option
                       v-for="rating in subscription.ratingList"
-                      :value="rating"
-                    >
+                      :value="rating">
                       {{rating.name}}
                     </option>
                   </select>
@@ -310,8 +301,7 @@
                   <div class="label">필요한 좌 수</div>
                   <div
                     class="calc-box"
-                    v-if="subscription.resultSelect.needCount"
-                  >
+                    v-if="subscription.resultSelect.needCount">
                     {{subscription.resultSelect.needCount}} 좌
                   </div>
                   <div class="calc-box" v-else>자동입력</div>
@@ -330,8 +320,7 @@
                   <div class="label">출자예치 최소 금액</div>
                   <div
                     class="calc-box result"
-                    v-if="subscription.resultSelect.deposit"
-                  >
+                    v-if="subscription.resultSelect.deposit">
                     {{addCommas(subscription.resultSelect.deposit)}} 원
                   </div>
                   <div class="calc-box result" v-else>자동입력</div>
@@ -340,16 +329,14 @@
               <button
                 type="button"
                 class="btn-line-round medium add"
-                @click="stackAdd"
-              >
+                @click="stackAdd">
                 업종추가하기
               </button>
             </div>
 
             <div
               class="box-blue summary"
-              v-if="resultList != null && resultList.length > 0"
-            >
+              v-if="resultList != null && resultList.length > 0">
               <ul>
                 <li v-for="item in resultList">
                   <div class="summary-tit">
@@ -375,9 +362,8 @@
 
                       <div class="text-center">
                         <img
-                          src="../asset/images/sub/icon_multiply.svg"
-                          alt="결과"
-                        />
+                          src="../asset/images/sub/icon_result.svg"
+                          alt="결과" />
                       </div>
                       <div class="result">
                         {{addCommas(item.resultSelect.deposit)}}원
@@ -1086,8 +1072,7 @@
                 <a
                   href="javascript:void(0);"
                   class="btn gray large"
-                  role="button"
-                >
+                  role="button">
                   가까운 지점 찾기
                 </a>
               </div>
@@ -1121,8 +1106,7 @@
               <button
                 class="btn-family-site"
                 aria-expanded="false"
-                aria-controls="familySiteList"
-              >
+                aria-controls="familySiteList">
                 관련 사이트
               </button>
               <ul id="familySiteList" role="listbox" class="family-site-list">
@@ -1158,7 +1142,7 @@
               <span class="mark fitch"
                 ><img src="../asset/images/common/@img_fitch.png" alt=""
               /></span>
-              <span class="mark moodys"
+              <span class="mark snpGlobal"
                 ><img
                   src="/asset/images/common/@img_snpGlobal.png"
                   alt="S&P  Global A+ stable"
@@ -1226,8 +1210,7 @@
       id="layer_popup_01"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: block"
-    >
+      style="display: block">
       <div class="popup-container xxl">
         <div class="popup-header">
           <strong class="popup_tit">출자금 예치표</strong>
@@ -1269,8 +1252,7 @@
                       id="division"
                       rowspan="2"
                       colspan="2"
-                      class="border-right"
-                    >
+                      class="border-right">
                       구분
                     </th>
                     <th id="corp" colspan="3" class="border-right">법인</th>

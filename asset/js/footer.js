@@ -96,7 +96,7 @@
                   src="../asset/images/common/@img_fitch.png"
                   alt="FitchRatings A+ stable"
               /></span>
-              <span class="mark moodys"
+              <span class="mark snpGlobal"
                 ><img
                   src="../asset/images/common/@img_snpGlobal.png"
                   alt="S&P  Global A+ stable"
@@ -162,9 +162,9 @@
             >발급사실/<br />진행현황</a
           >
         </li>
-        <!-- 현업요청으로 원격지원 메뉴 삭제 <li>
+         <li class="quick-hide">
           <a href="javascript:void(0);" class="quick-link">원격지원</a>
-        </li> -->
+        </li>
       </ul>
     </nav>
     <!-- // Quick menu -->

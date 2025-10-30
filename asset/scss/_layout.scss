@@ -407,7 +407,7 @@ footer {
           width: 7.2rem;
           height: 5.2rem;
         }
-        &.moodys {
+        &.snpGlobal {
           width: 7.2rem;
           height: 5.2rem;
         }
@@ -789,6 +789,32 @@ footer {
   }
 }
 
+@media (max-width: $mobile) {
+  footer {
+    .bottom-area {
+      .group-mark {
+        .mark {
+          &.wa {
+            width: 6rem;
+            height: 4rem;
+          }
+          &.isms {
+            width: 4.8rem;
+            height: 4rem;
+          }
+          &.fitch {
+            width: 6rem;
+            height: 4rem;
+          }
+          &.snpGlobal {
+            width: 6rem;
+            height: 4rem;
+          }
+        }
+      }
+    }
+  }
+}
 @media (max-width: 102.4rem) {
   .section-main {
     .section_inner {

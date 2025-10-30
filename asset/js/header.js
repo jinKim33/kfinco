@@ -623,7 +623,7 @@
               <li>
                 <a
                   href="javascript:void(0);"
-                  class="btn btn-line gray small pc-only"
+                  class="btn btn-line gray small"
                   role="button"
                   >원격지원</a
                 >
