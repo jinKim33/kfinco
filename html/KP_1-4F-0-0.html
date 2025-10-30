@@ -385,7 +385,7 @@
               <div class="column-right">
                 <a
                   href="javascript:void(0);"
-                  class="btn-line small ico-download"
+                  class="btn-line medium ico-download"
                   role="button">
                   안전 신문고
                 </a>
@@ -582,7 +582,7 @@
     <script>
       AOS.init({
         once: true,
-        startEvent: 'DOMContentLoaded',
+        startEvent: "DOMContentLoaded",
       });
 
       const lenis = new Lenis({
@@ -601,18 +601,18 @@
       gsap.registerPlugin(ScrollTrigger);
       const tl = gsap.timeline({
         scrollTrigger: {
-          trigger: '.wrap-visual-sub',
-          start: 'top-=100 top',
-          end: '+=900',
+          trigger: ".wrap-visual-sub",
+          start: "top-=100 top",
+          end: "+=900",
           scrub: 1.2,
           pin: true,
           // markers: true
         },
       });
 
-      tl.to('.wrap-visual-sub', {
+      tl.to(".wrap-visual-sub", {
         scale: 1.6,
-        ease: 'none',
+        ease: "none",
         duration: 0.7,
       });
     </script>

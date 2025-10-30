@@ -1967,6 +1967,24 @@
   .credit-limit {
     ul {
       flex-direction: column;
+      li {
+        .credit-title {
+          margin-bottom: 1.6rem;
+        }
+        .credit-amount {
+          display: flex;
+          align-items: flex-start;
+          justify-content: space-between;
+          .amount {
+            .small {
+              margin-top: 0.4rem;
+            }
+          }
+          .sub-txt {
+            margin-top: 0.85rem;
+          }
+        }
+      }
     }
   }
 
