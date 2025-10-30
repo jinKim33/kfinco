@@ -2056,7 +2056,7 @@
               <span class="mark fitch">
                 <img src="../asset/images/common/@img_fitch.png" alt="" />
               </span>
-              <span class="mark moodys">
+              <span class="mark snpGlobal">
                 <img src="../asset/images/common/@img_moodys.png" alt="" />
               </span>
             </div>
@@ -2123,18 +2123,18 @@
     <script src="../asset/js/common.js"></script>
 
     <script>
-      window.addEventListener('load', function () {
-        document.querySelectorAll('.default-swiper').forEach((el) => {
+      window.addEventListener("load", function () {
+        document.querySelectorAll(".default-swiper").forEach((el) => {
           new Swiper(el, {
             slidesPerView: 3,
             spaceBetween: 24,
             pagination: {
-              el: el.querySelector('.swiper-pagination'),
+              el: el.querySelector(".swiper-pagination"),
               clickable: true,
             },
             navigation: {
-              nextEl: el.querySelector('.swiper-button-next'),
-              prevEl: el.querySelector('.swiper-button-prev'),
+              nextEl: el.querySelector(".swiper-button-next"),
+              prevEl: el.querySelector(".swiper-button-prev"),
             },
           });
         });

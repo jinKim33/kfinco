@@ -478,7 +478,7 @@
     }
 
     .calc-sign {
-      @include sub-title01(600);
+      font-size: 3.8rem;
       color: $black;
     }
   }
@@ -612,7 +612,6 @@
 
 .list-intro-deduction {
   @include flexDefault;
-  gap: 2rem;
   align-items: stretch;
   > li {
     flex: 1 1 33.5rem;
@@ -1058,6 +1057,34 @@
   }
   .bullet-list {
     margin-top: 1.6rem;
+  }
+}
+
+@media (max-width: $tablet) {
+  .list-intro-deduction {
+    li {
+      display: flex;
+      justify-content: start;
+      align-items: start;
+      gap: 1.2rem;
+
+      .thumb {
+        width: 10rem;
+        height: 8.4rem;
+      }
+      .wrap-info {
+        flex: 1;
+        margin-top: 0.35rem;
+        .tit {
+          @include body2(700);
+          margin-bottom: 0.8rem;
+        }
+        .desc {
+          margin-top: 0.8rem;
+          @include body2(400);
+        }
+      }
+    }
   }
 }
 
