@@ -294,8 +294,7 @@
                                 alt="" />
                               <button
                                 class="btn-scale"
-                                aria-label="이미지 슬라이더"
-                                onclick="document.querySelector('.modal').style.display='block'"></button>
+                                aria-label="이미지 슬라이더"></button>
                             </div>
                             <div class="table-wrap">
                               <table class="table h100p">
@@ -922,12 +921,16 @@
           },
         });
 
-        // 모달 열기
-        document.querySelectorAll(".open-modal").forEach((el, index) => {
-          el.addEventListener("click", () => {
-            document.getElementById("modal").classList.add("active");
-            mainSwiper.slideTo(index, 0); // 해당 인덱스로 이동
-          });
+        // 버튼 클릭 시 모달 열기
+        const btnScale = document.querySelector(".btn-scale");
+        const modal = document.getElementById("modal");
+        const bodyEl = document.body; // <body> 요소
+
+        btnScale.addEventListener("click", (e) => {
+          e.preventDefault(); // 혹시 a태그일 경우 기본 동작 방지
+          modal.style.display = "block"; // 모달 열기
+          bodyEl.setAttribute("data-lenis-prevent", ""); // html 속성 추가
+          bodyEl.style.overflow = "hidden";
         });
 
         // 모달 닫기

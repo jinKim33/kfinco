@@ -6,7 +6,7 @@
     <title>조합 > 조합소개 > 일반현황</title>
     <script src="../asset/js/head.js"></script>
   </head>
-  <body>
+  <body style="overflow: hidden" data-lenis-prevent>
     <header class="header">
       <div class="header-wrap">
         <h1 class="logo">
@@ -540,6 +540,9 @@
         el.addEventListener("click", () => {
           document.getElementById("modal").classList.add("active");
           mainSwiper.slideTo(index, 0); // 해당 인덱스로 이동
+
+          // <html> 태그에 data-lenis-prevent 속성 추가
+          document.documentElement.setAttribute("data-lenis-prevent", "");
         });
       });
 
