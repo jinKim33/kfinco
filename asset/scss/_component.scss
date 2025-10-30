@@ -4221,7 +4221,7 @@ select {
     }
   }
   .header-tools {
-    position: relative;
+    position: absolute;
     display: flex;
     align-items: center;
     justify-content: end;
@@ -4229,6 +4229,9 @@ select {
     height: fit-content;
     min-width: 17.4rem;
     padding-right: 4rem;
+    &.active {
+      display: none;
+    }
     .lang-switch-drop-down {
       .btn-lang {
         display: inline-flex;
