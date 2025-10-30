@@ -1963,6 +1963,21 @@
         }
       }
     }
+    &.type02 {
+      ul {
+        li {
+          align-items: center;
+          flex-direction: row;
+        }
+      }
+      .go-direct {
+        display: block;
+        width: 2.4rem;
+        height: 2.4rem;
+        background: url(../images/common/ico_go_direct.svg) no-repeat center /
+          cover;
+      }
+    }
   }
   .resource-gray {
     @include body2(700);
