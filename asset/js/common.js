@@ -149,56 +149,52 @@ function headerMenu() {
 }
 
 function serviceHover() {
-  pcVersion();
-  moVersion();
-  
-  function pcVersion(){
-    const services = document.querySelectorAll('.box-service.pc-flex > div');
-    services.forEach((service) => {
-      const parent = service.parentElement;
+  const services = document.querySelectorAll('.box-service > div');
+  services.forEach((service) => {
+    const parent = service.parentElement;
 
-      parent.addEventListener('mouseleave', () => {
-        parent.classList.remove('change');
-        services.forEach((s) => {
-          s.classList.remove('active');
+
+    parent.addEventListener('mouseleave', () => {
+      if(navigator.maxTouchPoints > 0) return;
+
+      parent.classList.remove('change');
+      services.forEach((s) => {
+        s.classList.remove('active');
+        s.classList.remove('inactive-hover');
+      });
+    })
+
+    service.addEventListener('mouseenter', () => {
+      if(navigator.maxTouchPoints > 0) return;
+
+      parent.classList.add('change');
+      services.forEach((s) => {
+        if (s === service) {
+          s.classList.add('active');
           s.classList.remove('inactive-hover');
-        });
-      })
-
-      service.addEventListener('mouseenter', () => {
-        parent.classList.add('change');
-        services.forEach((s) => {
-          if (s === service) {
-            s.classList.add('active');
-            s.classList.remove('inactive-hover');
-          } else {
-            s.classList.remove('active');
-            s.classList.add('inactive-hover');
-          }
-        });
+        } else {
+          s.classList.remove('active');
+          s.classList.add('inactive-hover');
+        }
       });
-    })
-  }
+    });
 
-  function moVersion(){
-    const services = document.querySelectorAll('.box-service.mo-only > div');
-    services.forEach((service) => {
-      const parent = service.parentElement;
+    //pc 외
+    service.addEventListener('click', () => {
+      if(navigator.maxTouchPoints < 1) return;
 
-      service.addEventListener('click', () => {
-        parent.classList.add('change');
-        services.forEach((s) => {
-          if (s === service) {
-            s.classList.add('active');
-            s.classList.remove('inactive-hover');
-          } else {
-            s.classList.remove('active');
-            s.classList.add('inactive-hover');
-          }
-        });
+      parent.classList.add('change');
+      services.forEach((s) => {
+        if (s === service) {
+          s.classList.add('active');
+          s.classList.remove('inactive-hover');
+        } else {
+          s.classList.remove('active');
+          s.classList.add('inactive-hover');
+        }
       });
-    })
-  }
+    });
+  })
 }
 
 /*popup*/
