@@ -714,7 +714,8 @@
         }
       }
       .link-qna {
-        width: auto;
+        min-width: 80%;
+        flex: 1;
       }
       .assistance {
         display: flex;
@@ -734,9 +735,21 @@
           margin: 0 0 0 0.8rem;
           @include body3(400);
         }
+        .download-doc {
+          width: 2.4rem;
+          height: 2.4rem;
+        }
       }
     }
-
+    &:has(.download-doc) {
+      > li {
+        flex-direction: row;
+        align-items: center;
+        .assistance {
+          margin: 0;
+        }
+      }
+    }
     .order-num {
       display: none;
     }
