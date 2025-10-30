@@ -373,6 +373,7 @@
         justify-content: start;
 
         li {
+          display: flex;
           padding-right: 1.6rem;
           margin-right: 1.6rem;
           position: relative;
@@ -755,6 +756,30 @@
     .page-detail-head {
       position: relative;
       padding-bottom: 2.4rem;
+      &:has(.txt-department) {
+        .page-detail-title {
+          .ico-share {
+            position: absolute;
+            bottom: 8rem;
+            right: 0.5rem;
+            width: 2.4rem;
+            height: 2.4rem;
+            background: url(../images/common/ico_ShareNetwork.svg) no-repeat
+              center / 2.4rem auto;
+          }
+        }
+      }
+      .page-detail-title {
+        .ico-share {
+          position: absolute;
+          bottom: 4rem;
+          right: 0.5rem;
+          width: 2.4rem;
+          height: 2.4rem;
+          background: url(../images/common/ico_ShareNetwork.svg) no-repeat
+            center / 2.4rem auto;
+        }
+      }
       .page-detail-label {
         font-size: 1.4rem;
         font-weight: 700;
@@ -764,17 +789,6 @@
       .left {
         .title {
           @include sub-title01();
-        }
-      }
-      .right {
-        .ico-share {
-          position: absolute;
-          bottom: 2rem;
-          right: 0.5rem;
-          width: 2.4rem;
-          height: 2.4rem;
-          background: url(../images/common/ico_ShareNetwork.svg) no-repeat
-            center / 2.4rem auto;
         }
       }
     }
@@ -881,6 +895,57 @@
       }
     }
   }
+  .list-cs-center {
+    margin-bottom: 0;
+    .card-cs-center {
+      .link-cs-center {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        .square-top {
+          width: 100%;
+          display: flex;
+          align-items: flex-start;
+          padding: 3.2rem 2.4rem;
+          height: 10.4rem;
+          .badge {
+            left: 8.4rem;
+            bottom: 3.2rem;
+            top: initial;
+            right: initial;
+          }
+          .direct {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            margin-top: 0;
+            margin-left: 2rem;
+            .link-tit {
+              display: flex;
+              @include sub-title02(700);
+            }
+            &::after {
+              margin-left: auto;
+            }
+          }
+          .ico-60 {
+            width: 4rem;
+            height: 4rem;
+          }
+        }
+        .square-info {
+          padding: 2rem 2.4rem 3.2rem 2.4rem;
+          min-height: auto;
+          flex: 1 1 auto;
+        }
+      }
+      &.law {
+        .square-top {
+          height: 14rem;
+        }
+      }
+    }
+  }
 }
 
 @media (max-width: $mobile) {
@@ -899,12 +964,21 @@
           ul {
             display: block;
             .txt-department {
-              display: block;
-              margin-bottom: 0.6rem;
+              // display: block;
             }
             li {
-              display: inline-block;
+              display: flex;
               vertical-align: middle;
+              .depth2 {
+                display: flex;
+                flex-direction: column;
+              }
+              &::after {
+                display: none;
+              }
+              & + li {
+                margin-top: 0.8rem;
+              }
             }
           }
         }
