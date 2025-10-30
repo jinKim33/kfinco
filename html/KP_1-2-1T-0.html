@@ -826,8 +826,14 @@
           );
 
           // wrap 들어오면 Lenis stop
-          wrap.addEventListener("mouseenter", () => lenis?.stop());
-          wrap.addEventListener("mouseleave", () => lenis?.start());
+          // wrap.addEventListener("mouseenter", () => lenis?.stop());
+          // wrap.addEventListener("mouseleave", () => lenis?.start());
+          wrap.addEventListener("mouseenter", () => {
+            if(navigator.maxTouchPoints < 1) lenis?.stop()
+          });
+          wrap.addEventListener("mouseleave", () => {
+            if(navigator.maxTouchPoints < 1) lenis?.start()
+          });
 
           showTab(0);
         });
