@@ -136,6 +136,9 @@
     @include body2(700);
   }
   .box-service {
+    &.pc-flex {
+      display: none;
+    }
     .public-service,
     .finance-service,
     .profitable-service {
@@ -1573,6 +1576,7 @@
         flex-direction: column;
         width: 100%;
         .btn-line {
+          @include body2(500);
           width: 100%;
           & + .btn-line {
             margin: 1rem 0 0 0;
@@ -1991,7 +1995,7 @@
   /*공제*/
   .visual-sub-box {
     height: auto;
-    padding: 2rem 3rem;
+    padding: 1.5rem;
     .title {
       font-size: 2.5rem;
     }
@@ -2004,14 +2008,15 @@
       }
 
       .btn-area {
-        flex-direction: column;
         width: 100%;
         margin-top: 2rem;
-
+        gap: 0.5rem;
         .btn-line {
-          width: 100%;
+          gap: 0.5rem;
+          flex: 1;
+          @include body3(500);
           & + .btn-line {
-            margin: 0.7rem 0 0 0;
+            margin: 0;
           }
         }
       }
