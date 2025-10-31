@@ -6,6 +6,30 @@ eng
 
 .english {
   // 영문페이지는 항상 최상단에 englis 클래스 추가
+  .org-chart {
+    .node {
+      height: 7.6rem;
+      &.highest {
+        height: 16rem;
+        text-align: center;
+      }
+    }
+    .level3 {
+      margin-top: 9rem;
+    }
+    &::before {
+      background: url(../images/eng/sub/@org_line_eng.png) no-repeat
+        center/cover;
+    }
+  }
+  .main-visual {
+    .main-visual-item {
+      .item-txt {
+        padding: 0 2rem;
+        width: 100%;
+      }
+    }
+  }
   .coop-vision {
     &.eng {
       .list-basic-box {
