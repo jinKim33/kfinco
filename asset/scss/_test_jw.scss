@@ -1173,6 +1173,31 @@
   #mainKv[data-wide="false"] {
     margin: 0 auto 2rem;
   }
+  .e-cnt-card {
+    .list-cnt-card {
+      > li {
+        flex: 1 1 15rem;
+        max-width: 15rem;
+        .wrap-info-txt {
+          padding: 1.2rem 1.6rem;
+        }
+        .tit {
+          line-height: 1.5;
+          @include body2(500);
+          min-height: fit-content;
+        }
+        .btn-area {
+          flex-direction: column;
+          gap: 1.2rem;
+          margin-top: 1.2rem;
+          .btn-line {
+            margin-left: 0;
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
 }
 
 @media (max-width: 140rem) {
