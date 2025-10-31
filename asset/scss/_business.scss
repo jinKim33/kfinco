@@ -99,6 +99,11 @@
   }
 }
 
+.reference03 {
+  @include body2(500);
+  margin-top: 2.4rem;
+}
+
 .num-list {
   ul {
     display: flex;
@@ -1104,6 +1109,21 @@
         .btn {
           flex: 1;
         }
+      }
+    }
+  }
+  .reference {
+    gap: 0.4rem;
+    flex-direction: column;
+    color: #666;
+    font-size: 1.4rem;
+    .tit {
+      font-size: 1.4rem;
+      font-weight: 500;
+    }
+    .list-dash {
+      li {
+        font-size: 1.4rem;
       }
     }
   }
