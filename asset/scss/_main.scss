@@ -251,6 +251,51 @@ main
       }
     }
   }
+
+  &.pc-flex{
+    .public-service,
+    .finance-service,
+    .profitable-service {
+      .title-area {
+        position: relative;
+        top: 0;
+        .sub-txt {
+          position: relative;
+        }
+        .title-service {
+          position: relative;
+        }
+      }
+      .list-service {
+        display: flex;
+        height: 0;
+        min-height: 0;
+        overflow: hidden;
+      }
+      &.active {
+        flex: 3.84;
+        min-height: inherit;
+        .list-service {
+          margin-top: 5.2rem;
+          height: 16rem;
+          transition: height 1s .7s, margin 1s .7s;
+        }
+
+        .title-area{
+          pointer-events: none;
+          top: 460px;
+          transition: top 1s .7s;
+        }
+
+        .sub-txt {
+          top: -460px;
+        }
+        .title-service {
+          top: -460px;
+        }
+      }
+    }
+  }
 }
 
 .section-main {
