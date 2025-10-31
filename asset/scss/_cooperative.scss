@@ -663,6 +663,9 @@
     align-items: start;
     .column-left {
       flex: 1;
+      .desc {
+        letter-spacing: -0.5px;
+      }
     }
     .column-right {
       .download {

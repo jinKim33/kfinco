@@ -2168,19 +2168,28 @@ component
       }
       .popup-body {
         flex: 1;
-      }
-    }
-    &.small {
-      width: 48rem;
-      .popup-header {
-        .popup_tit {
-          @include page-sub-title02(700);
-          padding: 2.8rem 0 2.4rem;
-          border: 0;
+        .step-box {
+          ol {
+            li {
+              .step-item {
+                padding: 0;
+              }
+            }
+          }
         }
       }
-      .popup-body {
-        padding-bottom: 4rem;
+      &.small {
+        width: 48rem;
+        .popup-header {
+          .popup_tit {
+            @include page-sub-title02(700);
+            padding: 2.8rem 0 2.4rem;
+            border: 0;
+          }
+        }
+        .popup-body {
+          padding-bottom: 4rem;
+        }
       }
       .pop-txt {
         padding-top: 4rem;
@@ -4224,7 +4233,6 @@ select {
     }
   }
   .header-tools {
-    position: absolute;
     display: flex;
     align-items: center;
     justify-content: end;
@@ -6685,7 +6693,15 @@ select {
     padding: 3.2rem;
     flex-wrap: wrap;
     align-items: flex-start;
-    .box-line-img {
+
+    &.light {
+      margin-top: 2rem;
+      border: 0;
+      .box-line-right {
+        margin-top: 0;
+      }
+    }
+    &.btn .box-line-img {
       flex-shrink: 0;
       width: 4.8rem;
       height: 4.8rem;
