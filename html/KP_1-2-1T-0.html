@@ -27,10 +27,15 @@
                   <li class="breadcrumb-item depth-2">
                     <a href="javascript:void(0);" class="link-bread">조합</a>
                   </li>
+                  <li class="breadcrumb-item depth-3">
+                    <a href="javascript:void(0);" class="link-bread"
+                      >조직소개</a
+                    >
+                  </li>
                   <li
-                    class="breadcrumb-item depth-3 active"
+                    class="breadcrumb-item depth-4 active"
                     aria-current="page">
-                    조합소개
+                    일반현황
                   </li>
                 </ol>
               </nav>
@@ -139,7 +144,7 @@
                     </li>
                     <li class="item-organization">
                       <div class="wrap-txt">
-                        <span class="branch">인원</span>
+                        <span class="branch">인원현황</span>
                         <strong class="title"
                           >정원 449명<br /><span class="title-sm"
                             >(임원, 계약직 제외)</span
@@ -182,7 +187,7 @@
                         <tr>
                           <td>이사장</td>
                           <td>이은재</td>
-                          <td>'22. 11. 02. ~ '25. 11. 01</td>
+                          <td>'22. 11. 02 ~ '25. 11. 01</td>
                           <td>제20대 국회의원</td>
                           <td>상임</td>
                         </tr>
@@ -285,7 +290,7 @@
                           <td class="border-right">
                             운영위원회의 추천에 의하여 총회에서 선임
                           </td>
-                          <td rowspan="4">정관 제 43조</td>
+                          <td rowspan="4">정관 제43조</td>
                         </tr>
                         <tr>
                           <td>상임감사</td>
@@ -829,10 +834,10 @@
           // wrap.addEventListener("mouseenter", () => lenis?.stop());
           // wrap.addEventListener("mouseleave", () => lenis?.start());
           wrap.addEventListener("mouseenter", () => {
-            if(navigator.maxTouchPoints < 1) lenis?.stop()
+            if (navigator.maxTouchPoints < 1) lenis?.stop();
           });
           wrap.addEventListener("mouseleave", () => {
-            if(navigator.maxTouchPoints < 1) lenis?.start()
+            if (navigator.maxTouchPoints < 1) lenis?.start();
           });
 
           showTab(0);
