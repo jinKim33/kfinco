@@ -169,7 +169,9 @@
                         </div>
                       </div>
                       <div class="column-right">
-                        <button class="btn-line secondary medium">
+                        <button
+                          class="btn-line secondary medium"
+                          onclick="layerPopupFn.openFn('layer_popup_cache', this); return false;">
                           현금 예치표
                         </button>
                       </div>
@@ -500,14 +502,17 @@
     <!-- top 메뉴 -->
     <a href="#top" class="btn-top"></a>
     <!-- // top 메뉴 -->
+    <!-- // Quick menu -->
+
+    <!-- 팝업 시작 -->
     <div
-      id="layer_popup_01"
+      id="layer_popup_cache"
       class="popup-box dimmed"
       tabindex="0"
       style="display: none">
-      <div class="popup-container xl">
+      <div class="popup-container xxl">
         <div class="popup-header">
-          <strong class="popup_tit">출자금 예치표</strong>
+          <strong class="popup_tit">현금 예치표</strong>
         </div>
         <div class="popup-body" data-lenis-prevent>
           <div>
@@ -525,97 +530,56 @@
               </div>
             </div>
 
-            <div class="pop-table-wrap scroll">
+            <div class="pop-table-wrap">
               <table class="pop-table">
                 <caption>
-                  출자금 예치표
+                  현금 예치표
                 </caption>
                 <colgroup>
-                  <col style="width: 10%" />
-                  <col style="width: 22%" />
+                  <col style="width: 16%" />
+                  <col style="width: 16%" />
                   <col style="width: auto" />
-                  <col style="width: 13%" />
-                  <col style="width: 13%" />
                   <col style="width: auto" />
                   <col style="width: auto" />
                   <col style="width: auto" />
                 </colgroup>
                 <thead>
                   <tr>
-                    <th id="division" rowspan="2" colspan="2">구분</th>
-                    <th id="corp" colspan="3">법인</th>
-                    <th id="person" colspan="3">개인</th>
+                    <th id="th-division" rowspan="2" colspan="2">업종</th>
+                    <th id="th-corp" colspan="2">법인</th>
+                    <th id="th-person" colspan="2">개인</th>
                   </tr>
                   <tr>
-                    <th id="corp-capital">법정 자본금</th>
-                    <th id="corp-cc">CC등급이상</th>
-                    <th id="corp-c">C등급</th>
-                    <th id="person-capital">법정 자본금</th>
-                    <th id="person-cc">CC등급이상</th>
-                    <th id="person-c">C등급</th>
+                    <th id="th-corp-capital">법정 자본금</th>
+                    <th id="th-corp-cc">기준좌수</th>
+                    <th id="th-person-capital">법정 자본금</th>
+                    <th id="th-person-cc">기준좌수</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td rowspan="4" headers="division">전문</td>
-                    <td headers="division">
-                      지반포장, 실내건축, 금속지붕, 도장방수석공, 조경식재시설,
-                      철콘, 비계, 상하, 수중준설, 승강기삭도, 가스설비
+                    <td headers="th-division">종합국가 유산수리업</td>
+                    <td headers="th-division">보수단청업</td>
+                    <td headers="th-corp th-corp-capital">2억원</td>
+                    <td headers="th-corp th-corp-cc">43좌</td>
+                    <td colspan="2" headers="th-person">법인과 동일</td>
+                  </tr>
+                  <tr>
+                    <td headers="th-division">전문국가 유산수리업</td>
+                    <td headers="th-division">
+                      조경업, 보존과학업, 식물보호업, 목공사업, 단청공사업,
+                      석공사업, 번와공사업, 미장공사, 온돌공사업
                     </td>
-                    <td headers="corp corp-capital">1.5억원</td>
-                    <td headers="corp corp-cc">43좌</td>
-                    <td headers="corp corp-c">53좌</td>
-                    <td colspan="3" headers="person">법인과 동일</td>
+                    <td headers="th-corp th-corp-capital">5천만원</td>
+                    <td headers="th-corp th-corp-cc">11좌</td>
+                    <td colspan="2" headers="th-person">법인과 동일</td>
                   </tr>
                   <tr>
-                    <td headers="division">철도궤도, 철강구조</td>
-                    <td headers="corp corp-capital">1.5억원</td>
-                    <td headers="corp corp-cc">43좌</td>
-                    <td headers="corp corp-c">53좌</td>
-                    <td headers="person person-capital">3억원</td>
-                    <td headers="person person-cc">85좌</td>
-                    <td headers="person person-c">106좌</td>
-                  </tr>
-                  <tr>
-                    <td headers="division">시설물</td>
-                    <td headers="corp corp-capital">2억원</td>
-                    <td headers="corp corp-cc">64좌</td>
-                    <td headers="corp corp-c">79좌</td>
-                    <td colspan="3" headers="person">법인과 동일</td>
-                  </tr>
-                  <tr>
-                    <td headers="division">가스난방</td>
-                    <td headers="corp corp-capital">법정자본금 없음</td>
-                    <td colspan="2" headers="corp corp-cc corp-c">43좌</td>
-                    <td colspan="3" headers="person">법인과 동일</td>
-                  </tr>
-                  <tr>
-                    <td rowspan="3" headers="division">종합</td>
-                    <td headers="division">토건, 산업 설비</td>
-                    <td headers="corp corp-capital">8.5억원</td>
-                    <td headers="corp corp-cc">253좌</td>
-                    <td headers="corp corp-c">316좌</td>
-                    <td headers="person person-capital">17억원</td>
-                    <td headers="person person-cc">505좌</td>
-                    <td headers="person person-c">631좌</td>
-                  </tr>
-                  <tr>
-                    <td headers="division">건축</td>
-                    <td headers="corp corp-capital">3.5억원</td>
-                    <td headers="corp corp-cc">106좌</td>
-                    <td headers="corp corp-c">132좌</td>
-                    <td headers="person person-capital">7억원</td>
-                    <td headers="person person-cc">211좌</td>
-                    <td headers="person person-c">263좌</td>
-                  </tr>
-                  <tr>
-                    <td headers="division">토목, 조경</td>
-                    <td headers="corp corp-capital">5억원</td>
-                    <td headers="corp corp-cc">148좌</td>
-                    <td headers="corp corp-c">184좌</td>
-                    <td headers="person person-capital">10억원</td>
-                    <td headers="person person-cc">295좌</td>
-                    <td headers="person person-c">368좌</td>
+                    <td headers="th-division">국가유산감리업</td>
+                    <td headers="th-division">국가유산감리업</td>
+                    <td headers="th-corp th-corp-capital">5천만원</td>
+                    <td headers="th-corp th-corp-cc">11좌</td>
+                    <td colspan="2" headers="th-person">법인과 동일</td>
                   </tr>
                 </tbody>
               </table>
@@ -624,10 +588,9 @@
             <div class="reference">
               <span class="tit">[예시]</span>
               <div>
-                철근콘크리트 공사업을 등록하고자 하는 경우 좌수 및 출자금액
+                전문국가유산수리업 중 보존과학업을 등록하고자 하는 경우
                 <ul class="list-dash">
-                  <li>- CC등급 이상 : 43좌 x 951,294 = 40,905,642원</li>
-                  <li>- C등급 : 53좌 x951,294 = 50,418,582원</li>
+                  <li>- 좌수 및 출자금액: 11좌 X 951,294 = 10,464,234원</li>
                 </ul>
               </div>
             </div>
@@ -638,17 +601,16 @@
             href="javascript:void(0);"
             class="modal_off"
             tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_01');"
+            onclick="layerPopupFn.closeFn('layer_popup_cache');"
             ><span class="blind">닫기</span></a
           >
         </div>
       </div>
       <!-- popup_container 영역 종료 -->
     </div>
-    <!-- // Quick menu -->
+    <!-- 팝업  영역 END -->
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
-    <!-- 팝업  영역 END -->
     <!-- <script>
       document.addEventListener('DOMContentLoaded', function () {
         const btn = document.querySelector('#btn');
@@ -669,7 +631,6 @@
         });
       });
     </script> -->
-
     <!-- vue 영역-->
     <script>
       const { createApp, ref } = Vue;

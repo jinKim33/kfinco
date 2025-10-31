@@ -669,7 +669,9 @@
           top: 6rem;
         }
         .btn-area {
-          display: flex;
+          opacity: 1;
+          visibility: visible;
+          transition-delay: 0.3s;
         }
       }
     }
@@ -736,7 +738,14 @@
       flex-wrap: wrap;
       margin-top: 8rem;
       max-width: 76rem;
-      display: none;
+      // display: none;
+      display: flex;
+      opacity: 0;
+      visibility: hidden;
+      position: absolute;
+      top: 0;
+      left: 0;
+      transition: all 0.13s cubic-bezier(0.25, 1, 0.5, 1);
       .btn-line-round {
         position: relative;
         color: $white;
