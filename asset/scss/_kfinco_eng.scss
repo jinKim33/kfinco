@@ -6,7 +6,21 @@ eng
 
 .english {
   // 영문페이지는 항상 최상단에 englis 클래스 추가
+  .sc-history {
+    .column-right {
+      .history-detail {
+        .list-history {
+          .item-history {
+            .text {
+              flex: 1;
+            }
+          }
+        }
+      }
+    }
+  }
   .org-chart {
+    min-height: 155.6rem;
     .node {
       height: 7.6rem;
       &.highest {
@@ -15,11 +29,48 @@ eng
       }
     }
     .level3 {
-      margin-top: 9rem;
+      margin-top: 7rem;
     }
     &::before {
+      height: 41.8rem;
       background: url(../images/eng/sub/@org_line_eng.png) no-repeat
         center/cover;
+    }
+  }
+  .coop-task {
+    .task-wrap {
+      .task-item {
+        height: 34.8rem;
+        ul {
+          li {
+            height: auto;
+            line-height: 1.3;
+            & + li {
+              margin-top: 1.6rem;
+            }
+          }
+        }
+      }
+    }
+  }
+  .coop-innovation {
+    .innovation-chart {
+      .chart-wrap {
+        gap: 2.8rem;
+        .chart-item {
+          padding: 4rem 3rem;
+          min-width: 29.8rem;
+          border-radius: 10rem;
+          align-content: center;
+        }
+      }
+    }
+  }
+  .ci-box {
+    .ci-box-cont {
+      .col3 {
+        gap: 2rem;
+      }
     }
   }
   .main-visual {
@@ -47,6 +98,48 @@ eng
           p {
             @include label();
           }
+        }
+      }
+    }
+  }
+  .box-blueGrey {
+    .limited {
+      ul {
+        li {
+          min-width: 25rem;
+          justify-content: center;
+          display: flex;
+          height: 11.2rem;
+          align-items: center;
+          &:last-child {
+            .icon.arrow {
+              display: none;
+            }
+          }
+          .limited-box {
+            position: relative;
+            padding-left: 6rem;
+            height: 4.8rem;
+            text-align: left;
+            .limited-icon {
+              position: absolute;
+              left: 0;
+              top: 0;
+              width: 4.8rem;
+              height: 4.8rem;
+            }
+          }
+        }
+      }
+    }
+  }
+  .object-guarante {
+    ul {
+      li {
+        min-height: 26.8rem;
+        .sm-txt {
+          width: 70%;
+          margin: 0 auto;
         }
       }
     }
