@@ -63,32 +63,38 @@ function initDropdown({
 }) {
   const button = document.querySelector(buttonSelector);
   const list = document.querySelector(listSelector);
-  const items = list.querySelectorAll('a');
+  if(list){
+    const items = list.querySelectorAll('a');
+  
+    function openDropdown() {
+      button.setAttribute('aria-expanded', 'true');
+      list.hidden = false;
+      button.classList.add('active');
+    }
+  
+    function closeDropdown() {
+      button.setAttribute('aria-expanded', 'false');
+      list.hidden = true;
+      button.classList.remove('active');
+    }
 
-  function openDropdown() {
-    button.setAttribute('aria-expanded', 'true');
-    list.hidden = false;
-    button.classList.add('active');
-  }
-
-  function closeDropdown() {
-    button.setAttribute('aria-expanded', 'false');
-    list.hidden = true;
-    button.classList.remove('active');
+    items.forEach((item) => {
+      item.addEventListener('click', () => {
+        closeDropdown();
+      });
+    });
   }
 
   // 버튼 클릭
-  button.addEventListener('click', (e) => {
-    e.preventDefault();
-    const expanded = button.getAttribute('aria-expanded') === 'true';
-    expanded ? closeDropdown() : openDropdown();
-  });
-
-  items.forEach((item) => {
-    item.addEventListener('click', () => {
-      closeDropdown();
+  if(button){
+    button.addEventListener('click', (e) => {
+      e.preventDefault();
+      const expanded = button.getAttribute('aria-expanded') === 'true';
+      if(list) expanded ? closeDropdown() : openDropdown();
     });
-  });
+  }
+
+  
 
   // 옵션 텍스트 변경
   if (swapText) {
@@ -99,7 +105,7 @@ function initDropdown({
         button.textContent = item.textContent;
         item.textContent = tempText;
 
-        closeDropdown();
+        if(list) closeDropdown();
       });
     });
   }
@@ -107,12 +113,12 @@ function initDropdown({
   // 외부 클릭 시 닫기
   document.addEventListener('click', (e) => {
     if (!e.target.closest(outsideSelector)) {
-      closeDropdown();
+      if(list) closeDropdown();
     }
   });
 
   // 초기 상태 닫힘
-  closeDropdown();
+  if(list) closeDropdown();
 }
 
 function searchToggle() {
