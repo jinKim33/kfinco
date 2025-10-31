@@ -638,9 +638,11 @@
           </div>
         </nav>
       </div>
-      <button type="button" class="btn-allmenu-close">
-        <span class="blind">전체메뉴 닫기</span>
-      </button>
+      <div class="btn-allmenu-close-wrapper">
+        <button type="button" class="btn-allmenu-close">
+          <span class="blind">전체메뉴 닫기</span>
+        </button>
+      </div>
     </div>`;
   document.write(txt);
 })();
