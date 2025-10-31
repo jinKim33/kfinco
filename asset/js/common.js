@@ -132,7 +132,8 @@ function searchToggle() {
     searchBtn.setAttribute('aria-expanded', expanded);
     searchBtn.style.display = 'none';
     if (expanded) {
-      inputArea.querySelector('input').focus();
+      // inputArea.querySelector('input').focus();
+      document.getElementById('site-search').focus();
     }
   });
 }
