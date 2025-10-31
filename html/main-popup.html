@@ -1063,12 +1063,25 @@
             },
             slideChange: function () {
               const currentEl = document.querySelector(".current");
+              const currentSlide = this.slides[this.activeIndex];
+              const popNoticeCont = document.querySelector(".pop-notice-cont");
+
               if (!currentEl) return;
 
               currentEl.textContent =
                 this.realIndex + 1 < 10
                   ? "0" + (this.realIndex + 1)
                   : this.realIndex + 1;
+              if (!popNoticeCont) return; // 안전검사
+
+              if (currentSlide.querySelector(".img-wrap")) {
+                // 이미지 썸네일 슬라이드일 경우
+                popNoticeCont.style.overflow = "hidden";
+              } else {
+                // 일반 텍스트 슬라이드일 경우
+                popNoticeCont.style.overflowY = "auto";
+                popNoticeCont.style.overflowX = "hidden"; // 가로 스크롤 방지
+              }
             },
           },
         });

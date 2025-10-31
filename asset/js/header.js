@@ -124,13 +124,11 @@
   txt += "            <li>";
   txt +=
     '              <strong class="sub-menu-title"><a href="../html/KP_3-5-1T-0.html">공제(보험)공시</a></strong>';
-  // txt += '              <ul class="sub-menu-list">';
-  // txt +=
-  //   '                <li class="sub-menu"><a href="../html/temp/KP_3-5-1T-0.html">공제경영공시</a></li>';
-
-  // txt += '              </ul>';
   txt += "            </li>";
-
+  txt += "            <li>";
+  txt +=
+    '              <strong class="sub-menu-title"><a href="../html/KP_3-6-0-0.html">자금운용</a></strong>';
+  txt += "            </li>";
   txt += "          </ul>";
   txt += "        </li>";
 
@@ -149,10 +147,10 @@
   txt += "            <li>";
   txt +=
     '              <strong class="sub-menu-title"><a href="../html/KP_4-4-0-0.html">e-홍보자료</a></strong>';
-  // txt += '              <ul class="sub-menu-list">';
-  // txt +=
-  //   '                <li class="sub-menu"><a href="../html/temp/KP_4-4-0-0.html">E-홍보자료</a></li>';
-  // txt += '              </ul>';
+  txt += "            </li>";
+  txt += "            <li>";
+  txt +=
+    '              <strong class="sub-menu-title"><a href="../html/KP_4-2-0-0.html">보도자료</a></strong>';
   txt += "            </li>";
   txt += "          </ul>";
   txt += "        </li>";

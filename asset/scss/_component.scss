@@ -6703,6 +6703,7 @@ select {
 
   /*지도선택*/
   .popup-box {
+    padding-bottom: calc(20px + env(safe-area-inset-bottom));
     .popup-body {
       padding-bottom: 9rem;
       .map-list {

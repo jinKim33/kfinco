@@ -466,6 +466,7 @@ main
         position: absolute;
         padding: 6rem 0 0 8rem;
         width: 72%;
+        z-index: 11;
         @include textOverflowAuto();
         .banner-title {
           margin-top: 1.2rem;
