@@ -1446,6 +1446,9 @@ component
   .swipe-guide {
     display: none;
   }
+  &.white {
+    background: #fff;
+  }
 }
 
 .table-list {
@@ -4321,7 +4324,7 @@ select {
       }
     }
   }
-  .btn-allmenu-close-wrapper{
+  .btn-allmenu-close-wrapper {
     position: absolute;
     display: flex;
     padding: 3.5rem 8rem;
