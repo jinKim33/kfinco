@@ -561,6 +561,17 @@ function anchor() {
         if (scrollY >= sectionTop && scrollY < sectionBottom) {
           ancItems.forEach((i) => i.classList.remove('active'));
           ancItems[idx].classList.add('active');
+
+          const parent = document.querySelector('.anc-box');
+          const parentWidth = parent.clientWidth;
+          const targetOffset = ancItems[idx].offsetLeft;
+          const targetWidth = ancItems[idx].clientWidth;
+
+          if(targetOffset + targetWidth > parentWidth){
+            parent.scrollLeft = targetOffset + targetWidth - parentWidth + 5;
+          }else{
+            parent.scrollLeft = 0;
+          }
           foundActive = true;
         }
       });
