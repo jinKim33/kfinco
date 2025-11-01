@@ -3079,7 +3079,7 @@ component
   font-size: 14px;
   line-height: 1.6;
   color: #222;
-  max-width: 900px;
+  // max-width: 900px; 25.11.01 개인정보처리방침 너비값 수정 요청
   @include body1(400);
   > li {
     display: flex;
@@ -4562,6 +4562,32 @@ select {
   justify-content: center;
   .qr-code {
     width: 20rem;
+  }
+}
+
+@media (max-width: 1400px) {
+  .modal {
+    .close-btn {
+      top: calc(50% - 326px);
+      right: calc(50% - 365px);
+      width: 3.2rem;
+      height: 3.2rem; 
+    }
+    .mainSwiper {
+      position: static;
+      width: 60%;
+    }
+    .thumbs {
+      width: 60%;
+    }
+    .swiper-button-next {
+      right: 14rem;
+      background-image: url(../images/common/ico_thumb_swiper_next_60.svg);
+    }
+    .swiper-button-prev {
+      left: 14rem;
+      background-image: url(../images/common/ico_thumb_swiper_prev_60.svg);
+    }
   }
 }
 
@@ -6674,6 +6700,31 @@ select {
         width: 100%;
         flex-wrap: wrap;
       }
+    }
+  }
+
+  .modal {
+    .close-btn {
+      top: calc(50% - 290px);
+      right: calc(50% - 306px);
+    }
+  
+    .mainSwiper {
+      position: static;
+      width: 50%;
+    }
+
+    .thumbs {
+      width: 50%;
+    }
+  
+    .swiper-button-next {
+      right: 22rem;
+      background-image: url(../images/common/ico_thumb_swiper_next_60.svg);
+    }
+    .swiper-button-prev {
+      left: 22rem;
+      background-image: url(../images/common/ico_thumb_swiper_prev_60.svg);
     }
   }
 }

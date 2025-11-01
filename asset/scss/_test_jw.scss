@@ -519,12 +519,14 @@
 
 .e-cnt-card {
   .list-cnt-card {
-    @include flexDefault;
+    // @include flexDefault;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(24.8rem, 1fr));
     gap: 6rem 2rem;
     justify-content: flex-start;
     > li {
-      flex: 1 1 24.8rem;
-      max-width: 24.8rem;
+      // flex: 1 1 24.8rem;
+      // max-width: 24.8rem;
     }
     .thumb {
       height: 47.4rem;
@@ -1184,16 +1186,17 @@
   }
   .e-cnt-card {
     .list-cnt-card {
+      grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
       > li {
-        flex: 1 1 15rem;
-        max-width: 15rem;
+        // flex: 1 1 15rem;
+        // max-width: 15rem;
         .wrap-info-txt {
           padding: 1.2rem 1.6rem;
         }
         .tit {
           line-height: 1.5;
           @include body2(500);
-          min-height: fit-content;
+          min-height: 4.8rem;
         }
         .btn-area {
           flex-direction: column;
