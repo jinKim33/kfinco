@@ -107,7 +107,7 @@
             <a
               href="javascript:void(0);"
               download=""
-              class="btn-line white xsmall">
+              class="btn-line white medium">
               PC버전
             </a>
           </div>

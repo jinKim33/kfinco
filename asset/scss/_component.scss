@@ -4571,7 +4571,7 @@ select {
       top: calc(50% - 326px);
       right: calc(50% - 365px);
       width: 3.2rem;
-      height: 3.2rem; 
+      height: 3.2rem;
     }
     .mainSwiper {
       position: static;
@@ -6708,7 +6708,7 @@ select {
       top: calc(50% - 290px);
       right: calc(50% - 306px);
     }
-  
+
     .mainSwiper {
       position: static;
       width: 50%;
@@ -6717,7 +6717,7 @@ select {
     .thumbs {
       width: 50%;
     }
-  
+
     .swiper-button-next {
       right: 22rem;
       background-image: url(../images/common/ico_thumb_swiper_next_60.svg);
@@ -6768,6 +6768,9 @@ select {
       .txt {
         font-size: 1.4rem;
       }
+    }
+    .box-line-img {
+      margin-right: 2rem;
     }
     .box-line-right {
       width: 100%;
