@@ -4238,7 +4238,7 @@ select {
     justify-content: end;
     gap: 1.6rem;
     height: fit-content;
-    min-width: 17.4rem;
+
     padding-right: 4rem;
     &.active {
       display: none;
@@ -6902,6 +6902,7 @@ select {
       }
     }
   }
+
   .title-area {
     padding: 0;
   }
@@ -6911,8 +6912,7 @@ select {
         padding: 2rem;
       }
     }
-  } 
-  
+  }
 }
 @media (min-width: 1025px) and (max-width: 1400px) {
   .header {

@@ -734,6 +734,7 @@
         .period {
           margin: 0 0 0 0.8rem;
           @include body3(400);
+          text-align: left;
         }
         .download-doc {
           width: 2.4rem;

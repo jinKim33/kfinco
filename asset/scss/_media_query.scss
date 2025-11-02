@@ -1393,8 +1393,12 @@
   .list-qna {
     > li {
       position: relative;
+      .wrap-text-badge {
+        & + .link-qna {
+          margin-top: 2rem;
+        }
+      }
       .link-qna {
-        margin-top: 1.2rem;
         .qna-title {
           margin-left: 0;
           @include body2(500);

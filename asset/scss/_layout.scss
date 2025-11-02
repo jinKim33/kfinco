@@ -17,7 +17,7 @@ header {
     justify-content: space-between;
     width: inherit;
     height: inherit;
-    padding: 3.5rem 8rem;
+    padding: 3.5rem 25.4rem 3.5rem 8rem;
     border-bottom: 0.1rem solid $grayscale-line02;
     &.terms-menu {
       padding: 3.2rem 8rem;
@@ -43,12 +43,12 @@ header {
     }
   }
   .nav {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+    // top: 50%;
+    // left: 50%;
+    // transform: translate(-50%, -50%);
     display: flex;
     align-items: center;
+    margin: 0 auto;
   }
   .gnb {
     display: flex;
@@ -143,7 +143,8 @@ header {
     }
   }
   .header-tools {
-    position: relative;
+    position: absolute;
+    right: 8rem;
     display: flex;
     align-items: center;
     justify-content: end;
@@ -605,6 +606,8 @@ footer {
       display: none;
     }
     .header-tools {
+      position: relative;
+      right: auto;
       display: flex;
       align-items: center;
       justify-content: end;
