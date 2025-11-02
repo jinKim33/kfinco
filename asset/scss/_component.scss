@@ -2206,7 +2206,7 @@ component
       }
       .popup_footer {
         .modal_off {
-          top: 3rem;
+          top: 4rem;
         }
       }
     }
@@ -5208,10 +5208,11 @@ select {
       padding: 0 2rem;
       .popup_tit {
         height: 10.4rem;
-        padding: 4rem 0;
+        padding: 2rem 0;
         font-size: 2rem;
         line-height: 2.4rem;
         font-weight: 700;
+        align-content: center;
       }
     }
 
@@ -6890,6 +6891,35 @@ select {
       gap: 1.2rem;
       .column-right {
         margin-left: 0;
+      }
+    }
+  }
+  .pop-line-box02 {
+    ul {
+      flex-direction: column;
+      li {
+        border-bottom: 1px solid #ddd;
+      }
+    }
+  }
+  .title-area {
+    padding: 0;
+  }
+}
+@media (min-width: 1025px) and (max-width: 1400px) {
+  .header {
+    .gnb {
+      gap: 5rem;
+      .menu {
+        .link-menu {
+          @include body1(700);
+        }
+      }
+    }
+    .logo {
+      .link-home {
+        width: 18rem;
+        background: url(../images/common/ico_ci.svg) no-repeat center / 100%;
       }
     }
   }

@@ -47,6 +47,8 @@
   txt += "            <li>";
   txt +=
     '              <strong class="sub-menu-title"><a href="../html/KP_2-1-1T-0.html">가입 및 출자</a></strong>';
+
+  txt += "            </li>";
   txt += "            </li>";
   txt += "            <li>";
   txt +=
@@ -338,6 +340,14 @@
                   <strong class="sub-menu-title">
                     <a href="javascript:void(0);">가입 및 출자</a>
                   </strong>
+                  <ul class="sub-menu-list">
+                    <li class="sub-menu">
+                      <a href="javascript:void(0);">가입 및 출자</a>
+                    </li>
+                    <li class="sub-menu">
+                      <a href="javascript:void(0);">자본금 확인서</a>
+                    </li>
+                  </ul>
                 </li>
                 <li>
                   <strong class="sub-menu-title">

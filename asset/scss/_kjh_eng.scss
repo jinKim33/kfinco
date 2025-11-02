@@ -3,6 +3,7 @@
   .all-menu-wrap {
     .all-menu {
       .menu {
+        flex: 1;
         .depth1-tit {
           @include sub-title02(700);
         }
@@ -240,6 +241,7 @@
       display: flex;
       justify-content: space-between;
       width: 100%;
+      flex-direction: column;
       .top-area {
         max-width: 55.3rem;
         .wrap-corp-info {
