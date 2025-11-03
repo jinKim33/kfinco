@@ -524,6 +524,10 @@ footer {
     max-width: $desktop;
     margin: 0 auto;
     padding: 16rem 0;
+
+    &.pb-0{
+      padding-bottom: 0;
+    }
   }
 }
 .section-sub02 {
