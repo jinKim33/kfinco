@@ -793,6 +793,11 @@ main
 .section-main.our-service {
   position: relative;
   overflow: hidden;
+  
+  &.bg-fff{
+    background: #fff;
+  }
+
   .gray-background {
     position: absolute;
     top: 0;
