@@ -252,7 +252,7 @@ main
     }
   }
 
-  &.pc-flex{
+  &.pc-flex {
     .public-service,
     .finance-service,
     .profitable-service {
@@ -278,13 +278,13 @@ main
         .list-service {
           margin-top: 5.2rem;
           height: 16rem;
-          transition: height .3s .8s, margin .3s .8s;
+          transition: height 0.3s 0.8s, margin 0.3s 0.8s;
         }
 
-        .title-area{
+        .title-area {
           pointer-events: none;
           top: 460px;
-          transition: top .4s .2s;
+          transition: top 0.4s 0.2s;
         }
 
         .sub-txt {
@@ -793,8 +793,8 @@ main
 .section-main.our-service {
   position: relative;
   overflow: hidden;
-  
-  &.bg-fff{
+
+  &.bg-fff {
     background: #fff;
   }
 
@@ -841,7 +841,7 @@ main
           background: $white;
           text-align: left;
           border: 2px solid $white;
-          transition: border-radius 0.5s ease, background-color 0.5s ease;
+          transition: border-radius 0.2s ease, background-color 0.5s ease;
           &:hover {
             background-color: $navy02;
             border-radius: 1.2rem 8rem 1.2rem 1.2rem;

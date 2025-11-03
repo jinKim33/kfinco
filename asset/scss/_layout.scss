@@ -525,7 +525,7 @@ footer {
     margin: 0 auto;
     padding: 16rem 0;
 
-    &.pb-0{
+    &.pb-0 {
       padding-bottom: 0;
     }
   }
@@ -564,7 +564,7 @@ footer {
   opacity: 0;
   visibility: hidden;
   transition: all 0.3s ease;
-  border: 1px solid #eee;
+  border: 2px solid #eee;
 
   &.show {
     opacity: 1;

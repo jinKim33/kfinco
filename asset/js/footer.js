@@ -158,8 +158,11 @@
           <a href="javascript:void(0);" class="quick-link">통합자료실</a>
         </li>
         <li>
-          <a href="javascript:void(0);" class="quick-link"
+          <a href="javascript:void(0);" class="quick-link pc"
             >발급사실/<br />진행현황</a
+          >
+          <a href="javascript:void(0);" class="quick-link mobile"
+            >발급<br />진행현황</a
           >
         </li>
          <li class="quick-hide">
