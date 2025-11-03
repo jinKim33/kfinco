@@ -1026,98 +1026,91 @@
             const tl02 = gsap.timeline({
               scrollTrigger: {
                 trigger: ".purpose",
-                start: "top 65%",
+                start: "top 80%", // 시점 더 빠르게
                 toggleActions: "play none none none",
               },
             });
             tl02
               .from(".purpose .box-title", {
                 y: -100,
-                duration: 0.5,
+                duration: 0.3, // 지속시간 단축
                 opacity: 0,
               })
               .from(".purpose .coop-service", {
                 y: -30,
-                duration: 0.7,
+                duration: 0.4,
                 opacity: 0,
               });
 
             const tl03 = gsap.timeline({
               scrollTrigger: {
                 trigger: ".bg-gray",
-                start: "top 60%",
+                start: "top 75%",
                 toggleActions: "play none none none",
               },
             });
             tl03
               .from(".bg-gray .page-sub-title", {
                 y: -100,
-                duration: 0.5,
+                duration: 0.3,
                 opacity: 0,
               })
               .from(".bg-gray .coop-vision", {
                 y: -30,
-                duration: 0.7,
+                duration: 0.4,
                 opacity: 0,
               });
 
             const tl04 = gsap.timeline({
               scrollTrigger: {
                 trigger: ".coop-goal",
-                start: "top 60%",
+                start: "top 75%",
                 toggleActions: "play none none none",
               },
             });
             tl04
               .from(".coop-goal .page-sub-title02", {
                 y: -100,
-                duration: 0.5,
+                duration: 0.3,
                 opacity: 0,
               })
-              .from(
-                ".coop-goal ul",
-                { y: -30, duration: 0.7, opacity: 0 },
-                ">+0.3"
-              );
+              .from(".coop-goal ul", { y: -30, duration: 0.4, opacity: 0 }, ">+0.2");
 
             const tl05 = gsap.timeline({
               scrollTrigger: {
                 trigger: ".coop-task",
-                start: "top 60%",
+                start: "top 75%",
                 toggleActions: "play none none none",
               },
             });
             tl05
               .from(".coop-task .page-sub-title02", {
                 y: -100,
-                duration: 0.5,
+                duration: 0.3,
                 opacity: 0,
               })
-              .from(
-                ".coop-task ul",
-                { y: -30, duration: 0.7, opacity: 0 },
-                ">+0.3"
-              );
+              .from(".coop-task ul", { y: -30, duration: 0.4, opacity: 0 }, ">+0.2");
 
             const tl06 = gsap.timeline({
               scrollTrigger: {
                 trigger: ".coop-innovation",
-                start: "top 60%",
+                start: "top 75%",
                 toggleActions: "play none none none",
               },
             });
             tl06
               .from(".coop-innovation .page-sub-title02", {
                 y: -100,
-                duration: 0.5,
+                duration: 0.3,
                 opacity: 0,
               })
               .from(
                 ".coop-innovation .innovation-chart",
-                { y: -30, duration: 0.7, opacity: 0 },
-                ">+0.3"
+                { y: -30, duration: 0.4, opacity: 0 },
+                ">+0.2"
               );
           },
+
         });
       });
 
