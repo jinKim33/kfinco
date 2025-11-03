@@ -323,7 +323,7 @@
                   <div class="tab-wrap type02">
                     <div class="tabs tab-text" id="">
                       <button
-                        class="tab active"
+                        class="tab effect01 active"
                         role="tab"
                         id="tab1_1"
                         aria-controls="tab_1"
@@ -333,7 +333,7 @@
                         총회
                       </button>
                       <button
-                        class="tab"
+                        class="tab effect01"
                         role="tab"
                         id="tab2_1"
                         aria-controls="tab_2"
@@ -343,7 +343,7 @@
                         운영위원회
                       </button>
                       <button
-                        class="tab"
+                        class="tab effect01"
                         role="tab"
                         id="tab3_1"
                         aria-controls="tab_3"
@@ -358,7 +358,7 @@
                       role="tabpanel"
                       aria-labelledby="tab1_1"
                       hidden="false"
-                      class="tab-content active">
+                      class="tab-content effect01 active">
                       <div class="wrap-box-line-flex">
                         <div class="box-line-flex">
                           <i class="ico-round-60 people"></i>
@@ -400,7 +400,7 @@
                       role="tabpanel"
                       aria-labelledby="tab2_1"
                       hidden="true"
-                      class="tab-content">
+                      class="tab-content effect01">
                       <div class="wrap-box-line-flex">
                         <div class="box-line-flex">
                           <i class="ico-round-60 people"></i>
@@ -448,7 +448,7 @@
                       role="tabpanel"
                       aria-labelledby="tab3_1"
                       hidden="true"
-                      class="tab-content">
+                      class="tab-content effect01">
                       <div class="wrap-box-line-flex">
                         <div class="box-line-flex">
                           <i class="ico-round-60 people"></i>
@@ -662,9 +662,19 @@
               if (i === idx) {
                 c.classList.add("active");
                 c.hidden = false;
+                if(c.classList.contains('effect01')){
+                  setTimeout(() => {
+                    c.querySelector(':scope > div').classList.add('active');
+                  }, 100)
+                }
               } else {
                 c.classList.remove("active");
                 c.hidden = true;
+                if(c.classList.contains('effect01')){
+                  setTimeout(() => {
+                    c.querySelector(':scope > div').classList.remove('active');
+                  }, 100)
+                }
               }
             });
 
