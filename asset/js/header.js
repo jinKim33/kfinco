@@ -23,7 +23,7 @@
     '              <strong class="sub-menu-title"><a href="../html/KP_1-2-1T-0.html">조직소개</a></strong>';
   txt += "            </li>";
   txt +=
-    '            <li><strong class="sub-menu-title"><a href="../html/KP_1-3F-0-0.html">CEO 소개</a></strong></li>';
+    '            <li><strong class="sub-menu-title"><a href="../html/KP_1-3F-0-0.html">CEO</a></strong></li>';
   txt += "            ";
 
   txt +=
@@ -143,6 +143,10 @@
   txt += '          <ul class="menu-depth2">';
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/KP_4-1-0-0.html">공지사항</a></strong></li>';
+  txt += "            <li>";
+  txt +=
+    '              <strong class="sub-menu-title"><a href="../html/KP_4-2-0-0.html">보도자료</a></strong>';
+  txt += "            </li>";
 
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/KP_4-3-0-0.html">홍보영상</a></strong></li>';
@@ -150,10 +154,7 @@
   txt +=
     '              <strong class="sub-menu-title"><a href="../html/KP_4-4-0-0.html">e-홍보자료</a></strong>';
   txt += "            </li>";
-  txt += "            <li>";
-  txt +=
-    '              <strong class="sub-menu-title"><a href="../html/KP_4-2-0-0.html">보도자료</a></strong>';
-  txt += "            </li>";
+
   txt += "          </ul>";
   txt += "        </li>";
 

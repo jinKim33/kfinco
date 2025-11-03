@@ -667,12 +667,12 @@
       }
       .btn-area {
         display: flex;
-      opacity: 0;
-      visibility: hidden;
-      position: absolute;
-      top: 0;
-      left: 0;
-      transition: all 0.05s cubic-bezier(0.25, 1, 0.5, 1);
+        opacity: 0;
+        visibility: hidden;
+        position: absolute;
+        top: 0;
+        left: 0;
+        transition: all 0.05s cubic-bezier(0.25, 1, 0.5, 1);
       }
       &:hover {
         flex: 0 0 62.8%;
@@ -685,7 +685,7 @@
           transition-delay: 0.5s;
         }
         .title-area {
-          animation: titleFade 0.65s cubic-bezier(0.25,1,0.5,1) forwards;// width가 늘어난 직후 시작
+          animation: titleFade 0.65s cubic-bezier(0.25, 1, 0.5, 1) forwards; // width가 늘어난 직후 시작
         }
       }
     }
@@ -753,7 +753,7 @@
       margin-top: 8rem;
       max-width: 76rem;
       display: none;
-      
+
       .btn-line-round {
         position: relative;
         color: $white;
@@ -806,12 +806,19 @@
 }
 
 @keyframes titleFade {
-  0% { opacity: 0; }
-  20% { opacity: 0; }   // 잠깐 사라짐
-  80% { opacity: 0; }
-  100% { opacity: 1; } 
+  0% {
+    opacity: 0;
+  }
+  20% {
+    opacity: 0;
+  } // 잠깐 사라짐
+  80% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
-
 
 .guarantee {
   &.ta-mo {
@@ -824,7 +831,7 @@
       transition: height 0.6s cubic-bezier(0.25, 1, 0.5, 1);
       // &:not(:first-child) {
       //   height: 10rem;
-       
+
       // }
       // &:first-child {
       //   .btn-area {

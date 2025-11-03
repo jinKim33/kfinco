@@ -165,7 +165,6 @@
   .main-visual {
     width: calc(100% - 4rem);
     .main-visual-item {
-      height: calc(100vh - 8rem) !important;
       .item-txt {
         width: 100%;
         p {
@@ -473,7 +472,9 @@
     .public-service,
     .profitable-service {
       padding: clamp(2.5rem, 6.94vw, 3.5rem) clamp(3.2rem, 8.89vw, 4rem);
-
+      &.active {
+        padding: 4rem 3.2rem;
+      }
       &.inactive-hover {
         align-items: start;
         background: url("../images/sub/ico_plus.svg") no-repeat center right
@@ -1388,6 +1389,11 @@
   hr.line {
     border-top: 0.8rem solid $grayscale-line02;
     width: 100%;
+  }
+
+  /*main*/
+  .main-visual {
+    height: calc(100dvh - 16rem);
   }
   /*공통*/
   .list-qna {

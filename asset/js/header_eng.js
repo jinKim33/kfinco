@@ -33,7 +33,7 @@
             </li>
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_2-2-1T-0.html">Loans</a></strong
+                ><a href="../html/KP_2-2-1T-0.html">Loan</a></strong
               >
             </li>
             <li>
@@ -227,7 +227,7 @@
                 </li>
                 <li>
                   <strong class="sub-menu-title">
-                    <a href="javascript:void(0);">Loans</a>
+                    <a href="javascript:void(0);">Loan</a>
                   </strong>
                 </li>  
                 <li>
