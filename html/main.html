@@ -83,7 +83,7 @@
       </div>
 
       <div class="section pin pride">
-        <div class="section-main type01">
+        <div class="section-main mobile-pin type01">
           <div class="section_inner">
             <div class="box-title">
               <div class="column-left">
@@ -162,7 +162,7 @@
             <!-- 카운트 끝 -->
           </div>
         </div>
-        <div class="section-main type02">
+        <div class="section-main mobile-pin type02">
           <div class="section_inner">
             <div class="box-title">
               <div class="column-left">
@@ -1041,24 +1041,38 @@
       }
 
       function onePage() {
-        const sections = document.querySelectorAll(
-          ".section.pride .section-main"
-        );
+        ScrollTrigger.matchMedia({
+          // PC (1025px 이상)
+          "(min-width: 1025px)": function() {
+            const sections = document.querySelectorAll(".section.pride .section-main");
+            createTrigger(sections);
+          },
 
-        sections.forEach((section) => {
-          ScrollTrigger.create({
-            trigger: section,
-            start: "top top",
-            end: "bottom top",
-            pin: true,
-            pinSpacing: true,
-            scrub: false,
-            // markers: true,
-          });
+          // 모바일 & 태블릿 (1024px 이하)
+          "(max-width: 1024px)": function() {
+            const sections = document.querySelectorAll(".section.pride .section-main.mobile-pin");
+            createTrigger(sections);
+          }
+
         });
+
+        function createTrigger(targets){
+          targets.forEach(target => {
+              ScrollTrigger.create({
+                trigger: target,
+                start: "top top",
+                end: "bottom top",
+                pin: true,
+                pinSpacing: true,
+                scrub: false,
+                // markers: true,
+              });
+            });
+        }
 
         ScrollTrigger.refresh();
       }
+
 
       onePage();
 
