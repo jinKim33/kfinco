@@ -4233,13 +4233,15 @@ select {
     }
   }
   .header-tools {
+    position: absolute;
+    right: 8rem;
     display: flex;
     align-items: center;
     justify-content: end;
     gap: 1.6rem;
     height: fit-content;
 
-    padding-right: 4rem;
+    padding-right: 3.9rem;
     &.active {
       display: none;
     }
@@ -4335,7 +4337,7 @@ select {
   .btn-allmenu-close-wrapper {
     position: absolute;
     display: flex;
-    padding: 3.5rem 8rem;
+    padding: 3.7rem 8rem;
     top: 0;
     right: 0;
     overflow-y: scroll;
