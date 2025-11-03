@@ -164,7 +164,7 @@
     <div class="header-tools">
       <div class="lang-switch-drop-down">
         <button class="btn-lang" aria-expanded="false" aria-controls="langList">
-          KR
+          ENG
         </button>
         <ul id="langList" role="listbox" class="lang-list">
           <li role="option" class="lang-item"><a href="#">KOR</a></li>

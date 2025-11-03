@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko" class="english">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services > business_loan</title>
+    <script src="../asset/js/head.js"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+  </head>
+
+  <body>
+    <script src="../asset/js/header_eng.js"></script>
+    <main class="container" id="app">
+      <div class="section-wrap">
+        <div class="section-title">
+          <div class="section-inner">
+            <div class="title-area">
+              <div class="page-title">
+                <i class="ico-page-tag"></i>
+                <h2 class="title">LOAN</h2>
+              </div>
+              <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                  <li class="breadcrumb-item depth-1 home">
+                    <a href="javascript:void(0);" class="link-bread">
+                      <span class="blind">home</span>
+                    </a>
+                  </li>
+                  <li class="breadcrumb-item depth-2">
+                    <a href="javascript:void(0);" class="link-bread"
+                      >Services</a
+                    >
+                  </li>
+                  <li class="breadcrumb-item depth-3">
+                    <a href="javascript:void(0);" class="link-bread"
+                      >business_loan</a
+                    >
+                  </li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </div>
+        <div class="section-sub">
+          <div class="visual-pin">
+            <div class="wrap-visual-sub">
+              <div class="visual-sub-bg">
+                <div class="overlay"></div>
+                <img
+                  src="../asset/images/sub/@img_sub_visual10.jpg"
+                  alt=""
+                  class="img-bg" />
+                <div class="visual-sub-txt">
+                  <strong class="title"
+                    >With strong funding, we create a foundation for
+                    <br />growth with our members.</strong
+                  >
+                  <button class="btn-file-download"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wrap-visual-mo">
+            <figure class="img-visual">
+              <img src="../asset/images/sub/@img_sub_visual10.jpg" alt="" />
+            </figure>
+          </div>
+
+          <div class="section-sub">
+            <div class="section-inner">
+              <div class="page-sub-title">
+                <h3 class="title">LOANS</h3>
+                <div class="desc">
+                  K-FINCO aims to provide our customers with low loan interest
+                  rates for their success. In fact, we provide loan and bill
+                  discounting services for operating funds required for
+                  operating the construction business at lower interest rates
+                  than commercial financial institutions.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="section-sub02 pt0">
+            <div class="section-inner">
+              <div class="page-sub-title">
+                <h3 class="title">Types of loans</h3>
+              </div>
+              <div class="table-wrap">
+                <table class="table">
+                  <caption>
+                    Types of loans table
+                  </caption>
+                  <colgroup>
+                    <col style="width: 35%" />
+                    <col style="width: auto" />
+                  </colgroup>
+                  <thead>
+                    <tr>
+                      <th scope="col" id="loan-type">Type</th>
+                      <th scope="col" id="loan-desc">Description</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td rowspan="2">Loan for operating funds</td>
+                      <td headers="credit-loan loan-desc" class="text-left">
+                        Funds needed to operate the construction business, such
+                        as storing major construction materials,<br />
+                        purchasing or repairing construction machinery, paying
+                        wages, etc.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td headers="secured-loan loan-desc">
+                        <ul class="list-bullet text-left">
+                          <li>
+                            Credit operating funds: Loans for operating funds
+                            with investment securities as collateral
+                          </li>
+                          <li>
+                            Collateral operating funds: Loans for operating
+                            funds with material mortgage such as guarantee of
+                            payment, real estate, etc.
+                          </li>
+                        </ul>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Bill discounting</td>
+                      <td headers="bill-discount loan-desc" class="text-left">
+                        Discounting of bills (including electronic bills) paid
+                        for the construction price
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="section-sub02">
+            <div class="section-inner">
+              <div class="page-sub-title">
+                <h3 class="title">
+                  Loan limit
+                  <span class="sub-txt">(per investment share)</span>
+                </h3>
+              </div>
+              <div class="credit-limit">
+                <ul>
+                  <li>
+                    <div class="credit-title">
+                      <span class="ico01"></span>
+                      <span class="text">Credit operating funds</span>
+                    </div>
+                    <div class="credit-amount">
+                      <!-- <div class="sub-txt">기준좌수</div> -->
+                      <div class="amount">
+                        530,000<span class="won">(KRW)</span>
+                        <p class="small">
+                          (KRW 722,000 for excess investment shares)
+                        </p>
+                      </div>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="credit-title">
+                      <span class="ico02"></span>
+                      <span class="text">Collateral operating funds</span>
+                    </div>
+                    <div class="credit-amount">
+                      <!-- <div class="sub-txt">1좌당</div> -->
+                      <div class="amount">
+                        3,000,000<span class="won">(KRW)</span>
+                      </div>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="credit-title">
+                      <span class="ico03"></span>
+                      <span class="text">Discounting of bills</span>
+                    </div>
+                    <div class="credit-amount">
+                      <!-- <div class="sub-txt">1좌당</div> -->
+                      <div class="amount">
+                        1,000,000<span class="won">(KRW)</span>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="../asset/js/footer_eng.js"></script>
+    <script src="../asset/js/common.js"></script>
+  </body>
+</html>

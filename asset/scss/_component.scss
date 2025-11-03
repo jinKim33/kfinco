@@ -787,6 +787,9 @@ component
     @include page-sub-title02(700);
     line-height: 1.5;
   }
+  .sub-txt {
+    @include sub-title02(400);
+  }
   &:has(.supplement) {
     .title {
       display: inline-block;
@@ -6763,6 +6766,7 @@ select {
       order: 1;
     }
     .box-line-txt {
+      flex: 1;
       order: 2;
       margin-right: 0;
       .tit {
@@ -6774,6 +6778,7 @@ select {
     }
     .box-line-img {
       margin-right: 2rem;
+      flex: 0 0 auto;
     }
     .box-line-right {
       width: 100%;

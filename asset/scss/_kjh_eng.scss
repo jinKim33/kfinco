@@ -10,6 +10,15 @@
       }
     }
   }
+  header {
+    .gnb {
+      .menu {
+        .menu-depth2 {
+          gap: 5rem;
+        }
+      }
+    }
+  }
 
   /*메인*/
   .top-banner {
@@ -205,18 +214,38 @@
   .visual-img-box {
     margin-top: 8rem;
     .visual-img-txt {
+      @include body1(400);
       margin-top: 3.2rem;
     }
   }
   .box-rough-line {
     &.kosca {
       margin-top: 6rem;
+      li {
+        strong {
+          min-width: 20rem;
+          display: block;
+        }
+      }
     }
   }
   /*education*/
   .edu-desc {
     line-height: 1.6;
     @include label(400);
+  }
+  .facilities {
+    .box-rough-line {
+      .list-bullet {
+        li {
+          flex-wrap: nowrap;
+          strong {
+            display: block;
+            min-width: 16rem;
+          }
+        }
+      }
+    }
   }
 
   /*Facilities*/
@@ -241,7 +270,6 @@
       display: flex;
       justify-content: space-between;
       width: 100%;
-      flex-direction: column;
       .top-area {
         max-width: 55.3rem;
         .wrap-corp-info {
@@ -254,6 +282,29 @@
     }
     .bottom-area {
       margin-top: 0;
+    }
+  }
+  /*Loan*/
+  .credit-limit {
+    ul {
+      li {
+        .credit-amount {
+          .amount {
+            .won {
+              @include sub-title02(700);
+            }
+            .small {
+              margin-top: 0.8rem;
+              @include body2(700);
+            }
+          }
+        }
+        .credit-title {
+          .text {
+            @include sub-title02(600);
+          }
+        }
+      }
     }
   }
   @media screen and (max-width: 1024px) {
