@@ -5327,10 +5327,10 @@ select {
         }
       }
       .pop-table {
-        &.detail-border{
+        &.detail-border {
           border-collapse: separate;
 
-          thead tr:last-of-type th{
+          thead tr:last-of-type th {
             border-top: 0;
           }
         }
@@ -5389,9 +5389,6 @@ select {
           border-bottom: 1px solid $black;
           @include body2(500);
         }
-
-
-        
 
         td {
           &:last-child {
@@ -6184,7 +6181,7 @@ select {
     }
   }
   .flatpickr-input {
-    max-height: 5.2rem;
+    height: 5.2rem;
     padding: 1.6rem 4rem 1.6rem 1.6rem;
     border: 0.1rem solid $grayscale-line04;
   }
@@ -6791,6 +6788,34 @@ select {
     .swiper-button-prev {
       left: 22rem;
       background-image: url(../images/common/ico_thumb_swiper_prev_60.svg);
+    }
+  }
+  .accordion-area {
+    .accordion-box {
+      .accordion-title {
+        @include body1(500);
+        padding: 2.4rem 1.6rem 2.4rem 2.4rem;
+        .label {
+          margin-right: 1.2rem;
+        }
+        .more {
+          &::after,
+          &::before {
+            width: 1.4rem;
+            right: 1.6rem;
+            height: 0.2rem;
+          }
+        }
+      }
+      .accordion-cont {
+        padding: 1.6rem;
+        .list-num {
+          li {
+            @include body2(400);
+            margin-bottom: 1.2rem;
+          }
+        }
+      }
     }
   }
 }
