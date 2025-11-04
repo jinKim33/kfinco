@@ -2550,6 +2550,11 @@ component
       }
     }
     .pop-table {
+      border-collapse: separate;
+
+      thead tr:nth-of-type(n + 2) th{
+        border-top: 0;
+      }
       & + .table-title-area:has(.pop-sub-title) {
         margin-top: 6rem;
       }
@@ -5327,12 +5332,10 @@ select {
         }
       }
       .pop-table {
-        &.detail-border {
-          border-collapse: separate;
+        border-collapse: separate;
 
-          thead tr:last-of-type th {
-            border-top: 0;
-          }
+        thead tr:nth-of-type(n + 2) th{
+          border-top: 0;
         }
 
         & + .table-title-area:has(.pop-sub-title) {
