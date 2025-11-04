@@ -2563,7 +2563,7 @@ component
     .pop-table {
       border-collapse: separate;
 
-      thead tr:nth-of-type(n + 2) th{
+      thead tr:nth-of-type(n + 2) th {
         border-top: 0;
       }
       & + .table-title-area:has(.pop-sub-title) {
@@ -4572,7 +4572,6 @@ select {
       display: flex;
       justify-content: start;
       width: 100%;
-      gap: 0.8rem;
       border: 0.1rem solid #ddd;
       border-radius: 0.4rem;
       span {
@@ -5345,7 +5344,7 @@ select {
       .pop-table {
         border-collapse: separate;
 
-        thead tr:nth-of-type(n + 2) th{
+        thead tr:nth-of-type(n + 2) th {
           border-top: 0;
         }
 
@@ -6196,7 +6195,7 @@ select {
   }
   .flatpickr-input {
     height: 5.2rem;
-    padding: 1.6rem 4rem 1.6rem 1.6rem;
+    padding: 1.6rem;
     border: 0.1rem solid $grayscale-line04;
   }
 
@@ -6811,6 +6810,7 @@ select {
         padding: 2.4rem 1.6rem 2.4rem 2.4rem;
         .label {
           margin-right: 1.2rem;
+          max-width: 25rem;
         }
         .more {
           &::after,
@@ -6827,6 +6827,25 @@ select {
           li {
             @include body2(400);
             margin-bottom: 1.2rem;
+          }
+        }
+        .acc-flex {
+          flex-wrap: wrap;
+          gap: 0.8rem;
+        }
+      }
+      .btn-area {
+        flex-wrap: wrap;
+        gap: 0.8rem;
+        .btn-line {
+          margin-left: 0;
+        }
+      }
+      .list-bullet {
+        &.gray {
+          &.flex {
+            flex-wrap: wrap;
+            gap: 0.8rem;
           }
         }
       }
