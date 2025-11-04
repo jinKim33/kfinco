@@ -689,6 +689,15 @@
 .swiper-coronation {
   overflow: hidden;
   margin-bottom: 10rem;
+  .thumb {
+    height: 32rem;
+    overflow: hidden;
+    img {
+      object-fit: cover;
+      height: 100%;
+      width: 100%;
+    }
+  }
   .txt {
     @include body1;
     display: block;
