@@ -5327,6 +5327,14 @@ select {
         }
       }
       .pop-table {
+        &.detail-border{
+          border-collapse: separate;
+
+          thead tr:last-of-type th{
+            border-top: 0;
+          }
+        }
+
         & + .table-title-area:has(.pop-sub-title) {
           margin-top: 6rem;
         }
@@ -5377,10 +5385,14 @@ select {
           }
           text-align: center;
           padding: 1.6rem;
-          border-top: 0.1rem solid $black;
-          border-bottom: 0.1rem solid $black;
+          border-top: 1px solid $black;
+          border-bottom: 1px solid $black;
           @include body2(500);
         }
+
+
+        
+
         td {
           &:last-child {
             border-right: 0;
