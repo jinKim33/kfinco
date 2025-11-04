@@ -648,7 +648,6 @@
           let isScrolling = false;
           let wheelDelta = 0;
           const threshold = 100;
-
           function showTab(idx) {
             if (idx < 0 || idx >= tabs.length) return;
             currentIndex = idx;
@@ -662,18 +661,18 @@
               if (i === idx) {
                 c.classList.add("active");
                 c.hidden = false;
-                if(c.classList.contains('effect01')){
+                if (c.classList.contains("effect01")) {
                   setTimeout(() => {
-                    c.querySelector(':scope > div').classList.add('active');
-                  }, 100)
+                    c.querySelector(":scope > div").classList.add("active");
+                  }, 100);
                 }
               } else {
                 c.classList.remove("active");
                 c.hidden = true;
-                if(c.classList.contains('effect01')){
+                if (c.classList.contains("effect01")) {
                   setTimeout(() => {
-                    c.querySelector(':scope > div').classList.remove('active');
-                  }, 100)
+                    c.querySelector(":scope > div").classList.remove("active");
+                  }, 100);
                 }
               }
             });
@@ -683,6 +682,13 @@
               lenis.resize();
             }
           }
+
+          tabs.forEach((tab, i) => {
+            tab.addEventListener("click", (e) => {
+              e.preventDefault();
+              showTab(i);
+            });
+          });
 
           // 휠 이벤트
           wrap.addEventListener(

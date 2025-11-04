@@ -304,7 +304,7 @@
     background-size: cover;
     transition: all 1s cubic-bezier(0.25, 1, 0.5, 1);
     cursor: pointer;
-    &:hover {
+    &.hover {
       height: 38.9rem;
       .tit {
         @include page-sub-title01(700);
@@ -315,10 +315,6 @@
       .btn-view-detail {
         display: flex;
       }
-    }
-    .wrap-txt-info {
-      // position: absolute;
-      // left: 8rem;
     }
     .tit {
       position: relative;

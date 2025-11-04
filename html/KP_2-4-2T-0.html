@@ -194,8 +194,8 @@
                         <strong class="tit">건설공사공제</strong>
                         <p class="desc">
                           공사 중 발생한 돌발 사고로 인한 공사 목적물, 자재,
-                          장비 손해와<br />제3자 배상책임, 발주자 예정이익
-                          손해까지 종합 보상하는 상품
+                          장비 손해와 제3자 배상책임, 발주자 예정이익 손해까지
+                          종합 보상하는 상품
                         </p>
                         <a
                           href="javascript:void(0);"
@@ -452,45 +452,44 @@
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
     <script>
-      window.addEventListener("load", function () {
-        const cards = document.querySelectorAll(
-          ".list-deduction-prd .card-deduction-prd"
-        );
-
-        function setCardEvent() {
-          if (window.innerWidth <= 1024) {
-            cards.forEach((card) => {
-              // hover 기능 제거 (모바일에서 버그 방지)
-              card.style.pointerEvents = "auto";
-
-              card.addEventListener("click", function () {
-                // 이미 활성화되어 있다면 닫기
-                if (card.classList.contains("active")) {
-                  card.classList.remove("active");
-                  return;
-                }
-
-                // 다른 카드들 비활성화
-                cards.forEach((c) => c.classList.remove("active"));
-
-                // 현재 카드 활성화
-                card.classList.add("active");
-              });
-            });
-          } else {
-            // 데스크탑에서는 hover로만 작동하게
-            cards.forEach((card) => card.classList.remove("active"));
-          }
-        }
-
-        // 초기 실행
-        setCardEvent();
-
-        // 화면 리사이즈 시 다시 체크
-        window.addEventListener("resize", function () {
-          setCardEvent();
-        });
+      window.addEventListener("load", () => {
+        infoCard();
       });
+
+      function infoCard() {
+        const list = document.querySelector(".list-deduction-prd");
+        const cards = document.querySelectorAll(".card-deduction-prd");
+        let mode = "";
+        const toggleMode = () => {
+          const isTablet = window.innerWidth <= 1024;
+          if (isTablet && mode !== "tablet") {
+            mode = "tablet";
+
+            cards.forEach((c) => {
+              c.onmouseenter = c.onmouseleave = null;
+              c.onclick = () => {
+                if (!c.classList.contains("active")) {
+                  cards.forEach((x) => x.classList.remove("active"));
+                  c.classList.add("active");
+                }
+              };
+            });
+          } else if (!isTablet && mode !== "pc") {
+            mode = "pc";
+
+            cards.forEach((c) => {
+              c.onclick = null;
+              c.onmouseenter = () => c.classList.add("hover");
+              c.onmouseleave = () => c.classList.remove("hover");
+            });
+          }
+        };
+        toggleMode();
+        window.addEventListener(
+          "resize",
+          () => clearTimeout(this.t) || (this.t = setTimeout(toggleMode, 150))
+        );
+      }
     </script>
   </body>
 </html>
