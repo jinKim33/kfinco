@@ -5171,6 +5171,7 @@ select {
         }
       }
       &.small {
+        position: fixed;
         width: 100%;
         top: auto;
         bottom: 0;
