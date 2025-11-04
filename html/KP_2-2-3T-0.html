@@ -137,7 +137,7 @@
                         <h4>공사발주</h4>
                       </div>
                       <div class="btn-area">
-                        <button class="btn-line-round medium active">
+                        <button class="btn-line-round medium">
                           <span>입찰보증</span>
                         </button>
                         <button class="btn-line-round medium">
@@ -232,13 +232,13 @@
                   </div>
                 </div>
                 <div class="guarantee ta-mo">
-                  <div class="guarantee-item item01">
+                  <div class="guarantee-item item01 is-click">
                     <div class="wrap-guarantee">
                       <div class="title-area">
                         <h4>공사발주</h4>
                       </div>
                       <div class="btn-area">
-                        <button class="btn-line-round medium active">
+                        <button class="btn-line-round medium">
                           <span>입찰보증</span>
                         </button>
                         <button class="btn-line-round medium">
@@ -776,27 +776,68 @@
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
     <script>
-      const moGuaranteeItems = document.querySelectorAll(
-        ".guarantee.ta-mo .guarantee-item"
-      );
+      function guarantee() {
+        const buttons = document.querySelectorAll(".guarantee .btn-line-round");
 
-      moGuaranteeItems.forEach((item) => {
-        item.style.height = "10rem";
+        buttons.forEach((button) => {
+          button.addEventListener("click", () => {
+            buttons.forEach((btn) => btn.classList.remove("active"));
+            button.classList.add("active");
 
-        item.addEventListener("click", () => {
-          if (item.classList.contains("is-click")) return;
+            const targetText = button.textContent.trim();
 
-          moGuaranteeItems.forEach((i) => {
-            i.classList.remove("is-click");
-            i.style.height = "10rem";
+            const targetSection = Array.from(
+              document.querySelectorAll(
+                ".page-sub-title02 .title, .page-sub-sub-title .title"
+              )
+            ).find((el) => el.textContent.trim() === targetText);
+
+            if (targetSection) {
+              const offset =
+                targetSection.getBoundingClientRect().top + window.scrollY - 50; // 상단 여백 조정
+              window.scrollTo({
+                top: offset,
+                behavior: "smooth",
+              });
+            } else {
+              console.warn(
+                `"${targetText}"에 해당하는 섹션을 찾을 수 없습니다.`
+              );
+            }
           });
-
-          item.classList.add("is-click");
-
-          const contentHeight = item.scrollHeight;
-          item.style.height = contentHeight + "px";
         });
-      });
+
+        const moGuaranteeItems = document.querySelectorAll(
+          ".guarantee.ta-mo .guarantee-item"
+        );
+
+        moGuaranteeItems.forEach((item) => {
+          const isActive = item.classList.contains("is-click");
+
+          if (isActive) {
+            const contentHeight = item.scrollHeight;
+            item.style.height = contentHeight + "px";
+          } else {
+            item.style.height = "10rem";
+          }
+
+          item.addEventListener("click", () => {
+            if (item.classList.contains("is-click")) return;
+
+            moGuaranteeItems.forEach((i) => {
+              i.classList.remove("is-click");
+              i.style.height = "10rem";
+            });
+
+            item.classList.add("is-click");
+
+            const contentHeight = item.scrollHeight;
+            item.style.height = contentHeight + "px";
+          });
+        });
+      }
+
+      guarantee();
     </script>
   </body>
 </html>
