@@ -11,6 +11,11 @@
     }
   }
   header {
+    .logo {
+      .link-home {
+        background: url(../images/common/ico_ci_eng.svg) no-repeat center/cover;
+      }
+    }
     .gnb {
       .menu {
         .menu-depth2 {

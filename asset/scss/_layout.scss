@@ -23,6 +23,7 @@ header {
       padding: 3.2rem 8rem;
     }
   }
+
   &.active {
     .logo {
       .link-home {
@@ -35,6 +36,12 @@ header {
     }
   }
   .logo {
+    &.eng {
+      .link-home {
+        background: url(../images/common/ico_ci_eng.svg) no-repeat center /
+          cover;
+      }
+    }
     .link-home {
       display: block;
       width: 25rem;

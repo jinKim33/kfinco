@@ -3,7 +3,7 @@
 
   txt += ` <header class="header">
   <div class="header-wrap">
-    <h1 class="logo">
+    <h1 class="logo eng">
       <a href="main_eng.html" class="link-home" aria-label="home"></a>
     </h1>
     <nav class="nav" aria-label="main menu">
@@ -55,7 +55,7 @@
             </li>
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_2-6-1T-0.html">Kosca c.c.</a></strong
+                ><a href="../html/KP_2-6-1T-0.html">KOSCA C.C.</a></strong
               >
             </li>
             <li>
@@ -247,7 +247,7 @@
                 </li>      
                  <li>
                   <strong class="sub-menu-title">
-                    <a href="javascript:void(0);">Kosca c.c.</a>
+                    <a href="javascript:void(0);">KOSCA C.C.</a>
                   </strong>
                 </li>                     
                  <li>

@@ -220,7 +220,7 @@ component
         display: block;
         width: 2.4rem;
         height: 2.4rem;
-        background: url(../images/common/ico_download_24\.svg) no-repeat center /
+        background: url(../images/common/ico_download_24.svg) no-repeat center /
           cover;
       }
     }
@@ -4693,7 +4693,7 @@ select {
           a {
             background-image: url(../images/common/ico_mo_nav_pc.svg);
             &.active {
-              background-image: url(../images/common/ico_mo_nav_pc_active.svg);
+              color: #999;
             }
           }
         }
@@ -5935,6 +5935,16 @@ select {
             width: 16px;
             height: 16px;
           }
+        }
+      }
+    }
+    &.large {
+      &.download {
+        &::before {
+          width: 1.6rem;
+          height: 1.6rem;
+          background: url(../images/common/ico_download_18.svg) no-repeat center /
+            cover;
         }
       }
     }
