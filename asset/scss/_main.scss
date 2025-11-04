@@ -256,7 +256,7 @@ main
     .public-service,
     .finance-service,
     .profitable-service {
-      .service-wrapper{
+      .service-wrapper {
         position: relative;
         display: flex;
         flex-direction: column;
@@ -276,12 +276,12 @@ main
         flex: 3.84;
         min-height: inherit;
 
-        .service-wrapper{
-          animation: opa1 .8s ease-in-out;
+        .service-wrapper {
+          animation: opa1 0.8s ease-in-out;
         }
 
         .title-area {
-          animation: serviceTitle1 .8s .6s;
+          animation: serviceTitle1 0.8s 0.6s;
         }
 
         .list-service {
@@ -289,7 +289,7 @@ main
           opacity: 1;
           transform: translateY(0);
 
-          transition: transform .8s .6s, height 0s .6s;
+          transition: transform 0.8s 0.6s, height 0s 0.6s;
         }
       }
     }
@@ -368,6 +368,10 @@ main
   .direct-swiper {
     position: relative;
     overflow: hidden;
+    margin-top: 12rem;
+    border-radius: 1.2rem;
+    overflow: hidden;
+
     .swiper-pagination {
       position: absolute;
       left: initial;
@@ -395,10 +399,9 @@ main
       // display: flex;
       // justify-content: space-between;
       // align-items: center;
-      margin-top: 12rem;
-      border-radius: 1.2rem;
+
       color: $white;
-      overflow: hidden;
+
       height: 32rem;
       background-color: #354972;
       /*공제상품 및 보증 서비스 배너*/
@@ -1109,17 +1112,25 @@ main
 }
 
 @keyframes opa1 {
-  0% { opacity: 1; }
-  50% { opacity: 0; }
-  75% { opacity: 0; }
-  100% { opacity: 1; }
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  75% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
-@keyframes serviceTitle1{
-  0%{
+@keyframes serviceTitle1 {
+  0% {
     opacity: 0;
     transform: translateY(50px);
   }
-  100%{
+  100% {
     opacity: 1;
     transform: translateY(0);
   }

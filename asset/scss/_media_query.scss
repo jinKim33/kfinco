@@ -372,12 +372,14 @@
         }
       }
       .direct-swiper {
+        margin-top: 6rem;
         .main-banner {
           height: clamp(16rem, 53.33vw, 20rem);
-          margin-top: clamp(5.5rem, 16.67vw, 8rem);
+
           .banner-img {
             width: 18.6rem;
             height: 11.5rem;
+            bottom: 0;
           }
           .banner-content {
             position: absolute;
