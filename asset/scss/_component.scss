@@ -448,7 +448,18 @@ component
 }
 .btn-line {
   border: 0.1rem solid;
-
+  &.large {
+    &.download {
+      &::before {
+        content: "";
+        display: block;
+        width: 20px;
+        height: 20px;
+        background: url(../images/common/ico_download_24_black.svg) no-repeat
+          center / cover;
+      }
+    }
+  }
   &.primary {
     border-color: $primary;
     color: $primary;
@@ -6010,7 +6021,7 @@ select {
         }
         dt {
           width: 100%;
-          font-size: 1.4rem;
+          font-size: 1.6rem;
           font-weight: 500;
           margin-bottom: 0.8rem;
           padding: 0;
@@ -6126,7 +6137,7 @@ select {
     border: 1px solid $grayscale-line04;
     border-radius: 0.4rem;
     padding: 1.5rem 3.6rem 1.5rem 1.5rem;
-    font-size: 1.4rem;
+    font-size: 1.6rem;
     font-weight: 500;
     &.small {
       width: calc(100% / 2.5);
@@ -6135,7 +6146,7 @@ select {
   [type="text"],
   [type="password"] {
     max-height: 5.2rem;
-    font-size: 1.4rem;
+    font-size: 1.6rem;
   }
   .radio-area {
     flex-wrap: wrap;

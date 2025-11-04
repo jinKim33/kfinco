@@ -377,6 +377,7 @@
           margin-top: clamp(5.5rem, 16.67vw, 8rem);
           .banner-img {
             width: 18.6rem;
+            height: 11.5rem;
           }
           .banner-content {
             position: absolute;
@@ -1020,6 +1021,11 @@
       .btn-area {
         .openBtn {
           display: none;
+        }
+        .btn-line {
+          &.search::before {
+            display: none;
+          }
         }
       }
       .map-cont {
