@@ -111,7 +111,7 @@ main
     align-items: center;
     width: 100%;
     min-height: inherit;
-    transition: flex 0.3s ease;
+    transition: flex 0.4s ease-in-out;
     &:not(:last-child)::after {
       content: "";
       position: absolute;
@@ -256,42 +256,40 @@ main
     .public-service,
     .finance-service,
     .profitable-service {
-      .title-area {
+      .service-wrapper{
         position: relative;
-        top: 0;
-        .sub-txt {
-          position: relative;
-        }
-        .title-service {
-          position: relative;
-        }
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        min-height: inherit;
       }
       .list-service {
         display: flex;
         height: 0;
         min-height: 0;
         overflow: hidden;
+        transform: translateY(50px);
       }
       &.active {
         flex: 3.84;
         min-height: inherit;
-        .list-service {
-          margin-top: 5.2rem;
-          height: 16rem;
-          transition: height 0.3s 0.8s, margin 0.3s 0.8s;
+
+        .service-wrapper{
+          animation: opa1 .8s ease-in-out;
         }
 
         .title-area {
-          pointer-events: none;
-          top: 460px;
-          transition: top 0.4s 0.2s;
+          animation: serviceTitle1 .8s .6s;
         }
 
-        .sub-txt {
-          top: -460px;
-        }
-        .title-service {
-          top: -460px;
+        .list-service {
+          height: 16rem;
+          opacity: 1;
+          transform: translateY(0);
+
+          transition: transform .8s .6s, height 0s .6s;
         }
       }
     }
@@ -1107,5 +1105,22 @@ main
     background: rgba($color: $black, $alpha: 0.2);
     backdrop-filter: blur(8px); /* 배경만 블러 */
     z-index: 1;
+  }
+}
+
+@keyframes opa1 {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  75% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes serviceTitle1{
+  0%{
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateY(0);
   }
 }
