@@ -57,176 +57,176 @@
   }
 }
 
-.popup-container {
-  &.small {
-    &.space-zero {
-      .popup-body {
-        padding-bottom: 4rem;
-      }
-    }
-  }
-  &.type-login {
-    width: 108rem;
-    height: 82.6rem;
-    min-height: auto;
-    .popup-body {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      height: 100%;
-      max-height: 100%;
-      margin: 0;
-      padding: 0;
-      background: url(../images/sub/bg_login_bulding.png) no-repeat left top;
-      background-size: 54rem auto;
-    }
-    .popup_footer {
-      padding: 0;
-      .modal_off {
-        top: 2rem;
-        right: 2rem;
-      }
-    }
-    .login-tit {
-      width: 50%;
-      padding: 0 9.15rem;
-      > strong {
-        display: block;
-        text-align: center;
-        padding-bottom: 1.2rem;
-        color: $white;
-        @include sub-title02(500);
-      }
-      > img {
-        width: 35.7rem;
-      }
-    }
-    .login-area {
-      width: 50%;
-      height: 100%;
-      padding: 6rem;
-      .tit {
-        @include page-sub-title02();
-        > span {
-          display: block;
-          margin-top: 1.2rem;
-          @include body1(400);
-        }
-      }
-      .sub-tit {
-        margin: 4rem 0 1.6rem;
-        @include body1(600);
-      }
-      .form-box {
-        display: block;
-        .form-item {
-          width: 100%;
-          input[type="text"],
-          input[type="password"] {
-            width: 100%;
-          }
-          + .form-item {
-            margin-top: 1.2rem;
-          }
-          &.pwd {
-            position: relative;
-            .ico-eye {
-              position: absolute;
-              top: 50%;
-              right: 2rem;
-              flex: none;
-              align-self: center;
-              width: 2.4rem;
-              height: 2.4rem;
-              margin-left: 8px;
-              transform: translateY(-50%);
-              background-image: url(../images/sub/ico_eye_on.svg),
-                url(../images/sub/ico_eye_off.svg);
-              background-repeat: no-repeat, no-repeat;
-              background-position: center -999.9rem, center center;
-              background-size: contain, contain;
-              text-indent: -999.9rem;
-            }
-          }
-        }
-      }
-      .search-box {
-        display: flex;
-        justify-content: flex-end;
-        align-items: center;
-        margin: 1.6rem 0 2.4rem;
-        a {
-          display: inline-block;
-          position: relative;
-          font-size: 1.6rem;
-          + a {
-            margin-left: 1.2rem;
-            padding-left: 1.2rem;
-            &::before {
-              display: block;
-              position: absolute;
-              top: 50%;
-              left: 0;
-              content: "";
-              width: 0.1rem;
-              height: 1rem;
-              transform: translateY(-50%);
-              background-color: #ddd;
-            }
-          }
-        }
-      }
-      .btn {
-        &.large {
-          width: 100%;
-        }
-        ~ .btn {
-          margin: 0;
-        }
-      }
-      .bottom-download {
-        margin-top: 4rem;
-        padding-top: 3.2rem;
-        border-top: 0.1rem solid #ddd;
-        li {
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-          + li {
-            margin-top: 1.2rem;
-          }
-        }
-      }
-    }
-  }
-}
-.share-list {
-  width: 100%;
-  border-radius: 8px;
-  background: $white;
-  .item {
-    display: flex;
-    align-items: center;
-    width: 100%;
-    padding: 2.9rem 0;
-    cursor: pointer;
-    transition: background 0.2s;
-    .item-txt {
-      margin-left: 2rem;
-      @include sub-title02(500);
-    }
-    + .item {
-      border-top: 1px solid $grayscale-line03;
-    }
-  }
-  .item:hover {
-    background: #f9f9f9;
-  }
-  .item img {
-    width: 4.4rem;
-    height: 4.4rem;
-  }
-}
+// .popup-container {
+//   &.small {
+//     &.space-zero {
+//       .popup-body {
+//         padding-bottom: 4rem;
+//       }
+//     }
+//   }
+//   &.type-login {
+//     width: 108rem;
+//     height: 82.6rem;
+//     min-height: auto;
+//     .popup-body {
+//       display: flex;
+//       justify-content: space-between;
+//       align-items: center;
+//       height: 100%;
+//       max-height: 100%;
+//       margin: 0;
+//       padding: 0;
+//       background: url(../images/sub/bg_login_bulding.png) no-repeat left top;
+//       background-size: 54rem auto;
+//     }
+//     .popup_footer {
+//       padding: 0;
+//       .modal_off {
+//         top: 2rem;
+//         right: 2rem;
+//       }
+//     }
+//     .login-tit {
+//       width: 50%;
+//       padding: 0 9.15rem;
+//       > strong {
+//         display: block;
+//         text-align: center;
+//         padding-bottom: 1.2rem;
+//         color: $white;
+//         @include sub-title02(500);
+//       }
+//       > img {
+//         width: 35.7rem;
+//       }
+//     }
+//     .login-area {
+//       width: 50%;
+//       height: 100%;
+//       padding: 6rem;
+//       .tit {
+//         @include page-sub-title02();
+//         > span {
+//           display: block;
+//           margin-top: 1.2rem;
+//           @include body1(400);
+//         }
+//       }
+//       .sub-tit {
+//         margin: 4rem 0 1.6rem;
+//         @include body1(600);
+//       }
+//       .form-box {
+//         display: block;
+//         .form-item {
+//           width: 100%;
+//           input[type="text"],
+//           input[type="password"] {
+//             width: 100%;
+//           }
+//           + .form-item {
+//             margin-top: 1.2rem;
+//           }
+//           &.pwd {
+//             position: relative;
+//             .ico-eye {
+//               position: absolute;
+//               top: 50%;
+//               right: 2rem;
+//               flex: none;
+//               align-self: center;
+//               width: 2.4rem;
+//               height: 2.4rem;
+//               margin-left: 8px;
+//               transform: translateY(-50%);
+//               background-image: url(../images/sub/ico_eye_on.svg),
+//                 url(../images/sub/ico_eye_off.svg);
+//               background-repeat: no-repeat, no-repeat;
+//               background-position: center -999.9rem, center center;
+//               background-size: contain, contain;
+//               text-indent: -999.9rem;
+//             }
+//           }
+//         }
+//       }
+//       .search-box {
+//         display: flex;
+//         justify-content: flex-end;
+//         align-items: center;
+//         margin: 1.6rem 0 2.4rem;
+//         a {
+//           display: inline-block;
+//           position: relative;
+//           font-size: 1.6rem;
+//           + a {
+//             margin-left: 1.2rem;
+//             padding-left: 1.2rem;
+//             &::before {
+//               display: block;
+//               position: absolute;
+//               top: 50%;
+//               left: 0;
+//               content: "";
+//               width: 0.1rem;
+//               height: 1rem;
+//               transform: translateY(-50%);
+//               background-color: #ddd;
+//             }
+//           }
+//         }
+//       }
+//       .btn {
+//         &.large {
+//           width: 100%;
+//         }
+//         ~ .btn {
+//           margin: 0;
+//         }
+//       }
+//       .bottom-download {
+//         margin-top: 4rem;
+//         padding-top: 3.2rem;
+//         border-top: 0.1rem solid #ddd;
+//         li {
+//           display: flex;
+//           justify-content: space-between;
+//           align-items: center;
+//           + li {
+//             margin-top: 1.2rem;
+//           }
+//         }
+//       }
+//     }
+//   }
+// }
+// .share-list {
+//   width: 100%;
+//   border-radius: 8px;
+//   background: $white;
+//   .item {
+//     display: flex;
+//     align-items: center;
+//     width: 100%;
+//     padding: 2.9rem 0;
+//     cursor: pointer;
+//     transition: background 0.2s;
+//     .item-txt {
+//       margin-left: 2rem;
+//       @include sub-title02(500);
+//     }
+//     + .item {
+//       border-top: 1px solid $grayscale-line03;
+//     }
+//   }
+//   .item:hover {
+//     background: #f9f9f9;
+//   }
+//   .item img {
+//     width: 4.4rem;
+//     height: 4.4rem;
+//   }
+// }
 
 // 전체메뉴
 /* component.scss 중복
