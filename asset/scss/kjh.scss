@@ -196,6 +196,9 @@
         }
       }
     }
+    li {
+      @include body2(400);
+    }
   }
 
   .list-num-circle {
