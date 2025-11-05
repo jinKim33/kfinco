@@ -966,6 +966,19 @@
   .resource-list {
     margin-top: 2.4rem;
   }
+  .table-wrap {
+    &.mo-table {
+      .table {
+        tr {
+        }
+        td {
+          .refer {
+            display: none;
+          }
+        }
+      }
+    }
+  }
 }
 .tab-content {
   > .page-sub-title02:nth-child(1) {

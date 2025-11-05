@@ -453,8 +453,8 @@ component
       &::before {
         content: "";
         display: block;
-        width: 20px;
-        height: 20px;
+        width: 2.4rem;
+        height: 2.4rem;
         background: url(../images/common/ico_download_24_black.svg) no-repeat
           center / cover;
       }
@@ -4825,6 +4825,26 @@ select {
   }
 
   .table-wrap {
+    &.mo-table {
+      .table {
+        tbody {
+          display: flex;
+          flex-direction: column;
+          tr {
+            display: flex;
+            flex-direction: column;
+            th {
+              text-align: center;
+            }
+            td {
+              &.text-left {
+                padding: 1.6rem;
+              }
+            }
+          }
+        }
+      }
+    }
     &.mt60 {
       margin-top: 1.6rem !important; /* KP_1-2-1T-0 - 다른페이지 확인필요 */
     }
@@ -5859,6 +5879,11 @@ select {
     &.medium {
       @include button-small();
       gap: 1.2rem;
+      &.traffic {
+        &::before {
+          display: none;
+        }
+      }
       &.add {
         &::before {
           width: 1.8rem;
@@ -5891,6 +5916,7 @@ select {
     &.small {
       @include button-xsmall();
       gap: 0.8rem;
+      min-height: 4rem;
       &.download {
         &::before {
           width: 1.4rem;
@@ -6034,7 +6060,7 @@ select {
         padding: 1.6rem;
         height: 18rem;
         textarea {
-          font-size: 1.4rem;
+          font-size: 1.6rem;
           font-weight: 400;
         }
         .characters {
@@ -7053,11 +7079,10 @@ select {
   }
   .box-title {
     &:has(.sub-txt) {
-      flex-direction: column;
       align-items: flex-start;
       gap: 1.2rem;
       .column-right {
-        margin-left: 0;
+        margin-left: auto;
       }
     }
   }
