@@ -690,7 +690,7 @@
   overflow: hidden;
   margin-bottom: 10rem;
   .thumb {
-    height: 32rem;
+    aspect-ratio: 4 / 3;
     overflow: hidden;
     img {
       object-fit: cover;
