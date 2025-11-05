@@ -13,12 +13,12 @@
           <ul class="menu-depth2">
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_1-1F-0-0.html">About K-FINCO</a></strong
+                ><a href="../html_eng/1-1F-0-0.html">About K-FINCO</a></strong
               >
             </li>
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_1-2-1T-0.html">CEO</a></strong
+                ><a href="../html_eng/1-3F-0-0.html">CEO</a></strong
               >
             </li>
           </ul>
@@ -28,39 +28,39 @@
           <ul class="menu-depth2">
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_2-1-1T-0.html">Guarantee</a></strong
+                ><a href="../html_eng/2-2-1T-0.html">Guarantee</a></strong
               >
             </li>
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_2-2-1T-0.html">Loan</a></strong
+                ><a href="../html_eng/2-3-0-0.html">Loan</a></strong
               >
             </li>
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_2-3-1T-0.html">Insurance</a></strong
+                ><a href="../html_eng/2-4-0-0.html">Insurance</a></strong
               >
             </li>
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_2-4-1T-0.html">Credit Rating</a></strong
+                ><a href="../html_eng/2-5-0-0.html">Credit Rating</a></strong
               >
             </li>
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_2-5-1T-0.html"
-                  >Leasing &amp; Rental</a
+                ><a href="../html_eng/2-6-0-0.html"
+                  >Lease</a
                 ></strong
               >
             </li>
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_2-6-1T-0.html">KOSCA C.C.</a></strong
+                ><a href="../html_eng/2-7-0-0.html">KOSCA C.C.</a></strong
               >
             </li>
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_2-6-1T-0.html">Education</a></strong
+                ><a href="../html_eng/2-8-0-0.html">Education</a></strong
               >
             </li>
           </ul>
@@ -70,14 +70,14 @@
           <ul class="menu-depth2">
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_3-1-1T-0.html">
+                ><a href="../html_eng/3-1-0-0.html">
                   Business Performance</a
                 ></strong
               >
             </li>
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_3-2-0-0.html">Credit Ratings</a></strong
+                ><a href="../html_eng/3-2-0-0.html">Credit Ratings</a></strong
               >
             </li>
           </ul>
@@ -87,17 +87,17 @@
           <ul class="menu-depth2">
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_4-1-0-0.html">Promotional Video</a></strong
+                ><a href="../html_eng/4-3-0-0.html">Promotional Video</a></strong
               >
             </li>
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_4-3-0-0.html">E-Brochure</a></strong
+                ><a href="../html_eng/4-4-0-0.html">E-Brochure</a></strong
               >
             </li>
             <li>
               <strong class="sub-menu-title"
-                ><a href="../html/KP_4-4-0-0.html"
+                ><a href="../html_eng/4-5-0-0.html"
                   >Support for Industry</a
                 ></strong
               >
