@@ -839,11 +839,13 @@ document.querySelectorAll(".calendar").forEach((box) => {
 });
 
 /* 언어선택 */
-const langBtn = document.querySelector(".btn-lang");
-const langList = document.querySelector(".lang-list");
-langBtn.addEventListener("click", () => {
-  langList.style.display =
-    langList.style.display === "block" ? "none" : "block";
+document.addEventListener("DOMContentLoaded", function () {
+    const langBtn = document.querySelector(".btn-lang");
+    const langList = document.querySelector(".lang-list");
+    langBtn.addEventListener("click", () => {
+      langList.style.display =
+        langList.style.display === "block" ? "none" : "block";
+    });
 });
 
 /* 테이블 최초 로딩 시 스와이프 안내 아이콘 표시 */
