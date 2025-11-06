@@ -432,6 +432,9 @@
     .page-sub-title02 {
       margin-top: 8rem;
     }
+    .table {
+      border-top: 0.1rem solid $black;
+    }
     .map-sec {
       margin-top: 8rem;
     }
@@ -444,6 +447,7 @@
       justify-content: space-between;
       align-items: start;
       padding-top: 3.2rem;
+      margin-top: 0;
       ul {
         width: 100%;
         li {
