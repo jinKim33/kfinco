@@ -965,9 +965,7 @@
             toggleActions: "play none none none",
             markers: false,
           },
-          onUpdate: function () {
-            ScrollTrigger.refresh();
-          },
+          onComplete: () => ScrollTrigger.refresh(),
         });
 
         mainVisualTL
@@ -1025,7 +1023,7 @@
             const sections = document.querySelectorAll(
               ".section.pride .section-main"
             );
-            createTrigger(sections);
+            createTrigger(sections, "bottom top");
           },
 
           // 모바일 & 태블릿 (1024px 이하)
@@ -1033,16 +1031,16 @@
             const sections = document.querySelectorAll(
               ".section.pride .section-main.mobile-pin"
             );
-            createTrigger(sections);
+            createTrigger(sections, "bottom-=20% top");
           },
         });
 
-        function createTrigger(targets) {
+        function createTrigger(targets, endValue) {
           targets.forEach((target) => {
             ScrollTrigger.create({
               trigger: target,
               start: "top top",
-              end: "bottom top",
+              end: endValue,
               pin: true,
               pinSpacing: true,
               scrub: false,

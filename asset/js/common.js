@@ -270,8 +270,13 @@ function popupInit(popUpSelector) {
         const conHeight =
           popup.children.length > 0 ? popup.children[0].offsetHeight : 0;
 
-        // 스크롤 막기
-        document.body.style.overflow = "hidden";
+        if (typeof lenis !== "undefined") {
+          scrollY = lenis.scroll;
+          lenis.stop();
+          document.body.style.overflow = "hidden";
+        } else {
+          scrollY = window.scrollY;
+        }
       },
 
       // 팝업 닫기
@@ -293,8 +298,13 @@ function popupInit(popUpSelector) {
           // 팝업 닫기
           popup.style.display = "none";
 
-          // 스크롤 복원
-          document.body.style.overflow = "";
+          if (typeof lenis !== "undefined") {
+            lenis.start();
+            lenis.scrollTo(scrollY, { immediate: true });
+            document.body.style.overflow = "";
+          } else {
+            window.scrollTo(0, scrollY);
+          }
         }
       },
     };

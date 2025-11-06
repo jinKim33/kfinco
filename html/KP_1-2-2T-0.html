@@ -130,12 +130,22 @@
                             <div class="node mo-48">이사회</div>
                           </li>
                           <li class="item-level2 center">
-                            <div class="node highlight">이사장</div>
-                            <div class="node highlight">전무이사</div>
+                            <div
+                              class="node highlight"
+                              onclick="layerPopupFn.openFn('layer_popup_01')">
+                              이사장
+                            </div>
+                            <div
+                              class="node highlight"
+                              onclick="layerPopupFn.openFn('layer_popup_01')">
+                              전무이사
+                            </div>
                             <ul class="level3">
                               <li class="item-level3">
                                 <button class="node">경영기획본부</button>
-                                <button class="item-level4 node">
+                                <button
+                                  class="item-level4 node"
+                                  onclick="layerPopupFn.openFn('layer_popup_02')">
                                   기획조정실
                                 </button>
                                 <button class="item-level4 node">
@@ -231,7 +241,11 @@
                             <button class="node mo-w50p">
                               리스크관리위원회
                             </button>
-                            <button class="node mo-48">감사</button>
+                            <button
+                              class="node mo-48"
+                              onclick="layerPopupFn.openFn('layer_popup_01')">
+                              감사
+                            </button>
                             <button class="node square-high">감사실</button>
                           </li>
                         </ul>
@@ -249,7 +263,11 @@
                     <li class="branch-row">
                       <strong class="region">서울</strong>
                       <div class="group-flex">
-                        <button class="btn-alink">중앙지점</button>
+                        <button
+                          class="btn-alink"
+                          onclick="layerPopupFn.openFn('layer_popup_03')">
+                          중앙지점
+                        </button>
                         <button class="btn-alink">영등포지점</button>
                         <button class="btn-alink">사당지점</button>
                         <button class="btn-alink">잠실지점</button>
@@ -334,10 +352,169 @@
         <div class="popup-header">
           <strong class="popup_tit">부서별 업무 및 연락처</strong>
         </div>
-        <div class="popup-body" data-lenis-prevent>
-          <div class="img-box" style="margin-top: 32px">
-            <img src="../asset/images/sub/popup01.png" alt="" />
+        <div class="popup-body" data-lenis-prevent="">
+          <!-- 직원 -->
+          <div class="page-sub-sub-title">
+            <h3 class="title">경영기획본부</h3>
           </div>
+          <!-- //직원 -->
+
+          <!-- 임직원 -->
+          <div class="tab-wrap">
+            <div
+              id="tabcont1"
+              class="tab-content active"
+              role="tabpanel"
+              aria-labelledby="tab_square01"
+              hidden="true">
+              <div class="title-box">
+                <div class="title-sec">
+                  <!-- <div class="title-item">
+                    <span class="title-dt">전화</span>
+                    <span class="title-dd"
+                      >총회 및 운영위원회 업무, 대외기관 업무, 예산의 편성 및
+                      통제 등</span
+                    >
+                  </div> -->
+                  <strong class="title-left">임원실</strong>
+                </div>
+                <div class="title-sec">
+                  <div class="title-item">
+                    <span class="title-dt">전화</span>
+                    <span class="title-dd">02-3284-2000</span>
+                  </div>
+                  <div class="title-item">
+                    <span class="title-dt">팩스</span>
+                    <span class="title-dd">0502-284-2000</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pop-table-wrap scroll">
+                <table class="pop-table">
+                  <caption>
+                    임원현황 테이블
+                  </caption>
+                  <colgroup>
+                    <col style="width: 24%" />
+                    <col style="width: auto" />
+                    <col style="width: auto" />
+                  </colgroup>
+                  <thead>
+                    <tr>
+                      <th>직위</th>
+                      <th>성명</th>
+                      <th>임기</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>이사장</td>
+                      <td>이은재</td>
+                      <td>02-3284-2008</td>
+                    </tr>
+                    <tr>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
+                    </tr>
+                    <tr>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
+                    </tr>
+                    <tr>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
+                    </tr>
+                    <tr>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
+                    </tr>
+                    <tr>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
+                    </tr>
+                    <tr>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div
+              id="tabcont2"
+              class="tab-content"
+              role="tabpanel"
+              aria-labelledby="tab_square02"
+              hidden="true">
+              <h3>탭 2 내용</h3>
+              <p>여기는 탭 2의 콘텐츠입니다.</p>
+            </div>
+
+            <div
+              id="tabcont3"
+              class="tab-content"
+              role="tabpanel"
+              aria-labelledby="tab_square03"
+              hidden="true">
+              <h3>탭 3 내용</h3>
+              <p>여기는 탭 3의 콘텐츠입니다.</p>
+            </div>
+            <div
+              id="tabcont4"
+              class="tab-content"
+              role="tabpanel"
+              aria-labelledby="tab_square04"
+              hidden="true">
+              <h3>탭 3 내용</h3>
+              <p>여기는 탭 4의 콘텐츠입니다.</p>
+            </div>
+            <div
+              id="tabcont5"
+              class="tab-content"
+              role="tabpanel"
+              aria-labelledby="tab_square05"
+              hidden="true">
+              <h3>탭 2 내용</h3>
+              <p>여기는 탭 5의 콘텐츠입니다.</p>
+            </div>
+
+            <div
+              id="tabcont6"
+              class="tab-content"
+              role="tabpanel"
+              aria-labelledby="tab_square06"
+              hidden="true">
+              <h3>탭 3 내용</h3>
+              <p>여기는 탭 6의 콘텐츠입니다.</p>
+            </div>
+            <div
+              id="tabcont7"
+              class="tab-content"
+              role="tabpanel"
+              aria-labelledby="tab_square07"
+              hidden="true">
+              <h3>탭 2 내용</h3>
+              <p>여기는 탭 7의 콘텐츠입니다.</p>
+            </div>
+
+            <div
+              id="tabcont8"
+              class="tab-content"
+              role="tabpanel"
+              aria-labelledby="tab_square08"
+              hidden="true">
+              <h3>탭 3 내용</h3>
+              <p>여기는 탭 8의 콘텐츠입니다.</p>
+            </div>
+          </div>
+          <!-- //임직원 -->
         </div>
         <div class="popup_footer">
           <a
@@ -362,78 +539,191 @@
         <div class="popup-header">
           <strong class="popup_tit">부서별 업무 및 연락처</strong>
         </div>
-        <div class="popup-body" data-lenis-prevent>
-          <div class="title-box">
-            <div class="title-sec">
-              <!-- <div class="title-item">
-							<span class="title-dt">전화</span>
-							<span class="title-dd">총회 및 운영위원회 업무, 대외기관 업무, 예산의 편성 및 통제 등</span>
-						</div>						 -->
-              <strong class="title-left">임원실</strong>
-            </div>
-            <div class="title-sec">
-              <div class="title-item">
-                <span class="title-dt">전화</span>
-                <span class="title-dd">02-3284-2000</span>
-              </div>
-              <div class="title-item">
-                <span class="title-dt">팩스</span>
-                <span class="title-dd">0502-284-2000</span>
-              </div>
-            </div>
+        <div class="popup-body" data-lenis-prevent="">
+          <!-- 직원 -->
+          <div class="page-sub-sub-title">
+            <h3 class="title">경영기획본부</h3>
           </div>
+          <div class="tab-wrap">
+            <div class="tab-inner">
+              <div class="tabs tab-square" id="">
+                <button
+                  class="tab active"
+                  role="tab"
+                  id="tab_square01"
+                  aria-controls="tabcont1"
+                  aria-selected="true"
+                  data-tab="tab-square01"
+                  data-tabnumb="tabcont1">
+                  기획조정실
+                </button>
+                <button
+                  id="tab_square02"
+                  class="tab"
+                  role="tab"
+                  aria-controls="tabcont2"
+                  aria-selected="false"
+                  data-tab="tab-square02"
+                  data-tabnumb="tabcont2">
+                  인재개발팀
+                </button>
+                <button
+                  id="tab_square03"
+                  class="tab"
+                  role="tab"
+                  aria-controls="tabcont3"
+                  aria-selected="false"
+                  data-tab="tab-square03"
+                  data-tabnumb="tabcont3">
+                  경영지원실
+                </button>
+                <button
+                  id="tab_square04"
+                  class="tab"
+                  role="tab"
+                  aria-controls="tabcont4"
+                  aria-selected="false"
+                  data-tab="tab-square04"
+                  data-tabnumb="tabcont4">
+                  회계팀
+                </button>
+                <button
+                  id="tab_square05"
+                  class="tab"
+                  role="tab"
+                  aria-controls="tabcont5"
+                  aria-selected="false"
+                  data-tab="tab-square04"
+                  data-tabnumb="tabcont4">
+                  대외홍보팀
+                </button>
+              </div>
+            </div>
+            <div
+              id="tabcont1-1"
+              class="tab-content active"
+              role="tabpanel"
+              aria-labelledby="tab_square01"
+              hidden="true">
+              <div class="title-box">
+                <div class="title-sec">
+                  <div class="title-item">
+                    <span class="title-dt">관련업무</span>
+                    <span class="title-dd"
+                      >총회 및 운영위원회 업무, 대외기관 업무, 예산의 편성 및
+                      통제 등</span
+                    >
+                  </div>
+                  <!-- <strong class="title-left">임원실</strong> -->
+                </div>
+                <div class="title-sec">
+                  <div class="title-item">
+                    <span class="title-dt">전화</span>
+                    <span class="title-dd">02-3284-2000</span>
+                  </div>
+                  <div class="title-item">
+                    <span class="title-dt">팩스</span>
+                    <span class="title-dd">0502-284-2000</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pop-table-wrap scroll">
+                <table class="pop-table">
+                  <caption>
+                    임원현황 테이블
+                  </caption>
+                  <colgroup>
+                    <col style="width: 24%" />
+                    <col style="width: auto" />
+                    <col style="width: auto" />
+                  </colgroup>
+                  <thead>
+                    <tr>
+                      <th>직책</th>
+                      <th>전화번호</th>
+                      <th>담당업무</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>팀장</td>
+                      <td>02-3284-2008</td>
+                      <td>기획조정팀 업무 총괄</td>
+                    </tr>
+                    <tr>
+                      <td>부부장</td>
+                      <td>02-3284-2009</td>
+                      <td>기획조정팀 부총괄</td>
+                    </tr>
+                    <tr>
+                      <td>차장</td>
+                      <td>02-3284-2008</td>
+                      <td>총회, 운영위원회, 직제, 정원조정 등</td>
+                    </tr>
+                    <tr>
+                      <td>과장</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
+                    </tr>
+                    <tr>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
+                    </tr>
+                    <tr>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
+                    </tr>
+                    <tr>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
 
-          <div class="pop-table-wrap scroll">
-            <table class="pop-table">
-              <caption>
-                임원현황 테이블
-              </caption>
-              <colgroup>
-                <col style="width: 24%" />
-                <col style="width: auto" />
-                <col style="width: auto" />
-              </colgroup>
-              <thead>
-                <tr>
-                  <th>직위</th>
-                  <th>성명</th>
-                  <th>임기</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>이사장</td>
-                  <td>이은재</td>
-                  <td>02-3284-2008</td>
-                </tr>
-                <tr>
-                  <td>감사</td>
-                  <td>장석명</td>
-                  <td>02-3284-2009</td>
-                </tr>
-                <tr>
-                  <td>감사</td>
-                  <td>장석명</td>
-                  <td>02-3284-2009</td>
-                </tr>
-                <tr>
-                  <td>감사</td>
-                  <td>장석명</td>
-                  <td>02-3284-2009</td>
-                </tr>
-                <tr>
-                  <td>감사</td>
-                  <td>장석명</td>
-                  <td>02-3284-2009</td>
-                </tr>
-                <tr>
-                  <td>감사</td>
-                  <td>장석명</td>
-                  <td>02-3284-2009</td>
-                </tr>
-              </tbody>
-            </table>
+            <div
+              id="tabcont2-1"
+              class="tab-content"
+              role="tabpanel"
+              aria-labelledby="tab_square02"
+              hidden="true">
+              <h3>탭 2 내용</h3>
+              <p>여기는 탭 2의 콘텐츠입니다.</p>
+            </div>
+
+            <div
+              id="tabcont3-1"
+              class="tab-content"
+              role="tabpanel"
+              aria-labelledby="tab_square03"
+              hidden="true">
+              <h3>탭 3 내용</h3>
+              <p>여기는 탭 3의 콘텐츠입니다.</p>
+            </div>
+            <div
+              id="tabcont4-1"
+              class="tab-content"
+              role="tabpanel"
+              aria-labelledby="tab_square04"
+              hidden="true">
+              <h3>탭 3 내용</h3>
+              <p>여기는 탭 4의 콘텐츠입니다.</p>
+            </div>
+            <div
+              id="tabcont5-1"
+              class="tab-content"
+              role="tabpanel"
+              aria-labelledby="tab_square05"
+              hidden="true">
+              <h3>탭 2 내용</h3>
+              <p>여기는 탭 5의 콘텐츠입니다.</p>
+            </div>
           </div>
+          <!-- //직원 -->
         </div>
         <div class="popup_footer">
           <a
@@ -451,7 +741,7 @@
 
     <!-- 팝업 시작 -->
     <div
-      id="layer_popup_branch"
+      id="layer_popup_03"
       class="popup-box dimmed"
       tabindex="0"
       style="display: none">
@@ -459,19 +749,14 @@
         <div class="popup-header">
           <strong class="popup_tit">지점 정보</strong>
         </div>
-        <div class="popup-body" data-lenis-prevent>
-          <div
-            style="
-              display: flex;
-              justify-content: space-between;
-              margin-top: 2rem;
-            ">
+        <div class="popup-body" data-lenis-prevent="">
+          <div class="title-area">
             <span style="font-size: 20px; font-weight: bold">강남지점</span>
             <a
               href="javascript:void(0);"
-              class="btn secondary small"
+              class="btn secondary small search pc-flex"
               role="button">
-              빠른업무
+              길찾기
             </a>
           </div>
           <div class="title-box">
@@ -500,7 +785,7 @@
           <div class="pop-table-wrap scroll">
             <table class="pop-table">
               <caption>
-                임원현황 테이블
+                강남 지점정보 테이블
               </caption>
               <colgroup>
                 <col style="width: 24%" />
@@ -509,46 +794,52 @@
               </colgroup>
               <thead>
                 <tr>
-                  <th>직위</th>
-                  <th>성명</th>
-                  <th>임기</th>
+                  <th scope="col">직책</th>
+                  <th scope="col">전화번호</th>
+                  <th scope="col">담당업무</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>이사장</td>
-                  <td>이은재</td>
+                  <td>지점장</td>
                   <td>02-3284-2008</td>
+                  <td class="text-left">지점업무 총괄</td>
                 </tr>
                 <tr>
-                  <td>감사</td>
-                  <td>장석명</td>
+                  <td>부지점장</td>
                   <td>02-3284-2009</td>
+                  <td class="text-left">
+                    영업업무, 홍보업무, 사전사후관리업무 총괄
+                  </td>
                 </tr>
                 <tr>
-                  <td>감사</td>
-                  <td>장석명</td>
-                  <td>02-3284-2009</td>
+                  <td>차장</td>
+                  <td>02-3284-2008</td>
+                  <td class="text-left">
+                    보상업무(계약/선급금), 회생 및 상각, 사전관리업무
+                  </td>
                 </tr>
                 <tr>
-                  <td>감사</td>
-                  <td>장석명</td>
+                  <td>차장</td>
                   <td>02-3284-2009</td>
+                  <td class="text-left">
+                    보증업무(총괄), 신인도심사업무, 담보업무
+                  </td>
                 </tr>
                 <tr>
-                  <td>감사</td>
-                  <td>장석명</td>
+                  <td>과장</td>
                   <td>02-3284-2009</td>
+                  <td class="text-left">보상업무(하자), 대의원업무</td>
                 </tr>
                 <tr>
-                  <td>감사</td>
-                  <td>장석명</td>
+                  <td>주임</td>
                   <td>02-3284-2009</td>
+                  <td class="text-left">보상업무(하자), 신용정보집중업무</td>
                 </tr>
                 <tr>
-                  <td>감사</td>
-                  <td>장석명</td>
+                  <td>사원</td>
                   <td>02-3284-2009</td>
+                  <td class="text-left">출자업무(기재사항변경), 업무이관</td>
                 </tr>
               </tbody>
             </table>
@@ -559,7 +850,7 @@
             href="javascript:void(0);"
             class="modal_off"
             tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_branch');"
+            onclick="layerPopupFn.closeFn('layer_popup_03');"
             ><span class="blind">닫기</span></a
           >
         </div>

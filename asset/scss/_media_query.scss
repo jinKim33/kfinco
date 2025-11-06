@@ -209,9 +209,9 @@
         .box-title {
           flex-direction: column;
           align-items: start;
-          margin-bottom: 3.9em;
+          margin-bottom: clamp(1.5em, 4vh, 3.9em);
           .column-right {
-            margin: 1.5em 0 0 0;
+            margin-top: clamp(0.75em, 2vh, 1.5em);
           }
           .title02 {
             font-size: 2.4rem;
@@ -246,10 +246,13 @@
                 width: 100%;
               }
               width: 100%;
-              height: clamp(36rem, 101.67vw, 37rem);
+              height: clamp(24rem, calc(4rem + 40vh), 37rem);
               flex: none;
               align-content: center;
               border-left: 0;
+              dl {
+                padding: 0;
+              }
             }
           }
 
@@ -278,6 +281,7 @@
                 flex: none;
                 width: 100%;
                 height: clamp(366px, 101.67vw, 370px);
+                height: clamp(24rem, calc(4rem + 40vh), 37rem);
                 align-content: center;
                 padding: 0 2.4rem;
 
@@ -306,7 +310,7 @@
             }
             .swiper-pagination {
               display: block;
-              bottom: 1.9rem;
+              bottom: -4.4rem;
               .swiper-pagination-bullet-active {
                 border-radius: 0.5rem;
                 width: 4rem;
@@ -320,7 +324,7 @@
           }
         }
         .box-title {
-          margin-bottom: 3.8em;
+          margin-bottom: clamp(1.5em, 4vh, 3.9em);
         }
         .column-left {
           .title02 {
@@ -470,6 +474,9 @@
     min-height: auto;
     flex-direction: column;
     margin-top: 0;
+    &.pc-flex {
+      display: none;
+    }
 
     .finance-service,
     .public-service,
@@ -1372,7 +1379,53 @@
     }
   }
 }
-
+@media (max-height: 700px) {
+  .section-main {
+    &.type01 {
+      .section_inner {
+        .summary-stats {
+          ul {
+            li {
+              height: 24rem;
+            }
+          }
+        }
+      }
+    }
+    &.type02 {
+      .section_inner {
+        .credit-stats {
+          .credit-swiper {
+            ul {
+              li {
+                height: 24rem;
+                &.first {
+                  dl {
+                    dt {
+                      padding: 2rem 0;
+                    }
+                    dd {
+                      padding: 0.5rem 0;
+                      p {
+                        height: 3rem;
+                        &:first-child {
+                          margin-bottom: 0;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+            .swiper-pagination {
+              bottom: -3rem;
+            }
+          }
+        }
+      }
+    }
+  }
+}
 @media (max-width: 767px) {
   .br-mo {
     display: block !important;

@@ -764,16 +764,16 @@
     display: flex;
     justify-content: space-between;
     margin-top: 2rem;
-
     .item-level2 {
       display: flex;
       flex-direction: column;
       align-items: center;
-
       &.center {
         margin-top: 10rem;
       }
-
+      .mo-48 {
+        z-index: 1;
+      }
       .node {
         color: #1065ff;
         border: 0.2rem solid #1065ff;
