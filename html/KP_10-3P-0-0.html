@@ -461,15 +461,13 @@
     </div>
 
     <!-- 모달 -->
-    <div class="modal" id="modal">
-      <span class="close-btn"></span>
-      <div
-        style="
-          position: absolute;
-          left: 50%;
-          top: 50%;
-          transform: translate(-50%, -50%);
-        ">
+    <!-- 모달팝업 시작 -->
+    <div
+      id="layer_popup_player"
+      class="popup-box dimmed modal slide"
+      tabindex="0"
+      style="display: block">
+      <div class="modal-slide">
         <!-- 메인 슬라이드 -->
         <div class="swiper mainSwiper">
           <div class="swiper-wrapper">
@@ -508,6 +506,15 @@
             </div>
           </div>
         </div>
+      </div>
+      <div class="modal-footer" style="">
+        <a
+          href="javascript:void(0);"
+          class="modal_off"
+          tabindex="-1"
+          onclick="layerPopupFn.closeFn('layer_popup_player');"
+          ><span class="blind">닫기</span></a
+        >
       </div>
     </div>
     <!-- 팝업  영역 END -->
