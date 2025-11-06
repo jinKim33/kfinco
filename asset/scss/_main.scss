@@ -297,10 +297,15 @@ main
 }
 
 .section-main {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   .section_inner {
+    width: 100%;
     max-width: 140rem;
     margin: 0 auto;
-    padding: 16rem 0;
+    // padding: 16rem 0; // 25.11.06 메인 수정
 
     .box-title {
       margin-bottom: 14rem;
@@ -312,6 +317,9 @@ main
 }
 
 .section-main.notice {
+  height: inherit;
+  padding: 16rem 0 20rem 0; // 25.11.06 메인 수정
+  background-color: $white;
   .box-title {
     margin-bottom: 5.6rem;
   }
@@ -610,7 +618,7 @@ main
 }
 .section-main.type01 {
   .section_inner {
-    padding: 20rem 0;
+    // padding: 20rem 0;  // 25.11.06 메인 수정
     .box-title {
       .title02 {
         color: $white;
@@ -698,7 +706,7 @@ main
 }
 .section-main.type02 {
   .section_inner {
-    padding: 0 0 20rem;
+    // padding: 0 0 20rem;  // 25.11.06 메인 수정
     color: $white;
     .credit-stats {
       .credit-swiper {
@@ -799,10 +807,7 @@ main
 .section-main.our-service {
   position: relative;
   overflow: hidden;
-
-  &.bg-fff {
-    background: #fff;
-  }
+  background-color: $white;
 
   .gray-background {
     position: absolute;
@@ -824,6 +829,28 @@ main
 
 .section-main.infomative {
   border-radius: 0 24rem 0 0;
+  position: relative;
+  isolation: isolate;
+  will-change: transform;
+  > * {
+    position: relative;
+    z-index: 2;
+  }
+  &::before {
+    border-radius: 0 24rem 0 0;
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: #f8f8f8;
+    z-index: 2;
+  }
+  &::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-color: $white;
+    z-index: 0;
+  }
   .section_inner {
     .box-title {
       margin-bottom: 9.2rem;
