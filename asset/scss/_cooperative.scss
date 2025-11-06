@@ -429,8 +429,11 @@
     }
   }
   &.print {
+    .page-sub-title02 {
+      margin-top: 8rem;
+    }
     .map-sec {
-      margin-top: 4rem;
+      margin-top: 8rem;
     }
   }
   .map-area {
