@@ -5211,10 +5211,24 @@ select {
   .popup-box {
     width: 100%;
     height: 100dvh;
+    &.dimmed {
+      .popup-container {
+        &.xl,
+        &.xxl {
+          left: 0;
+          top: 0;
+          transform: none;
+          width: 100%;
+          min-height: 100vh;
+        }
+      }
+    }
+
     .popup-container {
       &.xxl {
         width: 100%;
         // min-height: 100vh;
+
         .popup_footer {
           padding: 0;
           &:has(.btn-area) {

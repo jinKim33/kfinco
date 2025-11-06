@@ -142,7 +142,7 @@
     <!-- 팝업 시작 -->
     <div
       id="layer_popup_warranty_certificate"
-      class="popup-box dimmed"
+      class="popup-box"
       tabindex="0"
       style="display: block">
       <div class="popup-container xl">
@@ -406,13 +406,20 @@
         <div class="popup_footer">
           <div class="btn-area justify-center">
             <button class="btn primary large">조회</button>
+            <button
+              class="btn primary large"
+              tabindex="-1"
+              onclick="window.close()"
+              aria-label="현재 창 닫기">
+              닫기
+            </button>
           </div>
-          <button
+          <!-- <button
             class="modal_off"
             tabindex="-1"
             onclick="layerPopupFn.closeFn('layer_popup_warranty_certificate');">
             <span class="blind">닫기</span>
-          </button>
+          </button> -->
         </div>
       </div>
       <!-- popup_container 영역 종료 -->

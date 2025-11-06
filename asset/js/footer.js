@@ -155,7 +155,7 @@
           <a href="javascript:void(0);" class="quick-link">지점찾기</a>
         </li>
         <li>
-          <a href="javascript:void(0);" class="quick-link">통합자료실</a>
+          <a href="#" onclick="location.href='KP_5-5-2T-0.html';return false;" class="quick-link">통합자료실</a>
         </li>
         <li>
           <a href="javascript:void(0);" class="quick-link pc"

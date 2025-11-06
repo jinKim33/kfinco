@@ -202,7 +202,7 @@
   txt += '    <div class="header-tools">';
   txt += '      <div class="lang-switch-drop-down">';
   txt +=
-    '        <button class="btn-lang" aria-expanded="false" aria-controls="langList">KR</button>';
+    '        <button class="btn-lang" aria-expanded="false" aria-controls="langList">KOR</button>';
   txt += '        <ul id="langList" role="listbox" class="lang-list">';
   txt +=
     '          <li role="option" class="lang-item"><a href="#">KOR</a></li>';
