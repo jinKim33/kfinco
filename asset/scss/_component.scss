@@ -2203,6 +2203,7 @@ component
       }
     }
   }
+
   .popup-container {
     &.xxl {
       width: 100%;
@@ -3464,6 +3465,21 @@ component
     left: 50%;
     top: 50%;
     transform: translate(-50%, -50%);
+    .swiper-slide {
+      height: 72rem;
+      img {
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+    .swiper-thumbs {
+      .swiper-slide {
+        height: 8.4rem;
+        img {
+          width: 100%;
+        }
+      }
+    }
   }
 }
 
@@ -5224,7 +5240,45 @@ select {
         }
       }
     }
-
+    &.modal {
+      &.slide {
+        .modal-slide {
+          position: relative;
+          left: 0;
+          top: 0;
+          transform: none;
+          height: 100%;
+        }
+        .mainSwiper {
+          width: 100%;
+          height: 80%;
+          .swiper-wrapper {
+            width: 100%;
+            .swiper-slide {
+              width: 100%;
+              height: 100%;
+            }
+          }
+          .swiper-button-prev {
+            left: 0;
+          }
+          .swiper-button-next {
+            right: 0;
+          }
+        }
+      }
+      .thumbs {
+        width: 100%;
+        .swiper-wrapper {
+          .swiper-slide {
+            flex: 1;
+            img {
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
     .popup-container {
       &.xxl {
         width: 100%;
