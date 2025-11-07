@@ -29,6 +29,7 @@ window.addEventListener("load", function () {
   setQuickLinkActive(".quick-menu");
   allMenu();
   tabUrl();
+  initTopButton();
 });
 
 /* lenis body 스크롤 resize 적용 - 전역으로 변경 */
@@ -786,21 +787,25 @@ function subVisual() {
     ScrollTrigger.refresh();
   });
 }
+function initTopButton() {
+  const topBtn = document.querySelector(".btn-top");
+  if (!topBtn) return; // 버튼이 없으면 종료
 
-const topBtn = document.querySelector(".btn-top");
+  // 스크롤 이벤트
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 300) {
+      topBtn.classList.add("show");
+    } else {
+      topBtn.classList.remove("show");
+    }
+  });
 
-window.addEventListener("scroll", () => {
-  if (window.scrollY > 300) {
-    topBtn.classList.add("show");
-  } else {
-    topBtn.classList.remove("show");
-  }
-});
-
-topBtn.addEventListener("click", (e) => {
-  e.preventDefault();
-  window.scrollTo({ top: 0, behavior: "smooth" });
-});
+  // 클릭 시 맨 위로 이동
+  topBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
 
 /*클리어버튼 클릭시 */
 const searchInput = document.getElementById("search-input");
@@ -840,12 +845,12 @@ document.querySelectorAll(".calendar").forEach((box) => {
 
 /* 언어선택 */
 document.addEventListener("DOMContentLoaded", function () {
-    const langBtn = document.querySelector(".btn-lang");
-    const langList = document.querySelector(".lang-list");
-    langBtn.addEventListener("click", () => {
-      langList.style.display =
-        langList.style.display === "block" ? "none" : "block";
-    });
+  const langBtn = document.querySelector(".btn-lang");
+  const langList = document.querySelector(".lang-list");
+  langBtn.addEventListener("click", () => {
+    langList.style.display =
+      langList.style.display === "block" ? "none" : "block";
+  });
 });
 
 /* 테이블 최초 로딩 시 스와이프 안내 아이콘 표시 */
@@ -997,7 +1002,7 @@ function setQuickLinkActive(selector) {
 
   container.querySelectorAll(".quick-link").forEach((link) => {
     link.addEventListener("click", function (e) {
-      e.preventDefault();
+      // e.preventDefault();
 
       // 같은 ul 내의 quick-link에서 active 제거
       const siblings = this.closest("ul").querySelectorAll(".quick-link");
