@@ -519,7 +519,7 @@ main
       .banner-content {
         position: absolute;
         padding: 6rem 0 0 8rem;
-        width: 72%;
+        width: 98rem;
         z-index: 11;
         @include textOverflowAuto();
         .banner-title {
@@ -551,7 +551,7 @@ main
         position: absolute;
         right: 0;
         object-fit: cover;
-        width: 59rem;
+        width: 56rem;
         height: 32rem;
         img {
           width: 100%;
@@ -1083,7 +1083,7 @@ main
   overflow: hidden;
 
   .thumb-img {
-    height: 23.7rem;
+    height: 30.2rem;
     overflow: hidden;
     border-radius: 1.2rem;
     img {

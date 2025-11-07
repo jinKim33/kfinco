@@ -15,7 +15,7 @@ window.addEventListener("load", function () {
   //   outsideSelector: '.lang-switch-drop-down',
   //   swapText: true,
   // });
-
+  tblSwipeGuide();
   searchToggle(); // 검색 버튼 토글
   headerMenu(); // lnb 노출
   serviceHover(); // 메인 Service Box Hover Action
@@ -665,7 +665,7 @@ const defaultSwiper = function () {
 const defaultSwiper02 = function () {
   document.querySelectorAll(".default-swiper02").forEach((el) => {
     new Swiper(el, {
-      slidesPerView: 4,
+      slidesPerView: 3,
       spaceBetween: 20,
       breakpoints: {
         200: {
@@ -680,7 +680,7 @@ const defaultSwiper02 = function () {
         },
         1024: {
           // 1024px 이상
-          slidesPerView: 4,
+          slidesPerView: 3,
           spaceBetween: 20,
         },
       },
@@ -855,39 +855,49 @@ document.addEventListener("DOMContentLoaded", function () {
 
 /* 테이블 최초 로딩 시 스와이프 안내 아이콘 표시 */
 function tblSwipeGuide(
-  containerSelector = ".table-wrap.scroll",
+  containerSelector = ".table-wrap.scroll, .pop-table-wrap.scroll",
   iconSelector = ".swipe-guide"
 ) {
-  const tableWrapper = document.querySelector(containerSelector);
-  const guide = tableWrapper ? tableWrapper.querySelector(iconSelector) : null;
-  if (!tableWrapper || !guide) return;
+  const tableWrappers = document.querySelectorAll(containerSelector);
+  if (!tableWrappers.length) return;
 
-  const hideGuide = () => {
-    guide.classList.add("fade-out");
-    guide.setAttribute("aria-hidden", "true");
-  };
-  guide.classList.remove("fade-out");
-  guide.setAttribute("aria-hidden", "false");
+  tableWrappers.forEach((tableWrapper) => {
+    const guide = tableWrapper.querySelector(iconSelector);
+    if (!guide) return;
 
-  // 테이블 화면 진입 감지
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const timer = setTimeout(hideGuide, 2500);
-          const onScroll = () => {
-            hideGuide();
-            clearTimeout(timer);
-            tableWrapper.removeEventListener("scroll", onScroll);
-          };
-          tableWrapper.addEventListener("scroll", onScroll);
-          observer.disconnect();
-        }
-      });
-    },
-    { threshold: 0.2 }
-  );
-  observer.observe(tableWrapper);
+    const hideGuide = () => {
+      guide.classList.add("fade-out");
+      guide.setAttribute("aria-hidden", "true");
+    };
+
+    guide.classList.remove("fade-out");
+    guide.setAttribute("aria-hidden", "false");
+
+    const observer = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const timer = setTimeout(hideGuide, 2500);
+
+            const onScroll = () => {
+              hideGuide();
+              clearTimeout(timer);
+              tableWrapper.removeEventListener("scroll", onScroll);
+            };
+
+            tableWrapper.addEventListener("scroll", onScroll, {
+              passive: true,
+            });
+
+            observer.unobserve(entry.target); // 이 테이블만 관찰 종료
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+
+    observer.observe(tableWrapper);
+  });
 }
 
 /* 전체메뉴 */
@@ -1002,7 +1012,7 @@ function setQuickLinkActive(selector) {
 
   container.querySelectorAll(".quick-link").forEach((link) => {
     link.addEventListener("click", function (e) {
-      // e.preventDefault();
+      // e.preventDefault(); 25-11-07 DEV) 퀵메뉴 링크 안되는 현상 수정
 
       // 같은 ul 내의 quick-link에서 active 제거
       const siblings = this.closest("ul").querySelectorAll(".quick-link");
