@@ -1113,6 +1113,11 @@
       // });
 
       window.addEventListener("resize", initSwipers);
+      ScrollTrigger.addEventListener("refresh", () => {
+        if (creditSwiper && creditSwiper.autoplay)
+          creditSwiper.autoplay.start();
+        if (countSwiper && countSwiper.autoplay) countSwiper.autoplay.start();
+      });
     </script>
   </body>
 </html>
