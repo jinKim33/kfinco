@@ -155,10 +155,10 @@
           <a href="javascript:void(0);" class="quick-link">지점찾기</a>
         </li>
         <li>
-          <a href="#" onclick="location.href='KP_5-5-2T-0.html';return false;" class="quick-link">통합자료실</a>
+          <a href="../html/KP_5-5-2T-0.html"  class="quick-link">통합자료실</a>
         </li>
         <li>
-          <a href="javascript:void(0);" class="quick-link pc"
+          <a href="../html/KP_5-5-2T-0.html" class="quick-link pc"
             >발급사실/<br />진행현황</a
           >
           <a href="javascript:void(0);" class="quick-link mobile"
@@ -177,4 +177,8 @@
     <!-- 팝업 시작 -->
 `;
   document.write(footer);
+
+  document.addEventListener("DOMContentLoaded", () => {
+    document.body.insertAdjacentHTML("beforeend", footer);
+  });
 })();
