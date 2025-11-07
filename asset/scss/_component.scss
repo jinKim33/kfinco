@@ -3577,13 +3577,6 @@ body {
     background-color: #fff;
     z-index: 10;
     opacity: 0;
-    pointer-events: none;
-  }
-  &.is-light {
-    &::before {
-      opacity: 1;
-      z-index: -1;
-    }
   }
 }
 

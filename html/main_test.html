@@ -886,13 +886,6 @@
 
       onePage();
 
-      window.addEventListener("scroll", () => {
-        const pride = document.querySelector(".section.pride");
-        const rect = pride.getBoundingClientRect();
-        const inView = rect.top <= window.innerHeight * 0.8 && rect.bottom >= 0;
-        document.body.classList.toggle("is-light", !inView);
-      });
-
       function slideUp() {
         const tl = gsap.timeline({
           scrollTrigger: {
