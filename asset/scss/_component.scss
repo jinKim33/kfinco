@@ -3567,7 +3567,9 @@ component
     inset: 0;
     background-color: $white;
     z-index: 1;
-    opacity: 0;
+    opacity: 1;
+    top: 0;
+    height: 0.6dvh;
   }
 }
 
@@ -3584,7 +3586,6 @@ component
   .bg-fixed {
     background: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
       url(../images/main/@img-main-motionbg.png) no-repeat center / cover;
-
     position: fixed;
     top: 0;
     left: 0;
