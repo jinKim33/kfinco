@@ -121,31 +121,33 @@ function initDropdown({
 }
 
 function searchToggle() {
-  // 현재 화면 너비 확인
+  const searchBtns = document.querySelectorAll(".btn-search-toggle");
+  const searchInputs = document.querySelectorAll(".search-wrap .input-area");
 
-  const searchBtn = document.querySelector("header .btn-search-toggle");
-  const searchInput = document.querySelector("header .search-wrap .input-area");
+  if (!searchBtns.length || !searchInputs.length) return; // 요소 없을 때 종료
 
-  if (!searchBtn || !searchInput) return; // 요소가 없을 때 오류 방지
+  searchBtns.forEach((searchBtn, index) => {
+    const searchInput = searchInputs[index] || searchInputs[0]; // 버튼-입력영역 1:1 대응 or 첫 번째 사용
 
-  searchBtn.addEventListener("click", function () {
-    if (window.innerWidth <= 767) {
-      window.location.href = "KP_6-1-0-0.html";
-      return;
-    } // 767px 이하일 경우 아무 동작 안 함
+    searchBtn.addEventListener("click", function () {
+      if (window.innerWidth <= 767) {
+        window.location.href = "KP_6-1-0-0.html";
+        return;
+      }
 
-    searchInput.classList.toggle("show");
+      searchInput.classList.toggle("show");
 
-    const expanded = searchInput.classList.contains("show");
-    searchBtn.setAttribute("aria-expanded", expanded);
-    searchBtn.style.display = "none";
+      const expanded = searchInput.classList.contains("show");
+      searchBtn.setAttribute("aria-expanded", expanded);
+      searchBtn.style.display = "none";
 
-    if (expanded) {
-      document.getElementById("site-search").focus();
-    }
+      if (expanded) {
+        const inputEl = document.getElementById("site-search");
+        if (inputEl) inputEl.focus();
+      }
+    });
   });
 }
-
 function headerMenu() {
   const depth1Items = document.querySelectorAll(".nav .menu");
 

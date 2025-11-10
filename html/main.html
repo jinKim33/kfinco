@@ -76,41 +76,43 @@
     <!-- // DEV) 25.11.10 상단 슬라이드 탑배너 -->
     <script src="../asset/js/header.js"></script>
     <main class="container">
-      <div id="mainKv" class="main-visual" data-wide="false">
-        <div class="main-visual-item">
-          <div class="item-inner">
-            <div class="item-bg">
-              <div class="bg-inner">
-                <video
-                  src="../asset/mv/Adobe Express - AdobeStock_1661708986.mp4"
-                  preload="auto"
-                  playsinline
-                  muted
-                  loop
-                  poster=""
-                  autoplay="auto"
-                  id="mainVideo"></video>
+      <div class="wrap-main">
+        <div id="mainKv" class="main-visual" data-wide="false">
+          <div class="main-visual-item">
+            <div class="item-inner">
+              <div class="item-bg">
+                <div class="bg-inner">
+                  <video
+                    src="../asset/mv/Adobe Express - AdobeStock_1661708986.mp4"
+                    preload="auto"
+                    playsinline
+                    muted
+                    loop
+                    poster=""
+                    autoplay="auto"
+                    id="mainVideo"></video>
+                </div>
               </div>
-            </div>
-            <div class="item-txt">
-              <div class="shell">
-                <p>대한민국 대표 건설금융 파트너</p>
-              </div>
-              <div class="shell">
-                <h2>K-FINCO 전문건설공제조합</h2>
-              </div>
-              <div class="shell">
-                <p class="desc">
-                  고객의 성공과 희망을 위해 <br class="br-mo" />건설금융의
-                  내일을 생각하고, <br />고객의 믿음을 바탕으로 상생의
-                  <br class="br-mo" />시너지를 만들어갑니다.
-                </p>
-              </div>
-              <div class="shell">
-                <div class="video-controls">
-                  <button id="playPauseBtn">
-                    <span class="blind">멈춤</span>
-                  </button>
+              <div class="item-txt">
+                <div class="shell">
+                  <p>대한민국 대표 건설금융 파트너</p>
+                </div>
+                <div class="shell">
+                  <h2>K-FINCO 전문건설공제조합</h2>
+                </div>
+                <div class="shell">
+                  <p class="desc">
+                    고객의 성공과 희망을 위해 <br class="br-mo" />건설금융의
+                    내일을 생각하고, <br />고객의 믿음을 바탕으로 상생의
+                    <br class="br-mo" />시너지를 만들어갑니다.
+                  </p>
+                </div>
+                <div class="shell">
+                  <div class="video-controls">
+                    <button id="playPauseBtn">
+                      <span class="blind">멈춤</span>
+                    </button>
+                  </div>
                 </div>
               </div>
             </div>
@@ -119,6 +121,7 @@
       </div>
       <!-- [dev] 25.11.06 인터랙션 보완 - 마크업 수정 -->
       <div class="section pin pride">
+        <div class="bg-fixed ta-mo"></div>
         <div class="section-main mobile-pin type01">
           <div class="section_inner">
             <div class="box-title">
@@ -289,6 +292,8 @@
             <!-- 카운트 끝-->
           </div>
         </div>
+      </div>
+      <div class="section pin">
         <div class="section-main our-service">
           <div class="gray-background"></div>
           <div class="section_inner">
@@ -1063,7 +1068,7 @@
           // PC (1025px 이상)
           "(min-width: 1025px)": function () {
             const sections = document.querySelectorAll(
-              ".section.pride .section-main"
+              ".section.pin .section-main"
             );
             createTrigger(sections, "bottom-=50% top");
           },
@@ -1071,7 +1076,7 @@
           // 모바일 & 태블릿 (1024px 이하)
           "(max-width: 1024px)": function () {
             const sections = document.querySelectorAll(
-              ".section.pride .section-main.mobile-pin"
+              ".section.pin .section-main.mobile-pin"
             );
             createTrigger(sections, "bottom-=20% top");
           },
@@ -1086,7 +1091,7 @@
               pin: true,
               pinSpacing: true,
               scrub: false,
-              // markers: true,
+              markers: false,
             });
           });
         }

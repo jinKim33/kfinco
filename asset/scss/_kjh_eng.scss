@@ -118,6 +118,30 @@
         width: 103rem;
         border-radius: 1.2rem;
         overflow: hidden;
+        &.playing::after {
+          display: none;
+        }
+        &::after {
+          content: "";
+          display: block;
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background: rgba(0, 0, 0, 0.5);
+        }
+        .play-btn {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translateY(-50%);
+          width: 5rem;
+          height: 6.5rem;
+          background: url("../images/eng/main/icon-play.svg") no-repeat center /
+            5rem auto;
+          z-index: 11;
+        }
         video {
           object-fit: cover;
           width: 100%;
