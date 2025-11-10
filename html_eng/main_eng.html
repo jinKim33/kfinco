@@ -407,7 +407,7 @@
           </div>
         </div>
       </div>
-      <div class="section-main">
+      <div class="section-main contact">
         <div class="section_inner">
           <div class="contact-us">
             <div class="box-title">
@@ -597,9 +597,7 @@
             toggleActions: "play none none none",
             markers: false,
           },
-          onUpdate: function () {
-            ScrollTrigger.refresh();
-          },
+          onComplete: () => ScrollTrigger.refresh(),
         });
 
         mainVisualTL
@@ -651,21 +649,37 @@
       }
 
       function onePage() {
-        const sections = document.querySelectorAll(
-          ".section.pride .section-main"
-        );
+        ScrollTrigger.matchMedia({
+          // PC (1025px 이상)
+          "(min-width: 1025px)": function () {
+            const sections = document.querySelectorAll(
+              ".section.pride .section-main"
+            );
+            createTrigger(sections, "bottom-=50% top");
+          },
 
-        sections.forEach((section) => {
-          ScrollTrigger.create({
-            trigger: section,
-            start: "top top",
-            end: "bottom top",
-            pin: true,
-            pinSpacing: true,
-            scrub: false,
-            // markers: true,
-          });
+          // 모바일 & 태블릿 (1024px 이하)
+          "(max-width: 1024px)": function () {
+            const sections = document.querySelectorAll(
+              ".section.pride .section-main.mobile-pin"
+            );
+            createTrigger(sections, "bottom-=20% top");
+          },
         });
+
+        function createTrigger(targets, endValue) {
+          targets.forEach((target) => {
+            ScrollTrigger.create({
+              trigger: target,
+              start: "top top",
+              end: endValue,
+              pin: true,
+              pinSpacing: true,
+              scrub: false,
+              // markers: true,
+            });
+          });
+        }
 
         ScrollTrigger.refresh();
       }
@@ -788,14 +802,18 @@
 
       slideUp();
 
-      document.addEventListener("DOMContentLoaded", function () {
-        const acceptBtn = document.querySelector("#accept");
-        const cookieBanner = document.querySelector(".cookie-banner");
+      const video = document.getElementById("mainVideo");
+      const btn = document.getElementById("playPauseBtn");
 
-        acceptBtn.addEventListener("click", function () {
-          cookieBanner.style.display = "none";
-        });
+      btn.addEventListener("click", () => {
+        if (video.paused) {
+          video.play();
+        } else {
+          video.pause();
+        }
+        btn.classList.toggle("play");
       });
+
       let creditSwiper;
       let countSwiper;
 
@@ -844,8 +862,34 @@
       }
 
       initSwipers();
+      // 초기 실행
+
+      // 화면 크기 변경 시 재실행
+
+      // window.addEventListener('load', function () {
+      //
+      //
+      //   slideUp();
+      //   onePage();
+      //
+      // });
 
       window.addEventListener("resize", initSwipers);
+
+      ScrollTrigger.addEventListener("refresh", () => {
+        if (creditSwiper && creditSwiper.autoplay)
+          creditSwiper.autoplay.start();
+        if (countSwiper && countSwiper.autoplay) countSwiper.autoplay.start();
+      });
+
+      document.addEventListener("DOMContentLoaded", function () {
+        const acceptBtn = document.querySelector("#accept");
+        const cookieBanner = document.querySelector(".cookie-banner");
+
+        acceptBtn.addEventListener("click", function () {
+          cookieBanner.style.display = "none";
+        });
+      });
     </script>
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
