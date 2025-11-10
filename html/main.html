@@ -8,34 +8,70 @@
     <script src="https://unpkg.com/@studio-freight/lenis@1.0.32/dist/lenis.min.js"></script>
   </head>
   <body class="main">
+    <!-- DEV) 25.11.10 상단 슬라이드 탑배너 -->
     <div id="topBanner" class="top-banner">
       <div class="top-banner-wrap">
-        <div>
-          <div>
-            <div class="top-bnr">
-              <a href="#">
-                <span class="title">채용공고</span>대한민국 No.1 건설금융
-                파트너와 함께할 도전적이고 혁신적인 인재를 기다립니다.
-              </a>
+        <div class="top-bnr">
+          <div class="swiper topBnrSwiper">
+            <div class="swiper-wrapper">
+              <!-- 슬라이드 1씩 추가 -->
+              <div class="swiper-slide">
+                <a href="#">
+                  <span class="top-bnr-img"
+                    ><img
+                      src="../asset/images/main/@img_top_banner.png"
+                      alt="채용공고 관련 이미지"
+                  /></span>
+                  <span class="title">채용공고</span>대한민국 No.1 건설금융
+                  파트너와 함께할 도전적이고 혁신적인 인재를 기다립니다.
+                </a>
+              </div>
+              <!-- //슬라이드 1씩 추가 -->
+
+              <div class="swiper-slide">
+                <a href="#">
+                  <span class="top-bnr-img"
+                    ><img
+                      src="../asset/images/main/@img_top_banner02.png"
+                      alt="제14대 운영위원 선거공고 관련 이미지"
+                  /></span>
+                  <span class="title">제14대 운영위원 선거공고 </span
+                  >전문건설공제조합 제81회 총회에서 실시되는 조합원 운영위원
+                  선거에 관한 사항을 공고합니다.
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="#">
+                  <span class="top-bnr-img"
+                    ><img
+                      src="../asset/images/main/@img_top_banner03.png"
+                      alt="제14대 운영위원 선거공고 관련 이미지"
+                  /></span>
+                  <span class="title">조합설문 </span>대K-FINCO 모바일 앱 사용
+                  후기를 들려주세요
+                </a>
+              </div>
             </div>
+            <div class="swiper-pagination"></div>
           </div>
+          <div class="today-check">
+            <input
+              type="checkbox"
+              id="todayClose"
+              name="todayClose"
+              value="todayClose" />
+            <label for="todayClose">오늘 그만 보기</label>
+          </div>
+          <a class="close-btn">
+            <button
+              type="button"
+              class="banner-close"
+              aria-label="상단 배너 닫기"></button>
+          </a>
         </div>
-        <div class="today-check">
-          <input
-            type="checkbox"
-            id="todayClose"
-            name="todayClose"
-            value="todayClose" />
-          <label for="todayClose">오늘 그만 보기</label>
-        </div>
-        <a class="close-btn">
-          <button
-            type="button"
-            class="banner-close"
-            aria-label="상단 배너 닫기"></button>
-        </a>
       </div>
     </div>
+    <!-- // DEV) 25.11.10 상단 슬라이드 탑배너 -->
     <script src="../asset/js/header.js"></script>
     <main class="container">
       <div id="mainKv" class="main-visual" data-wide="false">
@@ -1284,7 +1320,16 @@
       //   onePage();
       //
       // });
-
+      var topBnrSwiper = new Swiper(".topBnrSwiper", {
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+        },
+      });
       window.addEventListener("resize", initSwipers);
 
       ScrollTrigger.addEventListener("refresh", () => {
