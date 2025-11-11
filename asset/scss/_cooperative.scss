@@ -167,8 +167,9 @@
     .col3 {
       display: flex;
       justify-content: start;
+      gap: 2rem;
       > div {
-        width: 33.333%;
+        width: calc(33.333% - 1rem);
       }
     }
     .col2 {
@@ -177,7 +178,7 @@
       flex-wrap: wrap;
       gap: 2rem;
       > div {
-        width: calc(50% - 2rem);
+        width: calc(50% - 1rem);
       }
     }
     .ci-img-mo {
@@ -205,6 +206,7 @@
   }
   .page-sub-title02 .title {
     color: $white;
+    line-height: 1.31;
   }
   .page-sub-title + .page-sub-title02 {
     margin: 4rem 0 0 0;

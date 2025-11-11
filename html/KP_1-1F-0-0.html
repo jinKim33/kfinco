@@ -99,8 +99,8 @@
                   <div class="desc black">
                     K-FINCO 전문건설공제조합은 건설업에 필요한 각종 보증과
                     자금의 융자, 어음할인, 공제(보험), 신용평가 등의
-                    금융서비스를 제공하고,<br />건설기술인력 교육, 임대,
-                    투자사업을 수행하는 건설전문금융기관입니다.<br /><br />
+                    금융서비스를 제공하고,<br class="br-pc" />건설기술인력 교육,
+                    임대, 투자사업을 수행하는 건설전문금융기관입니다.<br /><br />
                     건설산업 환경 변화에 부응하여 신용거래 전면
                     실시,전자보증서비스 도입, 인터넷 융자서비스, 공제(보험)사업
                     개시 등 조합원을 위한 서비스 확대에 힘써오고 있습니다.
@@ -533,11 +533,21 @@
                     <li class="item-history">
                       <span class="date">2024. 05</span>
                       <div class="info-txt">출자금 6조원 돌파</div>
+                      <div class="wrap-history-img">
+                        <img
+                          src="../asset/images/sub/@img_6trillionwon.JPG"
+                          alt="" />
+                      </div>
                     </li>
                     <li class="item-history">
                       <span class="date">2024.03</span>
                       <div class="info-txt">
                         新CI 'K-FINCO 전문건설공제조합' 선포
+                      </div>
+                      <div class="wrap-history-img">
+                        <img
+                          src="../asset/images/sub/@img_history.jpg"
+                          alt="" />
                       </div>
                     </li>
                     <li class="item-history">
@@ -553,6 +563,11 @@
                     <li class="item-history">
                       <span class="date">2022. 11</span>
                       <div class="info-txt">제15대 이은재 이사장 취임</div>
+                      <div class="wrap-history-img">
+                        <img
+                          src="../asset/images/sub/@img_ceo_inauguration.jpg"
+                          alt="" />
+                      </div>
                     </li>
                     <li class="item-history">
                       <span class="date">2021. 08</span>
@@ -645,18 +660,35 @@
                       <div class="info-txt">
                         전문건설회관 준공(지하 6층, 지상 30층)
                       </div>
+                      <div class="wrap-history-img">
+                        <img
+                          src="../asset/images/sub/@img_completion.jpg"
+                          alt="전문건설회관 준공 이미지" />
+                      </div>
                     </li>
                     <li class="item-history">
                       <span class="date">1997. 03</span>
                       <div class="info-txt">
                         기술교육원 개원<br />신용평가제도 시행
                       </div>
+                      <div class="wrap-history-img">
+                        <img
+                          src="../asset/images/sub/@img_TechnicalTrainingCenter.jpg"
+                          alt="기술교육원 개원 신용평가제도 시행 이미지" />
+                      </div>
                     </li>
                     <li class="item-history">
                       <span class="date">1988. 03</span>
-                      <div class="info-txt">
-                        전문건설공제조합법 공포 (법률 제3935호)
+                      <div class="info-txt">전문건설공제조합 창립</div>
+                      <div class="wrap-history-img">
+                        <img
+                          src="../asset/images/sub/@img_founded.JPG"
+                          alt="전문건설공제조합 창립 이미지" />
                       </div>
+                    </li>
+                    <li class="item-history">
+                      <span class="date">1987. 10</span>
+                      <div class="info-txt">전문건설공제조합법 공포</div>
                     </li>
                   </ul>
                 </div>
@@ -840,97 +872,6 @@
         historyScrollMo();
 
         gsap.registerPlugin(ScrollTrigger);
-        // const tl02 = gsap.timeline({
-        //   scrollTrigger: {
-        //     trigger: ".purpose",
-        //     start: "60% top",
-        //     toggleActions: "play none none none",
-        //   },
-        // });
-        // tl02
-        //   .from(".purpose .box-title", { y: -200, duration: 0.5, opacity: 0 })
-        //   .from(".purpose .coop-service", {
-        //     y: -50,
-        //     duration: 0.7,
-        //     opacity: 0,
-        //   });
-
-        // // notice 섹션
-        // const tl03 = gsap.timeline({
-        //   scrollTrigger: {
-        //     trigger: ".bg-gray",
-        //     start: "30% top",
-        //     toggleActions: "play none none none",
-        //   },
-        // });
-        // tl03
-        //   .from(".bg-gray .page-sub-title", {
-        //     y: -200,
-        //     duration: 0.5,
-        //     opacity: 0,
-        //   })
-        //   .from(".bg-gray .coop-vision", {
-        //     y: -50,
-        //     duration: 0.7,
-        //     opacity: 0,
-        //     delay: 0.5,
-        //   });
-
-        // const tl04 = gsap.timeline({
-        //   scrollTrigger: {
-        //     trigger: ".coop-goal",
-        //     start: "bottom top",
-        //     toggleActions: "play none none none",
-        //   },
-        // });
-        // tl04
-        //   .from(".coop-goal .page-sub-title02", {
-        //     y: -200,
-        //     duration: 0.5,
-        //     opacity: 0,
-        //   })
-        //   .from(".coop-goal ul", {
-        //     y: -50,
-        //     duration: 0.7,
-        //     opacity: 0,
-        //   });
-        // const tl05 = gsap.timeline({
-        //   scrollTrigger: {
-        //     trigger: ".coop-task",
-        //     start: "bottom top",
-        //     toggleActions: "play none none none",
-        //   },
-        // });
-        // tl05
-        //   .from(".coop-task .page-sub-title02", {
-        //     y: -200,
-        //     duration: 0.5,
-        //     opacity: 0,
-        //   })
-        //   .from(".coop-task ul", {
-        //     y: -50,
-        //     duration: 0.7,
-        //     opacity: 0,
-        //   });
-        // const tl06 = gsap.timeline({
-        //   scrollTrigger: {
-        //     trigger: ".coop-innovation",
-        //     start: "bottom top",
-        //     toggleActions: "play none none none",
-        //     markers: true,
-        //   },
-        // });
-        // tl06
-        //   .from(".coop-innovation .page-sub-title02", {
-        //     y: -200,
-        //     duration: 0.5,
-        //     opacity: 0,
-        //   })
-        //   .from(".coop-innovation .innovation-chart", {
-        //     y: -50,
-        //     duration: 0.7,
-        //     opacity: 0,
-        //   });
 
         ScrollTrigger.matchMedia({
           // PC (1025px 이상)

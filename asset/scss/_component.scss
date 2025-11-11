@@ -4371,6 +4371,7 @@ select {
       display: none;
     }
     .lang-switch-drop-down {
+      position: relative;
       .btn-lang {
         display: inline-flex;
         gap: 0.5rem;
@@ -4403,7 +4404,7 @@ select {
         position: absolute;
         min-width: 9.3rem;
         background: $white;
-        left: 7px;
+        left: 0;
         top: 38px;
         background: $white;
         padding: 0.8rem 1.6rem;
@@ -4417,8 +4418,10 @@ select {
           > a {
             text-align: center;
             padding: 0.5rem;
-
             width: 100%;
+            &:hover {
+              color: $primary;
+            }
           }
           &:first-child {
             padding-top: 0;

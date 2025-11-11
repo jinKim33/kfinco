@@ -278,7 +278,7 @@
         </div>
 
         <div class="section-sub">
-          <div class="section-inner">
+          <div class="section-inner pb-0">
             <!-- 연혁 -->
             <div class="sc-history pc-only">
               <div class="column-left">
@@ -328,7 +328,7 @@
                     <li
                       class="item-history"
                       data-year="2024"
-                      data-img="../asset/images/sub/@img_service.jpg">
+                      data-img="../asset/images/sub/@img_6trillionwon.JPG">
                       <span class="date">2024. 05</span
                       ><span class="text"
                         >Exceeded KRW 0.6 trillion in capital
@@ -340,7 +340,7 @@
                     <li
                       class="item-history"
                       data-year="2024"
-                      data-img="../asset/images/sub/@img_history.png">
+                      data-img="../asset/images/sub/@img_history.jpg">
                       <span class="date">2024. 03</span
                       ><span class="text">Unveiled a new CI “K-FINCO”</span
                       ><i class="ico-gallery"
@@ -359,10 +359,16 @@
                         >Membership reached 60,000 companies</span
                       >
                     </li>
-                    <li class="item-history" data-year="2022" data-img="">
+                    <li
+                      class="item-history"
+                      data-year="2022"
+                      data-img="../asset/images/sub/@img_ceo_inauguration.jpg">
                       <span class="date">2022. 11</span
                       ><span class="text"
                         >Appointed Lee Eun-jae as the 15th CEO</span
+                      >
+                      <i class="ico-gallery"
+                        ><span class="blind">picture icon</span></i
                       >
                     </li>
                     <li class="item-history" data-year="2019" data-img="">
@@ -379,7 +385,7 @@
                       </span>
                     </li>
                     <li class="item-history" data-year="2019" data-img="">
-                      <span class="date">2018.03</span
+                      <span class="date">2018. 03</span
                       ><span class="text"
                         >Celebrated the 30th Anniversary and released the
                         30-year chronicle*
@@ -451,25 +457,42 @@
                         Innovation Awards
                       </span>
                     </li>
-                    <li class="item-history" data-year="1998" data-img="">
+                    <li
+                      class="item-history"
+                      data-year="1998"
+                      data-img="../asset/images/sub/@img_completion.jpg">
                       <span class="date">1998. 10</span
                       ><span class="text"
                         >Completed the Specialty Contractor Center (6 basement
                         floors, 30 above-ground floors)
                       </span>
+                      <i class="ico-gallery"
+                        ><span class="blind">picture icon</span></i
+                      >
                     </li>
-                    <li class="item-history" data-year="2002" data-img="">
-                      <span class="date">1997.03</span
+                    <li
+                      class="item-history"
+                      data-year="2002"
+                      data-img="../asset/images/sub/@img_TechnicalTrainingCenter.jpg">
+                      <span class="date">1997. 03</span
                       ><span class="text"
                         >Opened the Institute of Construction Technology
                         Education
                         <br />
-                        Launched the credit rating service
-                      </span>
+                        Launched the credit rating service </span
+                      ><i class="ico-gallery"
+                        ><span class="blind">picture icon</span></i
+                      >
                     </li>
-                    <li class="item-history" data-year="1988" data-img="">
+                    <li
+                      class="item-history"
+                      data-year="1988"
+                      data-img="./asset/images/sub/@img_founded.JPG">
                       <span class="date">1988. 03</span
-                      ><span class="text">Founded K-FINCO* </span>
+                      ><span class="text">Founded K-FINCO* </span
+                      ><i class="ico-gallery"
+                        ><span class="blind">사진 아이콘</span></i
+                      >
                     </li>
                   </ul>
                 </div>
@@ -750,107 +773,441 @@ playing an integral role in establishing its identity and creating a unified bra
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
     <script>
-      gsap.registerPlugin(ScrollTrigger);
-      const tl02 = gsap.timeline({
-        scrollTrigger: {
-          trigger: ".purpose",
-          start: "top -10%",
-          toggleActions: "play none none none",
-        },
-      });
-      tl02
-        .from(".purpose .box-title", { y: -200, duration: 0.5, opacity: 0 })
-        .from(".purpose .coop-service", { y: -50, duration: 0.7, opacity: 0 });
+      document.addEventListener("DOMContentLoaded", function () {
+        historyScroll();
+        historyScrollMo();
 
-      // notice 섹션
-      const tl03 = gsap.timeline({
-        scrollTrigger: {
-          trigger: ".bg-gray",
-          start: "top 0%",
-          toggleActions: "play none none none",
-        },
+        gsap.registerPlugin(ScrollTrigger);
+        // const tl02 = gsap.timeline({
+        //   scrollTrigger: {
+        //     trigger: ".purpose",
+        //     start: "60% top",
+        //     toggleActions: "play none none none",
+        //   },
+        // });
+        // tl02
+        //   .from(".purpose .box-title", { y: -200, duration: 0.5, opacity: 0 })
+        //   .from(".purpose .coop-service", {
+        //     y: -50,
+        //     duration: 0.7,
+        //     opacity: 0,
+        //   });
+
+        // // notice 섹션
+        // const tl03 = gsap.timeline({
+        //   scrollTrigger: {
+        //     trigger: ".bg-gray",
+        //     start: "30% top",
+        //     toggleActions: "play none none none",
+        //   },
+        // });
+        // tl03
+        //   .from(".bg-gray .page-sub-title", {
+        //     y: -200,
+        //     duration: 0.5,
+        //     opacity: 0,
+        //   })
+        //   .from(".bg-gray .coop-vision", {
+        //     y: -50,
+        //     duration: 0.7,
+        //     opacity: 0,
+        //     delay: 0.5,
+        //   });
+
+        // const tl04 = gsap.timeline({
+        //   scrollTrigger: {
+        //     trigger: ".coop-goal",
+        //     start: "bottom top",
+        //     toggleActions: "play none none none",
+        //   },
+        // });
+        // tl04
+        //   .from(".coop-goal .page-sub-title02", {
+        //     y: -200,
+        //     duration: 0.5,
+        //     opacity: 0,
+        //   })
+        //   .from(".coop-goal ul", {
+        //     y: -50,
+        //     duration: 0.7,
+        //     opacity: 0,
+        //   });
+        // const tl05 = gsap.timeline({
+        //   scrollTrigger: {
+        //     trigger: ".coop-task",
+        //     start: "bottom top",
+        //     toggleActions: "play none none none",
+        //   },
+        // });
+        // tl05
+        //   .from(".coop-task .page-sub-title02", {
+        //     y: -200,
+        //     duration: 0.5,
+        //     opacity: 0,
+        //   })
+        //   .from(".coop-task ul", {
+        //     y: -50,
+        //     duration: 0.7,
+        //     opacity: 0,
+        //   });
+        // const tl06 = gsap.timeline({
+        //   scrollTrigger: {
+        //     trigger: ".coop-innovation",
+        //     start: "bottom top",
+        //     toggleActions: "play none none none",
+        //     markers: true,
+        //   },
+        // });
+        // tl06
+        //   .from(".coop-innovation .page-sub-title02", {
+        //     y: -200,
+        //     duration: 0.5,
+        //     opacity: 0,
+        //   })
+        //   .from(".coop-innovation .innovation-chart", {
+        //     y: -50,
+        //     duration: 0.7,
+        //     opacity: 0,
+        //   });
+
+        ScrollTrigger.matchMedia({
+          // PC (1025px 이상)
+          "(min-width: 1025px)": function () {
+            const tl02 = gsap.timeline({
+              scrollTrigger: {
+                trigger: ".purpose",
+                start: "60% top",
+                toggleActions: "play none none none",
+                // markers: true,
+              },
+            });
+            tl02
+              .from(".purpose .box-title", {
+                y: -200,
+                duration: 0.5,
+                opacity: 0,
+              })
+              .from(".purpose .coop-service", {
+                y: -50,
+                duration: 0.7,
+                opacity: 0,
+              });
+
+            const tl03 = gsap.timeline({
+              scrollTrigger: {
+                trigger: ".bg-gray",
+                start: "30% top",
+                toggleActions: "play none none none",
+              },
+            });
+            tl03
+              .from(".bg-gray .page-sub-title", {
+                y: -200,
+                duration: 0.5,
+                opacity: 0,
+              })
+              .from(".bg-gray .coop-vision", {
+                y: -50,
+                duration: 0.7,
+                opacity: 0,
+              });
+
+            const tl04 = gsap.timeline({
+              scrollTrigger: {
+                trigger: ".coop-goal",
+                start: "bottom top",
+                toggleActions: "play none none none",
+              },
+            });
+            tl04
+              .from(".coop-goal .page-sub-title02", {
+                y: -200,
+                duration: 0.5,
+                opacity: 0,
+              })
+              .from(".coop-goal ul", { y: -50, duration: 0.7, opacity: 0 });
+
+            const tl05 = gsap.timeline({
+              scrollTrigger: {
+                trigger: ".coop-task",
+                start: "bottom top",
+                toggleActions: "play none none none",
+              },
+            });
+            tl05
+              .from(".coop-task .page-sub-title02", {
+                y: -200,
+                duration: 0.5,
+                opacity: 0,
+              })
+              .from(".coop-task ul", { y: -50, duration: 0.7, opacity: 0 });
+
+            const tl06 = gsap.timeline({
+              scrollTrigger: {
+                trigger: ".coop-innovation",
+                start: "bottom top",
+                toggleActions: "play none none none",
+              },
+            });
+            tl06
+              .from(".coop-innovation .page-sub-title02", {
+                y: -200,
+                duration: 0.5,
+                opacity: 0,
+              })
+              .from(".coop-innovation .innovation-chart", {
+                y: -50,
+                duration: 0.7,
+                opacity: 0,
+              });
+          },
+
+          // 모바일 & 태블릿 (1024px 이하)
+          "(max-width: 1024px)": function () {
+            const tl02 = gsap.timeline({
+              scrollTrigger: {
+                trigger: ".purpose",
+                start: "top 80%", // 시점 더 빠르게
+                toggleActions: "play none none none",
+              },
+            });
+            tl02
+              .from(".purpose .box-title", {
+                y: -100,
+                duration: 0.3, // 지속시간 단축
+                opacity: 0,
+              })
+              .from(".purpose .coop-service", {
+                y: -30,
+                duration: 0.4,
+                opacity: 0,
+              });
+
+            const tl03 = gsap.timeline({
+              scrollTrigger: {
+                trigger: ".bg-gray",
+                start: "top 75%",
+                toggleActions: "play none none none",
+              },
+            });
+            tl03
+              .from(".bg-gray .page-sub-title", {
+                y: -100,
+                duration: 0.3,
+                opacity: 0,
+              })
+              .from(".bg-gray .coop-vision", {
+                y: -30,
+                duration: 0.4,
+                opacity: 0,
+              });
+
+            const tl04 = gsap.timeline({
+              scrollTrigger: {
+                trigger: ".coop-goal",
+                start: "top 75%",
+                toggleActions: "play none none none",
+              },
+            });
+            tl04
+              .from(".coop-goal .page-sub-title02", {
+                y: -100,
+                duration: 0.3,
+                opacity: 0,
+              })
+              .from(
+                ".coop-goal ul",
+                { y: -30, duration: 0.4, opacity: 0 },
+                ">+0.2"
+              );
+
+            const tl05 = gsap.timeline({
+              scrollTrigger: {
+                trigger: ".coop-task",
+                start: "top 75%",
+                toggleActions: "play none none none",
+              },
+            });
+            tl05
+              .from(".coop-task .page-sub-title02", {
+                y: -100,
+                duration: 0.3,
+                opacity: 0,
+              })
+              .from(
+                ".coop-task ul",
+                { y: -30, duration: 0.4, opacity: 0 },
+                ">+0.2"
+              );
+
+            const tl06 = gsap.timeline({
+              scrollTrigger: {
+                trigger: ".coop-innovation",
+                start: "top 75%",
+                toggleActions: "play none none none",
+              },
+            });
+            tl06
+              .from(".coop-innovation .page-sub-title02", {
+                y: -100,
+                duration: 0.3,
+                opacity: 0,
+              })
+              .from(
+                ".coop-innovation .innovation-chart",
+                { y: -30, duration: 0.4, opacity: 0 },
+                ">+0.2"
+              );
+          },
+        });
       });
-      tl03
-        .from(".bg-gray .page-sub-title", {
-          y: -200,
-          duration: 0.5,
-          opacity: 0,
-        })
-        .from(".bg-gray .coop-vision", {
-          y: -50,
-          duration: 0.7,
-          opacity: 0,
+
+      // 연혁
+      function historyScroll() {
+        const years = document.querySelectorAll(".pc-only .list-year .year");
+        const items = document.querySelectorAll(
+          ".pc-only .list-history .item-history"
+        );
+        const anchorImages = document.querySelectorAll(
+          ".pc-only .box-anchor-img img"
+        );
+
+        // range 데이터 파싱
+        const parseRange = (range) => {
+          const [start, end] = range.split("-").map(Number);
+          return { start, end };
+        };
+        const yearRanges = Array.from(years).map((y) => ({
+          el: y,
+          ...parseRange(y.dataset.range),
+        }));
+
+        let lastImgSrc = ""; // 이전 이미지 src
+        let lastActiveImgIndex = 0;
+        // 디버깅: 현재 뷰포트에서 anchor-area 최상단 기준 마킹
+        // const debugLine = document.createElement("div");
+        // debugLine.style.position = "fixed";
+        // const anchorRect = anchorArea.getBoundingClientRect();
+        // debugLine.style.top = `${anchorRect.top}px`;
+        // debugLine.style.left = "0";
+        // debugLine.style.width = "100%";
+        // debugLine.style.height = "0";
+        // debugLine.style.borderTop = "2px dashed blue";
+        // debugLine.style.zIndex = "9999";
+        // document.body.appendChild(debugLine);
+
+        // 호버 시 이미지 나타나게
+        items.forEach((item) => {
+          item.addEventListener("mouseenter", () => {
+            const imgSrc = item.dataset.img;
+            if (!imgSrc) return;
+
+            const currentImg = anchorImages[lastActiveImgIndex];
+            const nextImgIndex = (lastActiveImgIndex + 1) % anchorImages.length;
+            const nextImg = anchorImages[nextImgIndex];
+
+            currentImg.classList.remove("active");
+            nextImg.src = imgSrc;
+            nextImg.classList.add("active");
+
+            lastActiveImgIndex = nextImgIndex;
+          });
+
+          item.addEventListener("mouseleave", () => {
+            anchorImages.forEach((img) => {
+              img.classList.remove("active");
+              img.src = "";
+            });
+          });
         });
 
-      const tl04 = gsap.timeline({
-        scrollTrigger: {
-          trigger: ".coop-goal",
-          start: "top 0%",
-          toggleActions: "play none none none",
-        },
-      });
-      tl04
-        .from(".coop-goal .page-sub-title02", {
-          y: -200,
-          duration: 0.5,
-          opacity: 0,
-        })
-        .from(".coop-goal ul", {
-          y: -50,
-          duration: 0.7,
-          opacity: 0,
-        });
-      const tl05 = gsap.timeline({
-        scrollTrigger: {
-          trigger: ".coop-goal",
-          start: "top 0%",
-          toggleActions: "play none none none",
-        },
-      });
-      tl05
-        .from(".coop-task .page-sub-title02", {
-          y: -200,
-          duration: 0.5,
-          opacity: 0,
-        })
-        .from(".coop-task ul", {
-          y: -50,
-          duration: 0.7,
-          opacity: 0,
-        });
-      const tl06 = gsap.timeline({
-        scrollTrigger: {
-          trigger: ".coop-innovation",
-          start: "top 0%",
-          toggleActions: "play none none none",
-        },
-      });
-      tl06
-        .from(".coop-innovation .page-sub-title02", {
-          y: -200,
-          duration: 0.5,
-          opacity: 0,
-        })
-        .from(".coop-innovation .innovation-chart", {
-          y: -50,
-          duration: 0.7,
-          opacity: 0,
-        });
+        window.addEventListener("scroll", () => {
+          const anchorTop = window.innerHeight * 0.35; // 뷰포트 중앙 기준으로 계산...
 
-      // const tl05 = gsap.timeline({
-      //   scrollTrigger: {
-      //     trigger: '. coop-innovation',
-      //     start: 'top 0%',
-      //     toggleActions: 'play none none none',
-      //   },
-      // });
-      // tl05
-      //   .from('.coop-innovation', { y: -200, duration: 0.5, opacity: 0 })
-      //   .from('.coop-innovation', {
-      //     y: -50,
-      //     duration: 0.7,
-      //     opacity: 0,
-      //   });
+          let closestItem = null;
+          let minDistance = Infinity;
+
+          items.forEach((item) => {
+            const rect = item.getBoundingClientRect();
+            const itemCenter = rect.top + rect.height / 2;
+            const distance = Math.abs(itemCenter - anchorTop);
+
+            // 디버깅: 현재 active 되는 item 마킹
+            // item.style.border = distance < rect.height / 2 ? '2px solid red' : 'none';
+
+            if (distance < minDistance) {
+              minDistance = distance;
+              closestItem = item;
+            }
+          });
+
+          if (closestItem) {
+            const year = parseInt(closestItem.dataset.year);
+            const targetRange = yearRanges.find(
+              (r) => year >= r.start && year <= r.end
+            );
+            if (targetRange) {
+              years.forEach((y) => y.classList.remove("active"));
+              targetRange.el.classList.add("active");
+            }
+          }
+
+          // active 시 이미지 매칭
+          // const imgSrc = closestItem.dataset.img;
+
+          // // 이전과 동일한 src면 처리하지 않음
+          // if (imgSrc === lastImgSrc) return;
+          // lastImgSrc = imgSrc;
+
+          // const currentImg = anchorImages[lastActiveImgIndex];
+          // const nextImgIndex = (lastActiveImgIndex + 1) % anchorImages.length;
+          // const nextImg = anchorImages[nextImgIndex];
+
+          // if (imgSrc) {
+          //   // fade-out 후 fade-in
+          //   currentImg.classList.remove('active');
+          //   setTimeout(() => {
+          //     nextImg.src = imgSrc;
+          //     nextImg.classList.add('active');
+          //     lastActiveImgIndex = nextImgIndex;
+          //   }, 30);
+          // } else {
+          //   // data-img 없으면 현재 이미지만 fade-out
+          //   currentImg.classList.remove('active');
+          // }
+        });
+      }
+
+      function historyScrollMo() {
+        const tabs = document.querySelectorAll(".list-tab-history a");
+        const sections = document.querySelectorAll(
+          ".wrap-history-content > div"
+        );
+        let sectionTops = [];
+        const headerOffset = 0;
+        function updateSectionTops() {
+          sectionTops = [];
+          sections.forEach((sec) => {
+            sectionTops.push(
+              sec.getBoundingClientRect().top + window.scrollY - headerOffset
+            );
+          });
+        }
+
+        updateSectionTops();
+        window.addEventListener("resize", updateSectionTops);
+
+        window.addEventListener("scroll", function () {
+          const scrollPos = window.scrollY + headerOffset + 10;
+          for (let i = sections.length - 1; i >= 0; i--) {
+            if (scrollPos >= sectionTops[i]) {
+              tabs.forEach((tab) => tab.classList.remove("active"));
+              tabs[i].classList.add("active");
+              break;
+            }
+          }
+        });
+      }
     </script>
   </body>
 </html>

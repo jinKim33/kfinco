@@ -847,11 +847,39 @@ document.querySelectorAll(".calendar").forEach((box) => {
 
 /* 언어선택 */
 document.addEventListener("DOMContentLoaded", function () {
-  const langBtn = document.querySelector(".btn-lang");
-  const langList = document.querySelector(".lang-list");
-  langBtn.addEventListener("click", () => {
-    langList.style.display =
-      langList.style.display === "block" ? "none" : "block";
+  // 모든 lang-switch-drop-down을 반복 처리
+  const langDropdowns = document.querySelectorAll(".lang-switch-drop-down");
+
+  langDropdowns.forEach((dropdown) => {
+    const langBtn = dropdown.querySelector(".btn-lang");
+    const langList = dropdown.querySelector(".lang-list");
+    const langItems = dropdown.querySelectorAll(".lang-item a");
+
+    // 버튼 클릭 시 목록 토글
+    langBtn.addEventListener("click", () => {
+      const isOpen = langList.style.display === "block";
+      langList.style.display = isOpen ? "none" : "block";
+      langBtn.setAttribute("aria-expanded", !isOpen);
+    });
+
+    // 목록 항목 클릭 시 버튼 텍스트 변경 + 닫기
+    langItems.forEach((item) => {
+      item.addEventListener("click", (e) => {
+        e.preventDefault();
+        const selectedLang = item.textContent.trim();
+        langBtn.textContent = selectedLang;
+        langList.style.display = "none";
+        langBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // 외부 클릭 시 닫기
+    document.addEventListener("click", (e) => {
+      if (!dropdown.contains(e.target)) {
+        langList.style.display = "none";
+        langBtn.setAttribute("aria-expanded", "false");
+      }
+    });
   });
 });
 
