@@ -1042,31 +1042,49 @@ function setQuickLinkActive(selector) {
 
   const links = container.querySelectorAll(".quick-link");
 
-  // 1️ 페이지 로드 시 — localStorage에 저장된 href와 일치하는 링크에 active 추가
-  const savedHref = localStorage.getItem("activeQuickLink");
-  if (savedHref) {
-    links.forEach((link) => {
-      if (link.getAttribute("href") === savedHref) {
-        link.classList.add("active");
-      }
-    });
-  }
-
-  // 2️ 클릭 시 — 저장 및 active 처리
+  // 클릭 시 active 처리만
   links.forEach((link) => {
     link.addEventListener("click", function () {
-      // 형제 링크들 active 제거
+      // 같은 ul 내의 다른 링크에서 active 제거
       const siblings = this.closest("ul").querySelectorAll(".quick-link");
       siblings.forEach((el) => el.classList.remove("active"));
 
-      // 클릭한 항목 active 추가
+      // 클릭한 항목에 active 추가
       this.classList.add("active");
-
-      // 클릭한 링크의 href 저장
-      const href = this.getAttribute("href");
-      if (href && href !== "javascript:void(0);") {
-        localStorage.setItem("activeQuickLink", href);
-      }
     });
   });
 }
+// function setQuickLinkActive(selector) {
+//   const container = document.querySelector(selector);
+//   if (!container) return;
+
+//   const links = container.querySelectorAll(".quick-link");
+
+//   // 1️ 페이지 로드 시 — localStorage에 저장된 href와 일치하는 링크에 active 추가
+//   const savedHref = localStorage.getItem("activeQuickLink");
+//   if (savedHref) {
+//     links.forEach((link) => {
+//       if (link.getAttribute("href") === savedHref) {
+//         link.classList.add("active");
+//       }
+//     });
+//   }
+
+//   // 2️ 클릭 시 — 저장 및 active 처리
+//   links.forEach((link) => {
+//     link.addEventListener("click", function () {
+//       // 형제 링크들 active 제거
+//       const siblings = this.closest("ul").querySelectorAll(".quick-link");
+//       siblings.forEach((el) => el.classList.remove("active"));
+
+//       // 클릭한 항목 active 추가
+//       this.classList.add("active");
+
+//       // 클릭한 링크의 href 저장
+//       const href = this.getAttribute("href");
+//       if (href && href !== "javascript:void(0);") {
+//         localStorage.setItem("activeQuickLink", href);
+//       }
+//     });
+//   });
+// }

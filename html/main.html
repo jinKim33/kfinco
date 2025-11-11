@@ -1344,6 +1344,52 @@
           creditSwiper.autoplay.start();
         if (countSwiper && countSwiper.autoplay) countSwiper.autoplay.start();
       });
+
+      /*동영상 비쥬얼 영역 높이 자동계산 */
+      function setMainVisualHeight() {
+        const topBanner = document.querySelector(".top-banner");
+        const header = document.querySelector(".header");
+        const quickMenu = document.querySelector(".quick-menu");
+        const mainVisual = document.querySelector(".main-visual");
+
+        if (!mainVisual) return;
+
+        const topBannerH =
+          topBanner && getComputedStyle(topBanner).display !== "none"
+            ? topBanner.offsetHeight
+            : 0;
+
+        const headerH = header ? header.offsetHeight : 0;
+        let quickMenuH = 0;
+
+        // 1024px 미만일 때만 quick-menu 높이 포함
+        if (window.innerWidth < 1024 && quickMenu) {
+          quickMenuH = quickMenu.offsetHeight;
+        }
+
+        const totalHeight = topBannerH + headerH + quickMenuH;
+        const mainVisualH = window.innerHeight - totalHeight;
+
+        mainVisual.style.height = `${mainVisualH}px`;
+      }
+
+      window.addEventListener("load", () => {
+        setMainVisualHeight();
+
+        // 혹시 로딩 후 배너가 늦게 보이는 경우를 대비
+        setTimeout(setMainVisualHeight, 300);
+
+        // .top-banner 안의 닫기 버튼 이벤트 처리
+        const closeBtn = document.querySelector(".top-banner .close-btn");
+        if (closeBtn) {
+          closeBtn.addEventListener("click", () => {
+            // 배너 닫힌 후 약간의 지연 뒤 높이 재계산
+            setTimeout(setMainVisualHeight, 300);
+          });
+        }
+      });
+
+      window.addEventListener("resize", setMainVisualHeight);
     </script>
   </body>
 </html>

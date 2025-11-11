@@ -51,10 +51,13 @@
     .wrap-list-title {
       margin-left: 4rem;
       .title {
-        display: block;
-        white-space: nowrap; /* 한 줄로 유지 */
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        white-space: normal;
         overflow: hidden; /* 넘치는 텍스트 숨기기 */
         text-overflow: ellipsis;
+        word-break: break-word;
         @include sub-title02(600);
       }
       .sub-txt {

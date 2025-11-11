@@ -3561,7 +3561,7 @@ component
 
 .wrap-main {
   background-color: $white;
-  height: calc(100dvh - 14rem);
+  // height: 100dvh;
   &::before {
     content: "";
     position: fixed;
