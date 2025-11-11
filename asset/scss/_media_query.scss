@@ -457,8 +457,9 @@
               }
             }
             .banner-title {
-              margin-top: 1rem;
+              margin-top: 0;
               @include mo-24px(700);
+              min-height: 5.7rem;
             }
             .banner-text {
               margin-top: 1.2rem;
@@ -475,7 +476,8 @@
         }
         .swiper-indicator {
           background-color: rgba(0, 0, 0, 1);
-          left: 2.4rem;
+          left: auto;
+          right: 2.4rem;
           bottom: 1.5rem;
           transform: none;
           .btn-pause {

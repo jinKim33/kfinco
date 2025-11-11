@@ -525,6 +525,11 @@ main
         .banner-title {
           margin-top: 1.2rem;
           @include page-main-title(700);
+          display: -webkit-box;
+          -webkit-line-clamp: 2;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+          text-overflow: ellipsis;
         }
         .banner-sub-txt {
           @include sub-title02(600);

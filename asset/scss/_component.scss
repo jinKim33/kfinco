@@ -2192,6 +2192,25 @@ component
   right: 0;
   z-index: 1000;
   &.dimmed {
+    &.wide {
+      .popup-container {
+        &.xl,
+        &.xxl {
+          width: 100%;
+          height: 100%;
+          .popup-body {
+            max-height: 100%;
+            margin: 0 2rem 0 4rem;
+          }
+        }
+        .popup_footer {
+          padding: 1rem;
+        }
+      }
+    }
+  }
+
+  &.dimmed {
     .popup-container {
       &.xl,
       &.xxl {
@@ -3561,7 +3580,7 @@ component
 
 .wrap-main {
   background-color: $white;
-  // height: 100dvh;
+  // height: calc(100dvh 3rem);
   &::before {
     content: "";
     position: fixed;
@@ -5286,6 +5305,7 @@ select {
   .popup-box {
     width: 100%;
     height: 100dvh;
+
     &.dimmed {
       .popup-container {
         &.xl,
