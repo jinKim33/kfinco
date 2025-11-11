@@ -5307,6 +5307,15 @@ select {
     height: 100dvh;
 
     &.dimmed {
+      &.wide {
+        .popup-container {
+          &.xl {
+            .popup-body {
+              margin: 0;
+            }
+          }
+        }
+      }
       .popup-container {
         &.xl,
         &.xxl {
