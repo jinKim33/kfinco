@@ -430,7 +430,7 @@
 }
 
 #mainKv[data-wide="false"] {
-  margin: 0 auto 3rem;
+  margin: 0 auto;
   transition: all 0.5s ease;
 }
 
@@ -1196,8 +1196,11 @@
   //     }
   //   }
   // }
+  .wrap-main {
+    padding-bottom: 2rem;
+  }
   #mainKv[data-wide="false"] {
-    margin: 0 auto 2rem;
+    // margin: 0 auto 2rem;
   }
   .e-cnt-card {
     .list-cnt-card {
@@ -1264,5 +1267,61 @@
         }
       }
     }
+  }
+}
+
+.jw-popup {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  z-index: 100;
+  .popup-container {
+    position: relative;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 2rem;
+    width: calc(100% - 2rem);
+    max-width: 32rem;
+  }
+  .dim {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+  .popup-title {
+    .tit {
+      font-size: 2.4rem;
+      font-weight: 700;
+    }
+  }
+  .popup-body {
+    padding: 10rem 0;
+    .cnt {
+      font-size: 1.8rem;
+      font-weight: 500;
+    }
+  }
+  .btn-close {
+    position: absolute;
+    top: 1.6rem;
+    right: 1.6rem;
+    display: block;
+    width: 1.6rem;
+    height: 1.6rem;
+    background: url(../images/common/ico-close.svg) no-repeat center / cover;
+  }
+  &.show {
+    display: flex;
   }
 }

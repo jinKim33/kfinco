@@ -1008,6 +1008,7 @@
 
       function mainVisual() {
         const mainVisualEl = document.querySelector(".main-visual");
+        const mainVisualWrapper = document.querySelector(".wrap-main");
         const mainVisualTL = gsap.timeline({
           scrollTrigger: {
             trigger: ".main-visual",
@@ -1046,8 +1047,10 @@
               onUpdate: (self) => {
                 if (self.progress > 0.5) {
                   mainVisualEl.setAttribute("data-wide", "true");
+                  mainVisualWrapper.classList.add("active");
                 } else {
                   mainVisualEl.setAttribute("data-wide", "false");
+                  mainVisualWrapper.classList.remove("active");
                 }
               },
             },
