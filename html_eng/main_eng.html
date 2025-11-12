@@ -54,6 +54,7 @@
         </div>
       </div>
       <div class="section pin pride">
+        <div class="bg-fixed ta-mo"></div>
         <div class="section-main mobile-pin type01">
           <div class="section_inner">
             <div class="box-title">
@@ -604,6 +605,7 @@
 
       function mainVisual() {
         const mainVisualEl = document.querySelector(".main-visual");
+        const mainVisualWrapper = document.querySelector(".wrap-main");
         const mainVisualTL = gsap.timeline({
           scrollTrigger: {
             trigger: ".main-visual",
@@ -642,8 +644,10 @@
               onUpdate: (self) => {
                 if (self.progress > 0.5) {
                   mainVisualEl.setAttribute("data-wide", "true");
+                  mainVisualWrapper.classList.add("active");
                 } else {
                   mainVisualEl.setAttribute("data-wide", "false");
+                  mainVisualWrapper.classList.remove("active");
                 }
               },
             },
@@ -667,7 +671,7 @@
           // PC (1025px 이상)
           "(min-width: 1025px)": function () {
             const sections = document.querySelectorAll(
-              ".section.pride .section-main"
+              ".section.pin .section-main"
             );
             createTrigger(sections, "bottom-=50% top");
           },
@@ -675,7 +679,7 @@
           // 모바일 & 태블릿 (1024px 이하)
           "(max-width: 1024px)": function () {
             const sections = document.querySelectorAll(
-              ".section.pride .section-main.mobile-pin"
+              ".section.pin .section-main.mobile-pin"
             );
             createTrigger(sections, "bottom-=20% top");
           },
@@ -690,7 +694,7 @@
               pin: true,
               pinSpacing: true,
               scrub: false,
-              // markers: true,
+              markers: false,
             });
           });
         }
@@ -699,7 +703,6 @@
       }
 
       onePage();
-
       function slideUp() {
         const tl = gsap.timeline({
           scrollTrigger: {
@@ -876,17 +879,6 @@
       }
 
       initSwipers();
-      // 초기 실행
-
-      // 화면 크기 변경 시 재실행
-
-      // window.addEventListener('load', function () {
-      //
-      //
-      //   slideUp();
-      //   onePage();
-      //
-      // });
 
       window.addEventListener("resize", initSwipers);
 
@@ -918,6 +910,51 @@
           });
         }
       });
+      /*동영상 비쥬얼 영역 높이 자동계산 */
+      function setMainVisualHeight() {
+        const topBanner = document.querySelector(".top-banner");
+        const header = document.querySelector(".header");
+        const quickMenu = document.querySelector(".quick-menu");
+        const mainVisual = document.querySelector(".main-visual");
+
+        if (!mainVisual) return;
+
+        const topBannerH =
+          topBanner && getComputedStyle(topBanner).display !== "none"
+            ? topBanner.offsetHeight
+            : 0;
+
+        const headerH = header ? header.offsetHeight : 0;
+        let quickMenuH = 0;
+
+        // 1024px 미만일 때만 quick-menu 높이 포함
+        if (window.innerWidth < 1024 && quickMenu) {
+          quickMenuH = quickMenu.offsetHeight;
+        }
+
+        const totalHeight = topBannerH + headerH + quickMenuH;
+        const mainVisualH = window.innerHeight - totalHeight;
+
+        mainVisual.style.height = `${mainVisualH}px`;
+      }
+
+      window.addEventListener("load", () => {
+        setMainVisualHeight();
+
+        // 혹시 로딩 후 배너가 늦게 보이는 경우를 대비
+        setTimeout(setMainVisualHeight, 300);
+
+        // .top-banner 안의 닫기 버튼 이벤트 처리
+        const closeBtn = document.querySelector(".top-banner .close-btn");
+        if (closeBtn) {
+          closeBtn.addEventListener("click", () => {
+            // 배너 닫힌 후 약간의 지연 뒤 높이 재계산
+            setTimeout(setMainVisualHeight, 300);
+          });
+        }
+      });
+
+      window.addEventListener("resize", setMainVisualHeight);
     </script>
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>

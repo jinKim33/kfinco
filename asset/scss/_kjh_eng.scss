@@ -105,8 +105,13 @@
           li {
             max-width: 32rem;
             flex: 1 1 32rem;
+            .thumb-pdf-view {
+              height: 44rem;
+              overflow: hidden;
+            }
             .tit {
               min-height: 3rem;
+              @include sub-title02(500);
             }
             .btn-area {
               margin-top: 2.4rem;
@@ -118,6 +123,7 @@
         width: 103rem;
         border-radius: 1.2rem;
         overflow: hidden;
+        height: 57.8rem;
         &.playing::after {
           display: none;
         }
@@ -315,8 +321,7 @@
   .footer {
     .top-area {
       .logo {
-        background: url(../images/eng/common/ico_ci_white-eng.svg) no-repeat
-          center / cover;
+        background: none;
       }
     }
     .corp-area {

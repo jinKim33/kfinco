@@ -960,7 +960,7 @@ function allMenu() {
     const nextEl = h2.nextElementSibling;
     let subMenus;
 
-    if (nextEl.classList.contains("menu-flex")) {
+    if (nextEl && nextEl.classList.contains("menu-flex")) {
       subMenus = nextEl.querySelectorAll(".all-menu-depth2");
     } else {
       subMenus = [nextEl];
@@ -1025,10 +1025,15 @@ function allMenu() {
         existingBtn.remove();
       }
 
-      subMenus.forEach((sm) => {
-        sm.classList.remove("active");
-        sm.setAttribute("aria-hidden", "true");
-      });
+      if (subMenus && subMenus.length) {
+        subMenus.forEach((sm) => {
+          if (sm) {
+            // sm이 null이 아닌 경우에만 실행
+            sm.classList.remove("active");
+            sm.setAttribute("aria-hidden", "true");
+          }
+        });
+      }
     }
   });
 }

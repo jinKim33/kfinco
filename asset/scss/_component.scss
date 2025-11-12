@@ -3446,6 +3446,7 @@ component
         width: 100%;
         img {
           width: 100%;
+          aspect-ratio: 800 / 485;
         }
       }
       .pop-thumb-txt {
@@ -6867,7 +6868,7 @@ select {
     .nav {
       display: block;
       width: 100%;
-      height: calc(100% - 8rem);
+      height: calc(100% - 10rem);
       position: relative;
       padding: 0 2rem 4rem 2rem;
       overflow-y: auto;
