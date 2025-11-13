@@ -636,7 +636,7 @@ window.addEventListener("load", function () {});
 
 const defaultSwiper = function () {
   document.querySelectorAll(".default-swiper").forEach((el) => {
-    const swiper = new Swiper(el, {
+    let swiper = new Swiper(el, {
       breakpoints: {
         200: {
           slidesPerView: 2,
