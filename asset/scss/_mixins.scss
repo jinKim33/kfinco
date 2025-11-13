@@ -110,15 +110,6 @@ mixins
   line-height: 1.2;
   vertical-align: sub;
 }
-// @mixin ico-after{
-//   display: block;
-//   content: "";
-//   position: absolute;
-//   top:50%;
-//   transform: translateY(-50%);
-//   background-repeat: no-repeat;
-//   background-position: center center;
-// }
 
 @mixin flexDefault {
   display: flex;

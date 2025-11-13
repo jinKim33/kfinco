@@ -2695,6 +2695,7 @@ component
       display: flex;
       justify-content: space-between;
       align-items: center;
+
       .pop-sub-title {
         @include sub-title02(700);
         .point {
@@ -5663,6 +5664,9 @@ select {
         display: flex;
         justify-content: space-between;
         align-items: center;
+        & + .radio-area {
+          margin-top: 1.2rem;
+        }
         .pop-sub-title {
           @include label(700);
           .point {
