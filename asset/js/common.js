@@ -148,23 +148,85 @@ function searchToggle() {
     });
   });
 }
+// function headerMenu() {
+//   const depth1Items = document.querySelectorAll(".nav .menu");
+
+//   depth1Items.forEach((depth1Item) => {
+//     const depth2List = depth1Item.querySelector(".menu-depth2");
+//     if (!depth2List) return;
+
+//     depth1Item.addEventListener("mouseenter", function () {
+//       depth2List.classList.add("active");
+//     });
+
+//     depth1Item.addEventListener("mouseleave", function () {
+//       depth2List.classList.remove("active");
+//     });
+
+//     // 키보드 접근 (탭으로 포커스 진입 시)
+//     depth1Link.addEventListener("focus", () => {
+//       openSubMenu(depth1Item, depth2List);
+//     });
+//   });
+// }
 function headerMenu() {
   const depth1Items = document.querySelectorAll(".nav .menu");
 
   depth1Items.forEach((depth1Item) => {
     const depth2List = depth1Item.querySelector(".menu-depth2");
-    if (!depth2List) return;
+    const depth1Link = depth1Item.querySelector(".link-menu");
+    if (!depth2List || !depth1Link) return;
 
-    depth1Item.addEventListener("mouseenter", function () {
-      depth2List.classList.add("active");
+    // 마우스 접근
+    depth1Item.addEventListener("mouseenter", () => {
+      openSubMenu(depth1Item, depth2List);
     });
 
-    depth1Item.addEventListener("mouseleave", function () {
-      depth2List.classList.remove("active");
+    depth1Item.addEventListener("mouseleave", () => {
+      closeSubMenu(depth1Item, depth2List);
+    });
+
+    // 키보드 접근 (탭으로 포커스 진입 시)
+    depth1Link.addEventListener("focus", () => {
+      openSubMenu(depth1Item, depth2List);
+    });
+
+    // 메뉴 영역 전체에서 포커스가 완전히 빠져나가면 닫기
+    depth2List.addEventListener("focusout", (e) => {
+      setTimeout(() => {
+        if (!depth2List.contains(document.activeElement)) {
+          closeSubMenu(depth1Item, depth2List);
+        }
+      }, 10);
     });
   });
-}
 
+  // 공통 함수
+  function openSubMenu(item, subMenu) {
+    // 다른 메뉴 닫기 (포커스 이동 시 여러 개 열리지 않게)
+    document.querySelectorAll(".menu-depth2.active").forEach((el) => {
+      el.classList.remove("active");
+      el.setAttribute("aria-hidden", "true");
+      const parent = el.closest(".menu");
+      if (parent)
+        parent
+          .querySelector(".link-menu")
+          .setAttribute("aria-expanded", "false");
+    });
+
+    subMenu.classList.add("active");
+    subMenu.setAttribute("aria-hidden", "false");
+    const link = item.querySelector(".link-menu");
+    link && link.setAttribute("aria-expanded", "true");
+  }
+
+  function closeSubMenu(item, subMenu) {
+    subMenu.classList.remove("active");
+    subMenu.setAttribute("aria-hidden", "true");
+    const link = item.querySelector(".link-menu");
+    link && link.setAttribute("aria-expanded", "false");
+  }
+}
 function serviceHover() {
   const services = document.querySelectorAll(".box-service > div");
   services.forEach((service) => {
