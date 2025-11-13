@@ -2218,8 +2218,14 @@ component
         top: 50%;
         left: 50%;
         transform: translate(-50%, -50%);
-        width: 100rem;
+
         min-height: 55.9rem;
+      }
+      &.xl {
+        width: 100rem;
+      }
+      &.xxl {
+        width: 128rem;
       }
     }
   }
@@ -2601,9 +2607,19 @@ component
         margin-top: 3.2rem;
       }
     }
+    .pop-table-wrap {
+      & + .table-wrap {
+        margin-top: 2.4rem;
+      }
+    }
     .pop-table {
       border-collapse: separate;
-
+      .sum {
+        td,
+        th {
+          background-color: $LightGrayblue;
+        }
+      }
       thead tr:nth-of-type(n + 2) th {
         border-top: 0;
       }
@@ -5285,6 +5301,9 @@ select {
         background: #c4c4c4;
         border-radius: 0.4rem;
       }
+    }
+    & + .table-wrap {
+      margin-top: 1rem;
     }
     .swipe-guide {
       display: block;
