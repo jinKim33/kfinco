@@ -636,18 +636,14 @@ window.addEventListener("load", function () {});
 
 const defaultSwiper = function () {
   document.querySelectorAll(".default-swiper").forEach((el) => {
-    new Swiper(el, {
+    const swiper = new Swiper(el, {
       breakpoints: {
         200: {
-          // 767px 이상
           slidesPerView: 2,
           spaceBetween: 10,
-          grid: {
-            rows: 2,
-          },
+          grid: { rows: 2 },
         },
         1024: {
-          // 1024px 이상
           slidesPerView: 3,
           spaceBetween: 20,
         },
@@ -660,6 +656,35 @@ const defaultSwiper = function () {
         nextEl: el.querySelector(".swiper-button-next"),
         prevEl: el.querySelector(".swiper-button-prev"),
       },
+    });
+
+    // 리사이즈 시 스와이퍼 재생성
+    window.addEventListener("resize", () => {
+      clearTimeout(el.resizeTimer);
+      el.resizeTimer = setTimeout(() => {
+        swiper.destroy(true, true);
+        swiper = new Swiper(el, {
+          breakpoints: {
+            200: {
+              slidesPerView: 2,
+              spaceBetween: 10,
+              grid: { rows: 2 },
+            },
+            1024: {
+              slidesPerView: 3,
+              spaceBetween: 20,
+            },
+          },
+          pagination: {
+            el: el.querySelector(".swiper-pagination"),
+            clickable: true,
+          },
+          navigation: {
+            nextEl: el.querySelector(".swiper-button-next"),
+            prevEl: el.querySelector(".swiper-button-prev"),
+          },
+        });
+      }, 200);
     });
   });
 };
