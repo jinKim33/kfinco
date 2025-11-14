@@ -934,7 +934,6 @@ document.querySelectorAll(".calendar").forEach((box) => {
 
 /* 언어선택 */
 document.addEventListener("DOMContentLoaded", function () {
-  // 모든 lang-switch-drop-down을 반복 처리
   const langDropdowns = document.querySelectorAll(".lang-switch-drop-down");
 
   langDropdowns.forEach((dropdown) => {
@@ -949,14 +948,22 @@ document.addEventListener("DOMContentLoaded", function () {
       langBtn.setAttribute("aria-expanded", !isOpen);
     });
 
-    // 목록 항목 클릭 시 버튼 텍스트 변경 + 닫기
+    // 항목 클릭 시 버튼 텍스트 변경 + 링크 이동
     langItems.forEach((item) => {
       item.addEventListener("click", (e) => {
+        // 언어만 바꿀 거면 preventDefault 유지
+        // 페이지 이동하려면 제거
         e.preventDefault();
+
         const selectedLang = item.textContent.trim();
+
+        // 버튼 텍스트 변경
         langBtn.textContent = selectedLang;
         langList.style.display = "none";
         langBtn.setAttribute("aria-expanded", "false");
+
+        // ★ 선택된 언어에 따라 이동
+        window.location.href = item.getAttribute("href");
       });
     });
 

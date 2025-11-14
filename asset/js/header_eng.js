@@ -115,8 +115,8 @@
           ENG
         </button>
         <ul id="langList" role="listbox" class="lang-list">
-          <li role="option" class="lang-item"><a href="#">KOR</a></li>
-          <li role="option" class="lang-item"><a href="#">ENG</a></li>
+          <li role="option" class="lang-item"><a href="../html/main.html">KOR</a></li>
+          <li role="option" class="lang-item"><a href="../html_eng/main_eng.html">ENG</a></li>
         </ul>
       </div>
       <div class="search-wrap">
@@ -167,8 +167,8 @@
           ENG
         </button>
         <ul id="langList" role="listbox" class="lang-list">
-          <li role="option" class="lang-item"><a href="#">KOR</a></li>
-          <li role="option" class="lang-item"><a href="#">ENG</a></li>
+          <li role="option" class="lang-item"><a href="../html/main.html">KOR</a></li>
+          <li role="option" class="lang-item"><a href="../html_eng/main_eng.html">ENG</a></li>
         </ul>
       </div>
       <div class="search-wrap">

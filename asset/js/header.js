@@ -205,9 +205,9 @@
     '        <button class="btn-lang" aria-expanded="false" aria-controls="langList">KOR</button>';
   txt += '        <ul id="langList" role="listbox" class="lang-list">';
   txt +=
-    '          <li role="option" class="lang-item"><a href="#">KOR</a></li>';
+    '          <li role="option" class="lang-item"><a href="../html/main.html">KOR</a></li>';
   txt +=
-    '          <li role="option" class="lang-item"><a href="#">ENG</a></li>';
+    '          <li role="option" class="lang-item"><a href="../html_eng/main_eng.html">ENG</a></li>';
   txt += "        </ul>";
   txt += "      </div>";
   txt += '      <div class="search-wrap">';
@@ -245,8 +245,8 @@
           KOR
         </button>
         <ul id="langList" role="listbox" class="lang-list">
-          <li role="option" class="lang-item"><a href="#">KOR</a></li>
-          <li role="option" class="lang-item"><a href="#">ENG</a></li>
+          <li role="option" class="lang-item"><a href="../html/main.html">KOR</a></li>
+          <li role="option" class="lang-item"><a href="../html_eng/main_eng.html">ENG</a></li>
         </ul>
       </div>
       <div class="search-wrap">
