@@ -28,27 +28,7 @@
   .page-title {
     margin-bottom: 10rem;
   }
-  .terms-blue-box {
-    padding: 3rem 4rem;
-    background: $bluesky01;
-    dl {
-      display: flex;
-      justify-content: end;
-      align-items: center;
-      dt {
-        label {
-          @include label(400);
-          margin-right: 4rem;
-        }
-      }
-      dd {
-        .terms-select {
-          width: 40rem;
-          background-color: $white;
-        }
-      }
-    }
-  }
+
   .version-txt-box {
     margin-top: 1.6rem;
   }
@@ -56,7 +36,27 @@
     padding-top: 10rem;
   }
 }
-
+.terms-blue-box {
+  padding: 3rem 4rem;
+  background: $bluesky01;
+  dl {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    dt {
+      label {
+        @include label(400);
+        margin-right: 4rem;
+      }
+    }
+    dd {
+      .terms-select {
+        width: 40rem;
+        background-color: $white;
+      }
+    }
+  }
+}
 /* 푸터 약관 페이지 */
 .terms-depth {
   &.list-num-circle {
@@ -170,7 +170,8 @@
   .email-area .input-email {
     padding: 1.6rem 4.8rem 1.6rem 1.6rem;
   }
-  .terms {
+  .terms,
+  .terms-old {
     .inner-box {
       padding: 0 2rem;
       .terms-txt {
@@ -211,6 +212,34 @@
       height: 1.6rem;
       line-height: 1.6rem;
       margin-top: 0.6rem;
+    }
+  }
+  .terms-old {
+    .terms-blue-box {
+      margin-top: 4rem;
+    }
+    .terms-content {
+      .h5 {
+        margin-top: 4rem;
+        @include label(700);
+      }
+      .tbstyle_01 {
+        &.marT10 {
+          margin-top: 1.6rem;
+        }
+      }
+
+      .con_st_01 {
+        padding-top: 1.6rem;
+        > .st01_lv02 {
+          > li:first-child {
+            margin-bottom: 1.6rem;
+          }
+        }
+      }
+      .st01_lv02 {
+        margin-top: 0.6rem;
+      }
     }
   }
 }

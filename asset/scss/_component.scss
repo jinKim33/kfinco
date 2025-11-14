@@ -4040,7 +4040,120 @@ fieldset {
     }
   }
 }
-
+.terms-old {
+  .terms-blue-box {
+    margin-top: 10rem;
+  }
+  .terms-content {
+    margin-top: 10rem;
+    .h5 {
+      display: block;
+      margin-top: 10rem;
+      @include page-sub-title02(700);
+    }
+    .con_st_01 {
+      padding-top: 3.2rem;
+      .marB10 {
+        & + .st01_lv02 {
+          li {
+            &:first-child {
+              margin-bottom: 0;
+            }
+          }
+        }
+      }
+      > .st01_lv02 {
+        > li {
+          &:first-child {
+            margin-bottom: 3.2rem;
+          }
+        }
+      }
+    }
+    .st01_lv02 {
+      margin-top: 1.6rem;
+      li {
+        line-height: 1.6;
+        @include body1(400);
+        &.marT20,
+        .marT25 {
+          margin-top: 2.4rem;
+        }
+        .btn {
+          border: 1px solid $black;
+          padding: 1.6rem 2.4rem;
+          &.download {
+            gap: 1.2rem;
+            &:before {
+              content: "";
+              display: block;
+              width: 1.8rem;
+              height: 1.8rem;
+              background: url(../images/common/ico_download_18.svg) no-repeat
+                center / cover;
+            }
+          }
+        }
+      }
+      li[style*="margin-top:15px"] {
+        padding-top: 1.7rem;
+        .tbstyle_01:first-child {
+          margin-top: 3.2rem;
+        }
+      }
+      p {
+        & + .st01_lv02 {
+          margin-top: 0;
+        }
+      }
+    }
+    .st01_lv03 {
+      margin-top: 3.2rem;
+      .marT30 {
+        margin-top: 3.2rem;
+      }
+    }
+    p + .tbstyle_01 {
+      margin-top: 2.4rem;
+    }
+    .tbstyle_01 {
+      width: 100%;
+      border-top: 0.2rem solid $black;
+      & + .tbstyle_01.marT10 {
+        margin-top: 6rem;
+      }
+      &.marT10 {
+        margin-top: 3.2rem;
+      }
+      caption {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+      th,
+      td {
+        padding: 3.2rem 1.6rem;
+        line-height: 1.6;
+        border-right: 0.1rem solid #e5e5e5;
+        border-bottom: 0.1rem solid #e5e5e5;
+        &.center {
+          text-align: center;
+        }
+      }
+      td {
+        &:last-child {
+          border-right: 0;
+        }
+      }
+    }
+  }
+}
 .terms-list {
   list-style-type: decimal;
   padding-left: 1.5rem;
