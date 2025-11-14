@@ -4452,7 +4452,7 @@ select {
         padding: 0.8rem 1.6rem;
         border: 1px solid $grayscale-line04;
         border-radius: 1.6rem;
-
+        z-index: 11;
         .lang-item {
           width: 100%;
           text-align: center;

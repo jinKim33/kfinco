@@ -158,7 +158,7 @@
       <div class="all-menu-dim"></div>
       <div class="all-menu-container">
         <div class="header-wrap">
-          <h1 class="logo">
+          <h1 class="logo eng">
             <a href="/" class="link-home" aria-label="home"></a>
           </h1>
     <div class="header-tools">
