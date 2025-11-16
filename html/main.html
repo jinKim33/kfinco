@@ -1333,16 +1333,20 @@
       //   onePage();
       //
       // });
-      var topBnrSwiper = new Swiper(".topBnrSwiper", {
-        pagination: {
-          el: ".swiper-pagination",
-          clickable: true,
-        },
-        autoplay: {
-          delay: 2500,
-          disableOnInteraction: false,
-        },
+
+      window.addEventListener('load', function () {
+        var topBnrSwiper = new Swiper(".topBnrSwiper", {
+          pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+          },
+          autoplay: {
+            delay: 2500,
+            disableOnInteraction: false,
+          },
+        });
       });
+
       window.addEventListener("resize", initSwipers);
 
       ScrollTrigger.addEventListener("refresh", () => {
