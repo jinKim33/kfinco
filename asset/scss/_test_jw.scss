@@ -512,13 +512,11 @@
     grid-template-columns: repeat(auto-fill, minmax(24.8rem, 1fr));
     gap: 6rem 2rem;
     justify-content: flex-start;
-    > li {
-      // flex: 1 1 24.8rem;
-      // max-width: 24.8rem;
-    }
-    .thumb {
-      height: 47.4rem;
-      width: 100%;
+    .thumb-pdf-view {
+      min-height: 35rem;
+      border: 0.1rem solid $grayscale-line03;
+      border-width: 0.1rem 0.1rem 0 0.1rem;
+      overflow: hidden;
       img {
         width: 100%;
         height: auto;
