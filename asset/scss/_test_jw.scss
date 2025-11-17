@@ -513,13 +513,15 @@
     gap: 6rem 2rem;
     justify-content: flex-start;
     .thumb-pdf-view {
+      width: 100%;
+      height: 35rem;
       min-height: 35rem;
       border: 0.1rem solid $grayscale-line03;
       border-width: 0.1rem 0.1rem 0 0.1rem;
       overflow: hidden;
       img {
         width: 100%;
-        height: auto;
+        height: 100%;
         object-fit: cover;
       }
     }
