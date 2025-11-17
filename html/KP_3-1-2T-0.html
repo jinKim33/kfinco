@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>공시 > 경영실적 > 사업현황 및 실적</title>
     <script src="../asset/js/head.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../asset/js/chartjs-4.5.1/chart.umd.min.js"></script>
     <!-- datalabels 플러그인: 반드시 Chart.js 로드 뒤, 차트 생성 전에 로드 -->
-    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+    <script src="../asset/js/chartjs-plugin-datalabels-2.2.0/chartjs-plugin-datalabels.min.js"></script>
   </head>
   <body>
     <script src="../asset/js/header.js"></script>
@@ -322,7 +322,7 @@
                       </colgroup>
                       <thead>
                         <tr>
-                          <th scope="col">임대율(%)</th>
+                          <th scope="col">구분</th>
                           <th scope="col">2020</th>
                           <th scope="col">2021</th>
                           <th scope="col">2022</th>
@@ -591,12 +591,6 @@
           labels: linelabels,
           datasets: [
             {
-              data: [93, 94, 96, 96, 95],
-              borderColor: "rgba(75, 0, 255, 1)",
-              backgroundColor: "rgba(75, 0, 255, 0.1)",
-              tension: 0,
-            },
-            {
               data: [189, 189, 197, 208, 207],
               borderColor: "rgba(0, 200, 255, 1)",
               backgroundColor: "rgba(0, 200, 255, 0.1)",
@@ -608,12 +602,6 @@
         const data2 = {
           labels: linelabels,
           datasets: [
-            {
-              data: [120, 180, 220, 210, 170, 250, 310],
-              borderColor: "rgba(75, 0, 255, 1)",
-              backgroundColor: "rgba(75, 0, 255, 0.1)",
-              tension: 0,
-            },
             {
               data: [28, 31, 31, 38, 43],
               borderColor: "rgba(0, 200, 255, 1)",
