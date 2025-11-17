@@ -7477,6 +7477,18 @@ select {
   }
 }
 
+@media (min-width: 1024px) and (max-width: 1400px) {
+  .section-sub,
+  .section-sub02,
+  .section-sub03,
+  .section-title {
+    > .section-inner {
+      padding-left: 3rem;
+      padding-right: 3rem;
+    }
+  }
+}
+
 @keyframes active01 {
   0% {
     transform: scale(1);
