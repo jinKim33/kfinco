@@ -3512,7 +3512,6 @@ component
       height: 72rem;
       img {
         height: 100%;
-        object-fit: cover;
       }
     }
     .swiper-thumbs {
@@ -7460,6 +7459,12 @@ select {
       .menu {
         .link-menu {
           @include body1(700);
+        }
+        .menu-depth2 {
+          gap: 5rem;
+          .sub-menu-title {
+            @include body1(700);
+          }
         }
       }
     }
