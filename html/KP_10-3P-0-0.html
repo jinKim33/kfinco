@@ -29,6 +29,9 @@
             <div class="swiper-slide">
               <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
             </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
           </div>
           <!-- 네비게이션 -->
           <div class="swiper-button-next"></div>
@@ -43,6 +46,18 @@
             </div>
             <div class="swiper-slide">
               <img src="../asset/images/sub/@img_thumb_building.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
             </div>
             <div class="swiper-slide">
               <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
@@ -76,6 +91,15 @@
         slidesPerView: 8,
         freeMode: true,
         watchSlidesProgress: true,
+        breakpoints: {
+          0: {
+            slidesPerView: 4,
+          },
+          1024: {
+            // PC 이상
+            slidesPerView: 8,
+          },
+        },
       });
 
       // 메인 Swiper

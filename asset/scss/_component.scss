@@ -892,13 +892,6 @@ component
     @include body1(400);
     margin-top: 2.4rem;
     line-height: 1.6;
-    .desc-box {
-      margin-top: 2.4rem;
-      display: block;
-      padding: 3.2rem;
-      background: $grayscale06;
-      color: $black;
-    }
   }
 }
 
@@ -3530,7 +3523,9 @@ component
     }
     .swiper-thumbs {
       .swiper-slide {
-        height: 8.4rem;
+        width: 8rem !important;
+        height: 8rem;
+        aspect-ratio: 1 / 1;
         img {
           width: 100%;
         }
