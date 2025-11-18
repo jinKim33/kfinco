@@ -328,18 +328,21 @@
     margin: 2.4rem;
   }
   &.type02 {
+    .list-step {
+      .step-sub-txt {
+        margin-top: 0.8rem;
+        color: $grayscale05;
+        @include body2;
+        text-align: center;
+      }
+    }
     &.big {
       .list-step {
         gap: 10.4rem;
         .step-item {
           width: 24rem;
           height: 24rem;
-          .step-sub-txt {
-            margin-top: 0.8rem;
-            color: $grayscale05;
-            @include body2;
-            text-align: center;
-          }
+
           &::after {
             right: -6.4rem;
           }
@@ -528,6 +531,24 @@
     .small-txt {
       @include body2(700);
       margin-top: 1.6rem;
+    }
+  }
+  &.type02 {
+    .gray-item {
+      padding: 3.2rem;
+      .list-bullet {
+        > li {
+          gap: 0;
+        }
+        .list-num {
+        }
+      }
+      .list-num {
+        > li {
+          margin-top: 0.4rem;
+          font-weight: 400;
+        }
+      }
     }
   }
 }
