@@ -94,14 +94,15 @@
   margin-top: 2.4rem;
   gap: 4rem;
   color: $grayscale05;
-
+  @include body2(400);
   &.end {
     margin-left: auto;
   }
 }
 
 .reference03 {
-  @include body2(500);
+  @include body2(400);
+  color: $grayscale05;
   margin-top: 2.4rem;
 }
 
