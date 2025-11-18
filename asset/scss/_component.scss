@@ -40,7 +40,7 @@ component
   position: fixed;
   top: 50%;
   transform: translateY(-50%);
-  right: 4.1rem;
+  right: 0;
   background-color: $white;
   padding: 1rem 0;
   border-radius: 1.2rem;
@@ -721,7 +721,13 @@ component
     color: $primary;
   }
 }
-
+.desc-box {
+  margin-top: 2.4rem;
+  display: block;
+  padding: 3.2rem;
+  background: $grayscale06;
+  color: $black;
+}
 *:not([class^="page"]) + .box-title:has(.page-sub-title02),
 *:not([class^="page"]) + .page-sub-title02 {
   margin-top: 10rem;
@@ -830,7 +836,8 @@ component
     margin-top: 10rem;
   }
   &:has(.desc) + .gray-box,
-  &:has(.desc) + .list-num {
+  &:has(.desc) + .list-num,
+  &:has(.desc) + .table-wrap {
     margin-top: 3.2rem;
   }
 
@@ -885,6 +892,13 @@ component
     @include body1(400);
     margin-top: 2.4rem;
     line-height: 1.6;
+    .desc-box {
+      margin-top: 2.4rem;
+      display: block;
+      padding: 3.2rem;
+      background: $grayscale06;
+      color: $black;
+    }
   }
 }
 
