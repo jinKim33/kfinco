@@ -269,6 +269,38 @@
     }
   }
 
+  .page-detail-img {
+    display: flex;
+    justify-content: start;
+    gap: 2rem;
+
+    &.half {
+      .left {
+        flex: 1;
+      }
+    }
+    .left {
+      flex: 2;
+    }
+    .img-item {
+      height: 100%;
+      img {
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+      }
+    }
+    .right {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      flex: 1;
+      .img-item {
+        flex: 1 0 0;
+      }
+    }
+  }
+
   /*kosca c.c*/
   .visual-img-box {
     margin-top: 8rem;
