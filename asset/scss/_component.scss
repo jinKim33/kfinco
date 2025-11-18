@@ -3516,7 +3516,7 @@ component
     top: 50%;
     transform: translate(-50%, -50%);
     .swiper-slide {
-      height: 72rem;
+      height: 57rem;
       img {
         height: 100%;
       }
@@ -5506,11 +5506,9 @@ select {
               height: 100%;
             }
           }
-          .swiper-button-prev {
-            left: 0;
-          }
+          .swiper-button-prev,
           .swiper-button-next {
-            right: 0;
+            display: none;
           }
         }
       }

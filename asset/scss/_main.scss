@@ -991,7 +991,7 @@ main
       .topBnrSwiper {
         &.swiper {
           margin: 0 auto;
-          width: 100%;
+          width: calc(100% - 16.4rem);
           max-width: 192rem;
           padding: 0 8.4rem 0 8rem;
           .swiper-slide {
@@ -1186,6 +1186,53 @@ main
     background: rgba($color: $black, $alpha: 0.2);
     backdrop-filter: blur(8px); /* 배경만 블러 */
     z-index: 1;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1400px) {
+  #topBanner {
+    .top-banner-wrap {
+      .title {
+        @include label(600);
+      }
+    }
+  }
+  .section-main {
+    .section_inner {
+      padding-left: 3rem;
+      padding-right: 3rem;
+    }
+    &.infomative {
+      .info_cont {
+        ul {
+          li {
+            &.info-link {
+              padding: 2.5rem;
+              .link-box {
+                flex-direction: column;
+                gap: 1rem;
+                margin-top: 1rem;
+
+                .pc-br {
+                  display: none;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    &.type01,
+    &.type02 {
+      .section_inner {
+        .box-title {
+          .title02,
+          .title01 {
+            font-size: 3.8rem;
+            font-weight: 700;
+          }
+        }
+      }
+    }
   }
 }
 

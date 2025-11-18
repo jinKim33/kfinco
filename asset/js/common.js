@@ -850,20 +850,19 @@ function subVisual() {
       invalidateOnRefresh: true,
     },
   });
-
+  const istablet = window.innerWidth <= 1350;
   subVisualTL.fromTo(
     subVisual,
     {
-      width: () => `calc(100% - 52rem)`,
+      width: () => (istablet ? "85%" : "calc(100% - 52rem)"),
       ease: "power2.out",
     },
     {
       height: "100dvh",
-      width: () => window.innerWidth,
+      width: () => (istablet ? window.innerWidth : "100%"),
       borderRadius: 0,
     }
   );
-
   subVisualTL.to(".visual-sub-bg .overlay", { opacity: 1 }, "<");
 
   subVisualTL.fromTo(
