@@ -1896,6 +1896,11 @@
   .gray-box {
     flex-direction: column;
     gap: 2rem;
+    &.type02 {
+      .gray-item {
+        padding: 3.2rem 2.4rem;
+      }
+    }
     .gray-item {
       padding: 3.2rem 2.4rem;
 
