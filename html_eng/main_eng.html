@@ -6,6 +6,7 @@
     <title>Korea Finance for Construction (K-FINCO)</title>
     <script src="../asset/js/head.js"></script>
     <script src="https://unpkg.com/@studio-freight/lenis@1.0.32/dist/lenis.min.js"></script>
+    <link href="../asset/js/videojs-8.23.4/video-js.css" rel="stylesheet" />
   </head>
   <body class="main">
     <script src="../asset/js/header_eng.js"></script>
@@ -17,14 +18,16 @@
               <div class="item-bg">
                 <div class="bg-inner">
                   <video
-                    src="../asset/mv/Adobe Express - AdobeStock_1661708986.mp4"
+                    class="video-js"
                     preload="auto"
                     playsinline
                     muted
                     loop
                     poster=""
                     autoplay="auto"
-                    id="mainVideo"></video>
+                    id="mainVideo">
+                      <source src="../asset/mv/Adobe Express - AdobeStock_1661708986.mp4" type="video/mp4" />
+                  </video>
                 </div>
               </div>
               <div class="item-txt">
@@ -503,6 +506,8 @@
     <a href="#top" class="btn-top"></a>
     <!-- // top 메뉴 -->
     <!-- 팝업 시작 -->
+
+    <script src="../asset/js/videojs-8.23.4/video.min.js"></script>
 
     <script>
       function mainLoad() {
