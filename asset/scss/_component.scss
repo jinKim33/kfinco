@@ -7180,6 +7180,9 @@ select {
       .btn-area {
         width: 100%;
         flex-wrap: wrap;
+        .btn {
+          width: 100%;
+        }
       }
     }
   }
@@ -7530,6 +7533,25 @@ select {
     &.small {
       width: 100%;
       height: auto;
+    }
+  }
+  .list-cs-center {
+    .card-cs-center {
+      flex: 1 1 calc((100% - 6rem) / 2);
+    }
+  }
+  .box-line {
+    .box-line-txt {
+      width: calc(100% - 4.8rem - 1.6rem);
+    }
+    .box-line-right {
+      .btn-area {
+        width: 100%;
+        flex-wrap: wrap;
+        .btn {
+          width: 100%;
+        }
+      }
     }
   }
 }
