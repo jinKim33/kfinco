@@ -144,4 +144,13 @@ eng
       }
     }
   }
+  @media screen and (max-width: 1023px) {
+    .object-guarante {
+      ul {
+        li {
+          min-height: auto;
+        }
+      }
+    }
+  }
 }
