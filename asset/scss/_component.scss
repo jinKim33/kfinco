@@ -1504,6 +1504,15 @@ component
     .list-bullet {
       margin-top: 1.2rem;
     }
+    &.border-none {
+      th {
+        display: inline-flex;
+      }
+      td,
+      th {
+        border: none;
+      }
+    }
   }
   .table-footnote {
     @include body2();
