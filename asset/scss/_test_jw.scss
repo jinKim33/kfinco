@@ -535,7 +535,7 @@
       border-width: 0 0.1rem 0.1rem 0.1rem;
     }
     .tit {
-      min-height: 6.8rem;
+      min-height: 4.8rem;
       @include label(500);
       display: -webkit-box;
       -webkit-line-clamp: 2;
@@ -544,6 +544,7 @@
       text-overflow: ellipsis;
     }
     .btn-area {
+      margin-top: 2.4rem;
       display: flex;
 
       > * {
