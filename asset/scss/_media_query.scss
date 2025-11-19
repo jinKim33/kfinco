@@ -1704,6 +1704,9 @@
         .list-title {
           margin-top: 1.2rem;
         }
+        .list-sub-txt {
+          font-size: 1.6rem;
+        }
       }
       .title {
         @include label(700);

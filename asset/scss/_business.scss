@@ -534,13 +534,19 @@
     }
   }
   &.type02 {
+    .group-flex {
+      display: flex;
+      gap: 2.4rem;
+      flex-wrap: wrap;
+      .list-bullet {
+        flex: 40rem 1 1;
+      }
+    }
     .gray-item {
       padding: 3.2rem;
       .list-bullet {
         > li {
           gap: 0;
-        }
-        .list-num {
         }
       }
       .list-num {
@@ -576,6 +582,15 @@
   }
   & + .btn-area {
     margin-top: 4rem;
+  }
+}
+.list-eng {
+  counter-reset: eng;
+  li {
+    counter-increment: eng;
+    &::before {
+      content: counter(eng, lower-alpha) ". ";
+    }
   }
 }
 .btn-text {

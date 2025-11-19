@@ -243,6 +243,7 @@
       border-right: 0.1rem solid $grayscale-line03;
     }
     .ico-round-60 {
+      margin-bottom: 3.2rem;
       display: block;
       width: 6rem;
       height: 6rem;
@@ -259,11 +260,14 @@
       }
     }
     .txt-box {
-      margin-top: 3.2rem;
       .list-title {
         display: block;
         margin-bottom: 2rem;
         @include body1(700);
+      }
+      .list-sub-txt {
+        display: block;
+        @include body1(400);
       }
     }
   }
