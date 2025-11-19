@@ -1289,6 +1289,7 @@ component
         align-items: flex-start;
         flex-direction: column;
         .tab {
+          flex-shrink: 0;
           color: #ccc;
           @include page-sub-title02(700);
 
@@ -2966,7 +2967,6 @@ component
         display: flex;
         flex-direction: column;
         justify-content: start; /* 수직 정렬 (옵션) */
-        padding: 1rem;
         background: $white;
         .list-dash {
           margin-top: 1.2rem;
@@ -6097,8 +6097,6 @@ select {
           display: flex;
           flex-direction: column;
           justify-content: start; /* 수직 정렬 (옵션) */
-          padding: 1rem 0;
-
           background: $white;
 
           .step-title {
@@ -7526,6 +7524,12 @@ select {
     > .section-inner {
       padding-left: 3rem;
       padding-right: 3rem;
+    }
+  }
+  .wrap-visual-sub {
+    &.small {
+      width: 100%;
+      height: auto;
     }
   }
 }
