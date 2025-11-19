@@ -1428,23 +1428,89 @@ component
         margin-right: 1.2rem;
         border-radius: 0.4rem;
         @include body2(500);
+
+        /*지선*/
         &.color01 {
           background: $green01;
         }
+
+        /*간선*/
         &.color02 {
           background: $blue02;
         }
+
+        /*신림선*/
         &.color03 {
           background: $blue03;
         }
+
+        /*서울 1호선 */
         &.color04 {
           background: $blue04;
         }
+
+        /*서울 2호선*/
         &.color05 {
           background: $green02;
         }
+
+        /*서울 7호선*/
         &.color06 {
           background: $green03;
+        }
+
+        /*서울 9호선*/
+        &.color07 {
+          background: $ochre;
+        }
+
+        /*서울 3호선*/
+        &.color08 {
+          background: $orange;
+        }
+
+        /*서울 5호선*/
+        &.color09 {
+          background: $purple;
+        }
+
+        /*인천 1호선*/
+        &.color10 {
+          background: $lightBlue01;
+        }
+
+        /*의정부 경전철*/
+        &.color11 {
+          background: $amber;
+        }
+
+        /*신분당선*/
+        &.color12 {
+          background: $redOrange;
+        }
+
+        /*일산 3호선*/
+        &.color13 {
+          background: $orange;
+        }
+
+        /*대전 1호선*/
+        &.color14 {
+          background: $green04;
+        }
+
+        /*광주 1호선*/
+        &.color15 {
+          background: $teal;
+        }
+
+        /*부산 2호선*/
+        &.color16 {
+          background: $green05;
+        }
+        /*광역버스*/
+        &.color17 {
+          background: $warning;
         }
       }
       .txt {

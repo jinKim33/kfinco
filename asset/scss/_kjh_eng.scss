@@ -278,6 +278,11 @@
       .left {
         flex: 1;
       }
+      .img-item {
+        img {
+          aspect-ratio: 691 / 354;
+        }
+      }
     }
     .left {
       flex: 2;
@@ -303,7 +308,7 @@
         object-fit: cover;
         width: 100%;
         height: 100%;
-        aspect-ratio: 16 /9;
+        aspect-ratio: 460 / 331;
       }
     }
     .right {
