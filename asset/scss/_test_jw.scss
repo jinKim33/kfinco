@@ -902,6 +902,15 @@
       }
     }
   }
+  .wrap-visual-sub {
+    &:not(.small) {
+      .visual-sub-txt {
+        .title {
+          min-width: 90rem;
+        }
+      }
+    }
+  }
 }
 
 // mobile(76.7rem), tablet(102.3rem)

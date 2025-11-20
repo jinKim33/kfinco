@@ -130,7 +130,7 @@ function searchToggle() {
     const searchInput = searchInputs[index] || searchInputs[0]; // 버튼-입력영역 1:1 대응 or 첫 번째 사용
 
     searchBtn.addEventListener("click", function () {
-      if (window.innerWidth <= 767) {
+      if (window.innerWidth <= 1400) {
         window.location.href = "KP_6-1-0-0.html";
         return;
       }
