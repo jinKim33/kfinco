@@ -154,7 +154,7 @@
   </div>
 </header>
 
-  <div class="all-menu-wrap">
+  <div class="all-menu-wrap" data-lenis-prevent>
       <div class="all-menu-dim"></div>
       <div class="all-menu-container">
         <div class="header-wrap">

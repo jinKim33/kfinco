@@ -232,7 +232,7 @@
 
   txt += "  </div>";
   txt += "</header>";
-  txt += `    <div class="all-menu-wrap">
+  txt += `    <div class="all-menu-wrap" data-lenis-prevent>
       <div class="all-menu-dim"></div>
       <div class="all-menu-container">
         <div class="header-wrap">
