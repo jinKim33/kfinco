@@ -242,7 +242,7 @@
                 </li> 
                 <li>
                   <strong class="sub-menu-title">
-                    <a href="javascript:void(0);">Leasing & Rental</a>
+                    <a href="javascript:void(0);">Lease</a>
                   </strong>
                 </li>      
                  <li>

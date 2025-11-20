@@ -67,7 +67,7 @@
                     href="https://www.kfinco.sc.kr"
                     class="link-family-site"
                     target="_blank"
-                    >건문건설공제조합 기술교육원</a
+                    >전문건설공제조합 기술교육원</a
                   >
                 </li>
                 <li role="option" class="family-site-item">
