@@ -1026,6 +1026,7 @@ function tblSwipeGuide(
 /* 전체메뉴 */
 function allMenu() {
   const isMobile = window.innerWidth <= 1024;
+  const isTablet = window.innerWidth <= 1400;
   const depth1Tits = document.querySelectorAll(".depth1-tit");
   const allMenuWrap = document.querySelector(".all-menu-wrap");
   const btnMobileMenu = document.querySelector(".btn-mobile-menu");
@@ -1060,7 +1061,7 @@ function allMenu() {
     }
 
     const existingBtn = h2.querySelector("button");
-    if (isMobile) {
+    if (isTablet) {
       if (!existingBtn) {
         const btn = document.createElement("button");
         btn.type = "button";
