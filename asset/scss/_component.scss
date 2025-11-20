@@ -706,6 +706,7 @@ component
   }
   .column-right {
     margin-left: auto;
+    flex-shrink: 0;
     // .wrap-btn {
     //   display: flex;
     //   align-items: center;
