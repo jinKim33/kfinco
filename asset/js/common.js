@@ -1207,7 +1207,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       view.style.display = "none";
       if (prevDetail && prevDetail.classList.contains("detail")) {
-        prevDetail.style.display = "block";
+        prevDetail.style.display = "inlie-block";
       }
     });
   });
