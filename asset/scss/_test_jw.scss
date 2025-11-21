@@ -920,6 +920,7 @@
     &:not(.small) {
       .visual-sub-txt {
         .title {
+          @include title(700);
           min-width: 90rem;
         }
       }

@@ -404,23 +404,23 @@ main
     }
 
     .main-banner {
-      // display: flex;
-      // justify-content: space-between;
-      // align-items: center;
-
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 7rem 0 8rem;
       color: $white;
-
       height: 32rem;
       background-color: #354972;
+
       /*공제상품 및 보증 서비스 배너*/
       &.color01 {
         background-color: #163c6e;
       }
       &.color02 {
-        background-color: #1e4c9a;
+        background-color: #2f8c82;
       }
       &.color03 {
-        background-color: #2f8c82;
+        background-color: #5b9fed;
       }
       &.color04 {
         background-color: #3b7d7d;
@@ -433,7 +433,18 @@ main
       }
       /*조합 운영 원칙, 제도 안내, 브랜드 홍보 배너*/
       &.color07 {
-        background-color: #5b9fed;
+        background-color: #9ee5dc;
+        .banner-sub-txt {
+          color: $black;
+        }
+        .banner-title {
+          color: $black;
+        }
+        .banner-content {
+          .banner-text {
+            color: $secondary01;
+          }
+        }
       }
       &.color08 {
         background-color: #6e8cd6;
@@ -464,18 +475,6 @@ main
 
       /*조합원 행사, 이벤트, 뉴스*/
       &.color13 {
-        background-color: #9ee5dc;
-        .banner-sub-txt {
-          color: $black;
-        }
-        .banner-title {
-          color: $black;
-        }
-        .banner-content {
-          .banner-text {
-            color: $secondary01;
-          }
-        }
       }
       &.color14 {
         background-color: #82c8f8;
@@ -517,13 +516,9 @@ main
       }
 
       .banner-content {
-        position: absolute;
-        padding: 6rem 0 0 8rem;
-        width: 98rem;
         z-index: 11;
         @include textOverflowAuto();
         .banner-title {
-          margin-top: 1.2rem;
           @include page-main-title(700);
           display: -webkit-box;
           -webkit-line-clamp: 2;
@@ -537,6 +532,7 @@ main
         .banner-text {
           line-height: 1.5;
           margin-top: 2.4rem;
+          width: 60%;
           @include label(400);
           color: rgba($color: $white, $alpha: 0.8);
         }
@@ -553,16 +549,14 @@ main
       }
 
       .banner-img {
-        position: absolute;
-        right: 0;
         object-fit: cover;
-        width: 56rem;
-        height: 32rem;
+        aspect-ratio: 1 / 1;
+        height: 100%;
         border-radius: 8px;
         img {
           width: 100%;
           height: 100%;
-
+          object-fit: cover;
           display: block;
           transition: transform 0.4s ease;
         }

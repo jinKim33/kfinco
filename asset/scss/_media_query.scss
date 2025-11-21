@@ -431,11 +431,13 @@
         margin-top: 6rem;
         .main-banner {
           height: clamp(16rem, 53.33vw, 20rem);
-
+          padding: 0 0 0 2.4rem;
           .banner-img {
+            position: absolute;
             width: 18.6rem;
             height: 11.5rem;
             bottom: 0;
+            right: 0;
           }
           .banner-content {
             position: absolute;
@@ -446,7 +448,7 @@
             width: 100%;
             &.type02 {
               .banner-text {
-                -webkit-line-clamp: 3; /* 2줄까지 표시 */
+                -webkit-line-clamp: 2; /* 2줄까지 표시 */
               }
               .banner-title {
                 margin-top: 0.5rem;
@@ -461,7 +463,9 @@
             .banner-title {
               margin-top: 0;
               @include mo-24px(700);
-              min-height: 5.7rem;
+              .banner-title-mo {
+                display: none;
+              }
             }
             .banner-text {
               margin-top: 1.2rem;
@@ -469,7 +473,7 @@
               font-size: min(8.6vw, 1.4rem);
               color: rgba($color: $white, $alpha: 0.6);
               display: -webkit-box;
-              -webkit-line-clamp: 2; /* 2줄까지 표시 */
+              -webkit-line-clamp: 3; /* 2줄까지 표시 */
               -webkit-box-orient: vertical;
               overflow: hidden;
               text-overflow: ellipsis;
@@ -1510,6 +1514,39 @@
   .main-visual {
     height: calc(100dvh - 16rem);
   }
+  #topBanner {
+    .top-banner-wrap {
+      min-height: 6rem;
+      .title {
+        padding: 0;
+        margin: 0;
+        &::after {
+          display: none;
+        }
+      }
+    }
+  }
+  .section-main.notice {
+    .direct-swiper {
+      .main-banner {
+        .banner-img {
+          width: 10rem;
+          height: 10rem;
+          right: 1rem;
+        }
+        .banner-content {
+          .banner-text {
+            width: calc(100% - 8.6rem);
+          }
+        }
+      }
+      .swiper-indicator {
+        left: 2.4rem;
+        right: auto;
+      }
+    }
+  }
+
   /*공통*/
   .list-qna {
     > li {
