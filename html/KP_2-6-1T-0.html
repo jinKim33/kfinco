@@ -848,42 +848,67 @@
         ">
         <!-- 메인 슬라이드 -->
         <div class="swiper mainSwiper">
-          <div class="swiper-wrapper">
-            <div class="swiper-slide">
-              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="../asset/images/test/seoul1.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                    <img src="../asset/images/test/seoul2.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                    <img src="../asset/images/test/seoul3.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                    <img src="../asset/images/test/seoul4.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                    <img src="../asset/images/test/seoul5.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                    <img src="../asset/images/test/seoul6.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                    <img src="../asset/images/test/seoul7.jpg" alt="" />
+                </div>
+                <div class="swiper-slide">
+                    <img src="../asset/images/test/seoul8.jpg" alt="" />
+                </div>
             </div>
-            <div class="swiper-slide">
-              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
-            </div>
-            <div class="swiper-slide">
-              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
-            </div>
-            <div class="swiper-slide">
-              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
-            </div>
-          </div>
           <!-- 네비게이션 -->
           <div class="swiper-button-next"></div>
           <div class="swiper-button-prev"></div>
         </div>
 
         <!-- 썸네일 슬라이드 -->
-        <div class="swiper thumbs">
-          <div class="swiper-wrapper">
-            <div class="swiper-slide">
-              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
-            </div>
-            <div class="swiper-slide">
-              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
-            </div>
-            <div class="swiper-slide">
-              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
-            </div>
-            <div class="swiper-slide">
-              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
-            </div>
+          <!-- 썸네일 슬라이드 -->
+          <div class="swiper thumbs">
+              <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                      <img src="../asset/images/test/seoul1.jpg" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                      <img src="../asset/images/test/seoul2.jpg" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                      <img src="../asset/images/test/seoul3.jpg" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                      <img src="../asset/images/test/seoul4.jpg" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                      <img src="../asset/images/test/seoul5.jpg" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                      <img src="../asset/images/test/seoul6.jpg" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                      <img src="../asset/images/test/seoul7.jpg" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                      <img src="../asset/images/test/seoul8.jpg" alt="" />
+                  </div>
+              </div>
           </div>
-        </div>
       </div>
     </div>
 
@@ -939,6 +964,8 @@
         // 모달 닫기
         document.querySelector(".close-btn").addEventListener("click", () => {
           document.getElementById("modal").classList.remove("active");
+
+          bodyEl.style.overflow = "";
         });
       });
     </script>
