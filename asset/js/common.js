@@ -1187,3 +1187,28 @@ function setQuickLinkActive(selector) {
 //     });
 //   });
 // }
+
+/* 약관 자세히보기 & 닫기 버튼 */
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".detail").forEach(function (detail) {
+    detail.addEventListener("click", function () {
+      let view = this.nextElementSibling;
+      if (view && view.classList.contains("detail_view")) {
+        view.style.display = "block";
+        this.style.display = "none";
+      }
+    });
+  });
+
+  document.querySelectorAll(".detail_view .colG").forEach(function (col) {
+    col.addEventListener("click", function () {
+      let view = this.closest(".detail_view");
+      let prevDetail = view.previousElementSibling;
+
+      view.style.display = "none";
+      if (prevDetail && prevDetail.classList.contains("detail")) {
+        prevDetail.style.display = "block";
+      }
+    });
+  });
+});
