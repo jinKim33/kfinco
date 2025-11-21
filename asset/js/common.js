@@ -20,6 +20,7 @@ window.addEventListener("load", function () {
   headerMenu(); // lnb 노출
   serviceHover(); // 메인 Service Box Hover Action
   tabMenu(); //탭메뉴
+  initDetailToggle(); //약관자세히 보기
   faq();
   anchor();
   initAncWrapSticky();
@@ -1153,43 +1154,9 @@ function setQuickLinkActive(selector) {
     });
   });
 }
-// function setQuickLinkActive(selector) {
-//   const container = document.querySelector(selector);
-//   if (!container) return;
-
-//   const links = container.querySelectorAll(".quick-link");
-
-//   // 1️ 페이지 로드 시 — localStorage에 저장된 href와 일치하는 링크에 active 추가
-//   const savedHref = localStorage.getItem("activeQuickLink");
-//   if (savedHref) {
-//     links.forEach((link) => {
-//       if (link.getAttribute("href") === savedHref) {
-//         link.classList.add("active");
-//       }
-//     });
-//   }
-
-//   // 2️ 클릭 시 — 저장 및 active 처리
-//   links.forEach((link) => {
-//     link.addEventListener("click", function () {
-//       // 형제 링크들 active 제거
-//       const siblings = this.closest("ul").querySelectorAll(".quick-link");
-//       siblings.forEach((el) => el.classList.remove("active"));
-
-//       // 클릭한 항목 active 추가
-//       this.classList.add("active");
-
-//       // 클릭한 링크의 href 저장
-//       const href = this.getAttribute("href");
-//       if (href && href !== "javascript:void(0);") {
-//         localStorage.setItem("activeQuickLink", href);
-//       }
-//     });
-//   });
-// }
 
 /* 약관 자세히보기 & 닫기 버튼 */
-document.addEventListener("DOMContentLoaded", function () {
+function initDetailToggle() {
   document.querySelectorAll(".detail").forEach(function (detail) {
     detail.addEventListener("click", function () {
       let view = this.nextElementSibling;
@@ -1211,4 +1178,4 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
   });
-});
+}

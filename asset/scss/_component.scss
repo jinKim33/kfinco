@@ -4183,11 +4183,34 @@ fieldset {
       }
       > .st01_lv01 {
         li {
+          & + li {
+            .bullet02 {
+              margin-top: 2rem;
+            }
+          }
           p {
             line-height: 1.5;
             @include body1(400);
             & + .btn_s {
               margin-top: 3.2rem;
+            }
+            &.bullet02 {
+              position: relative;
+              padding-left: 1.3rem;
+              &:after {
+                content: "";
+                display: block;
+                position: absolute;
+                top: 1rem;
+                left: 0;
+                width: 4px;
+                height: 4px;
+                border-radius: 0.5rem;
+                background: $black;
+              }
+            }
+            &.marT10 {
+              margin-top: 1rem;
             }
           }
           .tbstyle_01 {
@@ -4203,6 +4226,26 @@ fieldset {
           }
           .btn_s {
             margin: 0 2rem;
+          }
+          .st01_lv02_bullet {
+            li {
+              @include body1(400);
+              position: relative;
+              padding-left: 1.5rem;
+              margin: 1rem 0 0 1.6rem;
+              line-height: 1.5;
+              &:after {
+                content: "";
+                display: block;
+                position: absolute;
+                top: 1rem;
+                left: 0;
+                width: 6px;
+                height: 1px;
+                border-radius: 0.5rem;
+                background: $black;
+              }
+            }
           }
         }
       }
@@ -4277,6 +4320,11 @@ fieldset {
     .box_con_01 {
       &.marT30 {
         padding-top: 3.2rem;
+      }
+      .boxst01 {
+        li {
+          line-height: 1.5;
+        }
       }
     }
     .btn_s {

@@ -469,6 +469,7 @@ footer {
 /*기본 중앙정렬 박스 */
 .inner-box {
   max-width: $desktop;
+
   margin: 0 auto;
 }
 
@@ -837,12 +838,13 @@ footer {
     }
   }
 }
-@media (max-width: 102.4rem) {
-  .section-main {
-    .section_inner {
-      // padding: 10rem 0;
-    }
+
+@media (max-width: 140rem) {
+  .inner-box {
+    padding: 0 2rem;
   }
+}
+@media (max-width: 102.4rem) {
   .inner-box {
     width: 100%;
   }
