@@ -835,6 +835,41 @@
             item.style.height = contentHeight + "px";
           });
         });
+
+        const pcItems = document.querySelectorAll(
+          ".guarantee.pc-only .guarantee-item"
+        );
+        let fixedItem = null;
+
+        function openItem(item) {
+          pcItems.forEach((i) => i.classList.remove("active-pc"));
+          item.classList.add("active-pc");
+        }
+
+        function closeAll() {
+          pcItems.forEach((i) => i.classList.remove("active-pc"));
+        }
+
+        pcItems.forEach((item) => {
+          item.addEventListener("mouseenter", () => {
+            openItem(item);
+          });
+
+          item.addEventListener("mouseleave", () => {
+            if (fixedItem) {
+              openItem(fixedItem);
+            } else {
+              closeAll();
+            }
+          });
+          item.querySelectorAll(".btn-line-round").forEach((btn) => {
+            btn.addEventListener("click", (e) => {
+              e.stopPropagation();
+              fixedItem = item;
+              openItem(item);
+            });
+          });
+        });
       }
 
       guarantee();

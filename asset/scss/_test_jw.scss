@@ -676,7 +676,21 @@
           }
         }
       }
-      &:hover {
+      // &:hover {
+      //   flex: 0 0 62.8%;
+      //   .wrap-guarantee {
+      //     top: 6rem;
+      //   }
+      //   .btn-area {
+      //     opacity: 1;
+      //     top: 0;
+      //     visibility: visible;
+      //   }
+      //   .title-area {
+      //     animation: titleFade 1s cubic-bezier(0.25, 1, 0.5, 1) forwards; // width가 늘어난 직후 시작
+      //   }
+      // }
+      &.active-pc {
         flex: 0 0 62.8%;
         .wrap-guarantee {
           top: 6rem;
@@ -687,7 +701,7 @@
           visibility: visible;
         }
         .title-area {
-          animation: titleFade 1s cubic-bezier(0.25, 1, 0.5, 1) forwards; // width가 늘어난 직후 시작
+          animation: titleFade 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;
         }
       }
     }
