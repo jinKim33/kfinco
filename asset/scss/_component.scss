@@ -4181,6 +4181,31 @@ fieldset {
           }
         }
       }
+      > .st01_lv01 {
+        li {
+          p {
+            line-height: 1.5;
+            @include body1(400);
+            & + .btn_s {
+              margin-top: 3.2rem;
+            }
+          }
+          .tbstyle_01 {
+            &.marT20 {
+              margin-top: 2.4rem;
+            }
+            &.marB20 {
+              margin-bottom: 3.2rem;
+            }
+            & + p {
+              margin-top: 2rem;
+            }
+          }
+          .btn_s {
+            margin: 0 2rem;
+          }
+        }
+      }
       > .st01_lv02 {
         > li {
           &:first-child {
@@ -4195,13 +4220,27 @@ fieldset {
         line-height: 1.6;
         @include body1(400);
         &.marT20,
-        .marT25 {
+        &.marT25,
+        &.marT30 {
           margin-top: 2.4rem;
+        }
+        > .tbstyle_01 {
+          &.marT20 {
+            margin-top: 2.4rem;
+          }
+          tbody {
+            td {
+              .btn {
+                margin-top: 0.8rem;
+              }
+            }
+          }
         }
         .btn {
           border: 1px solid $black;
           padding: 1.6rem 2.4rem;
           &.download {
+            margin-top: 3.2rem;
             gap: 1.2rem;
             &:before {
               content: "";
@@ -4238,6 +4277,14 @@ fieldset {
     .box_con_01 {
       &.marT30 {
         padding-top: 3.2rem;
+      }
+    }
+    .btn_s {
+      &.detail {
+        display: inline-block;
+        @include button-medium();
+        border: 1px solid #000;
+        border-radius: 0.4rem;
       }
     }
   }
