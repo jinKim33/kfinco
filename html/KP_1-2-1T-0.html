@@ -717,13 +717,15 @@
                 }
                 wheelDelta = 0;
               }
-
-              // 위로 스크롤
               if (wheelDelta <= -threshold) {
                 if (currentIndex > 0) {
+                  // 이전 탭 이동
                   isScrolling = true;
                   showTab(currentIndex - 1);
                   setTimeout(() => (isScrolling = false), 300);
+                } else {
+                  // 첫 번째 탭에서 위로 스크롤하면 Lenis 재개 → GNB로 올라감
+                  lenis.start();
                 }
                 wheelDelta = 0;
               }
