@@ -865,6 +865,9 @@
       justify-content: start;
       .label {
         height: fit-content;
+        max-width: 8rem;
+        display: block;
+        width: 100%;
       }
       .txt {
         flex: 1;
