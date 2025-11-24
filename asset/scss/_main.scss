@@ -987,7 +987,7 @@ main
           margin: 0 auto;
           width: calc(100% - 16.4rem);
           max-width: 192rem;
-          padding: 0 8.4rem 0 8rem;
+          // padding: 0 16rem 0 8rem;
           .swiper-slide {
             background: transparent;
             a {
@@ -1008,7 +1008,7 @@ main
           }
           .swiper-pagination {
             position: absolute;
-            left: 8rem;
+            left: 0;
             top: 50%;
             width: fit-content;
             transform: translateY(-50%);
@@ -1185,6 +1185,19 @@ main
 @media (min-width: 1024px) and (max-width: 1400px) {
   #topBanner {
     .top-banner-wrap {
+      .top-bnr {
+        .topBnrSwiper.swiper {
+          margin: 0 34rem 0 8rem;
+          width: calc(100% - 34rem);
+          .swiper-slide {
+            a {
+            }
+            .top-bnr-img {
+              visibility: hidden;
+            }
+          }
+        }
+      }
       .title {
         @include label(600);
       }
