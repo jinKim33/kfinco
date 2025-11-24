@@ -1522,6 +1522,7 @@ component
         }
       }
       .txt {
+        line-height: 3.3rem;
         &.small {
           @include body2(400);
         }
