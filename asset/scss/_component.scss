@@ -2774,11 +2774,14 @@ component
           @include body2(700);
           color: $warning;
         }
+        .btn-area {
+          margin-top: 0;
+        }
+        &.border-right {
+          border-right: 1px solid $grayscale-line03 !important;
+        }
       }
       th {
-        &.border-right {
-          border-right: 1px solid $grayscale-line03;
-        }
         text-align: center;
         padding: 1.6rem;
         border-top: 0.1rem solid $black;
