@@ -717,6 +717,7 @@
                 }
                 wheelDelta = 0;
               }
+              /* DEV) 25- 11- 24 스크롤 휠 올라갈때 정상작동 구현 수정 */
               if (wheelDelta <= -threshold) {
                 if (currentIndex > 0) {
                   // 이전 탭 이동
@@ -729,6 +730,7 @@
                 }
                 wheelDelta = 0;
               }
+              /* DEV) END 25- 11- 24 스크롤 휠 올라갈때 정상작동 구현 수정 */
             },
             { passive: false }
           );
