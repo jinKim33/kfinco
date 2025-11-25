@@ -445,7 +445,10 @@
             top: 0;
             padding: 2.8rem 2.4rem;
             height: 100%;
-            width: 100%;
+
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
             &.type02 {
               .banner-text {
                 -webkit-line-clamp: 2; /* 2줄까지 표시 */
@@ -471,9 +474,10 @@
               margin-top: 1.2rem;
               width: calc(100% - 10rem);
               font-size: min(8.6vw, 1.4rem);
+              height: 4rem;
               color: rgba($color: $white, $alpha: 0.6);
               display: -webkit-box;
-              -webkit-line-clamp: 3; /* 2줄까지 표시 */
+              -webkit-line-clamp: 2; /* 2줄까지 표시 */
               -webkit-box-orient: vertical;
               overflow: hidden;
               text-overflow: ellipsis;
@@ -2409,6 +2413,29 @@
       .desc {
         margin-top: 1.5rem;
         font-size: 1.5rem;
+      }
+    }
+  }
+
+  .section-main.notice {
+    .direct-swiper {
+      .swiper-indicator {
+        left: 2rem;
+        right: auto;
+      }
+      .main-banner {
+        .banner-img {
+          width: auto;
+          height: 20rem;
+          position: absolute;
+          right: 1rem;
+          bottom: auto;
+        }
+        .banner-content {
+          .banner-text {
+            width: calc(100% - 18.6rem);
+          }
+        }
       }
     }
   }

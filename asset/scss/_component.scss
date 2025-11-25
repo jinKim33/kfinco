@@ -1326,6 +1326,9 @@ component
     &.border-top01 {
       border-top: 1px solid;
     }
+    &.pc-only {
+      display: table;
+    }
     .border-right01 {
       border-right: 1px solid $grayscale-line03 !important;
     }
@@ -1354,6 +1357,7 @@ component
       @include body1(600);
       color: $black;
       text-align: center;
+
       &.text-left {
         padding: 3.2rem 3.2rem;
       }
@@ -1551,6 +1555,9 @@ component
     }
     td[rowspan]:last-child {
       border-left: 1px solid #e5e5e5;
+    }
+    span + ul {
+      margin-top: 1rem;
     }
     .tb_label {
       display: inline-block;

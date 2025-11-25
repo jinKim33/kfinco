@@ -417,10 +417,10 @@ main
         background-color: #163c6e;
       }
       &.color02 {
-        background-color: #2f8c82;
+        background-color: #316a7a;
       }
       &.color03 {
-        background-color: #5b9fed;
+        background-color: #6755a3;
       }
       &.color04 {
         background-color: #3b7d7d;
@@ -535,6 +535,10 @@ main
           width: 60%;
           @include label(400);
           color: rgba($color: $white, $alpha: 0.8);
+          height: 6rem;
+          -webkit-line-clamp: 2; /* 두 줄까지만 표시 */
+          -webkit-box-orient: vertical;
+          overflow: hidden;
         }
 
         .btn-area {
