@@ -898,8 +898,8 @@
     &.flex {
       .wrap-info-txt {
         gap: 1rem;
-        align-items: center;
-
+        align-items: start;
+        flex-direction: column;
         > span:not(:last-child):after {
           display: none;
         }
@@ -1183,6 +1183,11 @@
             display: none;
           }
         }
+      }
+    }
+    &.print {
+      .map-sec {
+        margin-top: 1.6rem;
       }
     }
   }

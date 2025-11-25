@@ -33,6 +33,11 @@ window.addEventListener("load", function () {
   initTopButton();
 });
 
+/*  로딩시 적용안되는 경우  */
+document.addEventListener("DOMContentLoaded", () => {
+  tblSwipeGuide();
+});
+
 /* lenis body 스크롤 resize 적용 - 전역으로 변경 */
 
 let lenis;
