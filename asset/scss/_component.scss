@@ -1433,8 +1433,6 @@ component
         color: $white;
         width: auto;
         min-width: 5.5rem;
-        max-width: 8rem;
-
         text-align: center;
         margin-right: 1.2rem;
         border-radius: 0.4rem;
@@ -2884,6 +2882,26 @@ component
             margin-top: 0.8rem;
             @include body1(500);
           }
+        }
+      }
+    }
+    .list-qna {
+      border-top: 0;
+      > li {
+        padding: 1.5rem 1.8rem;
+        .assistance {
+          .btn-area {
+            margin-top: 0;
+          }
+        }
+        .wrap-list-title {
+          .title {
+            @include label(600);
+          }
+        }
+        .order-num {
+          min-width: 4rem;
+          @include body2(500);
         }
       }
     }
@@ -5369,7 +5387,8 @@ select {
           br {
             display: none;
           }
-          &.active {
+          &.active,
+          &:hover {
             color: $primary;
           }
         }
@@ -5384,7 +5403,8 @@ select {
         &:nth-child(2) {
           a {
             background-image: url(../images/common/ico_mo_nav_map.svg);
-            &.active {
+            &.active,
+            &:hover {
               background-image: url(../images/common/ico_mo_nav_map_active.svg);
             }
           }
@@ -5392,7 +5412,8 @@ select {
         &:nth-child(3) {
           a {
             background-image: url(../images/common/ico_mo_nav_data.svg);
-            &.active {
+            &.active,
+            &:hover {
               background-image: url(../images/common/ico_mo_nav_data_active.svg);
             }
           }
@@ -5400,7 +5421,8 @@ select {
         &:nth-child(4) {
           a {
             background-image: url(../images/common/ico_mo_nav_file.svg);
-            &.active {
+            &.active,
+            &:hover {
               background-image: url(../images/common/ico_mo_nav_file_active.svg);
             }
           }

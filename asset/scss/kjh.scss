@@ -112,6 +112,10 @@
   }
 }
 .terms {
+  .terms-content {
+    padding-top: 4rem;
+  }
+
   .page-sub-title02 {
     .terms-txt {
       margin-top: 0.6rem;
@@ -160,7 +164,10 @@
     line-height: 2.9rem;
   }
 }
-
+.colG {
+  min-height: 3.6rem;
+  padding: 1rem 2.8rem;
+}
 .email-area .input-email {
   padding: 2rem 5rem;
   box-sizing: border-box;
