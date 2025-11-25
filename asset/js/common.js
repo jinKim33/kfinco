@@ -930,6 +930,7 @@ document.querySelectorAll(".calendar").forEach((box) => {
     minDate: "today",
     maxDate: "2025-12-31",
     locale: "ko",
+    disableMobile: true,
   });
 
   button.addEventListener("click", () => {
