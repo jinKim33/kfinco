@@ -840,6 +840,9 @@ component
   & + * {
     margin-top: 3.2rem;
   }
+  &:has(.wrap-line-context) + .page-sub-title02 {
+    margin-top: 10rem;
+  }
   & + .page-sub-sub-title {
     margin-top: 4rem;
   }
@@ -6568,6 +6571,9 @@ select {
 
   // 페이지 서브 - 서브 타이틀
   .page-sub-title02 {
+    &:has(.wrap-line-context) + .page-sub-title02 {
+      margin-top: 4rem;
+    }
     & + * {
       margin-top: 1.6rem;
     }
