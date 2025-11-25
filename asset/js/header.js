@@ -526,9 +526,7 @@
                       <li class="sub-menu">
                         <a href="javascript:void(0);">문의내역</a>
                       </li>
-                      <li class="sub-menu">
-                        <a href="javascript:void(0);">간편인증 안내</a>
-                      </li>
+
                     </ul>
                   </li>
                   <li>

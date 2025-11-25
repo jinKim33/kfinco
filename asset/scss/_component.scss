@@ -7709,6 +7709,11 @@ select {
       }
     }
   }
+  .table {
+    &.mo-only {
+      display: table;
+    }
+  }
 }
 @media (min-width: 1025px) and (max-width: 1400px) {
   .header {
