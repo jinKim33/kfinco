@@ -105,6 +105,20 @@
         padding: 10rem 2rem;
       }
     }
+    &.notice {
+      .direct-swiper {
+        .main-banner {
+          .banner-content {
+            .banner-title {
+              @include page-sub-title02(700);
+              p {
+                height: 3.8rem;
+              }
+            }
+          }
+        }
+      }
+    }
   }
   .box-title .column-left .title01 {
     @include page-sub-title02(700);
@@ -445,7 +459,7 @@
             top: 0;
             padding: 2.8rem 2.4rem;
             height: 100%;
-
+            width: 100%;
             display: flex;
             justify-content: center;
             flex-direction: column;
@@ -465,6 +479,8 @@
             }
             .banner-title {
               margin-top: 0;
+              max-width: calc(100% - 20rem);
+
               @include mo-24px(700);
               .banner-title-mo {
                 display: none;
@@ -478,9 +494,7 @@
               color: rgba($color: $white, $alpha: 0.6);
               display: -webkit-box;
               -webkit-line-clamp: 2; /* 2줄까지 표시 */
-              -webkit-box-orient: vertical;
               overflow: hidden;
-              text-overflow: ellipsis;
             }
           }
         }
@@ -1544,8 +1558,20 @@
           right: 1rem;
         }
         .banner-content {
+          padding: 2.8rem 2.4rem 4.2rem;
+          .banner-title {
+            max-height: 5.8rem;
+            width: 100%;
+            max-width: 100%;
+          }
           .banner-text {
             width: calc(100% - 8.6rem);
+            &.pc {
+              display: none;
+            }
+            &.mo {
+              display: block;
+            }
           }
         }
       }
