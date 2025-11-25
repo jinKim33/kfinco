@@ -701,9 +701,6 @@
       th {
         border: none;
       }
-      tr {
-        border-top: 0.1rem solid $grayscale-line03;
-      }
     }
   }
   .btn-go-direct {
@@ -1008,6 +1005,12 @@
     &.mo-table {
       .table {
         tr {
+          & + tr {
+            th,
+            td {
+              border-top: 0.1rem solid $grayscale-line04;
+            }
+          }
         }
         td {
           .refer {

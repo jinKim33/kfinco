@@ -112,10 +112,6 @@
   }
 }
 .terms {
-  .terms-content {
-    padding-top: 4rem;
-  }
-
   .page-sub-title02 {
     .terms-txt {
       margin-top: 0.6rem;
@@ -179,6 +175,10 @@
   }
   .terms,
   .terms-old {
+    .terms-content {
+      padding-top: 4rem;
+    }
+
     .inner-box {
       padding: 0 2rem;
       .terms-txt {

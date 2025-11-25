@@ -1400,6 +1400,9 @@ component
           text-decoration: none;
         }
       }
+      [class^="btn"] {
+        text-decoration: none;
+      }
       .tooltip {
         display: none;
         position: absolute;
@@ -5531,6 +5534,7 @@ select {
             td {
               &.text-left {
                 padding: 1.6rem;
+                border-top: 0;
               }
             }
           }
