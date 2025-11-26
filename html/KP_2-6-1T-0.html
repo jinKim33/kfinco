@@ -833,13 +833,13 @@
     </main>
     <script src="../asset/js/footer.js"></script>
     <!-- 모달 -->
-    <div class="modal" id="modal" style="display: none">
+    <div class="popup-box dimmed modal slide" id="modal" style="display: block">
       <span
         class="close-btn"
         onclick="document.querySelector('.modal').style.display='none'"
         >&times;</span
       >
-      <div>
+      <div class="modal-slide">
         <!-- 메인 슬라이드 -->
         <div class="swiper mainSwiper">
           <div class="swiper-wrapper">
@@ -875,7 +875,7 @@
 
         <!-- 썸네일 슬라이드 -->
         <!-- 썸네일 슬라이드 -->
-        <div class="swiper thumbs">
+        <div class="swiper thumbs swiper-thumbs">
           <div class="swiper-wrapper">
             <div class="swiper-slide">
               <img src="../asset/images/test/seoul1.jpg" alt="" />
@@ -910,30 +910,27 @@
     <script src="../asset/js/common.js"></script>
 
     <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const tabs = document.querySelectorAll(".tab");
-
-        tabs.forEach((tab) => {
-          tab.addEventListener("click", () => {
-            const url = tab.dataset.url;
-            if (url) {
-              // 실제 페이지 이동
-              window.location.href = url;
-            }
-          });
-        });
-
+      function initImageSlider() {
         // 썸네일 Swiper
         const thumbsSwiper = new Swiper(".thumbs", {
           spaceBetween: 10,
           slidesPerView: 8,
           freeMode: true,
           watchSlidesProgress: true,
+          breakpoints: {
+            0: {
+              slidesPerView: 4,
+            },
+            1024: {
+              // PC 이상
+              slidesPerView: 8,
+            },
+          },
         });
 
         // 메인 Swiper
         const mainSwiper = new Swiper(".mainSwiper", {
-          spaceBetween: 10,
+          slidesPerView: 1,
           navigation: {
             nextEl: ".swiper-button-next",
             prevEl: ".swiper-button-prev",
@@ -942,10 +939,12 @@
             swiper: thumbsSwiper,
           },
         });
+      }
 
+      function init() {
         // 버튼 클릭 시 모달 열기
         const btnScale = document.querySelector(".btn-scale");
-        const modal = document.getElementById("modal");
+        const modal = document.getElementById("layer_popup_player");
         const bodyEl = document.body; // <body> 요소
 
         btnScale.addEventListener("click", (e) => {
@@ -953,15 +952,97 @@
           modal.style.display = "block"; // 모달 열기
           bodyEl.setAttribute("data-lenis-prevent", ""); // html 속성 추가
           bodyEl.style.overflow = "hidden";
+          initImageSlider();
         });
 
         // 모달 닫기
         document.querySelector(".close-btn").addEventListener("click", () => {
           document.getElementById("modal").classList.remove("active");
-
+          mainSwiper.slideTo(0, 0);
           bodyEl.style.overflow = "";
         });
-      });
+      }
+    </script>
+    <script>
+      const vueData = {
+        hallTotalCount: 0,
+        hallList: [],
+
+        hallSelected: {},
+      };
+
+      const { createApp } = Vue;
+
+      createApp({
+        data() {
+          return vueData;
+        },
+        mixins: [commonVue, mapCommon],
+        mounted() {
+          const $this = this;
+
+          setTimeout(function () {
+            $this.bindHallList();
+          }, 1);
+        },
+        methods: {
+          bindHallList: function () {
+            const $this = this;
+
+            axios
+              .get("/api/office/hall/list/", {
+                params: {
+                  page: 1,
+                  size: 100,
+                },
+                headers: {
+                  //"Authorization" : $this.token
+                },
+              })
+              .then(function (response) {
+                switch (response.status) {
+                  case 200:
+                    break;
+                  default:
+                    alert("error");
+                    return;
+                }
+
+                if (!response.data.success) {
+                  alert("내부 오류 처리");
+                  return;
+                }
+
+                $this.hallTotalCount = response.data.totalCount;
+                $this.hallList = response.data.list;
+
+                if ($this.hallList && $this.hallList.length > 0) {
+                  $this.hallSelected = $this.hallList[0];
+                }
+              })
+              .catch(function (error) {
+                // 에러인 경우 실행
+                console.log(error);
+              })
+              .then(function () {
+                // 항상 실행
+                $this.$nextTick(function () {
+                  faq();
+
+                  init();
+                  initLenis();
+                });
+              });
+          },
+          hallClickListener(item) {
+            const $this = this;
+
+            $this.hallSelected = item;
+
+            initLenis();
+          },
+        },
+      }).mount("#wrap");
     </script>
   </body>
 </html>

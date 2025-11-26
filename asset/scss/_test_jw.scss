@@ -518,7 +518,8 @@
     justify-content: flex-start;
     .thumb-pdf-view {
       width: 100%;
-      // height: 35rem;
+
+      aspect-ratio: 248 / 308;
       // min-height: 35rem;
       border: 0.1rem solid $grayscale-line03;
       border-width: 0.1rem 0.1rem 0 0.1rem;
@@ -1254,6 +1255,9 @@
             width: 100%;
           }
         }
+      }
+      .thumb-pdf-view {
+        aspect-ratio: inherit;
       }
     }
   }
