@@ -3487,6 +3487,11 @@ component
   }
   .cont-txt {
     font-size: 1.8rem;
+    .sub-tit {
+      @include body1(600);
+      display: block;
+      margin: 1.6rem 0 0.8rem 0;
+    }
   }
 }
 
