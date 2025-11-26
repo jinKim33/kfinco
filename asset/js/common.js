@@ -15,6 +15,7 @@ window.addEventListener("load", function () {
   //   outsideSelector: '.lang-switch-drop-down',
   //   swapText: true,
   // });
+
   tblSwipeGuide();
   searchToggle(); // 검색 버튼 토글
   headerMenu(); // lnb 노출
@@ -1189,6 +1190,10 @@ function initDetailToggle() {
       if (prevDetail && prevDetail.classList.contains("detail")) {
         prevDetail.style.display = "inline-block";
       }
+
+      const offset =
+        prevDetail.getBoundingClientRect().top + window.scrollY - 20;
+      window.scrollTo({ top: offset, behavior: "smooth" });
     });
   });
 }

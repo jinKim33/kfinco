@@ -17,7 +17,7 @@
                 </span>
               </div>
               <span class="copy">
-                Copyright 2025. KFINCO, all rights reserved.
+                Copyright 2025 KFINCO. All rights reserved.
               </span>
             </div>
           </div>
