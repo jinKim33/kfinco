@@ -31,6 +31,7 @@ window.addEventListener("load", function () {
   allMenu();
   tabUrl();
   initTopButton();
+  initCalendar();
 });
 
 /*  로딩시 적용안되는 경우  */
@@ -921,22 +922,28 @@ if (clearBtn) {
 }
 
 /* 달력 input */
-document.querySelectorAll(".calendar").forEach((box) => {
-  const input = box.querySelector(".inp-calender");
-  const button = box.querySelector(".btn-calendar");
 
-  const calendar = flatpickr(input, {
-    dateFormat: "Y-m-d",
-    minDate: "today",
-    maxDate: "2025-12-31",
-    locale: "ko",
-    disableMobile: true,
-  });
+function initCalendar() {
+  document.querySelectorAll(".calendar").forEach((box) => {
+    const input = box.querySelector(".inp-calender");
+    const button = box.querySelector(".btn-calendar");
 
-  button.addEventListener("click", () => {
-    calendar.open();
+    // 요소가 없으면 안전하게 스킵
+    if (!input || !button) return;
+
+    const calendar = flatpickr(input, {
+      dateFormat: "Y-m-d",
+      minDate: "today",
+      maxDate: "2025-12-31",
+      locale: "ko",
+      disableMobile: true,
+    });
+
+    button.addEventListener("click", () => {
+      calendar.open();
+    });
   });
-});
+}
 
 /* 언어선택 */
 document.addEventListener("DOMContentLoaded", function () {
