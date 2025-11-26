@@ -32,6 +32,36 @@
             <div class="swiper-slide">
               <img src="../asset/images/sub/@img_slide_thum03.png" alt="" />
             </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum03.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum03.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum03.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum03.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum03.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum03.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum03.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum03.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum03.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum03.png" alt="" />
+            </div>
           </div>
           <!-- 네비게이션 -->
           <div class="swiper-button-next"></div>
@@ -61,6 +91,27 @@
             </div>
             <div class="swiper-slide">
               <img src="../asset/images/sub/@img_slide_thum03.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
+            </div>
+            <div class="swiper-slide">
+              <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
             </div>
             <div class="swiper-slide">
               <img src="../asset/images/sub/@img_slide_thum01.png" alt="" />
@@ -109,11 +160,23 @@
           nextEl: ".swiper-button-next",
           prevEl: ".swiper-button-prev",
         },
+        on: {
+          slideChange: function () {
+            const index = this.activeIndex;
+            if (thumbsSwiper) {
+              const slideInView = thumbsSwiper.slides[index];
+              if (slideInView) {
+                thumbsSwiper.slideTo(
+                  index - Math.floor(thumbsSwiper.params.slidesPerView / 2)
+                );
+              }
+            }
+          },
+        },
         thumbs: {
           swiper: thumbsSwiper,
         },
       });
-
       // 모달 열기
       document.querySelectorAll(".open-modal").forEach((el, index) => {
         el.addEventListener("click", () => {
