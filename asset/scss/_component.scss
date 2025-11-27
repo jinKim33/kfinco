@@ -1227,10 +1227,10 @@ component
         text-align: center;
         flex: 1;
         padding: 1.6rem 2rem;
-        height: 5.3rem;
+        height: 5.8rem;
         border: 0.1rem solid $grayscale-line03;
         color: $grayscale02;
-        @include body1(500);
+        @include label(500);
         &.active {
           color: $white;
           background-color: $primary;

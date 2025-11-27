@@ -1170,6 +1170,7 @@ function setQuickLinkActive(selector) {
 }
 
 /* 약관 자세히보기 & 닫기 버튼 */
+/* DEV) 25 - 11 -26 수정*/
 function initDetailToggle() {
   document.querySelectorAll(".detail").forEach(function (detail) {
     detail.addEventListener("click", function () {
@@ -1197,3 +1198,4 @@ function initDetailToggle() {
     });
   });
 }
+/* DEV) 25 - 11 -26 수정 END*/
