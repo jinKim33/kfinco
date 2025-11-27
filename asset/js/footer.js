@@ -151,8 +151,10 @@
             </li>
           </ul>
         </li>
+        
         <li>
-          <a href="javascript:void(0);" class="quick-link">지점찾기</a>
+          <a href="../html/main.html#extra-services" class="quick-link pc">부가서비스</a>
+          <a href="/corp/directions" class="quick-link mobile">지점찾기</a>
         </li>
         <li>
           <a href="../html/KP_5-5-2T-0.html"  class="quick-link">통합자료실</a>

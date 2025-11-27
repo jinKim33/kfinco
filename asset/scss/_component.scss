@@ -91,6 +91,7 @@ component
       }
       &.pc {
         display: block;
+        align-content: center;
       }
       &:hover {
         color: $primary;
