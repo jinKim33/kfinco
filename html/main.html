@@ -10,7 +10,7 @@
   </head>
   <body class="main">
     <!-- DEV) 25.11.10 상단 슬라이드 탑배너 -->
-    <div id="topBanner" class="top-banner">
+    <div id="topBanner" class="top-banner" style="display: none">
       <div class="top-banner-wrap">
         <div class="top-bnr">
           <div class="swiper topBnrSwiper">
@@ -986,7 +986,6 @@
           mainVisual();
         });
       }
-      mainLoad();
 
       function counterNum() {
         function sleep(ms) {
@@ -1067,8 +1066,6 @@
         // type02 credit-stats
         setupStatsCounter(".credit-stats");
       }
-
-      counterNum();
 
       // main-visual 애니메이션
 
@@ -1170,8 +1167,6 @@
 
         ScrollTrigger.refresh();
       }
-
-      onePage();
 
       function slideUp() {
         const tl = gsap.timeline({
@@ -1287,8 +1282,6 @@
         );
       }
 
-      slideUp();
-
       const video = document.getElementById("mainVideo");
       const btn = document.getElementById("playPauseBtn");
 
@@ -1338,8 +1331,6 @@
         });
       }
 
-      directSwiper();
-
       let creditSwiper;
       let countSwiper;
 
@@ -1387,19 +1378,6 @@
         }
       }
 
-      initSwipers();
-      // 초기 실행
-
-      // 화면 크기 변경 시 재실행
-
-      // window.addEventListener('load', function () {
-      //
-      //
-      //   slideUp();
-      //   onePage();
-      //
-      // });
-
       window.addEventListener("load", function () {
         var topBnrSwiper = new Swiper(".topBnrSwiper", {
           pagination: {
@@ -1411,6 +1389,20 @@
             disableOnInteraction: false,
           },
         });
+
+        setMainVisualHeight();
+
+        // 혹시 로딩 후 배너가 늦게 보이는 경우를 대비
+        setTimeout(setMainVisualHeight, 300);
+
+        // .top-banner 안의 닫기 버튼 이벤트 처리
+        const closeBtn = document.querySelector(".top-banner .close-btn");
+        if (closeBtn) {
+          closeBtn.addEventListener("click", () => {
+            // 배너 닫힌 후 약간의 지연 뒤 높이 재계산
+            setTimeout(setMainVisualHeight, 300);
+          });
+        }
       });
 
       window.addEventListener("resize", initSwipers);
@@ -1449,22 +1441,12 @@
         mainVisual.style.height = `${mainVisualH}px`;
       }
 
-      window.addEventListener("load", () => {
-        setMainVisualHeight();
-
-        // 혹시 로딩 후 배너가 늦게 보이는 경우를 대비
-        setTimeout(setMainVisualHeight, 300);
-
-        // .top-banner 안의 닫기 버튼 이벤트 처리
-        const closeBtn = document.querySelector(".top-banner .close-btn");
-        if (closeBtn) {
-          closeBtn.addEventListener("click", () => {
-            // 배너 닫힌 후 약간의 지연 뒤 높이 재계산
-            setTimeout(setMainVisualHeight, 300);
-          });
-        }
-      });
-
+      counterNum();
+      mainLoad();
+      onePage();
+      slideUp();
+      initSwipers();
+      directSwiper();
       window.addEventListener("resize", setMainVisualHeight);
     </script>
   </body>
