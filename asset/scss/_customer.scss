@@ -342,6 +342,10 @@
 
 /*상세페이지*/
 .page-detail {
+  &.old-detail {
+    margin: 0 auto;
+    width: 96rem;
+  }
   .page-detail-head {
     padding-bottom: 6rem;
     border-bottom: 1px solid $grayscale-line04;
