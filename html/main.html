@@ -10,7 +10,7 @@
   </head>
   <body class="main">
     <!-- DEV) 25.11.10 상단 슬라이드 탑배너 -->
-    <div id="topBanner" class="top-banner" style="">
+    <div id="topBanner" class="top-banner" style="display: none">
       <div class="top-banner-wrap">
         <div class="top-bnr">
           <div class="swiper topBnrSwiper">
@@ -987,6 +987,7 @@
         });
       }
 
+      //숫자 카운트 계산
       function counterNum() {
         function sleep(ms) {
           return new Promise((resolve) => setTimeout(resolve, ms));
@@ -1068,7 +1069,6 @@
       }
 
       // main-visual 애니메이션
-
       function mainVisual() {
         const mainVisualEl = document.querySelector(".main-visual");
         const mainVisualWrapper = document.querySelector(".wrap-main");
@@ -1168,6 +1168,7 @@
         ScrollTrigger.refresh();
       }
 
+      //our-service
       function slideUp() {
         const tl = gsap.timeline({
           scrollTrigger: {
@@ -1282,6 +1283,7 @@
         );
       }
 
+      // 메인비쥬얼 동영상 플레이버튼
       const video = document.getElementById("mainVideo");
       const btn = document.getElementById("playPauseBtn");
 
@@ -1294,6 +1296,7 @@
         btn.classList.toggle("play");
       });
 
+      //탑배너 닫기 버튼 동작
       document.querySelector(".close-btn").addEventListener("click", () => {
         document.querySelector(".top-banner").classList.add("hidden");
       });
@@ -1333,6 +1336,12 @@
 
       let creditSwiper;
       let countSwiper;
+
+      ScrollTrigger.addEventListener("refresh", () => {
+        if (creditSwiper && creditSwiper.autoplay)
+          creditSwiper.autoplay.start();
+        if (countSwiper && countSwiper.autoplay) countSwiper.autoplay.start();
+      });
 
       function initSwipers() {
         if (window.innerWidth <= 1024) {
@@ -1378,12 +1387,31 @@
         }
       }
 
-      window.addEventListener("resize", initSwipers);
+      window.addEventListener("load", function () {
+        var topBnrSwiper = new Swiper(".topBnrSwiper", {
+          pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+          },
+          autoplay: {
+            delay: 2500,
+            disableOnInteraction: false,
+          },
+        });
 
-      ScrollTrigger.addEventListener("refresh", () => {
-        if (creditSwiper && creditSwiper.autoplay)
-          creditSwiper.autoplay.start();
-        if (countSwiper && countSwiper.autoplay) countSwiper.autoplay.start();
+        setMainVisualHeight();
+
+        // 혹시 로딩 후 배너가 늦게 보이는 경우를 대비
+        setTimeout(setMainVisualHeight, 300);
+
+        // .top-banner 안의 닫기 버튼 이벤트 처리
+        const closeBtn = document.querySelector(".top-banner .close-btn");
+        if (closeBtn) {
+          closeBtn.addEventListener("click", () => {
+            // 배너 닫힌 후 약간의 지연 뒤 높이 재계산
+            setTimeout(setMainVisualHeight, 300);
+          });
+        }
       });
 
       /*동영상 비쥬얼 영역 높이 자동계산 */
@@ -1413,40 +1441,16 @@
 
         mainVisual.style.height = `${mainVisualH}px`;
       }
-      window.addEventListener("load", function () {
-        var topBnrSwiper = new Swiper(".topBnrSwiper", {
-          pagination: {
-            el: ".swiper-pagination",
-            clickable: true,
-          },
-          autoplay: {
-            delay: 2500,
-            disableOnInteraction: false,
-          },
-        });
 
-        setMainVisualHeight();
-
-        // 혹시 로딩 후 배너가 늦게 보이는 경우를 대비
-        setTimeout(setMainVisualHeight, 300);
-
-        // .top-banner 안의 닫기 버튼 이벤트 처리
-        const closeBtn = document.querySelector(".top-banner .close-btn");
-        if (closeBtn) {
-          closeBtn.addEventListener("click", () => {
-            // 배너 닫힌 후 약간의 지연 뒤 높이 재계산
-            setTimeout(setMainVisualHeight, 300);
-          });
-        }
-      });
+      window.addEventListener("resize", initSwipers);
       window.addEventListener("resize", setMainVisualHeight);
 
       counterNum();
+      mainLoad();
       onePage();
       slideUp();
       initSwipers();
       directSwiper();
-      mainLoad();
     </script>
   </body>
 </html>
