@@ -344,7 +344,7 @@
 .page-detail {
   &.old-detail {
     margin: 0 auto;
-    width: 96rem;
+    max-width: 96rem;
   }
   .page-detail-head {
     padding-bottom: 6rem;
