@@ -10,7 +10,7 @@
   </head>
   <body class="main">
     <!-- DEV) 25.11.10 상단 슬라이드 탑배너 -->
-    <div id="topBanner" class="top-banner" style="display: none">
+    <div id="topBanner" class="top-banner" style="">
       <div class="top-banner-wrap">
         <div class="top-bnr">
           <div class="swiper topBnrSwiper">
@@ -1378,33 +1378,6 @@
         }
       }
 
-      window.addEventListener("load", function () {
-        var topBnrSwiper = new Swiper(".topBnrSwiper", {
-          pagination: {
-            el: ".swiper-pagination",
-            clickable: true,
-          },
-          autoplay: {
-            delay: 2500,
-            disableOnInteraction: false,
-          },
-        });
-
-        setMainVisualHeight();
-
-        // 혹시 로딩 후 배너가 늦게 보이는 경우를 대비
-        setTimeout(setMainVisualHeight, 300);
-
-        // .top-banner 안의 닫기 버튼 이벤트 처리
-        const closeBtn = document.querySelector(".top-banner .close-btn");
-        if (closeBtn) {
-          closeBtn.addEventListener("click", () => {
-            // 배너 닫힌 후 약간의 지연 뒤 높이 재계산
-            setTimeout(setMainVisualHeight, 300);
-          });
-        }
-      });
-
       window.addEventListener("resize", initSwipers);
 
       ScrollTrigger.addEventListener("refresh", () => {
@@ -1440,14 +1413,40 @@
 
         mainVisual.style.height = `${mainVisualH}px`;
       }
+      window.addEventListener("load", function () {
+        var topBnrSwiper = new Swiper(".topBnrSwiper", {
+          pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+          },
+          autoplay: {
+            delay: 2500,
+            disableOnInteraction: false,
+          },
+        });
+
+        setMainVisualHeight();
+
+        // 혹시 로딩 후 배너가 늦게 보이는 경우를 대비
+        setTimeout(setMainVisualHeight, 300);
+
+        // .top-banner 안의 닫기 버튼 이벤트 처리
+        const closeBtn = document.querySelector(".top-banner .close-btn");
+        if (closeBtn) {
+          closeBtn.addEventListener("click", () => {
+            // 배너 닫힌 후 약간의 지연 뒤 높이 재계산
+            setTimeout(setMainVisualHeight, 300);
+          });
+        }
+      });
+      window.addEventListener("resize", setMainVisualHeight);
 
       counterNum();
-      mainLoad();
       onePage();
       slideUp();
       initSwipers();
       directSwiper();
-      window.addEventListener("resize", setMainVisualHeight);
+      mainLoad();
     </script>
   </body>
 </html>

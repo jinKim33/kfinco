@@ -1160,6 +1160,9 @@
       }
       .map-traffic {
         display: none;
+        & + .map-spot {
+          margin-top: 2.4rem;
+        }
       }
       .map-spot {
         .box-flex {

@@ -496,6 +496,9 @@
 
     .map-traffic {
       margin-top: 8rem;
+      & + .map-spot {
+        margin-top: 6rem;
+      }
       .table-wrap {
         .table {
           border-top: 1px solid $black;
