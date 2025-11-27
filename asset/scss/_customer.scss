@@ -418,6 +418,9 @@
   .page-detail-content {
     padding: 8rem 0;
     .page-deatil-txt {
+      * {
+        font-family: "Pretendard", "맑은 고딕", "Malgun Gothic", sans-serif !important;
+      }
       line-height: 1.6;
       @include body2(400);
       + .attach {
