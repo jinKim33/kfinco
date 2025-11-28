@@ -384,8 +384,10 @@
         li {
           display: flex;
           padding-right: 1.6rem;
-          margin-right: 1.6rem;
           position: relative;
+          & + li {
+            margin-left: 1.6rem;
+          }
           &::after {
             content: "";
             display: block;
@@ -551,6 +553,7 @@
         }
       }
       dd {
+        flex: 1;
         position: relative;
         @include body1(400);
         color: $grayscale05;
@@ -576,6 +579,7 @@
 }
 
 .ico-share {
+  margin-top: 0.8rem;
   background: url("../images/common/ico_ShareNetwork.svg") no-repeat center/
     3.2rem auto;
   width: 3.2rem;
@@ -779,6 +783,16 @@
     }
   }
   .page-detail {
+    &.old-detail {
+      .page-detail-content {
+        .page-deatil-txt {
+          * {
+            margin-left: 0 !important;
+            text-indent: inherit !important;
+          }
+        }
+      }
+    }
     .page-detail-head {
       position: relative;
       padding-bottom: 2.4rem;
@@ -990,6 +1004,9 @@
           li {
             padding-right: 0.8rem;
             margin-right: 0.8rem;
+            & + li {
+              margin-left: 0;
+            }
           }
         }
         .right {
@@ -1001,6 +1018,7 @@
             li {
               display: flex;
               vertical-align: middle;
+
               .depth2 {
                 display: flex;
                 flex-direction: column;

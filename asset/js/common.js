@@ -934,7 +934,7 @@ function initCalendar() {
 
     const calendar = flatpickr(input, {
       dateFormat: "Y-m-d",
-      minDate: "today",
+      // minDate: "today", 이전날짜 비활성화 해제
       maxDate: "2025-12-31",
       locale: "ko",
       disableMobile: true,

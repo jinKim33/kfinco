@@ -1445,10 +1445,9 @@
       window.addEventListener("resize", initSwipers);
       window.addEventListener("resize", setMainVisualHeight);
 
-      function initExtraService(){
+      function initExtraService() {
         const hash = window.location.hash;
         if (!hash) return;
-
 
         history.scrollRestoration = "manual";
 
@@ -1460,7 +1459,6 @@
           }
           return false;
         }
-
 
         requestAnimationFrame(() => {
           if (scrollToHash()) return;
@@ -1475,23 +1473,19 @@
           }, 100);
         });
       }
-
-
     </script>
 
     <!-- vue.js -->
     <script>
-      var vueData = {
+      var vueData = {};
 
-      };
-
-      const { createApp } = Vue
+      const { createApp } = Vue;
 
       createApp({
         data() {
           return vueData;
         },
-        mixins : [],
+        mixins: [],
         mounted() {
           const $this = this;
 
@@ -1506,45 +1500,45 @@
             $this.$nextTick(function () {
               initExtraService();
             });
-
           }, 1000);
         },
         methods: {
           bindNoticeDetail: function () {
             const $this = this;
 
-            axios.get('/api/pr/notice/detail/' + $this.ntCode, {
-              params : {
+            axios
+              .get("/api/pr/notice/detail/" + $this.ntCode, {
+                params: {},
+                headers: {
+                  //"Authorization" : $this.token
+                },
+              })
+              .then(function (response) {
+                switch (response.status) {
+                  case 200:
+                    break;
+                  default:
+                    alert("error");
+                    return;
+                }
 
-              },
-              headers: {
-                //"Authorization" : $this.token
-              }
-            }).then(function (response) {
-              switch(response.status){
-                case 200:
-                  break;
-                default :
-                  alert("error");
+                if (!response.data.success) {
+                  alert("내부 오류 처리");
                   return;
-              }
+                }
 
-              if(!response.data.success) {
-                alert("내부 오류 처리");
-                return;
-              }
-
-              $this.notice = response.data.detail;
-            }).catch(function (error) {
-              // 에러인 경우 실행
-              console.log(error);
-            }).then(function () {
-              // 항상 실행
-            });
+                $this.notice = response.data.detail;
+              })
+              .catch(function (error) {
+                // 에러인 경우 실행
+                console.log(error);
+              })
+              .then(function () {
+                // 항상 실행
+              });
           },
-        }
-      }).mount('#wrap')
+        },
+      }).mount("#wrap");
     </script>
-
   </body>
 </html>
