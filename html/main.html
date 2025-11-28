@@ -8,7 +8,7 @@
     <script src="https://unpkg.com/@studio-freight/lenis@1.0.32/dist/lenis.min.js"></script>
     <link href="../asset/js/videojs-8.23.4/video-js.css" rel="stylesheet" />
   </head>
-  <body class="main">
+  <body class="main" id="wrap">
     <!-- DEV) 25.11.10 상단 슬라이드 탑배너 -->
     <div id="topBanner" class="top-banner" style="display: none">
       <div class="top-banner-wrap">
@@ -1445,12 +1445,106 @@
       window.addEventListener("resize", initSwipers);
       window.addEventListener("resize", setMainVisualHeight);
 
-      counterNum();
-      mainLoad();
-      onePage();
-      slideUp();
-      initSwipers();
-      directSwiper();
+      function initExtraService(){
+        const hash = window.location.hash;
+        if (!hash) return;
+
+
+        history.scrollRestoration = "manual";
+
+        function scrollToHash() {
+          const el = document.querySelector(hash);
+          if (el) {
+            el.scrollIntoView({ behavior: "smooth" });
+            return true;
+          }
+          return false;
+        }
+
+
+        requestAnimationFrame(() => {
+          if (scrollToHash()) return;
+
+          // 로딩 딜레이 대비 재시도
+          let retry = 0;
+          const timer = setInterval(() => {
+            retry++;
+            if (scrollToHash() || retry > 20) {
+              clearInterval(timer);
+            }
+          }, 100);
+        });
+      }
+
+
     </script>
+
+    <!-- vue.js -->
+    <script>
+      var vueData = {
+
+      };
+
+      const { createApp } = Vue
+
+      createApp({
+        data() {
+          return vueData;
+        },
+        mixins : [],
+        mounted() {
+          const $this = this;
+
+          setTimeout(function () {
+            counterNum();
+            mainLoad();
+            onePage();
+            slideUp();
+            initSwipers();
+            directSwiper();
+
+            $this.$nextTick(function () {
+              initExtraService();
+            });
+
+          }, 1000);
+        },
+        methods: {
+          bindNoticeDetail: function () {
+            const $this = this;
+
+            axios.get('/api/pr/notice/detail/' + $this.ntCode, {
+              params : {
+
+              },
+              headers: {
+                //"Authorization" : $this.token
+              }
+            }).then(function (response) {
+              switch(response.status){
+                case 200:
+                  break;
+                default :
+                  alert("error");
+                  return;
+              }
+
+              if(!response.data.success) {
+                alert("내부 오류 처리");
+                return;
+              }
+
+              $this.notice = response.data.detail;
+            }).catch(function (error) {
+              // 에러인 경우 실행
+              console.log(error);
+            }).then(function () {
+              // 항상 실행
+            });
+          },
+        }
+      }).mount('#wrap')
+    </script>
+
   </body>
 </html>

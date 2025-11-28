@@ -10,6 +10,7 @@
     '<script src="https://unpkg.com/@studio-freight/lenis@1.0.32/dist/lenis.min.js"></script>';
   str += '<script src="../asset/js/ScrollTrigger.min.js"></script>';
   str += '<script src="../asset/js/flatpickr.js"></script>';
+  str += '<script src="../asset/js/vue-3.5.24/vue.global.js"></script>';
 
   document.write(str); // 또는 document.head.innerHTML += str;
 })();
