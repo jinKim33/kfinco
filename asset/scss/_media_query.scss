@@ -2187,14 +2187,29 @@
         li {
           align-items: center;
           flex-direction: row;
+          .btn-area {
+            margin-top: 0;
+            width: auto;
+            .btn-line {
+              flex: none;
+            }
+          }
         }
       }
       .go-direct {
         display: block;
+        padding: 0;
+
+        border: none;
         width: 2.4rem;
         height: 2.4rem;
         background: url(../images/common/ico_go_direct.svg) no-repeat center /
           cover;
+        text-indent: -55555px;
+        min-height: auto;
+        &:before {
+          display: none;
+        }
       }
     }
   }
