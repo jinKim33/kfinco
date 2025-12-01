@@ -2047,6 +2047,9 @@ component
             padding-left: 1.6rem;
             margin-top: 1.6rem;
           }
+          & + .table-wrap {
+            margin-top: 2rem;
+          }
         }
         .refer {
           margin-top: 1.2rem;
@@ -3248,6 +3251,9 @@ component
       & + li {
         margin-top: 0;
       }
+    }
+    & + .reference02 {
+      margin-top: 1.6rem;
     }
   }
   & + .pop-line-box {
