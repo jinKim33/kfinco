@@ -2219,6 +2219,14 @@ component
       .accFaq-txt {
         display: inline-block;
         line-height: 1.5;
+        width: calc(100% - 6.1rem);
+        > span,
+        p {
+          font-size: 1.8rem !important;
+        }
+        table {
+          width: 100%;
+        }
       }
       .attach {
         margin-left: 6.4rem;
@@ -4390,6 +4398,9 @@ fieldset {
         border: 1px solid #000;
         border-radius: 0.4rem;
       }
+    }
+    .version-txt-box {
+      margin-top: 1.6rem;
     }
   }
 }

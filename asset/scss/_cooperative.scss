@@ -492,6 +492,11 @@
       margin-top: 4rem;
       max-height: 58rem;
       overflow: hidden;
+      .section_address {
+        .address {
+          @include body2(400);
+        }
+      }
     }
 
     .map-traffic {
