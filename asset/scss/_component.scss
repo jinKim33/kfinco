@@ -6347,6 +6347,7 @@ select {
 
       .pop-line-box {
         gap: 1rem;
+        flex-direction: column;
         .box-item {
           padding: 2rem 1.3rem;
         }
