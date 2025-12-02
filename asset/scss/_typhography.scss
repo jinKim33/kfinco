@@ -63,7 +63,7 @@ typhograpy
 @font-face {
   font-family: "NanumGothicWeb";
   src: url(../fonts/NanumGothic-Regular.woff2) format("woff2");
-  font-weight: 400;
+  font-weight: ;
   font-feature-settings: "ss01" on;
 }
 @font-face {
@@ -73,9 +73,9 @@ typhograpy
   font-feature-settings: "ss01" on;
 }
 
-@font-face {
-  font-family: "NanumMyeongjoWeb";
-  src: url(../fonts/NanumMyeongjo.woff2) format("woff2");
-  font-weight: 400;
-  font-feature-settings: "ss01" on;
-}
+// @font-face {
+//   font-family: "휴먼명조";
+//   src: url(../fonts/NanumMyeongjo.woff2) format("woff2");
+//   font-weight: bold;
+//   font-feature-settings: "ss01" on;
+// }
