@@ -318,7 +318,7 @@
                   </strong>
                   <ul class="sub-menu-list">
                     <li class="sub-menu">
-                      <a href="javascript:void(0);">채용안내</a>
+                      <a href="javascript:void(0);">인재상</a>
                     </li>
                     <li class="sub-menu">
                       <a href="javascript:void(0);">채용FAQ</a>
