@@ -225,97 +225,139 @@
                     aria-labelledby="accordian-01"
                     hidden=""
                     style="display: block">
-                    <p class="txt-cont">
-                      산재보험에서 보상하는 범위를 초과하여 발생하는 사용자의
-                      손해배상책임액을 보상합니다.
-                    </p>
-                    <div class="table-wrap white">
+                    <div class="table-wrap white scroll">
                       <table class="table">
                         <caption>
                           주요 보상하는 손해 테이블
                         </caption>
+
                         <colgroup>
-                          <col style="width: 25%" />
-                          <col style="width: 20%" />
+                          <col style="width: 16%" />
+                          <col style="width: 45%" />
                           <col style="width: auto" />
                         </colgroup>
+
+                        <thead>
+                          <tr>
+                            <th>약관</th>
+                            <th>보상내용</th>
+                            <th>비고</th>
+                          </tr>
+                        </thead>
+
                         <tbody>
                           <tr>
-                            <th class="bold" id="grp-damage" rowspan="3">
-                              손해배상금
-                            </th>
-                            <td
-                              class="bold"
-                              id="item-lossincome"
-                              headers="grp-damage">
-                              상실수익금
+                            <td class="bold">보통약관</td>
+                            <td class="text-left">
+                              <ol class="list-bullet">
+                                <li>
+                                  중대재해 관련 피해자에게 부담한 피공제자의
+                                  민사상 법률 배상책임 보상
+                                  <ul class="list-dash">
+                                    <li>- 소송비용, 변호사비용 등 포함</li>
+                                  </ul>
+                                </li>
+                              </ol>
                             </td>
-                            <td
-                              class="bold"
-                              headers="grp-damage item-lossincome">
-                              근로자가 사망이나 후유 장해 때문에 장래에 얻을 수
-                              있는 수익을 상실함에 따른 손해
-                            </td>
-                          </tr>
-                          <tr>
-                            <td
-                              class="bold"
-                              id="item-futurecare"
-                              headers="grp-damage">
-                              향후 치료비
-                            </td>
-                            <td
-                              class="bold"
-                              headers="grp-damage item-futurecare">
-                              치료 종결 후에도 주기적인 진단이나 기타 요양이 꼭
-                              필요하다고 인정된 경우 소요되는 비용
+                            <td class="text-left">
+                              <ul class="list-dash">
+                                <li>- 형사방어비용 면책</li>
+                              </ul>
                             </td>
                           </tr>
                           <tr>
-                            <td
-                              class="bold"
-                              id="item-compensation"
-                              headers="grp-damage">
-                              위자료
+                            <td class="bold">징벌적 손해배상책임 특별약관</td>
+                            <td class="text-left">
+                              <ol class="list-bullet">
+                                <li>
+                                  중대재해처벌법 제15조에 따라 피공제자가
+                                  손해배상책임을 부담함으로써 입은 손해 보상
+                                  <ul class="list-dash">
+                                    <li>
+                                      - 최대 5배까지 부과된 배상책임액 및
+                                      민사방어비용 등
+                                    </li>
+                                  </ul>
+                                </li>
+                              </ol>
                             </td>
-                            <td
-                              class="bold"
-                              headers="grp-damage item-compensation">
-                              재해근로자 본인 및 유족들의 정신적 손해보상
-                            </td>
-                          </tr>
-                          <tr>
-                            <th class="bold" id="grp-defense" rowspan="2">
-                              방어비용
-                            </th>
-                            <td
-                              class="bold"
-                              id="item-lawsuit"
-                              headers="grp-defense">
-                              소송비용
-                            </td>
-                            <td class="bold" headers="grp-defense item-lawsuit">
-                              재해근로자 또는 유족이 소송을 제기한 경우 조합원이
-                              부담하는 변호사 보수 등의 비용 지급
+                            <td class="text-left">
+                              <ul class="list-dash">
+                                <li>- 자기부담금 손해액의 20% 적용</li>
+                              </ul>
                             </td>
                           </tr>
                           <tr>
-                            <td
-                              class="bold"
-                              id="item-coop"
-                              headers="grp-defense">
-                              협력비용
+                            <td class="bold">중대재해 형사방어비용 특별약관</td>
+                            <td class="text-left">
+                              <ol class="list-bullet">
+                                <li>
+                                  피공제자(임직원 포함)가 중대재해 발생으로
+                                  수사기관으로부터 조사 또는 수사를 받거나
+                                  소송이 제기되는 사건의 형사절차가 개시된 경우
+                                  실제 부담하는 변호사 선임비용, 소송비용 등
+                                  형사방어비용 보상
+                                </li>
+                              </ol>
                             </td>
-                            <td class="bold" headers="grp-defense item-coop">
-                              피공제자가 조합의 요청으로 지출한 제반 비용 보상
+                            <td class="text-left">
+                              <ul class="list-dash">
+                                <li>
+                                  - 유죄시 면책 <br />
+                                  : 불송치 결정, 불기소 결정, 혐의없음, 죄가
+                                  안됨, 공소권없음, 무죄 판결인 경우만 보상
+                                </li>
+                              </ul>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class="bold">
+                              기업 중대재해 위기관리실행비용 특별약관 I
+                            </td>
+                            <td class="text-left">
+                              <ol class="list-bullet">
+                                <li>
+                                  중대재해처벌법 제13조에 따라 중대산업재해
+                                  발생사실이 공표된 경우 피공제자가 부담한
+                                  위기관리 컨설팅비용, 광고 게재비용, 위로금
+                                  비용 등 보상
+                                </li>
+                              </ol>
+                            </td>
+                            <td class="text-left">
+                              <ul class="list-dash">
+                                <li>
+                                  - 중대산업재해 혐의 확정 후 공표된 경우 보상
+                                </li>
+                              </ul>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class="bold">
+                              기업 중대재해 위기관리실행비용 특별약관 II
+                            </td>
+                            <td class="text-left">
+                              <ol class="list-bullet">
+                                <li>
+                                  중대재해가 발생하여 수사기관으로부터 조사 또는
+                                  수사를 받거나 소송이 제기되는 사건의
+                                  형사절차가 개시된 경우 피공제자가 부담하는
+                                  위기관리실행비용 (안전보건진단 의뢰비용,
+                                  위기관리 컨설팅비용 등) 보상
+                                </li>
+                              </ol>
+                            </td>
+                            <td class="text-left">
+                              <ul class="list-dash">
+                                <li>
+                                  - 중대재해로 기인한 경우 보상 (중대시민재해
+                                  포함)
+                                </li>
+                              </ul>
                             </td>
                           </tr>
                         </tbody>
                       </table>
-                    </div>
-                    <div class="refer">
-                      ※ 위 내용은 예시 자료이며, 실제 지급되는 공제금은 사고
-                      내용 및 적용 약관 등에 따라 달라질 수 있습니다.
                     </div>
                   </div>
                 </div>
@@ -338,34 +380,38 @@
                     hidden=""
                     style="display: block">
                     <ol class="list-bullet">
+                      <li>고의로 생긴 손해에 대한 배상책임</li>
                       <li>
-                        아래 사항은 약관 내용을 요약·발췌한 것으로 세부내용은
-                        반드시 약관을 확인하시기 바랍니다.
+                        피공제자와 타인간의 손해배상에 관한 약정이 있는 경우 그
+                        약정에 의해 가중된 배상책임
                       </li>
                       <li>
-                        계약자, 피공제자 또는 이들의 법정대리인의 고의나
-                        법령위반으로 인한 손해
+                        전쟁, 혁명, 내란, 사변, 테러, 폭동, 소요, 노동쟁의 기타
+                        이들과 유사한 사태로 생긴 손해에 대한 배상책임
                       </li>
                       <li>
-                        별도로 지정하지 않은 경우, 피공제자의 원수급인, 하도급인
-                        및 그들의 근로자에게 생긴 손해
+                        지진, 분화, 홍수, 해일 등의 천재지변으로 생긴 손해에
+                        대한 배상책임
                       </li>
                       <li>
-                        지진, 분화, 해일 또는 이와 비슷한 천재지변으로 인한 손해
+                        피공제자가 소유, 점유, 임차, 사용 또는 관리(화물
+                        하역작업 포함)하는 공중교통수단으로 생긴 손해에 대한
+                        배상책임
                       </li>
+                      <li>벌금, 과태료 및 징벌적 손해에 대한 배상책임</li>
                       <li>
-                        전쟁, 침략, 교전, 외국의 무력행위, 혁명, 내란, 테러,
-                        반란, 계엄령선포, 폭동, 소요, 기타 이와 비슷한 사태로
-                        생긴 손해
-                      </li>
-                      <li>
-                        피공제자와 근로자와의 사이에 손해보상 또는 재해보상에
-                        대한 다른 약정이 있는 경우 그 약정에 따라 가중된
+                        가입여부를 묻지 않고 피보험자가 법률에 의하여 의무적으로
+                        가입하여야 하는 보험(공제)에서 보상하는 손해에 대한
                         배상책임
                       </li>
                       <li>
-                        산업재해보상보험법에 의하여 보상대상이 되지 않는 업무상
-                        재해에 대한 배상책임
+                        재물손해, 재물의 분실·도난(그로 인한 재물의 사용불능
+                        손해 포함) 손해에 대한 배상책임
+                      </li>
+                      <li>
+                        산업안전보건법 제58조 제1항 및 제2항, 제59조 제1항,
+                        제60조, 제117조 제1항, 제118조 제1항, 제122조 제1항
+                        위반으로 인해 피고인 또는 피의자가 된 경우
                       </li>
                     </ol>
                   </div>

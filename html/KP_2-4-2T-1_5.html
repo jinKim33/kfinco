@@ -236,7 +236,8 @@
               <div class="accordion-area type-line gray">
                 <div class="accordion-box faq_box active">
                   <div class="accordion-title alink">
-                    <span class="label">주요 보상하는 손해</span
+                    <span class="label"
+                      >주요 보상하는 손해 및 보상하지 않는 손해</span
                     ><button
                       class="btn-more"
                       id="accordian-01"
@@ -254,145 +255,121 @@
                       산재보험에서 보상하는 범위를 초과하여 발생하는 사용자의
                       손해배상책임액을 보상합니다.
                     </p>
-                    <div class="table-wrap white">
+                    <div class="table-wrap white scroll">
                       <table class="table">
                         <caption>
-                          주요 보상하는 손해 테이블
+                          주요 보상하는 손해 및 보상하지 않는 손해 테이블
                         </caption>
+
                         <colgroup>
-                          <col style="width: 25%" />
-                          <col style="width: 20%" />
+                          <col style="width: 16%" />
+                          <col style="width: 30%" />
+                          <col style="width: auto" />
                           <col style="width: auto" />
                         </colgroup>
+
+                        <thead>
+                          <tr>
+                            <th id="th-category">구분</th>
+                            <th id="th-sub">세분</th>
+                            <th id="th-cover">보상내용</th>
+                            <th id="th-exclude">면책사항</th>
+                          </tr>
+                        </thead>
+
                         <tbody>
                           <tr>
-                            <th class="bold" id="grp-damage" rowspan="3">
-                              손해배상금
-                            </th>
-                            <td
-                              class="bold"
-                              id="item-lossincome"
-                              headers="grp-damage">
-                              상실수익금
+                            <td rowspan="3" headers="th-category" class="bold">
+                              재물손해
                             </td>
-                            <td
-                              class="bold"
-                              headers="grp-damage item-lossincome">
-                              근로자가 사망이나 후유 장해 때문에 장래에 얻을 수
-                              있는 수익을 상실함에 따른 손해
+
+                            <td headers="th-sub">공사목적물</td>
+                            <td headers="th-cover" class="text-left">
+                              <ul class="list-dash">
+                                <li>- 공사 잘못으로 인한 손해</li>
+                                <li>
+                                  - 근로자의 취급 잘못 또는 기술적인 졸렬에 인한
+                                  손해
+                                </li>
+                                <li>- 화재, 낙뢰 또는 폭발로 인한 손해</li>
+                                <li>- 태풍, 폭풍, 홍수 등의 자연재해</li>
+                              </ul>
                             </td>
-                          </tr>
-                          <tr>
-                            <td
-                              class="bold"
-                              id="item-futurecare"
-                              headers="grp-damage">
-                              향후 치료비
-                            </td>
-                            <td
-                              class="bold"
-                              headers="grp-damage item-futurecare">
-                              치료 종결 후에도 주기적인 진단이나 기타 요양이 꼭
-                              필요하다고 인정된 경우 소요되는 비용
-                            </td>
-                          </tr>
-                          <tr>
-                            <td
-                              class="bold"
-                              id="item-compensation"
-                              headers="grp-damage">
-                              위자료
-                            </td>
-                            <td
-                              class="bold"
-                              headers="grp-damage item-compensation">
-                              재해근로자 본인 및 유족들의 정신적 손해보상
+                            <td headers="th-exclude" class="text-left">
+                              <ul class="list-dash">
+                                <li>
+                                  - 공사의 일부 또는 전부의 중단으로 인한 손해
+                                </li>
+                                <li>
+                                  - 설계결함 및 제작결함 또는 재질결함으로 인한
+                                  손해
+                                </li>
+                                <li>- 벌과금, 공사지연 손실</li>
+                              </ul>
                             </td>
                           </tr>
                           <tr>
-                            <th class="bold" id="grp-defense" rowspan="2">
-                              방어비용
-                            </th>
-                            <td
-                              class="bold"
-                              id="item-lawsuit"
-                              headers="grp-defense">
-                              소송비용
+                            <td headers="th-sub">
+                              잔존물 제거 비용 및 공사용 중장비
                             </td>
-                            <td class="bold" headers="grp-defense item-lawsuit">
-                              재해근로자 또는 유족이 소송을 제기한 경우 조합원이
-                              부담하는 변호사 보수 등의 비용 지급
+                            <td headers="th-cover" class="text-left">
+                              <ul class="list-dash">
+                                <li>- 사고 잔존물 처리비용 보상</li>
+                                <li>
+                                  - 골재 및 혼합설비, 급수설비 등에 대한 손해
+                                  보상
+                                </li>
+                              </ul>
+                            </td>
+                            <td headers="th-exclude" class="text-left"></td>
+                          </tr>
+                          <tr>
+                            <td headers="th-sub">공사용 가시설물</td>
+                            <td headers="th-cover" class="text-left">
+                              비계, 복공판, 가설사무소 등 공사용 임시 가시설물의
+                              손해를 보상
+                            </td>
+                            <td headers="th-exclude" class="text-left"></td>
+                          </tr>
+                          <tr>
+                            <td headers="th-category" class="bold">배상책임</td>
+                            <td headers="th-sub"></td>
+                            <td headers="th-cover" class="text-left">
+                              타인의 재물손해 또는 신체장해에 대한 법률상
+                              배상책임손해를 보상
+                            </td>
+                            <td headers="th-exclude" class="text-left">
+                              <ul class="list-dash">
+                                <li>- 공사관련자 및 가족의 신체장해</li>
+                                <li>
+                                  - 공사관련자가 보호/관리/통제하는 재산의 손해
+                                </li>
+                                <li>
+                                  - 진동, 지지대의 철거 또는 약화에 기인한 손해
+                                </li>
+                              </ul>
                             </td>
                           </tr>
                           <tr>
-                            <td
-                              class="bold"
-                              id="item-coop"
-                              headers="grp-defense">
-                              협력비용
+                            <td headers="th-category" class="bold">이익상실</td>
+                            <td headers="th-sub"></td>
+                            <td headers="th-cover" class="text-left">
+                              제1부문에서 보상하는 손해에 기인한 발주자의
+                              사업지연손실을 보상
+                              <ul class="list-dash">
+                                <li>- 이익상실 또는 추가비용</li>
+                              </ul>
                             </td>
-                            <td class="bold" headers="grp-defense item-coop">
-                              피공제자가 조합의 요청으로 지출한 제반 비용 보상
-                            </td>
+                            <td headers="th-exclude" class="text-left"></td>
                           </tr>
                         </tbody>
                       </table>
                     </div>
+
                     <div class="refer">
-                      ※ 위 내용은 예시 자료이며, 실제 지급되는 공제금은 사고
-                      내용 및 적용 약관 등에 따라 달라질 수 있습니다.
+                      ※ 공사관련자 : 발주자, 원수급업자, 하수급업자 또는 그
+                      고용인 등
                     </div>
-                  </div>
-                </div>
-              </div>
-              <div class="accordion-area type-line gray">
-                <div class="accordion-box faq_box active">
-                  <div class="accordion-title alink">
-                    <span class="label">주요 보상하지 않는 손해</span
-                    ><button
-                      class="btn-more"
-                      id="accordian-02"
-                      aria-controls="cont02"
-                      aria-expanded="true"></button>
-                  </div>
-                  <div
-                    class="accordion-cont"
-                    id="cont02"
-                    role="region"
-                    aria-labelledby="accordian-02"
-                    hidden=""
-                    style="display: block">
-                    <ol class="list-bullet">
-                      <li>
-                        아래 사항은 약관 내용을 요약·발췌한 것으로 세부내용은
-                        반드시 약관을 확인하시기 바랍니다.
-                      </li>
-                      <li>
-                        계약자, 피공제자 또는 이들의 법정대리인의 고의나
-                        법령위반으로 인한 손해
-                      </li>
-                      <li>
-                        별도로 지정하지 않은 경우, 피공제자의 원수급인, 하도급인
-                        및 그들의 근로자에게 생긴 손해
-                      </li>
-                      <li>
-                        지진, 분화, 해일 또는 이와 비슷한 천재지변으로 인한 손해
-                      </li>
-                      <li>
-                        전쟁, 침략, 교전, 외국의 무력행위, 혁명, 내란, 테러,
-                        반란, 계엄령선포, 폭동, 소요, 기타 이와 비슷한 사태로
-                        생긴 손해
-                      </li>
-                      <li>
-                        피공제자와 근로자와의 사이에 손해보상 또는 재해보상에
-                        대한 다른 약정이 있는 경우 그 약정에 따라 가중된
-                        배상책임
-                      </li>
-                      <li>
-                        산업재해보상보험법에 의하여 보상대상이 되지 않는 업무상
-                        재해에 대한 배상책임
-                      </li>
-                    </ol>
                   </div>
                 </div>
               </div>
@@ -402,7 +379,7 @@
               <h3 class="title">공제 상담 및 보상 안내</h3>
             </div>
             <div class="page-sub-sub-title">
-              <h4 class="title">공제 상담 및 보상 안내</h4>
+              <h4 class="title">공제 상담 및 보상 문의</h4>
             </div>
             <ol class="list-bullet flex">
               <li>가입 관련 상담 : 조합 공제기획팀 T.02-3284-2000(4)</li>

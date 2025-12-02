@@ -2050,7 +2050,6 @@ component
           & + .table-wrap {
             margin-top: 2rem;
           }
-
         }
         .refer {
           margin-top: 1.2rem;
@@ -7187,6 +7186,20 @@ select {
           }
           .txt-cont {
             @include body2(400);
+          }
+          .table-wrap {
+            .table {
+              td {
+                .list-dash,
+                .list-bullet {
+                  li {
+                    display: block;
+                    margin: 0;
+                    @include body2(400);
+                  }
+                }
+              }
+            }
           }
         }
         & + .accordion-box {
