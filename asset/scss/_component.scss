@@ -1747,6 +1747,10 @@ component
       background-color: #f7f7f7;
       font-size: 1.6rem;
       color: #666;
+      .table-wrap,
+      .img-wrap {
+        margin-top: 2rem;
+      }
       .answer-box {
         display: flex;
         justify-content: start;
