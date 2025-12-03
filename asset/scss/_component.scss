@@ -1775,6 +1775,17 @@ component
               @include label(400);
             }
           }
+          .list-hyphen {
+            padding-left: 0;
+            li {
+              color: black;
+              @include label(400);
+            }
+
+            & + p {
+              margin-top: 1.6rem;
+            }
+          }
           .bold {
             display: block;
             margin-bottom: 0.8rem;
@@ -1785,11 +1796,6 @@ component
           p {
             & + .list-dash,
             & + .list-num03 {
-              margin-top: 1.6rem;
-            }
-          }
-          .list-dash {
-            & + p {
               margin-top: 1.6rem;
             }
           }
@@ -5734,6 +5740,14 @@ select {
           }
           .answer-txt {
             @include body2(400);
+            .list-num,
+            .list-num02,
+            .list-num03,
+            .list-hyphen {
+              li {
+                @include body2(400);
+              }
+            }
           }
         }
       }
