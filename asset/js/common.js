@@ -904,7 +904,7 @@ function initTopButton() {
     lenis.scrollTo(0);
   });
 }
-/* dev) 25-12-03  수정 end */
+/* dev) 25-12-03 수정 end */
 
 /*클리어버튼 클릭시 */
 const searchInput = document.getElementById("search-input");
