@@ -883,6 +883,8 @@ function subVisual() {
     ScrollTrigger.refresh();
   });
 }
+
+/* dev) 25-12-03  수정  */
 function initTopButton() {
   const topBtn = document.querySelector(".btn-top");
   if (!topBtn) return;
@@ -899,9 +901,10 @@ function initTopButton() {
   // 클릭 시 맨 위로 이동
   topBtn.addEventListener("click", (e) => {
     e.preventDefault();
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    lenis.scrollTo(0);
   });
 }
+/* dev) 25-12-03  수정 end */
 
 /*클리어버튼 클릭시 */
 const searchInput = document.getElementById("search-input");
