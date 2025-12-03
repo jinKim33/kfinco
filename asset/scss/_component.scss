@@ -2210,6 +2210,12 @@ component
       align-items: start;
       padding: 4rem 6rem;
       background: $bluesky01;
+      .table-wrap {
+        margin-top: 2rem;
+      }
+      .img-wrap {
+        margin-top: 2rem;
+      }
       .answer {
         margin-right: 4rem;
         display: inline-block;
@@ -2692,6 +2698,8 @@ component
       padding: 2rem;
       margin-top: 3.2rem;
       background-color: $bluesky01;
+      flex-wrap: wrap;
+      gap: 1rem;
       &.center {
         justify-content: center;
       }
@@ -2703,39 +2711,45 @@ component
         display: flex;
         justify-content: space-between;
         align-items: center;
-        .title-item ~ .title-item {
-          margin-left: 4rem;
-        }
-        .title-dt {
-          position: relative;
-          display: inline-block;
-          padding-left: 1.2rem;
-          &::after {
-            position: absolute;
-            left: 0;
-            top: 50%;
-            transform: translateY(-50%);
-            display: block;
-            content: "";
-            width: 0.4rem;
-            height: 0.4rem;
-            background-color: $primary;
-            border-radius: 50%;
+
+        .title-item {
+          display: flex;
+          justify-content: start;
+          & + .title-item {
+            margin-left: 4rem;
           }
-          margin-right: 0.8rem;
-          @include body2(400);
-          color: $primary;
-        }
-        .title-dd {
-          color: $black;
-          &:not(:last-child) {
+          .title-dt {
+            position: relative;
+            display: inline-block;
+            padding-left: 1.2rem;
             &::after {
+              position: absolute;
+              left: 0;
+              top: 1rem;
+              transform: translateY(-50%);
+              display: block;
               content: "";
-              display: inline-block;
-              width: 1px;
-              height: 1.2rem;
-              background-color: #ccc;
-              margin: 0 2rem;
+              width: 0.4rem;
+              height: 0.4rem;
+              background-color: $primary;
+              border-radius: 50%;
+            }
+            margin-right: 0.8rem;
+            @include body2(400);
+            color: $primary;
+          }
+          .title-dd {
+            flex: 1;
+            color: $black;
+            &:not(:last-child) {
+              &::after {
+                content: "";
+                display: inline-block;
+                width: 1px;
+                height: 1.2rem;
+                background-color: #ccc;
+                margin: 0 2rem;
+              }
             }
           }
         }
