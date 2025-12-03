@@ -174,7 +174,7 @@
     </nav>
     <!-- // Quick menu -->
     <!-- top 메뉴 -->
-    <a href="#top" class="btn-top"></a>
+    <button href="#header" class="btn-top"></button>
     <!-- // top 메뉴 -->
     <!-- 팝업 시작 -->
 `;

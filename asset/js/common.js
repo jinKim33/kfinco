@@ -885,7 +885,7 @@ function subVisual() {
 }
 function initTopButton() {
   const topBtn = document.querySelector(".btn-top");
-  if (!topBtn) return; // 버튼이 없으면 종료
+  if (!topBtn) return;
 
   // 스크롤 이벤트
   window.addEventListener("scroll", () => {

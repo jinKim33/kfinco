@@ -1,7 +1,7 @@
 (function () {
   let txt = "";
 
-  txt += '<header class="header">';
+  txt += '<header class="header" id="header">';
   txt += '  <div class="header-wrap">';
   txt += '    <h1 class="logo">';
   txt +=
