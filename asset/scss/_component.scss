@@ -1768,6 +1768,31 @@ component
           flex: 1;
           color: $black;
           @include label(400);
+          .list-num,
+          .list-num02,
+          .list-num03 {
+            li {
+              @include label(400);
+            }
+          }
+          .bold {
+            display: block;
+            margin-bottom: 0.8rem;
+            &:not(:first-child) {
+              margin-top: 1.6rem;
+            }
+          }
+          p {
+            & + .list-dash,
+            & + .list-num03 {
+              margin-top: 1.6rem;
+            }
+          }
+          .list-dash {
+            & + p {
+              margin-top: 1.6rem;
+            }
+          }
         }
       }
     }
@@ -3323,6 +3348,22 @@ component
     @include body1(400);
     &::before {
       content: "(" counter(item) ")";
+      padding-right: 0.2rem;
+    }
+    & + li {
+      margin-top: 1.2rem;
+    }
+  }
+}
+
+.list-num03 {
+  counter-reset: item;
+  > li {
+    counter-increment: item;
+    position: relative;
+    @include body1(400);
+    &::before {
+      content: counter(item) ")";
       padding-right: 0.2rem;
     }
     & + li {
