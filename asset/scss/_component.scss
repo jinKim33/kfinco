@@ -1669,7 +1669,23 @@ component
         }
       }
     }
-
+    .text {
+      line-height: 1.6;
+      margin-bottom: 0.5rem;
+    }
+    .list-num,
+    .list-num02,
+    .list-num03,
+    .list-hyphen,
+    .list-bullet {
+      line-height: 1.56;
+      li {
+        @include body2(400);
+        & + li {
+          margin-top: 0;
+        }
+      }
+    }
     .question {
       position: relative;
       display: flex;

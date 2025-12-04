@@ -524,9 +524,8 @@
                         <a href="javascript:void(0);">안전신문고</a>
                       </li>
                       <li class="sub-menu">
-                        <a href="javascript:void(0);">문의내역</a>
+                        <a href="KP_5-1-0-0.html#target-section">문의내역</a>
                       </li>
-
                     </ul>
                   </li>
                   <li>

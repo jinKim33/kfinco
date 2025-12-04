@@ -46,7 +46,7 @@
         </div>
         <div class="section-sub02">
           <div class="section-inner">
-            <div class="cs-center">
+            <div class="cs-center" id="target-section">
               <ul class="list-cs-center">
                 <li class="card-cs-center counsel">
                   <a
@@ -220,5 +220,17 @@
     <script src="../asset/js/footer.js"></script>
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const hash = window.location.hash;
+
+        if (hash) {
+          const el = document.querySelector(hash);
+          if (el) {
+            el.scrollIntoView({ behavior: "smooth" });
+          }
+        }
+      });
+    </script>
   </body>
 </html>
