@@ -2472,6 +2472,9 @@ component
     }
     &.medium {
       width: 66rem;
+      .popup_footer {
+        padding: 4rem;
+      }
     }
     &.small {
       width: 48rem;
@@ -2926,6 +2929,9 @@ component
     .pop-small-txt {
       align-content: center;
       line-height: 1.3;
+      &.gray {
+        color: $grayscale05;
+      }
       .require {
         vertical-align: middle;
       }
@@ -2999,6 +3005,9 @@ component
       &.certi {
         text-align: center;
         margin-top: 4rem;
+        & + .pop-small-txt {
+          margin-top: 1rem;
+        }
       }
     }
     .pop-txt-info {
@@ -3551,6 +3560,15 @@ component
       color: $grayscale05;
       @include body2(500);
       line-height: 1.6;
+    }
+  }
+  .box-line-txt02 {
+    margin-top: 1.6rem;
+    text-align: right;
+    line-height: 1.6;
+    color: $grayscale05;
+    .point {
+      color: $primary;
     }
   }
   .box-line-right {
@@ -7554,6 +7572,9 @@ select {
   .box-line {
     .box-line-txt {
       width: calc(100% - 4.8rem - 1.6rem);
+    }
+    .box-line-txt02 {
+      text-align: center;
     }
     .box-line-right {
       .btn-area {

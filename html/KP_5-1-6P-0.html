@@ -173,17 +173,24 @@
       tabindex="0"
       style="display: block">
       <div class="popup-container medium">
+        <!-- 25-12-04 DEV) medium 클래스 추가-->
         <div class="popup-header border-bottom">
-          <strong class="popup_tit">간편인증 안내</strong>
+          <strong class="popup_tit">인증 안내</strong>
         </div>
         <div class="popup-body" data-lenis-prevent>
           <!-- [dev] 2025.10.31 클래스 추가 -->
           <div class="pop-txt certi">
-            문의/처리결과는 작성하신 본인만 가능합니다.<br />
-            본인 확인을 위해 간편인증을 진행해주세요.
+            문의 / 처리결과 확인을 위해<br />
+            접수 시 사용하신 인증방법을 선택해주세요.
+          </div>
+          <div class="pop-small-txt text-center gray">
+            ※ 법률상담은 반드시 <br class="mo-br" />
+            조합원 인증서 로그인이 필요합니다.
           </div>
           <!-- [dev] 2025.10.31 클래스 추가 -->
-          <div class="btn-area">
+        </div>
+        <div class="popup_footer">
+          <div class="btn-area justify-center">
             <a
               href="javascript:void(0);"
               class="btn primary large ico-download"
@@ -195,19 +202,17 @@
               href="javascript:void(0);"
               class="btn primary large ico-download"
               role="button"
-              onclick="layerPopupFn.openFn('layer_popup_02')">
+              onclick="layerPopupFn.openFn('layer_popup_03')">
               휴대폰인증
             </a>
             <a
               href="javascript:void(0);"
               class="btn primary large ico-download"
               role="button"
-              onclick="layerPopupFn.openFn('layer_popup_02')">
+              onclick="layerPopupFn.openFn('layer_popup_04')">
               조합원인증
             </a>
           </div>
-        </div>
-        <div class="popup_footer">
           <a
             href="javascript:void(0);"
             class="modal_off"
