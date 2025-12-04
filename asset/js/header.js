@@ -89,7 +89,7 @@
   txt += "            </li>";
   txt += "            <li>";
   txt +=
-    '              <strong class="sub-menu-title"><a href="../html/KP_2-6-1T-0.html">임대 및 대관사업</a></strong>';
+    '              <strong class="sub-menu-title"><a href="../html/KP_2-6-1T-0.html">임대 및 대관</a></strong>';
   // txt += '              <ul class="sub-menu-list">';
   // txt +=
   //   '                <li class="sub-menu"><a href="../html/KP_2-6-1T-0.html">임대</a></li>';
@@ -122,7 +122,7 @@
   txt +=
     '            <li><strong class="sub-menu-title"><a href="../html/KP_3-3-0-0.html">기관장 업무추진비</a></strong></li>';
   txt +=
-    '            <li><strong class="sub-menu-title"><a href="../html/KP_3-4-0-0.html">리스크관리</a></strong></li>';
+    '            <li><strong class="sub-menu-title"><a href="../html/KP_3-4-0-0.html">리스크 관리</a></strong></li>';
   txt += "            <li>";
   txt +=
     '              <strong class="sub-menu-title"><a href="../html/KP_3-5-1T-0.html">공제(보험)공시</a></strong>';
@@ -411,7 +411,7 @@
                 </li>
                 <li>
                   <strong class="sub-menu-title">
-                    <a href="javascript:void(0);">임대 및 대관사업</a>
+                    <a href="javascript:void(0);">임대 및 대관</a>
                   </strong>
                   <ul class="sub-menu-list">
                     <li class="sub-menu">
@@ -452,7 +452,7 @@
                 </li>
                 <li>
                   <strong class="sub-menu-title">
-                    <a href="javascript:void(0);">리스크관리</a>
+                    <a href="javascript:void(0);">리스크 관리</a>
                   </strong>
                 </li>
                 <li>
