@@ -1787,6 +1787,7 @@ component
             }
           }
           .bold {
+            @include label(400);
             display: block;
             margin-bottom: 0.8rem;
             &:not(:first-child) {
@@ -5754,6 +5755,9 @@ select {
               li {
                 @include body2(400);
               }
+            }
+            .bold {
+              @include body2(400);
             }
           }
         }
