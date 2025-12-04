@@ -2469,6 +2469,9 @@ component
         }
       }
     }
+    &.medium {
+      width: 66rem;
+    }
     &.small {
       width: 48rem;
       .popup-header {
@@ -2614,6 +2617,7 @@ component
         }
       }
     }
+
     .popup-footer {
       .btn-area {
         width: 100%;
@@ -2930,6 +2934,9 @@ component
       padding: 2.4rem 4rem 2.4rem 1.6rem;
       background: $grayscale06;
       margin-top: 2.4rem;
+      & + .table-wrap {
+        margin-top: 2rem;
+      }
     }
     .step-box {
       padding: 3.2rem;
@@ -6023,7 +6030,8 @@ select {
       }
       .popup-container {
         &.xl,
-        &.xxl {
+        &.xxl,
+        &.medium {
           left: 0;
           top: 0;
           transform: none;
