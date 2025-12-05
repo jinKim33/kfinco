@@ -1,18 +1,28 @@
 window.addEventListener("load", function () {
   initLenis();
+
   // familySite 드롭다운
   initDropdown({
     buttonSelector: "footer .family-site .btn-family-site",
     listSelector: "#familySiteList",
     outsideSelector: ".family-site",
   });
+
+  // language 드롭다운
+  // initDropdown({
+  //   buttonSelector: '.btn-lang',
+  //   listSelector: '#langList',
+  //   outsideSelector: '.lang-switch-drop-down',
+  //   swapText: true,
+  // });
+
   tblSwipeGuide();
   searchToggle(); // 검색 버튼 토글
   headerMenu(); // lnb 노출
   serviceHover(); // 메인 Service Box Hover Action
   tabMenu(); //탭메뉴
   initDetailToggle(); //약관자세히 보기
-  faq();
+  //faq();
   anchor();
   initAncWrapSticky();
   defaultSwiper();
@@ -146,7 +156,27 @@ function searchToggle() {
     });
   });
 }
+// function headerMenu() {
+//   const depth1Items = document.querySelectorAll(".nav .menu");
 
+//   depth1Items.forEach((depth1Item) => {
+//     const depth2List = depth1Item.querySelector(".menu-depth2");
+//     if (!depth2List) return;
+
+//     depth1Item.addEventListener("mouseenter", function () {
+//       depth2List.classList.add("active");
+//     });
+
+//     depth1Item.addEventListener("mouseleave", function () {
+//       depth2List.classList.remove("active");
+//     });
+
+//     // 키보드 접근 (탭으로 포커스 진입 시)
+//     depth1Link.addEventListener("focus", () => {
+//       openSubMenu(depth1Item, depth2List);
+//     });
+//   });
+// }
 function headerMenu() {
   const depth1Items = document.querySelectorAll(".nav .menu");
 
@@ -354,6 +384,41 @@ function popupInit(popUpSelector) {
   }
 }
 
+//tab menu
+// function tabMenu() {
+//   // 탭 컨테이너들 모두 선택 (여기서는 .tab-wrap 기준)
+//   const tabWraps = document.querySelectorAll(".tab-wrap");
+
+//   tabWraps.forEach(function (wrap) {
+//     const tabs = wrap.querySelectorAll(".tab");
+//     const contents = wrap.querySelectorAll(".tab-content");
+
+//     tabs.forEach(function (tab) {
+//       tab.addEventListener("click", function () {
+//         // 현재 클릭한 탭과 같은 영역 내에서만 작동
+
+//         // 탭들 active 해제
+//         tabs.forEach((t) => t.classList.remove("active"));
+
+//         // 콘텐츠 active 해제
+//         contents.forEach((c) => c.classList.remove("active"));
+
+//         // 클릭한 탭에 active 클래스 추가
+//         tab.classList.add("active");
+
+//         // 클릭한 탭의 data-tabNumb 속성값 가져오기
+//         const targetId = tab.getAttribute("data-tabNumb");
+
+//         // 해당 id를 가진 콘텐츠에 active 추가
+//         const targetContent = wrap.querySelector("#" + targetId);
+//         if (targetContent) {
+//           targetContent.classList.add("active");
+//         }
+//       });
+//     });
+//   });
+// }
+
 function tabMenu() {
   const tabWraps = document.querySelectorAll(".tab-wrap");
 
@@ -492,8 +557,10 @@ function faq() {
     });
   });
 }
+// 서브비쥬얼 이미지 인터렉션
 
 //아코디언 웹접근성
+
 document.addEventListener("DOMContentLoaded", function () {
   const triggers = document.querySelectorAll(".alink .more");
 
@@ -514,6 +581,20 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
+
+// function anchor() {
+//   const items = document.querySelectorAll('.anc-item');
+
+//   items.forEach((item) => {
+//     item.addEventListener('click', function () {
+//       // 기존에 active 클래스가 있는 항목에서 제거
+//       items.forEach((i) => i.classList.remove('active'));
+
+//       // 클릭한 항목에 active 클래스 추가
+//       this.classList.add('active');
+//     });
+//   });
+// }
 
 function anchor() {
   const ancWraps = document.querySelectorAll(".anc-wrap");
@@ -703,6 +784,61 @@ const defaultSwiper02 = function () {
     });
   });
 };
+
+// const swiper = new Swiper('.direct-swiper', {
+//   loop: true, // 슬라이드 무한 반복
+//   pagination: {
+//     el: '.swiper-pagination',
+//     dynamicBullets: true,
+//   },
+//   navigation: {
+//     nextEl: '.swiper-button-next', // 선택 사항
+//     prevEl: '.swiper-button-prev',
+//   },
+//   // autoplay: {
+//   //   delay: 3000,
+//   //   disableOnInteraction: true,
+//   // },
+// });
+
+// function subVisual() {
+//   gsap.registerPlugin(ScrollTrigger);
+//   const subVisual = document.querySelector(".wrap-visual-sub:not(.small)");
+//   const subVisualPin = document.querySelector(".visual-pin");
+
+//   if (!subVisual) return;
+
+//   const subVisualTL = gsap.timeline({
+//     scrollTrigger: {
+//       trigger: subVisualPin,
+//       start: "top top",
+//       end: "+=1000",
+//       toggleActions: "play none none none",
+//       // markers: true,
+//       scrub: true,
+//       pin: true,
+//       invalidateOnRefresh: true,
+//     },
+//   });
+
+//   subVisualTL
+//     .to(subVisual, {
+//       // width: "100%",
+//       height: "100vh",
+//       width: () => window.innerWidth,
+
+//       borderRadius: 0,
+//       ease: "power2.out",
+//     })
+//     .to(
+//       ".visual-sub-bg .overlay",
+//       {
+//         opacity: 1,
+//       },
+//       "<"
+//     )
+//     .to(".visual-sub-txt", { top: "50%", opacity: 1 });
+// }
 
 function subVisual() {
   gsap.registerPlugin(ScrollTrigger);
@@ -1020,6 +1156,9 @@ function initCalendar() {
       // maxDate: "2025-12-31",
       locale: "ko",
       disableMobile: true,
+      onReady(_, __, instance) {
+        instance.input.removeAttribute("readonly");
+      },
     });
 
     button.addEventListener("click", () => {
