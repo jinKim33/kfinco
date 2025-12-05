@@ -591,89 +591,6 @@ component
       cover;
   }
 }
-// .fin-btn-line {
-//   display: inline-block;
-//   @include body1();
-//   padding: 1.35rem 3.2rem;
-//   border-radius: 5rem;
-//   border: .1rem solid $black;
-//   &.blue {
-//     border: .1rem solid $primary;
-//     color: $primary;
-//   }
-//   &.small {
-//     @include body2();
-//     padding: .8rem 1.6rem;
-//   }
-// }
-// .fin-btn-download {
-//   @include label(600);
-//   display: inline-flex;
-//   align-items: center;
-//   gap: 1.2rem;
-//   padding: 2rem 4rem;
-//   border-radius: .4rem;
-//   background-color: $grayscale03;
-//   color: $white;
-//   &.line {
-//     background-color: transparent;
-//     border: .2rem solid $white;
-//     color: $white;
-//   }
-//   &::before {
-//     content: '';
-//     width: 2.4rem;
-//     height: 2.4rem;
-//     display: block;
-//     background: url(../images/common/ico_download_24.svg) no-repeat center / cover;
-//   }
-//   &.small {
-//     gap: 1.2rem;
-//     @include body2();
-//     padding: .8rem 1.6rem;
-//     border: .1rem solid $black;
-//     color: $black;
-//     background-color: transparent;
-//     &::before {
-//       content: '';
-//       width: 1.4rem;
-//       height: 1.4rem;
-//       display: block;
-//       background: url(../images/common/ico_download_14.svg) no-repeat center / cover;
-//     }
-//   }
-// }
-// .fin-btn-square {
-//   display: inline-flex;
-//   align-items: center;
-//   @include label(600);
-//   padding: 1.8rem 4rem;
-//   border-radius: .4rem;
-//   background-color: $grayscale03;
-//   color: $white;
-//   &.line {
-//     background-color: transparent;
-//     border: .2rem solid $black;
-//     color: $black;
-//   }
-//   &.preview {
-//     gap: 1.2rem;
-//     &::before {
-//       content: '';
-//       width: 1.4rem;
-//       height: 1.4rem;
-//       display: block;
-//       background: url(../images/common/ico_search_24.svg)no-repeat center / cover;
-//     }
-//   }
-//   &.small {
-//     @include body2();
-//     padding: .8rem 1.6rem;
-//     border: .1rem solid $black;
-//     color: $black;
-//   }
-// }
-
 /* title */
 
 // 메인 타이틀 박스
@@ -2369,17 +2286,6 @@ component
   background: rgba(0, 0, 0, 0.6);
 }
 
-// .section-inner {
-//   display: none;
-//   height: 100%;
-//   width: 100%;
-//   position: fixed;
-//   top: 0;
-//   bottom: 0;
-//   left: 0;
-//   right: 0;
-//   z-index: 1000;
-//   }
 .popup-box {
   display: block;
   height: 100%;
@@ -3643,8 +3549,6 @@ component
   }
 }
 
-/*모달 슬라이드 팝업 */
-
 // 모달
 .modal {
   position: fixed;
@@ -4649,6 +4553,7 @@ select {
   }
   &:disabled {
     background-color: $grayscale06;
+    color: $grayscale08;
   }
 }
 [type="text"],
