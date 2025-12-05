@@ -1170,6 +1170,21 @@ function setQuickLinkActive(selector) {
       this.classList.add("active");
     });
   });
+  closeAllMenu();
+}
+function closeAllMenu() {
+  const allMenuWrap = document.querySelector(".all-menu-wrap");
+  const btnMobileMenu = document.querySelector(".btn-mobile-menu");
+
+  if (!allMenuWrap) return;
+
+  allMenuWrap.classList.remove("active");
+
+  if (btnMobileMenu) {
+    btnMobileMenu.setAttribute("aria-expanded", "false");
+  }
+
+  document.body.style.overflow = "";
 }
 
 /* 약관 자세히보기 & 닫기 버튼 */
