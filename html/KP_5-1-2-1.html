@@ -102,14 +102,17 @@
                         >제목<strong class="require">필수</strong></label
                       >
                     </dt>
+                    <!-- 25-12-05 DEV) maxlengh 추가-->
                     <dd>
                       <input
                         type="text"
                         id="title"
                         name=""
                         placeholder="제목 입력"
-                        required />
+                        required
+                        maxlength="100" />
                     </dd>
+                    <!-- //25-12-05 DEV) maxlengh 추가-->
                   </dl>
                 </div>
                 <div>
@@ -127,7 +130,8 @@
                           cols="20"
                           rows="5"
                           placeholder="문의하실 내용 입력"
-                          required></textarea>
+                          required
+                          maxlength="1000"></textarea>
                         <div class="characters">
                           <span class="num">0</span>/00자
                         </div>

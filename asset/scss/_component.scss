@@ -4258,12 +4258,17 @@ fieldset {
   min-height: 6rem;
   ul {
     overflow: hidden;
+    display: flex;
     li {
       position: relative;
       display: inline-block;
       padding: 1.1rem 5.2rem 1.1rem 1.6rem;
       background: $grayscale11;
       border-radius: 0.8rem;
+      margin-right: 0.5rem;
+      &:last-child {
+        margin-right: 0;
+      }
       .btn-delete-file {
         position: absolute;
         top: 0.8rem;
@@ -4639,6 +4644,10 @@ select {
   @include body1(400);
   &.small {
     width: 24rem;
+  }
+  &:disabled,
+  &:read-only {
+    background-color: $grayscale06;
   }
 }
 [type="text"],
