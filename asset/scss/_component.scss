@@ -4647,8 +4647,7 @@ select {
   &.small {
     width: 24rem;
   }
-  &:disabled,
-  &:read-only {
+  &:disabled {
     background-color: $grayscale06;
   }
 }
