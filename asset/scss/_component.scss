@@ -44,9 +44,8 @@ component
   background-color: $white;
   padding: 1rem 0;
   border-radius: 1.2rem;
-
   border: 1px solid #ddd;
-  z-index: 100;
+  z-index: 99;
   .quick-list {
     > li {
       @include body2(500);
@@ -7250,6 +7249,7 @@ select {
       gap: 0.8rem;
       li {
         padding-right: 4.6rem;
+        margin-right: 0;
         @include body3(400);
         .btn-delete-file {
           width: 1.8rem;
