@@ -4016,6 +4016,14 @@ fieldset {
     margin-top: 8rem;
   }
 }
+
+.flatpickr-current-month {
+  display: flex !important;
+  flex-direction: row-reverse; /* 순서 반대로 */
+  gap: 4px;
+  justify-content: center;
+  align-items: center;
+}
 .require {
   display: inline-block;
   margin: 0 0.8rem 0.2rem 0.8rem;
