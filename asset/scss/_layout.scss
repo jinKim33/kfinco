@@ -427,9 +427,8 @@ footer {
           height: 5.2rem;
         }
         img {
-          object-fit: cover;
           width: 100%;
-          height: auto;
+          height: inherit;
         }
       }
     }
