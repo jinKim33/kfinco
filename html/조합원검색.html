@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>조합원 검색</title>
+    <script src="../asset/js/head.js"></script>
+  </head>
+  <body style="overflow: hidden">
+    <!-- 팝업 시작 -->
+    <div
+      id="layer_popup_01"
+      class="popup-box"
+      tabindex="0"
+      style="display: block">
+      <div class="popup-container xxl">
+        <div class="popup-header">
+          <h1 class="popup_tit">조합원 검색</h1>
+        </div>
+        <div class="popup-body" data-lenis-prevent>
+          <div class="search_form">
+            <div class="search_input">
+              <label for="cooperative" class="blind">조합원 선택</label>
+              <select name="cooperative" id="cooperative" class="search-select">
+                <option value="">조합원 상호</option>
+                <option value="">조합원 상호</option>
+                <option value="">조합원 상호</option>
+              </select>
+              <input
+                type="search"
+                class="search_inp"
+                name="searchKeyword"
+                id="searchKeyword"
+                placeholder="검색어를 입력해주세요."
+                value="" />
+              <button
+                href="javascript:void(0);"
+                class="btn primary medium"
+                role="button"
+                aria-label="검색">
+                조회
+              </button>
+            </div>
+            <div class="search_txt">
+              *변경사항이 있을시는 거래지점에 "기재사항변경신청서"를 제출하셔야
+              합니다.
+            </div>
+          </div>
+          <div class="table-title-area">
+            <strong class="pop-sub-title">조합원 검색결과</strong>
+          </div>
+          <div>
+            <div class="pop-table-wrap scroll">
+              <div class="swipe-guide fade-out" aria-hidden="true">
+                <p class="blind">테이블 스크롤 안내</p>
+              </div>
+              <table class="pop-table">
+                <caption>
+                  조합원 정보 테이블
+                </caption>
+                <colgroup>
+                  <col style="width: 20%" />
+                  <col style="width: 40%" />
+                  <col style="width: 40%" />
+                </colgroup>
+                <thead>
+                  <tr>
+                    <th>상호/대표자</th>
+                    <th>전화번호/주소</th>
+                    <th>거래지점/지점주소</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>(한) 함단만빈형소창영</td>
+                    <td>
+                      032-833-7889<br />대구광역시 달서구 감상동 대진리 114
+                    </td>
+                    <td></td>
+                  </tr>
+                  <tr>
+                    <td>(한) 우단만빈다 한동일</td>
+                    <td>
+                      032-833-7889<br />대구광역시 달서구 감상동 대진리 114
+                    </td>
+                    <td></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="popup_footer">
+          <a
+            href="javascript:void(0);"
+            class="modal_off"
+            tabindex="-1"
+            onclick="layerPopupFn.closeFn('layer_popup_01');"
+            ><span class="blind">닫기</span></a
+          >
+        </div>
+      </div>
+      <!-- popup_container 영역 종료 -->
+    </div>
+    <!-- 팝업  영역 END -->
+    <script src="../asset/js/swiper-10.3.1.min.js"></script>
+    <script src="../asset/js/common.js"></script>
+  </body>
+</html>

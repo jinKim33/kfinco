@@ -4199,6 +4199,28 @@ fieldset {
     }
   }
 }
+.search_form {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  .search_input {
+    display: flex;
+    gap: 0.5rem;
+    .search-select {
+      padding: 1rem 5rem 1rem 1.5rem;
+      height: 4.8rem;
+    }
+    .search_inp {
+      padding: 1rem 1.2rem;
+      border: 1px solid $grayscale-line04;
+      height: 4.8rem;
+      border-radius: 0.4rem;
+    }
+  }
+  .search_txt {
+    margin-top: 2rem;
+  }
+}
 
 /*popup form*/
 .pop-form.form-write {
