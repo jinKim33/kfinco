@@ -120,6 +120,7 @@
 
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
+    <!-- DEV) 24-12-08 on클래스 추가 (비밀번호 보일때 on클래스 추가 )-->
     <script>
       document.querySelectorAll(".ico-eye").forEach(function (eyeBtn) {
         eyeBtn.addEventListener("click", function () {
@@ -131,12 +132,15 @@
           if (type === "password") {
             passwordInput.setAttribute("type", "text");
             this.textContent = "비밀번호 숨기기";
+            this.classList.remove("on");
           } else {
             passwordInput.setAttribute("type", "password");
             this.textContent = "비밀번호 보이기";
+            this.classList.add("on");
           }
         });
       });
     </script>
+    <!--// DEV) 24-12-08 on클래스 추가 (비밀번호 보일때 on클래스 추가 )-->
   </body>
 </html>
