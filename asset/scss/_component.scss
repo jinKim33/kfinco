@@ -7750,6 +7750,17 @@ select {
     }
   }
 
+  .search_form {
+    width: 100%;
+    .search_input {
+      flex-direction: column;
+      width: 100%;
+      .medium {
+        width: 100%;
+      }
+    }
+  }
+
   /*지도선택*/
   .popup-box {
     padding-bottom: calc(20px + env(safe-area-inset-bottom));
