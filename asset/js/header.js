@@ -187,7 +187,7 @@
   txt += "            </li>";
   txt += "            <li>";
   txt +=
-    '              <strong class="sub-menu-title"><a href="../html/KP_5-6-0-0.html">발급사실/진행현황 조회</a></strong>';
+    '              <strong class="sub-menu-title"><a href="../html/KP_5-6-0-0.html">발급사실/진행현황</a></strong>';
 
   txt += "            </li>";
   txt += "          </ul>";
@@ -548,7 +548,7 @@
                         <a href="javascript:void(0);">업무안내자료</a>
                       </li>
                       <li class="sub-menu">
-                        <a href="javascript:void(0);">기타 자료</a>
+                        <a href="javascript:void(0);">기타자료</a>
                       </li>
                     </ul>
                   </li>
@@ -556,7 +556,7 @@
                 <ul class="all-menu-depth2">
                   <li>
                     <strong class="sub-menu-title">
-                      <a href="javascript:void(0);">발급사실/진행현황 조회</a>
+                      <a href="javascript:void(0);">발급사실/진행현황</a>
                     </strong>
                     <ul class="sub-menu-list">
                       <li class="sub-menu">
@@ -926,13 +926,13 @@
                       <a href="/html/">업무안내서</a>
                     </li>
                     <li class="sub-menu">
-                      <a href="/html/">기타 자료</a>
+                      <a href="/html/">기타자료</a>
                     </li>
                   </ul>
                 </li>
                 <li>
                   <strong class="sub-menu-title">
-                    <a href="/html/KP_5-6-0-0.html">발급사실/진행현황 조회</a>
+                    <a href="/html/KP_5-6-0-0.html">발급사실/진행현황</a>
                   </strong>
                   <ul class="sub-menu-list">
                     <li class="sub-menu">
@@ -1237,13 +1237,13 @@
                       <a href="/html/">업무안내서</a>
                     </li>
                     <li class="sub-menu">
-                      <a href="/html/">기타 자료</a>
+                      <a href="/html/">기타자료</a>
                     </li>
                   </ul>
                 </li>
                 <li>
                   <strong class="sub-menu-title">
-                    <a href="/html/">발급사실/진행현황 조회</a>
+                    <a href="/html/">발급사실/진행현황</a>
                   </strong>
                   <ul class="sub-menu-list">
                     <li class="sub-menu">
