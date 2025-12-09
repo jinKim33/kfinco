@@ -1,0 +1,28 @@
+.guide {
+  padding: 10rem 0;
+  .tab-wrap {
+    .tab-content {
+      padding-top: 5rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+  }
+  .page-sub-title {
+    padding-bottom: 6rem;
+    border-bottom: 1px solid #ddd;
+  }
+  .page-sub-sub-cont {
+    margin-top: 2rem;
+  }
+  .guide-section01 {
+    & + .guide-section01 {
+      margin-top: 6rem;
+    }
+  }
+  .flex {
+    display: flex;
+    gap: 2rem;
+    .item {
+    }
+  }
+}
