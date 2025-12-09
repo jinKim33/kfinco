@@ -7927,6 +7927,31 @@ select {
       }
     }
   }
+  .section-main {
+    .box-title {
+      .column-left {
+        .title01 {
+          @include page-sub-title02(700);
+        }
+      }
+    }
+  }
+
+  .section-main {
+    &.infomative {
+      .info_cont {
+        ul {
+          li {
+            .info-item {
+              .info-title {
+                @include sub-title02(700);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
 }
 
 @keyframes active01 {

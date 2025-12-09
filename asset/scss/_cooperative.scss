@@ -887,7 +887,7 @@
 
 @media (max-width: 1400px) {
   .org-chart {
-    min-height: 179.2rem;
+    min-height: 187rem;
     &:before {
       display: none;
     }
@@ -1033,21 +1033,6 @@
       }
     }
   }
-}
-@media (max-width: $mobile) {
-  /*설립목적*/
-  .purpose {
-    .box-title {
-      .title {
-        @include body1(700);
-      }
-      .column-right {
-        .download {
-          margin-top: 0;
-        }
-      }
-    }
-  }
   .branch-info {
     .branch-row {
       flex-direction: column;
@@ -1060,6 +1045,21 @@
         flex-wrap: wrap;
         .btn-alink {
           min-width: 5rem;
+        }
+      }
+    }
+  }
+}
+@media (max-width: $mobile) {
+  /*설립목적*/
+  .purpose {
+    .box-title {
+      .title {
+        @include body1(700);
+      }
+      .column-right {
+        .download {
+          margin-top: 0;
         }
       }
     }
