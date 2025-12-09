@@ -4020,7 +4020,7 @@ fieldset {
 
 .flatpickr-current-month {
   display: flex !important;
-  flex-direction: row-reverse; /* 순서 반대로 */
+  flex-direction: row-reverse;
   gap: 4px;
   justify-content: center;
   align-items: center;
@@ -5214,6 +5214,13 @@ select {
   justify-content: center;
   .qr-code {
     width: 20rem;
+  }
+}
+@media (max-width: 1600px) {
+  .btn-area {
+    font-size: 0;
+    display: flex;
+    align-items: center;
   }
 }
 
@@ -6734,9 +6741,6 @@ select {
 
   /* button */
   .btn-area {
-    font-size: 0;
-    display: flex;
-    align-items: center;
     &.justify-center {
       [class^="btn"] {
         flex-grow: 1;
