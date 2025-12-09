@@ -1,10 +1,47 @@
 .guide {
-  padding: 10rem 0;
+  padding: 3rem 0;
+  .side {
+    width: 20rem;
+    ul {
+      height: 100%;
+      background-color: $LightGrayblue02;
+      li {
+        height: 5rem;
+        line-height: 5rem;
+
+        font-size: 1.5rem;
+        a {
+          color: #0c124f;
+          display: block;
+          width: calc(100% - 5rem);
+          margin: 0 auto;
+          border-bottom: 1px solid #bacdff;
+        }
+        &:last-child {
+          border-bottom: 0;
+        }
+      }
+    }
+  }
   .tab-wrap {
+    .tab-square {
+      gap: 2rem;
+      .tab {
+        flex: none;
+      }
+    }
     .tab-content {
-      padding-top: 5rem;
-      max-width: 1400px;
+      .tab-flex {
+        display: flex;
+        gap: 5rem;
+      }
+
+      max-width: 1920px;
       margin: 0 auto;
+    }
+    .right-cont {
+      flex: 1;
+      padding-top: 5rem;
     }
   }
   .page-sub-title {
