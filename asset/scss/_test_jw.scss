@@ -1355,3 +1355,99 @@
     display: flex;
   }
 }
+
+// guide
+.prototype {
+  padding-top: 2rem; /* Anchor bar 높이만큼 */
+  /* Anchor Bar */
+  .guide-anchor-bar {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 100;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  .wrap-btn {
+    display: flex;
+    gap: 12px;
+    padding: 12px 20px;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .wrap-btn {
+    > a {
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+      color: #333;
+      border: 1px solid #ddd;
+      background: #fafafa;
+      transition: 0.2s;
+      &:hover,
+      &.focus {
+        background: #333;
+        color: #fff;
+      }
+    }
+  }
+
+  /* Main Content */
+  .guide-content {
+    padding: 40px 20px 80px;
+  }
+
+  .guide-section {
+    margin-bottom: 80px;
+  }
+
+  /* Section Titles */
+  .guide-title {
+    font-size: 3.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #eee;
+    // & + .guide-sub-title {
+    //   margin-top: 4rem;
+    // }
+  }
+
+  .guide-sub-title {
+    position: relative;
+    padding-left: 2.4rem;
+    font-size: 2.4rem;
+    margin: 3rem 0;
+    &::before {
+      content: "◽";
+      display: block;
+      position: absolute;
+      left: 0;
+      font-size: 2rem;
+    }
+  }
+
+  .content-view {
+    margin: 4rem 0;
+  }
+
+  .reference {
+    position: relative;
+    color: $warning;
+    font-weight: bold;
+    margin-left: 2rem;
+    margin-bottom: 2rem;
+    padding-left: 2rem;
+    &::before {
+      content: "※";
+      position: absolute;
+      left: 0;
+    }
+  }
+}
+.proto-title {
+  font-size: 4.8rem;
+  padding: 4rem;
+  text-align: center;
+}
