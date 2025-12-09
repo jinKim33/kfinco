@@ -1141,57 +1141,6 @@ function closeAllMenu() {
   document.body.style.overflow = "";
 }
 
-// function initCalendar() {
-//   document.querySelectorAll(".calendar").forEach((box) => {
-//     const input = box.querySelector(".inp-calender");
-//     const button = box.querySelector(".btn-calendar");
-
-//     if (!input || !button) return;
-
-//     const calendar = flatpickr(input, {
-//       dateFormat: "Y-m-d",
-//       locale: "ko",
-//       disableMobile: true,
-//       allowInput: true,
-
-//       // 🔥 핵심: flatpickr 내부 파싱을 우리가 완전히 대체
-//       parseDate: (datestr) => {
-//         // 8자리 숫자 → YYYY-MM-DD 변환
-//         if (/^\d{8}$/.test(datestr)) {
-//           const y = datestr.substring(0, 4);
-//           const m = datestr.substring(4, 6);
-//           const d = datestr.substring(6, 8);
-//           return new Date(Number(y), Number(m) - 1, Number(d));
-//         }
-
-//         // 기본 포맷(Y-m-d)도 그대로 지원
-//         return flatpickr.parseDate(datestr, "Y-m-d");
-//       },
-
-//       onReady(_, __, instance) {
-//         // readonly 기본 제거
-//         instance.input.removeAttribute("readonly");
-//       },
-
-//       onClose(_, __, instance) {
-//         const raw = instance.input.value.trim();
-
-//         // 8자리 입력이면 input 표시도 YYYY-MM-DD 형식으로 고정
-//         if (/^\d{8}$/.test(raw)) {
-//           const y = raw.substring(0, 4);
-//           const m = raw.substring(4, 6);
-//           const d = raw.substring(6, 8);
-//           instance.input.value = `${y}-${m}-${d}`;
-//         }
-//       },
-//     });
-
-//     // 버튼 클릭 시 달력 열기
-//     button.addEventListener("click", () => {
-//       calendar.open();
-//     });
-//   });
-// }
 function initCalendar() {
   document.querySelectorAll(".calendar").forEach((box) => {
     const input = box.querySelector(".inp-calender");
@@ -1237,7 +1186,7 @@ function initCalendar() {
           instance.input.value = `${y}-${m}-${d}`;
         }
 
-        // 🔥 여기서 multi-calendar 그룹 기준으로 포커스 이동
+        // multi-calendar 그룹 기준으로 포커스 이동
         const group = instance.input.closest(".multi-calendar");
 
         if (group) {
