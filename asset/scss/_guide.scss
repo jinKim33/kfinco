@@ -1,7 +1,10 @@
 .guide {
   padding: 3rem 0;
   .side {
+    position: fixed;
+
     width: 20rem;
+    height: 100%;
     ul {
       height: 100%;
       background-color: $LightGrayblue02;
@@ -45,7 +48,7 @@
     }
     .right-cont {
       flex: 1;
-      padding: 5rem 3rem 0 0;
+      padding: 5rem 3rem 0 20rem;
     }
   }
   .page-sub-title {
