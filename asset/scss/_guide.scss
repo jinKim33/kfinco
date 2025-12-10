@@ -1,8 +1,8 @@
 .guide {
-  padding: 3rem 0;
+  padding: 0 0 3rem;
   .side {
     position: fixed;
-
+    top: 8rem;
     width: 20rem;
     height: 100%;
     ul {
@@ -31,24 +31,24 @@
     }
   }
   .tab-wrap {
+    overflow: visible;
+    .tab-inner {
+      position: sticky;
+      top: 0;
+      padding-top: 2rem;
+      background-color: #fff;
+    }
     .tab-square {
-      gap: 2rem;
       .tab {
         flex: none;
       }
     }
     .tab-content {
-      .tab-flex {
-        display: flex;
-        gap: 5rem;
-      }
-
       max-width: 1920px;
       margin: 0 auto;
     }
     .right-cont {
-      flex: 1;
-      padding: 5rem 3rem 0 20rem;
+      padding: 5rem 3rem 0 22rem;
     }
   }
   .page-sub-title {
