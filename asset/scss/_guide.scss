@@ -67,6 +67,9 @@
     }
   }
   .guide-section01 {
+    &:has(.page-sub-title) {
+      padding-top: 10rem;
+    }
     & + .guide-section01 {
       margin-top: 6rem;
     }
@@ -86,6 +89,7 @@
     display: flex;
     gap: 2rem;
     .item {
+      flex: 1;
       &.gray01 {
         flex: 1;
         padding: 6rem;
@@ -105,21 +109,94 @@
     li {
       padding: 6rem 0;
       border-top: 1px solid #ddd;
+      display: flex;
+      gap: 1rem;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ddd;
+      .txt-list-left {
+        flex: 1;
+      }
+      .text-list-right {
+        .txt {
+          font-size: 2.4rem;
+          color: #888;
+          text-align: right;
+        }
+      }
       .page-sub-title {
         margin-top: 0;
       }
       .tit {
         margin-bottom: 2rem;
-        &.primary {
-          color: $primary;
-          font-weight: 500;
-        }
       }
       .page-title01 {
         .title {
           @include page-title(700);
         }
       }
+      .page-title02 {
+        .title {
+          @include sub-visual-title(700);
+          line-height: 140%;
+        }
+      }
+      .page-title03 {
+        .title {
+          @include page-sub-title01(700);
+          line-height: 140%;
+        }
+      }
+      .page-title04 {
+        .title {
+          @include title(700);
+          line-height: auto;
+        }
+      }
+      .page-title05 {
+        .title {
+          @include page-sub-title02(700);
+          line-height: auto;
+        }
+      }
+      .page-title06 {
+        .title {
+          @include sub-title01(700);
+          line-height: auto;
+        }
+      }
+      .page-title07 {
+        .title {
+          @include sub-title02(700);
+          line-height: auto;
+        }
+      }
+      .page-title08 {
+        .title {
+          @include label(700);
+          line-height: auto;
+        }
+      }
+      .page-title09 {
+        .title {
+          @include body1(700);
+          line-height: auto;
+        }
+      }
+      .page-title10 {
+        .title {
+          @include body2(700);
+          line-height: auto;
+        }
+      }
     }
+  }
+  .bg-gray {
+    padding: 1rem;
+    background: #f6f6f6;
+  }
+  .primary {
+    color: $primary;
+    font-weight: 500;
   }
 }
