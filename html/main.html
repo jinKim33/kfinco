@@ -990,75 +990,137 @@
       }
 
       //숫자 카운트 계산
+      // function counterNum() {
+      //   function sleep(ms) {
+      //     return new Promise((resolve) => setTimeout(resolve, ms));
+      //   }
+
+      //   async function rollingCount(el, duration = 2000, interval = 50) {
+      //     const parts = el.textContent.split(/(\d[\d,]*)/); // 숫자와 텍스트 분리
+      //     el.textContent = "";
+
+      //     const targets = parts.map((part) => {
+      //       if (/\d/.test(part)) return Number(part.replace(/,/g, ""));
+      //       else return part;
+      //     });
+
+      //     const spans = targets.map((t) => {
+      //       if (typeof t === "number") {
+      //         const span = document.createElement("span");
+      //         el.appendChild(span);
+      //         return span;
+      //       } else {
+      //         el.appendChild(document.createTextNode(t));
+      //         return null;
+      //       }
+      //     });
+
+      //     const steps = Math.ceil(duration / interval);
+      //     const counters = targets.map((t) =>
+      //       typeof t === "number" ? Array(steps).fill(0) : null
+      //     );
+
+      //     counters.forEach((arr, i) => {
+      //       if (!arr) return;
+      //       const target = targets[i];
+      //       for (let j = 0; j < steps - 1; j++) {
+      //         arr[j] = Math.floor(Math.random() * target);
+      //       }
+      //       arr[steps - 1] = target; // 마지막 스텝은 목표값
+      //     });
+
+      //     for (let s = 0; s < steps; s++) {
+      //       counters.forEach((arr, i) => {
+      //         if (!arr) return;
+      //         spans[i].textContent = arr[s].toLocaleString();
+      //       });
+      //       await sleep(interval);
+      //     }
+      //   }
+
+      //   // 뷰포트 진입 체크
+      //   function isInViewport(el) {
+      //     const rect = el.getBoundingClientRect();
+      //     return rect.top < window.innerHeight && rect.bottom > 0;
+      //   }
+
+      //   // 섹션별 한 번만 실행
+      //   function setupStatsCounter(selector) {
+      //     const section = document.querySelector(selector);
+      //     let counted = false;
+
+      //     function checkAndCount() {
+      //       if (!counted && isInViewport(section)) {
+      //         section
+      //           .querySelectorAll(".num")
+      //           .forEach((el) => rollingCount(el, 1000, 50));
+      //         counted = true;
+      //       }
+      //     }
+
+      //     window.addEventListener("scroll", checkAndCount);
+      //     window.addEventListener("resize", checkAndCount);
+      //     window.addEventListener("load", checkAndCount);
+      //   }
+
+      //   // type01 summary-stats
+      //   setupStatsCounter(".summary-stats");
+
+      //   // type02 credit-stats
+      //   setupStatsCounter(".credit-stats");
+      // }
+      // 2025-12-11 DEV) 보안취약점 수정
       function counterNum() {
         function sleep(ms) {
           return new Promise((resolve) => setTimeout(resolve, ms));
         }
 
+        // 안전한 카운트 업 함수
         async function rollingCount(el, duration = 2000, interval = 50) {
-          const parts = el.textContent.split(/(\d[\d,]*)/); // 숫자와 텍스트 분리
-          el.textContent = "";
+          const original = el.textContent;
 
-          const targets = parts.map((part) => {
-            if (/\d/.test(part)) return Number(part.replace(/,/g, ""));
-            else return part;
-          });
-
-          const spans = targets.map((t) => {
-            if (typeof t === "number") {
-              const span = document.createElement("span");
-              el.appendChild(span);
-              return span;
-            } else {
-              el.appendChild(document.createTextNode(t));
-              return null;
-            }
-          });
+          // 원본에서 숫자 부분만 가져옴
+          const number = parseInt(original.replace(/[^0-9]/g, ""), 10);
+          if (isNaN(number)) return;
 
           const steps = Math.ceil(duration / interval);
-          const counters = targets.map((t) =>
-            typeof t === "number" ? Array(steps).fill(0) : null
-          );
+          const increment = number / steps;
+          let current = 0;
 
-          counters.forEach((arr, i) => {
-            if (!arr) return;
-            const target = targets[i];
-            for (let j = 0; j < steps - 1; j++) {
-              arr[j] = Math.floor(Math.random() * target);
-            }
-            arr[steps - 1] = target; // 마지막 스텝은 목표값
-          });
-
-          for (let s = 0; s < steps; s++) {
-            counters.forEach((arr, i) => {
-              if (!arr) return;
-              spans[i].textContent = arr[s].toLocaleString();
-            });
+          // 증가 방식으로 표시 (랜덤 숫자 없음)
+          for (let i = 0; i < steps; i++) {
+            current = Math.floor(increment * (i + 1));
+            el.textContent = current.toLocaleString();
             await sleep(interval);
           }
+
+          // 마지막 값 보정
+          el.textContent = number.toLocaleString();
         }
 
-        // 뷰포트 진입 체크
+        // 뷰포트 체크
         function isInViewport(el) {
           const rect = el.getBoundingClientRect();
           return rect.top < window.innerHeight && rect.bottom > 0;
         }
 
-        // 섹션별 한 번만 실행
+        // 섹션 단위로 한 번만 실행
         function setupStatsCounter(selector) {
           const section = document.querySelector(selector);
+          if (!section) return;
+
           let counted = false;
 
           function checkAndCount() {
             if (!counted && isInViewport(section)) {
-              section
-                .querySelectorAll(".num")
-                .forEach((el) => rollingCount(el, 1000, 50));
+              section.querySelectorAll(".num").forEach((el) => {
+                rollingCount(el, 1000, 50);
+              });
               counted = true;
             }
           }
 
-          window.addEventListener("scroll", checkAndCount);
+          window.addEventListener("scroll", checkAndCount, { passive: true });
           window.addEventListener("resize", checkAndCount);
           window.addEventListener("load", checkAndCount);
         }
@@ -1069,6 +1131,7 @@
         // type02 credit-stats
         setupStatsCounter(".credit-stats");
       }
+      // 2025-12-11 DEV) 보안취약점 수정 END
 
       // main-visual 애니메이션
       function mainVisual() {
