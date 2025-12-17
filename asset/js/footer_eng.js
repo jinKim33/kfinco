@@ -1,4 +1,4 @@
-(function () {
+s(function () {
   let footer = "";
 
   footer += `        <footer class="footer">
@@ -39,8 +39,8 @@
         </div>
       </div>
     </footer>
-        <!-- stop 메뉴 -->
-    <a href="#top" class="btn-top"></a>
+        <!-- stop 메뉴 DEV)25-12-17 수정  -->
+    <a href="#top" class="btn-top"><span class="blind">go to top</span></a>
     <!-- // top 메뉴 -->
 `;
   document.write(footer);

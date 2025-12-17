@@ -642,35 +642,91 @@ function anchor() {
     });
 
     // 스크롤 시 active 토글
+    // function updateActive() {
+    //   if (isClickScrolling) return;
+
+    //   const vh5 = window.innerHeight * 0.05;
+    //   const scrollY = window.scrollY + ancHeight + vh5;
+
+    //   let foundActive = false;
+
+    //   sections.forEach((section, idx) => {
+    //     const sectionTop = section.offsetTop;
+    //     const sectionBottom = sectionTop + section.offsetHeight;
+
+    //     if (scrollY >= sectionTop && scrollY < sectionBottom) {
+    //       ancItems.forEach((i) => i.classList.remove("active"));
+    //       ancItems[idx].classList.add("active");
+
+    //       const parent = document.querySelector(".anc-box");
+    //       const parentWidth = parent.clientWidth;
+    //       const targetOffset = ancItems[idx].offsetLeft;
+    //       const targetWidth = ancItems[idx].clientWidth;
+
+    //       if (targetOffset + targetWidth > parentWidth) {
+    //         parent.scrollLeft = targetOffset + targetWidth - parentWidth + 5;
+    //       } else {
+    //         parent.scrollLeft = 0;
+    //       }
+    //       foundActive = true;
+    //     }
+    //   });
+    // }
+
     function updateActive() {
       if (isClickScrolling) return;
 
+      // 1. 기준선 설정 (화면 상단에서 조금 아래)
       const vh5 = window.innerHeight * 0.05;
       const scrollY = window.scrollY + ancHeight + vh5;
 
-      let foundActive = false;
+      let currentIdx = -1; // 현재 활성화될 인덱스를 저장할 변수
 
+      // 2. 활성화할 섹션 인덱스 찾기 (Waterfall 방식)
+      // 섹션들의 offsetTop과 비교하여, 스크롤이 넘어선 마지막 섹션을 찾습니다.
       sections.forEach((section, idx) => {
-        const sectionTop = section.offsetTop;
-        const sectionBottom = sectionTop + section.offsetHeight;
-
-        if (scrollY >= sectionTop && scrollY < sectionBottom) {
-          ancItems.forEach((i) => i.classList.remove("active"));
-          ancItems[idx].classList.add("active");
-
-          const parent = document.querySelector(".anc-box");
-          const parentWidth = parent.clientWidth;
-          const targetOffset = ancItems[idx].offsetLeft;
-          const targetWidth = ancItems[idx].clientWidth;
-
-          if (targetOffset + targetWidth > parentWidth) {
-            parent.scrollLeft = targetOffset + targetWidth - parentWidth + 5;
-          } else {
-            parent.scrollLeft = 0;
-          }
-          foundActive = true;
+        if (scrollY >= section.offsetTop) {
+          currentIdx = idx;
         }
       });
+
+      // (옵션) 스크롤이 첫 섹션보다 위라면 첫번째 버튼을 선택하거나, 아무것도 선택 안 하거나 결정
+      // 보통은 첫번째 섹션이 맨 위이므로 0으로 보정하거나 그대로 둡니다.
+      if (currentIdx === -1 && sections.length > 0) {
+        // 필요하다면 여기서 currentIdx = 0; 처리를 할 수 있습니다.
+      }
+
+      // 3. UI 업데이트 (실제 인덱스가 변경되었을 때만 실행하면 더 효율적)
+      // 현재 활성화된 버튼이 이미 active라면 불필요한 연산을 줄일 수 있습니다.
+      const currentActiveItem = document.querySelector(".anc-item.active");
+      const targetItem = ancItems[currentIdx];
+
+      if (targetItem && targetItem !== currentActiveItem) {
+        // 기존 active 제거
+        ancItems.forEach((i) => i.classList.remove("active"));
+
+        // 새 active 추가
+        targetItem.classList.add("active");
+
+        // 4. 가로 스크롤 자동 이동 로직 (기존 코드 유지)
+        const parent = document.querySelector(".anc-box");
+        if (parent) {
+          // parent가 있는지 안전하게 확인
+          const parentWidth = parent.clientWidth;
+          const targetOffset = targetItem.offsetLeft;
+          const targetWidth = targetItem.clientWidth;
+
+          if (targetOffset + targetWidth > parentWidth) {
+            // 부드러운 스크롤을 원하면 behavior: 'smooth' 추가 가능
+            parent.scrollTo({
+              left: targetOffset + targetWidth - parentWidth + 20, // 여유값 조금 더 줌
+              // behavior: 'smooth'
+            });
+          } else {
+            parent.scrollTo({ left: 0 });
+          }
+        }
+      }
     }
     window.addEventListener("scroll", () =>
       requestAnimationFrame(updateActive)

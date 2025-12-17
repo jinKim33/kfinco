@@ -5,7 +5,7 @@
   txt += '  <div class="header-wrap">';
   txt += '    <h1 class="logo">';
   txt +=
-    '      <a href="/html/main.html" class="link-home" aria-label="홈"></a>';
+    '      <a href="/html/main.html" class="link-home"><span class="blind">K-FINCO 전문건설공제조합</span></a>';
   txt += "    </h1>";
   txt += '    <nav class="nav" aria-label="메인 메뉴">';
   txt += '      <ul class="gnb">';

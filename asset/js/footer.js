@@ -174,7 +174,7 @@
     </nav>
     <!-- // Quick menu -->
     <!-- top 메뉴 -->
-    <button href="#header" class="btn-top"></button>
+    <button href="#header" class="btn-top"><span class="blind">상단으로 이동</span></button>
     <!-- // top 메뉴 -->
     <!-- 팝업 시작 -->
 `;
