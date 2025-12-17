@@ -22,7 +22,7 @@ window.addEventListener("load", function () {
   serviceHover(); // 메인 Service Box Hover Action
   tabMenu(); //탭메뉴
   initDetailToggle(); //약관자세히 보기
-  //faq();
+  faq();
   anchor();
   initAncWrapSticky();
   defaultSwiper();
@@ -539,62 +539,41 @@ function tabUrl() {
 
 //FAQ
 function faq() {
+  console.log("faq js loaded");
   const questions = document.querySelectorAll(".alink");
 
   questions.forEach(function (question) {
+    console.log("faq js loaded");
+
     question.addEventListener("click", function () {
       const faqBox = this.closest(".faq_box");
-      const answer = this.nextElementSibling;
+      if (!faqBox) return;
+      console.log("clicked");
+      const answer = faqBox.querySelector(".accordion-cont, .answer");
+      const toggleBtn = this.querySelector(".btn-more, .more, .more_view");
+      if (!toggleBtn) return;
 
-      if (faqBox.classList.contains("active")) {
+      const blindText = toggleBtn.querySelector(".blind");
+      const isExpanded = toggleBtn.getAttribute("aria-expanded") === "true";
+
+      toggleBtn.setAttribute("aria-expanded", String(!isExpanded));
+
+      if (isExpanded) {
         faqBox.classList.remove("active");
+        answer.setAttribute("hidden", "");
         answer.style.display = "none";
+        if (blindText) blindText.textContent = "내용 펼치기";
       } else {
         faqBox.classList.add("active");
+        answer.removeAttribute("hidden");
         answer.style.display = "block";
+        if (blindText) blindText.textContent = "내용 접기";
       }
-      lenis.resize();
+
+      if (window.lenis) lenis.resize();
     });
   });
 }
-// 서브비쥬얼 이미지 인터렉션
-
-//아코디언 웹접근성
-
-document.addEventListener("DOMContentLoaded", function () {
-  const triggers = document.querySelectorAll(".alink .more");
-
-  triggers.forEach((btn) => {
-    // 초기 상태 동기화
-    const panel = document.getElementById(btn.getAttribute("aria-controls"));
-    if (btn.getAttribute("aria-expanded") === "true") {
-      panel.hidden = false;
-    } else {
-      panel.hidden = true;
-    }
-
-    // 클릭 이벤트
-    btn.addEventListener("click", () => {
-      const expanded = btn.getAttribute("aria-expanded") === "true";
-      btn.setAttribute("aria-expanded", String(!expanded));
-      panel.hidden = expanded;
-    });
-  });
-});
-
-// function anchor() {
-//   const items = document.querySelectorAll('.anc-item');
-
-//   items.forEach((item) => {
-//     item.addEventListener('click', function () {
-//       // 기존에 active 클래스가 있는 항목에서 제거
-//       items.forEach((i) => i.classList.remove('active'));
-
-//       // 클릭한 항목에 active 클래스 추가
-//       this.classList.add('active');
-//     });
-//   });
-// }
 
 function anchor() {
   const ancWraps = document.querySelectorAll(".anc-wrap");
