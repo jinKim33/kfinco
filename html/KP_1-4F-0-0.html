@@ -201,7 +201,7 @@
               <h3 class="title">윤리강령헌장</h3>
             </div>
             <div class="accordion-area">
-              <div class="accordion-box faq_box active">
+              <div class="accordion-box faq_box">
                 <div class="accordion-title alink">
                   <span class="label">제1장</span>
                   <span class="accordion_txt">고객에 대한 기본윤리</span>
@@ -209,11 +209,13 @@
                     class="more"
                     id="acc01"
                     aria-controls="acc-cont01"
-                    aria-expanded="true"></button>
+                    aria-expanded="false">
+                    <span class="blind">내용 펼치기</span
+                    ><!-- DEV) 25-12-17 추가 -->
+                  </button>
                 </div>
                 <div
                   class="accordion-cont"
-                  style="display: block"
                   id="acc-cont01"
                   role="region"
                   aria-labelledby="acc01"
@@ -265,7 +267,10 @@
                     class="more"
                     id="acc02"
                     aria-controls="acc-cont02"
-                    aria-expanded="true"></button>
+                    aria-expanded="false">
+                    <span class="blind">내용 펼치기</span
+                    ><!-- DEV) 25-12-17 추가 -->
+                  </button>
                 </div>
                 <div
                   class="accordion-cont"
@@ -318,7 +323,10 @@
                     class="more"
                     id="acc03"
                     aria-controls="acc-cont03"
-                    aria-expanded="true"></button>
+                    aria-expanded="false">
+                    <span class="blind">내용 펼치기</span
+                    ><!-- DEV) 25-12-17 추가 -->
+                  </button>
                 </div>
                 <div
                   class="accordion-cont"
@@ -464,44 +472,7 @@
     <!-- top 메뉴 -->
     <a href="#top" class="btn-top"></a>
     <!-- // top 메뉴 -->
-    <script src="../asset/js/swiper-10.3.1.min.js"></script>
+    <!-- <script src="../asset/js/swiper-10.3.1.min.js"></script> -->
     <script src="../asset/js/common.js"></script>
-    <script>
-      AOS.init({
-        once: true,
-        startEvent: "DOMContentLoaded",
-      });
-
-      const lenis = new Lenis({
-        duration: 1.5,
-        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-        smooth: true,
-      });
-
-      function raf(time) {
-        lenis.raf(time);
-        requestAnimationFrame(raf);
-      }
-
-      requestAnimationFrame(raf);
-
-      gsap.registerPlugin(ScrollTrigger);
-      const tl = gsap.timeline({
-        scrollTrigger: {
-          trigger: ".wrap-visual-sub",
-          start: "top-=100 top",
-          end: "+=900",
-          scrub: 1.2,
-          pin: true,
-          // markers: true
-        },
-      });
-
-      tl.to(".wrap-visual-sub", {
-        scale: 1.6,
-        ease: "none",
-        duration: 0.7,
-      });
-    </script>
   </body>
 </html>

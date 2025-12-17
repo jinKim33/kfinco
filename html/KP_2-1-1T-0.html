@@ -184,7 +184,10 @@
                           class="btn-more"
                           id="accordian-01"
                           aria-controls="cont01"
-                          aria-expanded="true"></button>
+                          aria-expanded="false">
+                          <span class="blind">내용 접기</span
+                          ><!-- DEV) 25-12-17 blind 클래스 추가 -->
+                        </button>
                       </div>
                       <div
                         class="accordion-cont"
@@ -225,7 +228,10 @@
                           class="btn-more"
                           id="accordian-02"
                           aria-controls="cont02"
-                          aria-expanded="true"></button>
+                          aria-expanded="false">
+                          <span class="blind">내용 접기</span
+                          ><!-- DEV) 25-12-17 blind 클래스 추가 -->
+                        </button>
                       </div>
                       <div
                         class="accordion-cont"
@@ -306,13 +312,13 @@
                       <br /><br />
                       {{subscription.resultList}}
                     </span>
-
+                    <!--DEV) 25- 12- 17 labe-->
                     <div class="form-box col3">
                       <div class="form-item">
-                        <label for="">업종</label>
+                        <label for="industry">업종</label>
                         <select
-                          name=""
-                          id=""
+                          name="industry"
+                          id="industry"
                           v-model="subscription.businessSelect"
                           @change="getCorporationList()">
                           <option value="">선택</option>
@@ -324,10 +330,10 @@
                         </select>
                       </div>
                       <div class="form-item">
-                        <label for="">사업자</label>
+                        <label for="operator">사업자</label>
                         <select
-                          name=""
-                          id=""
+                          name="operator"
+                          id="operator"
                           ref="corporationSelect"
                           v-model="subscription.corporationSelect"
                           @change="getRating()">
@@ -340,10 +346,10 @@
                         </select>
                       </div>
                       <div class="form-item">
-                        <label for="">신용등급</label>
+                        <label for="creditLabel">신용등급</label>
                         <select
-                          name=""
-                          id=""
+                          name="creditLabel"
+                          id="creditLabel"
                           ref="ratingSelect"
                           v-model="subscription.ratingSelect"
                           @change="getResult()">
@@ -471,7 +477,9 @@
                           class="btn-more"
                           id="accordian-03"
                           aria-controls="cont03"
-                          aria-expanded="true"></button>
+                          aria-expanded="false">
+                          <span class="blind">내용 접기</span>
+                        </button>
                       </div>
                       <div
                         class="accordion-cont"
@@ -541,7 +549,9 @@
                           class="btn-more"
                           id="accordian-04"
                           aria-controls="cont04"
-                          aria-expanded="true"></button>
+                          aria-expanded="false">
+                          <span class="blind">내용 접기</span>
+                        </button>
                       </div>
                       <div
                         class="accordion-cont"
@@ -662,7 +672,9 @@
                           class="btn-more"
                           id="accordian-05"
                           aria-controls="cont05"
-                          aria-expanded="true"></button>
+                          aria-expanded="false">
+                          <span class="blind">내용 접기</span>
+                        </button>
                       </div>
                       <div
                         class="accordion-cont"
@@ -718,7 +730,9 @@
                           class="btn-more"
                           id="accordian-06"
                           aria-controls="cont06"
-                          aria-expanded="true"></button>
+                          aria-expanded="false">
+                          <span class="blind">내용 접기</span>
+                        </button>
                       </div>
                       <div
                         class="accordion-cont"
@@ -857,7 +871,9 @@
                           class="btn-more"
                           id="accordian-07"
                           aria-controls="cont07"
-                          aria-expanded="true"></button>
+                          aria-expanded="false">
+                          <span class="blind">내용 펼치기</span>
+                        </button>
                       </div>
                       <div
                         class="accordion-cont"
@@ -900,7 +916,9 @@
                           class="btn-more"
                           id="accordian-08"
                           aria-controls="cont08"
-                          aria-expanded="true"></button>
+                          aria-expanded="false">
+                          <span class="blind">내용 펼치기</span>
+                        </button>
                       </div>
                       <div
                         class="accordion-cont"
@@ -982,7 +1000,10 @@
                             class="btn-more"
                             id="accordian-09"
                             aria-controls="cont09"
-                            aria-expanded="true"></button>
+                            aria-expanded="false">
+                            <span class="blind">내용 접기</span
+                            ><!-- DEV) 25-12-17 내용추가-->
+                          </button>
                         </div>
                         <div
                           class="accordion-cont"
@@ -1026,7 +1047,9 @@
                             class="btn-more"
                             id="accordian-10"
                             aria-controls="cont10"
-                            aria-expanded="true"></button>
+                            aria-expanded="false">
+                            <span class="blind">내용 펼치기</span>
+                          </button>
                         </div>
                         <div
                           class="accordion-cont"
@@ -1054,7 +1077,9 @@
                             class="btn-more"
                             id="accordian-11"
                             aria-controls="cont11"
-                            aria-expanded="true"></button>
+                            aria-expanded="false">
+                            <span class="blind">내용 펼치기</span>
+                          </button>
                         </div>
                         <div
                           class="accordion-cont"
@@ -1113,7 +1138,9 @@
                             class="btn-more"
                             id="accordian-12"
                             aria-controls="cont12"
-                            aria-expanded="true"></button>
+                            aria-expanded="false">
+                            <span class="blind">내용 펼치기</span>
+                          </button>
                         </div>
                         <div
                           class="accordion-cont"
@@ -1194,7 +1221,9 @@
                             class="btn-more"
                             id="accordian-13"
                             aria-controls="cont13"
-                            aria-expanded="true"></button>
+                            aria-expanded="false">
+                            <span class="blind">내용 펼치기</span>
+                          </button>
                         </div>
                         <div
                           class="accordion-cont"
@@ -1268,7 +1297,9 @@
                           class="more"
                           id="faqbtn01"
                           aria-controls="faq-cont01"
-                          aria-expanded="true"></button>
+                          aria-expanded="false">
+                          <span class="blind">내용 펼치기</span>
+                        </button>
                       </div>
                       <div
                         class="accFaq-cont"
@@ -1294,7 +1325,9 @@
                           class="more"
                           id="faqbtn02"
                           aria-controls="faq-cont02"
-                          aria-expanded="true"></button>
+                          aria-expanded="false">
+                          <span class="blind">내용 펼치기</span>
+                        </button>
                       </div>
                       <div
                         class="accFaq-cont"
@@ -1320,7 +1353,9 @@
                           class="more"
                           id="faqbtn03"
                           aria-controls="faq-cont03"
-                          aria-expanded="true"></button>
+                          aria-expanded="false">
+                          <span class="blind">내용 펼치기</span>
+                        </button>
                       </div>
                       <div
                         class="accFaq-cont"
@@ -1346,7 +1381,9 @@
                           class="more"
                           id="faqbtn04"
                           aria-controls="faq-cont04"
-                          aria-expanded="true"></button>
+                          aria-expanded="false">
+                          <span class="blind">내용 펼치기</span>
+                        </button>
                       </div>
                       <div
                         class="accFaq-cont"
@@ -1372,7 +1409,9 @@
                           class="more"
                           id="faqbtn05"
                           aria-controls="faq-cont05"
-                          aria-expanded="true"></button>
+                          aria-expanded="false">
+                          <span class="blind">내용 펼치기</span>
+                        </button>
                       </div>
                       <div
                         class="accFaq-cont"
