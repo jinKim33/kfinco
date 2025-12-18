@@ -5,7 +5,7 @@ s(function () {
       <div class="footer-wrap">
         <div class="corp-area">
           <div class="top-area">
-            <span class="logo"><a href="/" class="link-home"><img src="../asset/images/eng/common/logo_CI_eng.png"></a></span>
+            <span class="logo"><a href="/" class="link-home"><img src="../asset/images/eng/common/logo_CI_eng.png"><span class="blind">Kfinco Korea Finance for Construction</span></a></span>
             <div class="wrap-corp-info">
               <span class="copy">
                 Copyright 2025. KFINCO, all rights reserved.

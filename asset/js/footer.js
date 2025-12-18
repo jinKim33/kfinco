@@ -5,7 +5,7 @@
       <div class="footer-wrap">
         <div class="corp-area">
           <div class="top-area">
-            <span class="logo"><a href="https://www.kfinco.co.kr/" class="link-home"></a></span>
+            <span class="logo"><a href="https://www.kfinco.co.kr/" class="link-home"><span class="blind">kfinco 전문건설공제조합</span></a></span>
             <div class="wrap-corp-info">
               <div class="info">
                 <address class="corp-address">
