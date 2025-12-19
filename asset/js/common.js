@@ -22,7 +22,7 @@ window.addEventListener("load", function () {
   serviceHover(); // 메인 Service Box Hover Action
   tabMenu(); //탭메뉴
   initDetailToggle(); //약관자세히 보기
-  faq();
+  //faq();
   anchor();
   initAncWrapSticky();
   defaultSwiper();
@@ -139,7 +139,7 @@ function searchToggle() {
 
     searchBtn.addEventListener("click", function () {
       if (window.innerWidth <= 1400) {
-        window.location.href = "KP_6-1-0-0.html";
+        window.location.href = "/search-result";
         return;
       }
 
@@ -539,16 +539,13 @@ function tabUrl() {
 
 //FAQ
 function faq() {
-  console.log("faq js loaded");
   const questions = document.querySelectorAll(".alink");
 
   questions.forEach(function (question) {
-    console.log("faq js loaded");
-
     question.addEventListener("click", function () {
       const faqBox = this.closest(".faq_box");
       if (!faqBox) return;
-      console.log("clicked");
+      //console.log("clicked");
       const answer = faqBox.querySelector(".accordion-cont, .answer");
       const toggleBtn = this.querySelector(".btn-more, .more, .more_view");
       if (!toggleBtn) return;
@@ -919,27 +916,24 @@ function subVisual() {
   });
 }
 
-/* dev) 25-12-03  수정  */
+/* dev) 25-12-19  수정  */
 function initTopButton() {
   const topBtn = document.querySelector(".btn-top");
-  if (!topBtn) return;
+  if (!topBtn || !lenis) return;
 
-  // 스크롤 이벤트
-  window.addEventListener("scroll", () => {
-    if (window.scrollY > 300) {
-      topBtn.classList.add("show");
-    } else {
-      topBtn.classList.remove("show");
-    }
+  lenis.on("scroll", (e) => {
+    const scroll = e.animatedScroll ?? 0;
+
+    topBtn.classList.toggle("show", scroll > 300);
   });
 
-  // 클릭 시 맨 위로 이동
   topBtn.addEventListener("click", (e) => {
     e.preventDefault();
     lenis.scrollTo(0);
   });
 }
-/* dev) 25-12-03 수정 end */
+
+/* dev) 25-12-19 수정 end */
 
 /*클리어버튼 클릭시 */
 const searchInput = document.getElementById("search-input");
