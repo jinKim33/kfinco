@@ -11,7 +11,10 @@
     <div
       id="layer_popup_app_download"
       class="popup-box dimmed"
-      tabindex="0"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="popupTitle"
+      tabindex="-1"
       style="display: block">
       <div class="popup-container small space-zero">
         <div class="popup-header">
@@ -29,11 +32,11 @@
                 alt="K-FINCO APP 다운 QR코드" />
             </div>
 
-              <div class="qr-code">
-                  <img
-                          src="../asset/images/sub/qr_code_ios.svg"
-                          alt="K-FINCO APP 다운 QR코드" />
-              </div>
+            <div class="qr-code">
+              <img
+                src="../asset/images/sub/qr_code_ios.svg"
+                alt="K-FINCO APP 다운 QR코드" />
+            </div>
           </div>
         </div>
         <div class="popup_footer">
@@ -42,7 +45,8 @@
             class="modal_off"
             tabindex="-1"
             onclick="layerPopupFn.closeFn('layer_popup_app_download');"
-            ><span class="blind">닫기</span></a>
+            ><span class="blind">닫기</span></a
+          >
         </div>
       </div>
       <!-- popup_container 영역 종료 -->

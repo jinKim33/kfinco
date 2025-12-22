@@ -109,7 +109,9 @@
                     <button class="anc-item active">조직 및 인원 현황</button>
                     <button class="anc-item">임원현황</button>
                     <button class="anc-item">임원선임방법</button>
-                    <button class="anc-item">의사결정기구</button>
+                    <button class="anc-item" id="focusBtn01" tabindex="0">
+                      의사결정기구
+                    </button>
                     <button class="anc-item">조합원 및 출자좌수 현황</button>
                   </div>
                 </div>
@@ -323,7 +325,7 @@
                   <div class="tab-wrap type02">
                     <div class="tabs tab-text" id="">
                       <button
-                        class="tab effect01 active"
+                        class="tab effect01 active focusCont01"
                         role="tab"
                         id="tab1_1"
                         aria-controls="tab_1"
@@ -752,6 +754,37 @@
       document.addEventListener("DOMContentLoaded", function () {
         tabWheel();
       });
+
+      /*웹접근성 포커스 */
+      const tabBtn = document.getElementById("focusBtn01");
+      const firstContent = document.querySelector(".focusCont01");
+      const tabBtn_last = document.getElementById("focusBtn03");
+      tabBtn.addEventListener("keydown", (e) => {
+        // Tab 키인지
+        if (e.key !== "Tab") return;
+
+        // Shift+Tab은 제외 (뒤로 가기니까)
+        if (e.shiftKey) return;
+
+        // 조건: 포커스 + active 클래스
+        if (
+          document.activeElement === tabBtn &&
+          tabBtn.classList.contains("active")
+        ) {
+          e.preventDefault(); // 기본 Tab 이동 막고
+          firstContent.focus(); // 원하는 곳으로 이동
+        }
+      });
+
+      // const tabBtn = document.getElementById("focusBtn01");
+      // const firstFocus = document.querySelector(".focusCont01");
+
+      // tabBtn.addEventListener("click", () => {
+      //   tabBtn.classList.add("active");
+
+      //   // 다음 Tab 포커스로 열어줌
+      //   firstFocus.tabIndex = 0;
+      // });
     </script>
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
