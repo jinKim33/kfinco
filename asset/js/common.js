@@ -22,7 +22,7 @@ window.addEventListener("load", function () {
   serviceHover(); // 메인 Service Box Hover Action
   tabMenu(); //탭메뉴
   initDetailToggle(); //약관자세히 보기
-  //faq();
+  faq();
   anchor();
   initAncWrapSticky();
   defaultSwiper();
