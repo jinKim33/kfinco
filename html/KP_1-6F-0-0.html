@@ -146,11 +146,16 @@
                         </div>
                         <div class="map-cont-right">
                           <div class="btn-area">
-                            <button class="btn-line medium search">
+                            <button
+                              class="btn-line medium search"
+                              onClick="javascript:layerPopupFn.openFn('layer_popup_02')">
                               길 찾기
                             </button>
                             <!-- // [dev] 2025.10.30 디자인 반영 - search 클래스 추가 -->
-                            <button class="btn-line medium traffic">
+                            <!-- ★ DEV) 웹접근성 수정 -->
+                            <button
+                              class="btn-line medium traffic"
+                              onClick="javascript:layerPopupFn.openFn('layer_popup_01')">
                               교통안내
                             </button>
                             <button class="btn medium openBtn secondary print">
@@ -348,9 +353,16 @@
                             <col style="width: 24%" />
                             <col style="width: auto" />
                           </colgroup>
+                          <!-- ★ DEV) 웹접근성 관련 추가 -->
+                          <thead>
+                            <th scope="col">구분</th>
+                            <th scope="col">상세안내</th>
+                          </thead>
+                          <!-- // DEV) 웹접근성 관련 추가 -->
                           <tbody>
                             <tr>
-                              <th>시내버스</th>
+                              <th scope="row">시내버스</th>
+                              <!-- ★ DEV) 웹접근성 관련 수정 scope="row" -->
                               <td>
                                 <ul>
                                   <li>
@@ -368,7 +380,8 @@
                               </td>
                             </tr>
                             <tr>
-                              <th>지하철</th>
+                              <th scope="row">지하철</th>
+                              <!-- ★ DEV) 웹접근성 관련 수정 scope="row" -->
                               <td>
                                 <ul>
                                   <li class="flex">
@@ -1015,6 +1028,282 @@
           );
         });
       }
+    </script>
+
+    <script>
+      var vueData = {
+        hqOffice: null,
+        groupCode: 1,
+        groupList: [],
+
+        currentNearPosition: 0,
+        currentNearOffice: null,
+        nearestOfficeList: [],
+
+        /* 팝업을 위해 선택한 지점 */
+        officeSelected: null,
+        testWay: false,
+      };
+
+      const { createApp } = Vue;
+
+      createApp({
+        data() {
+          return vueData;
+        },
+        mixins: [commonVue, mapCommon],
+        mounted() {
+          const $this = this;
+
+          setTimeout(function () {
+            $this.currentGeo();
+            $this.bindOfficeGroupList(1);
+          }, 1);
+        },
+        methods: {
+          trafficPopupOpen(item) {
+            const $this = this;
+
+            $this.officeSelected = item;
+
+            layerPopupFn.openFn("layer_popup_traffic");
+          },
+          print: function (item) {
+            const $this = this;
+
+            window.open(
+              "/corp/directions/print/" + item.officeCode,
+              "popupWindow",
+              "width=1500,height=900,top=100,left=0,scrollbars=yes,resizable=yes"
+            );
+          },
+          nearOfficeClick(index) {
+            const $this = this;
+
+            $this.currentNearPosition = index;
+            if ($this.nearestOfficeList.length > 0) {
+              $this.currentNearOffice = $this.nearestOfficeList[index];
+              $this.kakaoEmbedMapLoad(
+                $this.currentNearOffice.kakaoEmbedId,
+                $this.currentNearOffice.kakaoEmbedKey,
+                1400,
+                500
+              );
+            }
+          },
+          async currentGeo() {
+            const $this = this;
+
+            if (!("geolocation" in navigator)) {
+              console.error("이 브라우저는 위치 정보를 지원하지 않습니다.");
+              return;
+            }
+
+            try {
+              // 위치 정보를 Promise로 가져오기
+              const position = await new Promise((resolve, reject) => {
+                navigator.geolocation.getCurrentPosition(resolve, reject);
+              });
+
+              const latitude = position.coords.latitude;
+              const longitude = position.coords.longitude;
+              //console.log("현재 위치:", latitude, longitude);
+
+              // 이제 await 사용 가능
+              $this.nearestOfficeList = await $this.bindNearOfficeList(
+                latitude,
+                longitude
+              );
+
+              if ($this.nearestOfficeList.length > 0) {
+                $this.nearOfficeClick(0);
+              }
+              //console.log($this.nearestOfficeList);
+            } catch (error) {
+              console.error("위치 정보를 가져오는 데 실패했습니다:", error);
+            }
+          },
+          async bindOfficeGroupList(code) {
+            const $this = this;
+
+            $this.groupCode = code;
+
+            $this.groupList = [];
+            switch (code) {
+              case 1: {
+                //본사 정보
+                let hqList = await $this.bindOfficeList("00");
+                if (hqList.length > 0) {
+                  $this.hqOffice = hqList[0];
+
+                  $this.kakaoEmbedMapLoad(
+                    $this.hqOffice.kakaoEmbedId,
+                    $this.hqOffice.kakaoEmbedKey,
+                    1400,
+                    500
+                  );
+                }
+
+                //서울 지점 정보
+                $this.groupList.push({
+                  name: "서울 지점",
+                  sidoCode: 11,
+                  officeList: [],
+                });
+                break;
+              }
+              case 2: {
+                //경기 / 인천
+                $this.groupList.push({
+                  name: "경기도 지점",
+                  sidoCode: 41,
+                  officeList: [],
+                });
+                $this.groupList.push({
+                  name: "인천광역시 지점",
+                  sidoCode: 28,
+                  officeList: [],
+                });
+                break;
+              }
+              case 3: {
+                $this.groupList.push({
+                  name: "대전광역시 지점",
+                  sidoCode: 30,
+                  officeList: [],
+                });
+                $this.groupList.push({
+                  name: "충청남도 지점",
+                  sidoCode: 44,
+                  officeList: [],
+                });
+                $this.groupList.push({
+                  name: "충청북도 지점",
+                  sidoCode: 43,
+                  officeList: [],
+                });
+                break;
+              }
+              case 4: {
+                $this.groupList.push({
+                  name: "대구광역시 지점",
+                  sidoCode: 27,
+                  officeList: [],
+                });
+                $this.groupList.push({
+                  name: "경상북도 지점",
+                  sidoCode: 47,
+                  officeList: [],
+                });
+                break;
+              }
+              case 5: {
+                $this.groupList.push({
+                  name: "광주광역시 지점",
+                  sidoCode: 29,
+                  officeList: [],
+                });
+                $this.groupList.push({
+                  name: "전북특별자치도 지점",
+                  sidoCode: 52,
+                  officeList: [],
+                });
+                $this.groupList.push({
+                  name: "전라남도 지점",
+                  sidoCode: 46,
+                  officeList: [],
+                });
+                break;
+              }
+              case 6: {
+                $this.groupList.push({
+                  name: "부산광역시 지점",
+                  sidoCode: 26,
+                  officeList: [],
+                });
+                $this.groupList.push({
+                  name: "울산광역시 지점",
+                  sidoCode: 31,
+                  officeList: [],
+                });
+                $this.groupList.push({
+                  name: "경상남도 지점",
+                  sidoCode: 48,
+                  officeList: [],
+                });
+                break;
+              }
+              case 7: {
+                $this.groupList.push({
+                  name: "강원특별자치도 지점",
+                  sidoCode: 51,
+                  officeList: [],
+                });
+                $this.groupList.push({
+                  name: "제주특별자치도 지점",
+                  sidoCode: 50,
+                  officeList: [],
+                });
+                break;
+              }
+            }
+
+            for (let i = 0; i < $this.groupList.length; i++) {
+              let group = $this.groupList[i];
+              group.officeList = await $this.bindOfficeList(group.sidoCode);
+
+              for (let j = 0; j < group.officeList.length; j++) {
+                const office = group.officeList[j];
+                $this.kakaoEmbedMapLoad(
+                  office.kakaoEmbedId2,
+                  office.kakaoEmbedKey2,
+                  600,
+                  450
+                );
+              }
+            }
+          },
+          async bindNearOfficeList(latitude, longitude) {
+            try {
+              const response = await axios.get("/api/office/list", {
+                params: {
+                  page: 1,
+                  size: 3,
+                  latitude: latitude,
+                  longitude: longitude,
+                },
+              });
+
+              if (response.status !== 200 || !response.data.success) {
+                alert("내부 오류 처리");
+                return [];
+              }
+
+              // 리스트만 반환
+              return response.data.list || [];
+            } catch (error) {
+              //console.error(error);
+              return [];
+            } finally {
+              //initLenis();
+            }
+          },
+          kakaoEmbedMapLoad(id, key, width, height) {
+            const $this = this;
+
+            $this.$nextTick(function () {
+              new daum.roughmap.Lander({
+                timestamp: id,
+                key: key,
+                mapWidth: width,
+                mapHeight: height,
+              }).render();
+
+              initLenis();
+            });
+          },
+        },
+      }).mount("#wrap");
     </script>
     <!-- // Quick menu -->
     <script src="../asset/js/swiper-10.3.1.min.js"></script>

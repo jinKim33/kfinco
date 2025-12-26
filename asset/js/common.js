@@ -8,14 +8,6 @@ window.addEventListener("load", function () {
     outsideSelector: ".family-site",
   });
 
-  // language 드롭다운
-  // initDropdown({
-  //   buttonSelector: '.btn-lang',
-  //   listSelector: '#langList',
-  //   outsideSelector: '.lang-switch-drop-down',
-  //   swapText: true,
-  // });
-
   tblSwipeGuide();
   searchToggle(); // 검색 버튼 토글
   headerMenu(); // lnb 노출
@@ -156,27 +148,7 @@ function searchToggle() {
     });
   });
 }
-// function headerMenu() {
-//   const depth1Items = document.querySelectorAll(".nav .menu");
 
-//   depth1Items.forEach((depth1Item) => {
-//     const depth2List = depth1Item.querySelector(".menu-depth2");
-//     if (!depth2List) return;
-
-//     depth1Item.addEventListener("mouseenter", function () {
-//       depth2List.classList.add("active");
-//     });
-
-//     depth1Item.addEventListener("mouseleave", function () {
-//       depth2List.classList.remove("active");
-//     });
-
-//     // 키보드 접근 (탭으로 포커스 진입 시)
-//     depth1Link.addEventListener("focus", () => {
-//       openSubMenu(depth1Item, depth2List);
-//     });
-//   });
-// }
 function headerMenu() {
   const depth1Items = document.querySelectorAll(".nav .menu");
 
@@ -299,6 +271,7 @@ document.querySelectorAll(".btn_move").forEach(function (btn) {
     }
   });
 });
+
 document.addEventListener("DOMContentLoaded", function () {
   // 레이어 팝업
   if (document.querySelectorAll(".popup-box").length) {
@@ -313,6 +286,15 @@ document.addEventListener("DOMContentLoaded", function () {
 var layerPopupFn;
 
 function popupInit(popUpSelector) {
+  const focusableSelector = `
+  a[href],
+  button:not([disabled]),
+  textarea,
+  input,
+  select,
+  [tabindex]:not([tabindex="-1"])
+`;
+
   if (!popUpSelector) {
     popUpSelector = ".popup-container";
   }
@@ -331,6 +313,7 @@ function popupInit(popUpSelector) {
 
         // 표시
         popup.setAttribute("tabindex", "0");
+        popup.setAttribute("aria-hidden", "false");
         popup.style.display = "block";
         popup.focus();
 
@@ -338,7 +321,34 @@ function popupInit(popUpSelector) {
         if (clickEle) {
           clickEle.classList.add("openClickEle");
         }
+        // 포커스 가능한 요소들
+        const focusableEls = popup.querySelectorAll(focusableSelector);
+        const firstEl = focusableEls[0];
+        const lastEl = focusableEls[focusableEls.length - 1];
 
+        // 최초 포커스
+        (firstEl || popup).focus();
+
+        //  포커스 트랩
+        popup._focusTrap = function (e) {
+          if (e.key !== "Tab") return;
+
+          if (focusableEls.length === 0) {
+            e.preventDefault();
+            return;
+          }
+
+          // Shift + Tab (역방향)
+          if (e.shiftKey && document.activeElement === firstEl) {
+            e.preventDefault();
+            lastEl.focus();
+          }
+          // Tab (정방향)
+          else if (!e.shiftKey && document.activeElement === lastEl) {
+            e.preventDefault();
+            firstEl.focus();
+          }
+        };
         // 첫 번째 자식 높이 확인
         const conHeight =
           popup.children.length > 0 ? popup.children[0].offsetHeight : 0;
@@ -350,6 +360,15 @@ function popupInit(popUpSelector) {
         } else {
           scrollY = window.scrollY;
         }
+
+        // ESC 키로 닫기
+        popup._escHandler = function (e) {
+          if (e.key === "Escape") {
+            layerPopupFn.closeFn(ID);
+          }
+        };
+        document.addEventListener("keydown", popup._escHandler);
+        popup.addEventListener("keydown", popup._focusTrap);
       },
 
       // 팝업 닫기
@@ -361,6 +380,9 @@ function popupInit(popUpSelector) {
           popup.style.display !== "none" &&
           getComputedStyle(popup).display !== "none"
         ) {
+          // aria 처리
+          popup.setAttribute("aria-hidden", "true");
+
           // 열었던 버튼으로 포커스 복귀
           const openClickEle = document.querySelector(".openClickEle");
           if (openClickEle) {
@@ -368,6 +390,16 @@ function popupInit(popUpSelector) {
             openClickEle.classList.remove("openClickEle");
           }
 
+          // 포커스 트랩 제거
+          if (popup._focusTrap) {
+            popup.removeEventListener("keydown", popup._focusTrap);
+            popup._focusTrap = null;
+          }
+          // ESC 이벤트 제거
+          if (popup._escHandler) {
+            document.removeEventListener("keydown", popup._escHandler);
+            popup._escHandler = null;
+          }
           // 팝업 닫기
           popup.style.display = "none";
 
@@ -383,41 +415,6 @@ function popupInit(popUpSelector) {
     };
   }
 }
-
-//tab menu
-// function tabMenu() {
-//   // 탭 컨테이너들 모두 선택 (여기서는 .tab-wrap 기준)
-//   const tabWraps = document.querySelectorAll(".tab-wrap");
-
-//   tabWraps.forEach(function (wrap) {
-//     const tabs = wrap.querySelectorAll(".tab");
-//     const contents = wrap.querySelectorAll(".tab-content");
-
-//     tabs.forEach(function (tab) {
-//       tab.addEventListener("click", function () {
-//         // 현재 클릭한 탭과 같은 영역 내에서만 작동
-
-//         // 탭들 active 해제
-//         tabs.forEach((t) => t.classList.remove("active"));
-
-//         // 콘텐츠 active 해제
-//         contents.forEach((c) => c.classList.remove("active"));
-
-//         // 클릭한 탭에 active 클래스 추가
-//         tab.classList.add("active");
-
-//         // 클릭한 탭의 data-tabNumb 속성값 가져오기
-//         const targetId = tab.getAttribute("data-tabNumb");
-
-//         // 해당 id를 가진 콘텐츠에 active 추가
-//         const targetContent = wrap.querySelector("#" + targetId);
-//         if (targetContent) {
-//           targetContent.classList.add("active");
-//         }
-//       });
-//     });
-//   });
-// }
 
 function tabMenu() {
   const tabWraps = document.querySelectorAll(".tab-wrap");
@@ -617,38 +614,6 @@ function anchor() {
       });
     });
 
-    // 스크롤 시 active 토글
-    // function updateActive() {
-    //   if (isClickScrolling) return;
-
-    //   const vh5 = window.innerHeight * 0.05;
-    //   const scrollY = window.scrollY + ancHeight + vh5;
-
-    //   let foundActive = false;
-
-    //   sections.forEach((section, idx) => {
-    //     const sectionTop = section.offsetTop;
-    //     const sectionBottom = sectionTop + section.offsetHeight;
-
-    //     if (scrollY >= sectionTop && scrollY < sectionBottom) {
-    //       ancItems.forEach((i) => i.classList.remove("active"));
-    //       ancItems[idx].classList.add("active");
-
-    //       const parent = document.querySelector(".anc-box");
-    //       const parentWidth = parent.clientWidth;
-    //       const targetOffset = ancItems[idx].offsetLeft;
-    //       const targetWidth = ancItems[idx].clientWidth;
-
-    //       if (targetOffset + targetWidth > parentWidth) {
-    //         parent.scrollLeft = targetOffset + targetWidth - parentWidth + 5;
-    //       } else {
-    //         parent.scrollLeft = 0;
-    //       }
-    //       foundActive = true;
-    //     }
-    //   });
-    // }
-
     function updateActive() {
       if (isClickScrolling) return;
 
@@ -750,6 +715,21 @@ const defaultSwiper = function () {
           spaceBetween: 20,
         },
       },
+      /*DEV) 웹접근성 추가 */
+      keyboard: {
+        enabled: true,
+        onlyInViewport: true /*화면에 보이는 Swiper만 키보드 제어 허용*/,
+      },
+      a11y: {
+        enabled: true,
+        /*role="group" aria-label="1 / 5 슬라이드" aria-live */
+      },
+      on: {
+        slideChangeTransitionEnd() {
+          const activeSlide = el.querySelector(".swiper-slide-active a");
+          activeSlide?.focus(); //화살표키에도 포커스 색상 스타일 보잉게끔
+        },
+      },
       pagination: {
         el: el.querySelector(".swiper-pagination"),
         clickable: true,
@@ -796,6 +776,21 @@ const defaultSwiper02 = function () {
     new Swiper(el, {
       slidesPerView: 3,
       spaceBetween: 20,
+
+      keyboard: {
+        enabled: true,
+        onlyInViewport: true,
+      },
+      a11y: {
+        enabled: true,
+      },
+      on: {
+        slideChangeTransitionEnd() {
+          const activeSlide = el.querySelector(".swiper-slide-active a");
+          activeSlide?.focus();
+        },
+      },
+
       breakpoints: {
         200: {
           //200px 이상
@@ -809,6 +804,7 @@ const defaultSwiper02 = function () {
         },
         1024: {
           // 1024px 이상
+
           slidesPerView: 3,
           spaceBetween: 20,
         },
@@ -816,61 +812,6 @@ const defaultSwiper02 = function () {
     });
   });
 };
-
-// const swiper = new Swiper('.direct-swiper', {
-//   loop: true, // 슬라이드 무한 반복
-//   pagination: {
-//     el: '.swiper-pagination',
-//     dynamicBullets: true,
-//   },
-//   navigation: {
-//     nextEl: '.swiper-button-next', // 선택 사항
-//     prevEl: '.swiper-button-prev',
-//   },
-//   // autoplay: {
-//   //   delay: 3000,
-//   //   disableOnInteraction: true,
-//   // },
-// });
-
-// function subVisual() {
-//   gsap.registerPlugin(ScrollTrigger);
-//   const subVisual = document.querySelector(".wrap-visual-sub:not(.small)");
-//   const subVisualPin = document.querySelector(".visual-pin");
-
-//   if (!subVisual) return;
-
-//   const subVisualTL = gsap.timeline({
-//     scrollTrigger: {
-//       trigger: subVisualPin,
-//       start: "top top",
-//       end: "+=1000",
-//       toggleActions: "play none none none",
-//       // markers: true,
-//       scrub: true,
-//       pin: true,
-//       invalidateOnRefresh: true,
-//     },
-//   });
-
-//   subVisualTL
-//     .to(subVisual, {
-//       // width: "100%",
-//       height: "100vh",
-//       width: () => window.innerWidth,
-
-//       borderRadius: 0,
-//       ease: "power2.out",
-//     })
-//     .to(
-//       ".visual-sub-bg .overlay",
-//       {
-//         opacity: 1,
-//       },
-//       "<"
-//     )
-//     .to(".visual-sub-txt", { top: "50%", opacity: 1 });
-// }
 
 function subVisual() {
   gsap.registerPlugin(ScrollTrigger);

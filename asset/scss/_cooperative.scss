@@ -634,10 +634,19 @@
     min-height: 36rem;
     border-radius: 1.2rem;
     overflow: hidden;
+
     .link-detail {
       min-height: inherit;
       display: block;
+      &:focus-visible,
+      &:focus {
+        .thumb-img {
+          border: 3px solid #005fcc;
+          outline-offset: 2px;
+        }
+      }
     }
+
     .wrap-info-txt {
       display: flex;
       flex-direction: column;

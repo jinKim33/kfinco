@@ -511,7 +511,9 @@
             <div class="info_cont">
               <ul>
                 <li class="">
-                  <a href="javascript:void(0);" class="info-item direct">
+                  <a
+                    href="javascript:layerPopupFn.openFn('deposit_id')"
+                    class="info-item direct">
                     <span class="info-title">재무부가세 <br />다이렉트</span>
                   </a>
                 </li>
@@ -681,6 +683,21 @@
                     </div>
                   </a>
                 </div>
+                <div class="item-ceo-act swiper-slide">
+                  <a href="javascript:void(0);" class="link-detail">
+                    <figure class="thumb-img">
+                      <img
+                        src="../asset/images/main/@img_ceo_cnt03.png"
+                        alt="" />
+                    </figure>
+                    <div class="wrap-info-txt">
+                      <strong class="ctn-title">
+                        충남 집중호우 피해 복구 지원 성금 1,000만원 전달
+                      </strong>
+                      <span class="date">2025-07-21</span>
+                    </div>
+                  </a>
+                </div>
               </div>
               <div class="control-box">
                 <div class="swiper-button-prev"></div>
@@ -717,7 +734,8 @@
                 <div class="banner-img">
                   <img
                     src="../asset/images/main/@img_banner-slide01.png"
-                    alt="첫번째 슬라이드 썸네일 이미지" />
+                    alt="" />
+                  <!-- DEV) alt 비워두기 -->
                 </div>
                 <!-- // DEV) sub-title 미포함형 -->
               </div>
@@ -961,8 +979,8 @@
               <!-- <div class="progress-bar">
                 <div class="progress-fill"></div>
               </div> -->
-
-              <div class="swiper-pagination"></div>
+              <ul class="swiper-pagination"></ul>
+              <!-- ★ 웹접근성 수정 (ul)-->
               <button class="btn-pause" aria-label="일시정지"></button>
             </div>
           </div>
@@ -970,6 +988,229 @@
       </div>
     </main>
     <button href="#header" class="btn-top"></button>
+    <!-- 팝업 시작 -->
+
+    <div id="deposit_id" class="popup-box" style="display: none">
+      <div class="popup-container xl">
+        <div class="popup-header">
+          <strong class="popup_tit">보증금청구 진행상황</strong>
+        </div>
+        <div class="popup-body" data-lenis-prevent>
+          <div class="table-title-area">
+            <strong class="pop-sub-title">보증금 청구 정보</strong>
+          </div>
+          <!-- table -->
+          <div class="table-wrap scroll">
+            <div class="swipe-guide" aria-hidden="false">
+              <p class="blind">테이블 스크롤 안내</p>
+            </div>
+            <table class="table type02">
+              <caption>
+                보증금 청구 정보 테이블
+              </caption>
+              <colgroup>
+                <col style="width: 15%" />
+                <col style="width: 35%" />
+                <col style="width: 15%" />
+                <col style="width: 35%" />
+              </colgroup>
+              <tbody>
+                <tr>
+                  <th>보증종류</th>
+                  <td>계약보증</td>
+                  <th>청구일자</th>
+                  <td>2024.08.27</td>
+                </tr>
+                <tr>
+                  <th>청구금</th>
+                  <td>38,000,000</td>
+                  <th>담당부서</th>
+                  <td>보상팀</td>
+                </tr>
+                <tr>
+                  <th>담당자</th>
+                  <td>사후담당자</td>
+                  <th>연락처</th>
+                  <td>02-3284-0450/3</td>
+                </tr>
+                <tr>
+                  <th>보증채권자</th>
+                  <td>㈜호반건설</td>
+                  <th>공사명</th>
+                  <td>아산탕정스마트시티6차(D3-2) 중 방수공사</td>
+                </tr>
+                <tr>
+                  <th>주채무자</th>
+                  <td>㈜영진미방</td>
+                  <th>계약금액</th>
+                  <td>380,000,000</td>
+                </tr>
+                <tr>
+                  <th>보증금액</th>
+                  <td>38,000,000</td>
+                  <th>보증기간</th>
+                  <td>380,000,000</td>
+                </tr>
+                <tr>
+                  <th>지급일자</th>
+                  <td></td>
+                  <th>지급금액</th>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- // table -->
+          <div class="table-title-area">
+            <strong class="pop-sub-title">보증금 청구 진행 상황</strong>
+          </div>
+          <div class="pop-table-wrap scroll">
+            <div class="swipe-guide" aria-hidden="false">
+              <p class="blind">테이블 스크롤 안내</p>
+            </div>
+            <table class="pop-table">
+              <caption>
+                보증가능금액확인서 발급사실 테이블
+              </caption>
+              <colgroup>
+                <col style="width: 30%" />
+                <col style="width: auto" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>일자</th>
+                  <th>진행상황</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>2024.08.27</td>
+                  <td>보증금 청구건이 정상 접수 되었습니다.</td>
+                </tr>
+                <tr>
+                  <td>2024.08.27</td>
+                  <td>
+                    귀사에 보상심사에 필요한 자료의 제출을 요청하였으니 정해진
+                    기일내에 제출하여 주시기 바랍니다.
+                  </td>
+                </tr>
+                <tr>
+                  <td>2024.09.06</td>
+                  <td>
+                    보상심사 자료가 접수되어 담당자가 해당 자료를 심사하고
+                    있습니다.
+                  </td>
+                </tr>
+                <tr>
+                  <td>2024.09.06</td>
+                  <td>
+                    보상심시에 필요한 자료일부가 제출되지 않아, 귀사에 제1차
+                    자료보완 요청을 하였습니다. 자료보완이 되지 않을 경우,
+                    불필요한 심사지연이 발생되오니 정해진 기일내에 제출하여
+                    주시기 바랍니다.
+                  </td>
+                </tr>
+                <tr>
+                  <td>2024.10.11</td>
+                  <td>
+                    보상심사 자료가 접수되어 담당자가 해당 자료를 심사하고
+                    있습니다.
+                  </td>
+                </tr>
+                <tr>
+                  <td>2024.10.30</td>
+                  <td>보증금 청구건 관련으로 당사간 소송 중입니다.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="popup_footer">
+          <div class="btn-area justify-center">
+            <button class="btn primary large">다시 조회</button>
+          </div>
+          <button
+            class="modal_off"
+            onclick="layerPopupFn.closeFn('deposit_id');">
+            <span class="blind">닫기</span>
+          </button>
+        </div>
+      </div>
+      <!-- popup_container 영역 종료 -->
+    </div>
+    <div id="layer_popup_tax_direct" class="popup-box" style="display: none">
+      <div class="popup-container xl">
+        <div class="popup-header border-bottom">
+          <strong class="popup_tit">재무부가세 다이렉트</strong>
+        </div>
+        <div class="popup-body" data-lenis-prevent>
+          <div class="pop-sub-sub-title">
+            <strong>전문건설공제조합 신용평가 자료제출</strong>
+          </div>
+          <ul class="list-bullet">
+            <li>
+              재무ㆍ부가세 자료 제출을 위해 아래 방법 중, 한 가지를 선택하여
+              제출하시기 바랍니다.
+            </li>
+            <li>고객문의 02-3771-1005</li>
+          </ul>
+
+          <!-- 25-12-01 DEV) 버튼 수정 -->
+          <div class="pop-line-box">
+            <div class="box-item">
+              <p class="box-title">제출방법 1</p>
+              <p class="box-txt">
+                홈택스 자료를 자동 발급하여 재무ㆍ부가세 자료 제출하기
+              </p>
+              <div class="btn-area">
+                <button type="button" class="btn-line medium" role="button">
+                  홈택스에 등록된 공동인증서로 <br />국세청 증명원 자동발급
+                </button>
+              </div>
+              <div class="btn-area">
+                <button type="button" class="btn-line medium" role="button">
+                  자료 제출 안내 <br />(제출방법1에 대한 도움말)
+                </button>
+              </div>
+            </div>
+            <div class="box-item">
+              <p class="box-title">제출방법 2</p>
+              <p class="box-txt">다이렉트 제출 사이트에 자료 제출하기</p>
+              <div class="btn-area">
+                <button type="button" class="btn-line medium">
+                  직접 국세청 발급번호를 입력하거나 <br />전자신고(ERS) 파일첨부
+                </button>
+              </div>
+              <div class="btn-area">
+                <button type="button" class="btn-line medium">
+                  자료 제출 안내 <br />(제출방법2에 대한 도움말)
+                </button>
+              </div>
+            </div>
+          </div>
+          <!--// 25-12-01 DEV) 버튼 수정 -->
+
+          <div class="pop-banner">
+            <div class="pop-txt-title">업무 제휴 프로모션</div>
+            <div class="pop-txt-cont">
+              전문건설공제조합 조합원 대상 신용평가 할인받기
+            </div>
+          </div>
+        </div>
+        <div class="popup_footer">
+          <div class="btn-area justify-center">
+            <button
+              class="btn primary large"
+              onclick="javascript:layerPopupFn.closeFn('layer_popup_tax_direct')">
+              닫기
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- popup_container 영역 종료 -->
+    </div>
+    <!-- 팝업  영역 END -->
+
     <script src="../asset/js/footer.js"></script>
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
@@ -1077,69 +1318,6 @@
         // type02 credit-stats
         setupStatsCounter(".credit-stats");
       }
-      // 2025-12-11 DEV) 보안취약점 수정
-      // function counterNum() {
-      //   function sleep(ms) {
-      //     return new Promise((resolve) => setTimeout(resolve, ms));
-      //   }
-
-      //   // 안전한 카운트 업 함수
-      //   async function rollingCount(el, duration = 2000, interval = 50) {
-      //     const original = el.textContent;
-
-      //     // 원본에서 숫자 부분만 가져옴
-      //     const number = parseInt(original.replace(/[^0-9]/g, ""), 10);
-      //     if (isNaN(number)) return;
-
-      //     const steps = Math.ceil(duration / interval);
-      //     const increment = number / steps;
-      //     let current = 0;
-
-      //     // 증가 방식으로 표시 (랜덤 숫자 없음)
-      //     for (let i = 0; i < steps; i++) {
-      //       current = Math.floor(increment * (i + 1));
-      //       el.textContent = current.toLocaleString();
-      //       await sleep(interval);
-      //     }
-
-      //     // 마지막 값 보정
-      //     el.textContent = number.toLocaleString();
-      //   }
-
-      //   // 뷰포트 체크
-      //   function isInViewport(el) {
-      //     const rect = el.getBoundingClientRect();
-      //     return rect.top < window.innerHeight && rect.bottom > 0;
-      //   }
-
-      //   // 섹션 단위로 한 번만 실행
-      //   function setupStatsCounter(selector) {
-      //     const section = document.querySelector(selector);
-      //     if (!section) return;
-
-      //     let counted = false;
-
-      //     function checkAndCount() {
-      //       if (!counted && isInViewport(section)) {
-      //         section.querySelectorAll(".num").forEach((el) => {
-      //           rollingCount(el, 1000, 50);
-      //         });
-      //         counted = true;
-      //       }
-      //     }
-
-      //     window.addEventListener("scroll", checkAndCount, { passive: true });
-      //     window.addEventListener("resize", checkAndCount);
-      //     window.addEventListener("load", checkAndCount);
-      //   }
-
-      //   // type01 summary-stats
-      //   setupStatsCounter(".summary-stats");
-
-      //   // type02 credit-stats
-      //   setupStatsCounter(".credit-stats");
-      // }
-      // 2025-12-11 DEV) 보안취약점 수정 END
 
       // main-visual 애니메이션
       function mainVisual() {
@@ -1377,14 +1555,23 @@
       const swiperEl = document.querySelector(".direct-swiper");
       const slideCount = swiperEl.querySelectorAll(".swiper-slide").length;
 
+      // ★ DEV) 웹접근성 수정 - pagination bullet을 ul > li > button 구조로 렌더링
+      const renderPaginationBullet = (index, className) =>
+        `<li><button type="button" class="${className}"><span class="blind">"슬라이드 ${
+          index + 1
+        }번 보기</span></button></li>`;
+
       function directSwiper() {
+        const useFraction = window.innerWidth <= 1024;
+
         const swiper = new Swiper(".direct-swiper", {
           loop: slideCount > 1,
           autoplay: { delay: 4000 },
           pagination: {
             el: ".swiper-pagination",
             clickable: true,
-            type: window.innerWidth <= 1024 ? "fraction" : "bullets",
+            type: useFraction ? "fraction" : "bullets",
+            renderBullet: useFraction ? undefined : renderPaginationBullet,
           },
         });
         if (slideCount <= 1) {

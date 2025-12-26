@@ -631,7 +631,7 @@
                 <a
                   href="javascript:void(0);"
                   class="btn btn-line gray small"
-                  role="button"
+                  title="새창열기"
                   >원격지원</a
                 >
               </li>
