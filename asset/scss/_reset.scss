@@ -48,7 +48,7 @@ em {
 a {
   text-decoration: none;
   transition: outline 0.3s ease-in;
-  &:focus {
+  &:focus-visible {
     outline: 3px solid skyblue;
     border-radius: 5px;
   }
