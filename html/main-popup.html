@@ -1057,10 +1057,18 @@
               const realSlides = Array.from(this.slides).filter(
                 (slide) => !slide.classList.contains("swiper-slide-duplicate")
               ).length;
+              //DEV) 26-01-05 수정
               const controls = document.querySelector(".swiper-controls");
+              const controlArea = document.querySelector(
+                ".swiper-control-area"
+              );
+              const mainPop = document.querySelector(".main-popup");
               if (this.slides.length <= 1) {
                 controls.style.display = "none";
+                controlArea.style.display = "none";
+                mainPop.style.aspectRatio = "auto";
               }
+              //DEV) 26-01-05 수정 END
               totalEl.textContent =
                 realSlides < 10 ? "0" + realSlides : realSlides;
               currentEl.textContent =
