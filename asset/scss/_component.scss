@@ -2429,6 +2429,12 @@ component
       transform: translate(-50%, -50%);
       aspect-ratio: 320 / 427;
       width: 45rem;
+
+      &.main-popup-small {
+        max-height: 42rem;   // 원하는 값
+      }
+
+
       .main-popup-title {
         @include sub-title02(700);
         line-height: 1.375;
