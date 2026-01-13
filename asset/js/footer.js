@@ -34,7 +34,7 @@
                   <a
                     href="https://www.ricon.re.kr"
                     class="link-family-site"
-                    target="_blank"
+                    target="_blank" title="새창 열림"
                     >대한건설정책연구원</a
                   >
                 </li>
@@ -43,6 +43,7 @@
                     href="https://www.molit.go.kr"
                     class="link-family-site"
                     target="_blank"
+                     title="새창 열림"
                     >국토교통부</a
                   >
                 </li>
@@ -51,6 +52,7 @@
                     href="https://www.koscacc.kr"
                     class="link-family-site"
                     target="_blank"
+                     title="새창 열림"
                     >코스카컨트리클럽</a
                   >
                 </li>
@@ -59,6 +61,7 @@
                     href="https://www.kiscon.net"
                     class="link-family-site"
                     target="_blank"
+                     title="새창 열림"
                     >KISCON</a
                   >
                 </li>
@@ -67,6 +70,7 @@
                     href="https://www.kfinco.sc.kr"
                     class="link-family-site"
                     target="_blank"
+                     title="새창 열림"
                     >전문건설공제조합 기술교육원</a
                   >
                 </li>
@@ -75,6 +79,7 @@
                     href="https://www.safekorea.go.kr"
                     class="link-family-site"
                     target="_blank"
+                     title="새창 열림"
                     >재난안전정보시스템</a
                   >
                 </li>

@@ -126,6 +126,7 @@
     text-align: center;
     margin-top: 3.2rem;
     .chart-line {
+      display: block;
       text-align: center;
       font-size: 0;
       img {
@@ -811,6 +812,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
+
       &.center {
         margin-top: 10rem;
       }
@@ -821,6 +823,9 @@
         color: #1065ff;
         border: 0.2rem solid #1065ff;
         background-color: #fff;
+        & + .node {
+          margin-top: 1.6rem;
+        }
 
         &.highlight {
           background-color: #1065ff;
@@ -832,10 +837,6 @@
           background-color: #1065ff;
           color: #fff;
         }
-
-        + .node {
-          margin-top: 1.6rem;
-        }
       }
     }
   }
@@ -844,6 +845,7 @@
     display: flex;
     position: absolute;
     top: 30.4rem;
+    left: 0;
     flex-wrap: wrap;
     gap: 7.2rem;
     width: 100%; /*firefox 깨짐현상*/
@@ -859,7 +861,9 @@
         font-weight: 600;
         color: #000;
         text-align: center;
-        + .node {
+      }
+      > ul {
+        > li {
           margin-top: 0.8rem;
         }
       }
@@ -896,7 +900,7 @@
 
 @media (max-width: 1400px) {
   .org-chart {
-    min-height: 187rem;
+    min-height: 194rem;
     &:before {
       display: none;
     }
@@ -904,7 +908,7 @@
       padding: 1.8rem;
       border-radius: 2.4rem;
       @include body2(700);
-      width: auto;
+      width: 100%;
       min-width: 9.6rem;
       border-radius: 10rem;
     }
@@ -935,6 +939,28 @@
       .item-level2 {
         width: 100%;
         align-items: flex-start;
+        &:first-child {
+          ul > li {
+            &:nth-child(2) {
+              align-items: start;
+            }
+          }
+        }
+        &:nth-child(3) {
+          ul > li {
+            &:nth-child(2) {
+              align-items: end;
+            }
+          }
+        }
+        > ul {
+          width: 100%;
+          > li {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+          }
+        }
         .mo-w50p {
           width: 100%;
         }
@@ -948,7 +974,7 @@
           border-radius: 2.4rem;
           border: 0.1rem solid #ccc;
           padding: 3.2rem 0.8rem 14rem 0.8rem;
-          > .node {
+          > ul > li .node {
             &.highlight {
               width: 33%;
             }
@@ -966,7 +992,7 @@
           }
         }
         .mo-48 {
-          margin-top: 5rem !important;
+          margin-top: 3rem !important;
           width: 66%;
           margin-left: 0.8rem;
         }

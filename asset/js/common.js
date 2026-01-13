@@ -283,138 +283,188 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 });
 
-var layerPopupFn;
+/* ==========================
+   전역 변수
+========================== */
+let layerPopupFn;
+let scrollY = 0;
+let lastFocusedElement = null;
 
+/* ==========================
+   팝업 초기화
+========================== */
 function popupInit(popUpSelector) {
   const focusableSelector = `
-  a[href],
-  button:not([disabled]),
-  textarea,
-  input,
-  select,
-  [tabindex]:not([tabindex="-1"])
-`;
+    a[href],
+    button:not([disabled]),
+    textarea:not([disabled]),
+    input:not([disabled]),
+    select:not([disabled]),
+    [tabindex]:not([tabindex="-1"])
+  `;
 
   if (!popUpSelector) {
     popUpSelector = ".popup-container";
   }
 
-  const popupEl = document.querySelector(popUpSelector);
-  if (popupEl && popupEl.offsetHeight % 2 === 1) {
-    // 높이가 홀수일 경우 추가 로직 가능
-  }
-
   if (!layerPopupFn) {
     layerPopupFn = {
-      // 팝업 열기
+      /* ==========================
+         팝업 열기
+      ========================== */
       openFn: function (ID, clickEle) {
         const popup = document.getElementById(ID);
         if (!popup) return;
 
-        // 표시
-        popup.setAttribute("tabindex", "0");
-        popup.setAttribute("aria-hidden", "false");
-        popup.style.display = "block";
-        popup.focus();
-
-        // 팝업을 연 버튼 기억
+        /* 열었던 요소 저장 */
         if (clickEle) {
-          clickEle.classList.add("openClickEle");
+          lastFocusedElement = clickEle;
         }
-        // 포커스 가능한 요소들
+
+        /* 접근성 속성 */
+        popup.setAttribute("role", "dialog");
+        popup.setAttribute("aria-modal", "true");
+        popup.setAttribute("aria-hidden", "false");
+        popup.setAttribute("tabindex", "-1");
+
+        popup.style.display = "block";
+
+        /* 최초 포커스 */
         const focusableEls = popup.querySelectorAll(focusableSelector);
-        const firstEl = focusableEls[0];
-        const lastEl = focusableEls[focusableEls.length - 1];
+        (focusableEls[0] || popup).focus();
 
-        // 최초 포커스
-        (firstEl || popup).focus();
-
-        //  포커스 트랩
+        /* ==========================
+           포커스 트랩
+        ========================== */
         popup._focusTrap = function (e) {
           if (e.key !== "Tab") return;
 
+          const focusableEls = popup.querySelectorAll(focusableSelector);
           if (focusableEls.length === 0) {
             e.preventDefault();
+            popup.focus();
             return;
           }
 
-          // Shift + Tab (역방향)
+          const firstEl = focusableEls[0];
+          const lastEl = focusableEls[focusableEls.length - 1];
+
           if (e.shiftKey && document.activeElement === firstEl) {
             e.preventDefault();
             lastEl.focus();
-          }
-          // Tab (정방향)
-          else if (!e.shiftKey && document.activeElement === lastEl) {
+          } else if (!e.shiftKey && document.activeElement === lastEl) {
             e.preventDefault();
             firstEl.focus();
           }
         };
-        // 첫 번째 자식 높이 확인
-        const conHeight =
-          popup.children.length > 0 ? popup.children[0].offsetHeight : 0;
 
-        if (typeof lenis !== "undefined") {
-          scrollY = lenis.scroll;
-          lenis.stop();
-          document.body.style.overflow = "hidden";
-        } else {
-          scrollY = window.scrollY;
-        }
+        popup.addEventListener("keydown", popup._focusTrap);
 
-        // ESC 키로 닫기
+        /* ==========================
+           외부 포커스 차단
+        ========================== */
+        popup._focusinHandler = function (e) {
+          if (!popup.contains(e.target)) {
+            e.stopPropagation();
+            popup.focus();
+          }
+        };
+        document.addEventListener("focusin", popup._focusinHandler);
+
+        /* ==========================
+           ESC 닫기
+        ========================== */
         popup._escHandler = function (e) {
           if (e.key === "Escape") {
             layerPopupFn.closeFn(ID);
           }
         };
         document.addEventListener("keydown", popup._escHandler);
-        popup.addEventListener("keydown", popup._focusTrap);
+
+        /* ==========================
+           스크롤 잠금
+        ========================== */
+        scrollY = window.scrollY;
+        document.body.style.overflow = "hidden";
       },
 
-      // 팝업 닫기
+      /* ==========================
+         팝업 닫기
+      ========================== */
       closeFn: function (ID) {
         const popup = document.getElementById(ID);
         if (!popup) return;
 
-        if (
-          popup.style.display !== "none" &&
-          getComputedStyle(popup).display !== "none"
-        ) {
-          // aria 처리
-          popup.setAttribute("aria-hidden", "true");
+        popup.setAttribute("aria-hidden", "true");
+        popup.style.display = "none";
 
-          // 열었던 버튼으로 포커스 복귀
-          const openClickEle = document.querySelector(".openClickEle");
-          if (openClickEle) {
-            openClickEle.focus();
-            openClickEle.classList.remove("openClickEle");
-          }
-
-          // 포커스 트랩 제거
-          if (popup._focusTrap) {
-            popup.removeEventListener("keydown", popup._focusTrap);
-            popup._focusTrap = null;
-          }
-          // ESC 이벤트 제거
-          if (popup._escHandler) {
-            document.removeEventListener("keydown", popup._escHandler);
-            popup._escHandler = null;
-          }
-          // 팝업 닫기
-          popup.style.display = "none";
-
-          if (typeof lenis !== "undefined") {
-            lenis.start();
-            lenis.scrollTo(scrollY, { immediate: true });
-            document.body.style.overflow = "";
-          } else {
-            window.scrollTo(0, scrollY);
-          }
+        /* 이벤트 제거 */
+        if (popup._focusTrap) {
+          popup.removeEventListener("keydown", popup._focusTrap);
+          popup._focusTrap = null;
         }
+
+        if (popup._focusinHandler) {
+          document.removeEventListener("focusin", popup._focusinHandler);
+          popup._focusinHandler = null;
+        }
+
+        if (popup._escHandler) {
+          document.removeEventListener("keydown", popup._escHandler);
+          popup._escHandler = null;
+        }
+
+        /* 포커스 복귀 */
+        if (lastFocusedElement) {
+          lastFocusedElement.focus();
+          lastFocusedElement = null;
+        }
+
+        /* 스크롤 복원 */
+        window.scrollTo(0, scrollY);
+        document.body.style.overflow = "";
       },
     };
   }
 }
+
+/* ==========================
+   a[href="javascript:openFn"] 보정
+   (HTML 수정 없이!)
+========================== */
+document.addEventListener("DOMContentLoaded", function () {
+  const popupLinks = document.querySelectorAll(
+    'a[href^="javascript:layerPopupFn.openFn"]'
+  );
+
+  popupLinks.forEach((link) => {
+    /* 접근성 속성 주입 */
+    link.setAttribute("role", "button");
+    link.setAttribute("aria-haspopup", "dialog");
+
+    /* 클릭 가로채기 */
+    link.addEventListener("click", function (e) {
+      e.preventDefault();
+
+      const href = this.getAttribute("href");
+      const match = href.match(/openFn\(['"](.+?)['"]\)/);
+      if (!match) return;
+
+      const popupId = match[1];
+
+      /* 기존 openFn 호출 + 클릭 요소 전달 */
+      layerPopupFn.openFn(popupId, this);
+    });
+
+    /* Space 키 보완 */
+    link.addEventListener("keydown", function (e) {
+      if (e.key === " ") {
+        e.preventDefault();
+        this.click();
+      }
+    });
+  });
+});
 
 function tabMenu() {
   const tabWraps = document.querySelectorAll(".tab-wrap");
@@ -572,6 +622,21 @@ function faq() {
 function anchor() {
   const ancWraps = document.querySelectorAll(".anc-wrap");
 
+  /*선택됨 글자 추가 */
+  function setActive(items, target) {
+    items.forEach((item) => {
+      item.classList.remove("active");
+      const blind = item.querySelector(".blind");
+      if (blind) blind.remove();
+    });
+
+    target.classList.add("active");
+    target.insertAdjacentHTML(
+      "beforeend",
+      '<span class="blind">(선택됨)</span>'
+    );
+  }
+
   ancWraps.forEach((anc) => {
     const ancItems = anc.querySelectorAll(".anc-item");
     const sections = [];
@@ -600,7 +665,7 @@ function anchor() {
 
         ancItems.forEach((i) => i.classList.remove("active"));
         item.classList.add("active");
-
+        setActive(ancItems, item);
         isClickScrolling = true;
 
         window.scrollTo({
@@ -1107,7 +1172,6 @@ function closeAllMenu() {
   if (btnMobileMenu) {
     btnMobileMenu.setAttribute("aria-expanded", "false");
   }
-
   document.body.style.overflow = "";
 }
 

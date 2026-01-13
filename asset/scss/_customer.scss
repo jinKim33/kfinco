@@ -94,12 +94,12 @@
     &.disabled {
       background-color: #f6f6f6;
       .order-num {
-        color: #bbb;
+        color: #737373;
       }
       .wrap-list-title {
         .title,
         .sub-txt {
-          color: #bbb;
+          color: #737373;
         }
       }
       .assistance {
@@ -568,6 +568,9 @@
           transform: translateY(-50%);
         }
       }
+    }
+    .btn-area {
+      margin-top: 4rem;
     }
   }
   .link {
@@ -1039,27 +1042,24 @@
   display: flex;
   align-items: center;
   .chk-box {
-    label {
-      display: flex;
-      align-items: center;
-      gap: 1.2rem;
-      position: relative;
+    display: flex;
+    align-items: center;
+    input {
+      display: inline-block;
+      width: 2.4rem;
+      height: 2.4rem;
       cursor: pointer;
-      @include sub-title02();
-      &::before {
-        content: "";
-        display: inline-block;
-        width: 2.4rem;
-        height: 2.4rem;
-        background: url(../images/common/ico_chkbox_off_20.svg) no-repeat center /
-          cover;
-      }
-    }
-    input:checked {
-      & + label::before {
+      background: url(../images/common/ico_chkbox_off_20.svg) no-repeat center /
+        cover;
+      &:checked {
         background: url(../images/common/ico_chkbox_on_20.svg) no-repeat center /
           cover;
       }
+    }
+    label {
+      cursor: pointer;
+      @include sub-title02();
+      margin-left: 1.2rem;
     }
   }
 }

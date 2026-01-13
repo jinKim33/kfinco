@@ -75,11 +75,21 @@
         padding-bottom: 0;
         width: 100%;
         .item-history {
-          display: flex;
-          gap: 6rem;
-          align-items: flex-start;
-          padding: 3.95rem 2rem;
-          border-top: 0.1rem solid #ddd;
+          .item-history-txt {
+            display: flex;
+            gap: 6rem;
+            padding: 3.95rem 2rem;
+            border-top: 0.1rem solid #ddd;
+            align-items: flex-start;
+          }
+          .box-anchor-img {
+            margin-top: 2rem;
+            position: relative;
+            width: 42rem;
+            height: 25.2rem;
+            border-radius: 0 4rem 0 0;
+            overflow: hidden;
+          }
           &[data-img]:not([data-img=""]) {
             &:hover {
               background-color: $primary;
@@ -978,7 +988,7 @@
             align-items: center;
             flex-shrink: 0;
             @include label(400);
-            color: #bbb;
+            color: #737373;
             .active {
               color: #1a39bf;
               font-weight: 700;

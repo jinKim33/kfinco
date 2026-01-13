@@ -58,7 +58,7 @@
     }
     .year {
       @include page-sub-title02(700);
-      color: $grayscale08;
+      color: #737373;
     }
     .percentage {
       @include page-main-title(700);
