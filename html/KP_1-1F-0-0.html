@@ -64,7 +64,12 @@
         <div class="anc-wrap">
           <div class="anc-inner">
             <div class="anc-box" id="">
-              <button class="anc-item active">설립목적</button>
+              <!-- 웹접근성) 페이지 로드시에 선택됨 표시 추가 -->
+              <button class="anc-item active">
+                설립목적 <span class="blind">(선택됨)</span>
+              </button>
+              <!-- //웹접근성) 페이지 로드시에 선택됨 표시 추가 -->
+
               <button class="anc-item">비전 및 핵심가치</button>
               <button class="anc-item">연혁</button>
               <button class="anc-item">CI</button>
@@ -265,26 +270,32 @@
               <div class="page-sub-title02">
                 <h3 class="title">혁신과제</h3>
               </div>
+              <!-- 웹접근성 ) 마크업 수정 -->
               <div class="innovation-chart">
-                <div class="chart-item primary">
-                  디지털 기반 조직 혁신 - IT 리노베이션
-                </div>
-                <div class="chart-line">
-                  <img
-                    src="../asset/images/sub/@img_coop_line.png"
-                    alt=""
-                    class="chart-line-img"
-                    aria-hidden="true" />
-                </div>
-                <div class="chart-wrap">
-                  <div class="chart-item">고객중심 디지털 조직</div>
-                  <div class="chart-item">
-                    IT 거버넌스 확립 - 정보화 인프라 구축
-                  </div>
-                  <div class="chart-item">전략적인 인력재배치</div>
-                  <div class="chart-item">스마트 조직문화</div>
-                </div>
+                <ul>
+                  <li>
+                    <strong class="chart-item primary">
+                      디지털 기반 조직 혁신 - IT 리노베이션</strong
+                    >
+                    <span class="chart-line"
+                      ><img
+                        src="../asset/images/sub/@img_coop_line.png"
+                        alt=""
+                        class="chart-line-img"
+                        aria-hidden="true"
+                    /></span>
+                    <ul class="chart-wrap">
+                      <li class="chart-item">고객중심 디지털 조직</li>
+                      <li class="chart-item">
+                        IT 거버넌스 확립 - 정보화 인프라 구축
+                      </li>
+                      <li class="chart-item">전략적인 인력재배치</li>
+                      <li class="chart-item">스마트 조직문화</li>
+                    </ul>
+                  </li>
+                </ul>
               </div>
+              <!--// 웹접근성 ) 마크업 수정 -->
             </div>
           </div>
         </div>
@@ -306,13 +317,6 @@
                     <li class="year" data-range="2001-2013">2001 - 2013</li>
                     <li class="year" data-range="1987-2000">1987 - 2000</li>
                   </ul>
-                  <div class="box-anchor-img">
-                    <img
-                      class="anchor-img"
-                      src="../asset/images/sub/@img_service.jpg"
-                      alt="" />
-                    <img class="anchor-img" src="" alt="" />
-                  </div>
                 </div>
               </div>
               <div class="column-right">
@@ -322,12 +326,21 @@
                       class="item-history"
                       data-year="2025"
                       data-img="../asset/images/sub/@img_history.png">
-                      <span class="date">2025. 06</span
-                      ><span class="text"
-                        >피치 국제신용등급 'A+(Stable)' 상향</span
-                      ><i class="ico-gallery"
-                        ><span class="blind">사진 아이콘</span></i
-                      >
+                      <div class="item-history-txt">
+                        <span class="date">2025. 06</span
+                        ><span class="text"
+                          >피치 국제신용등급 'A+(Stable)' 상향</span
+                        ><i class="ico-gallery"
+                          ><span class="blind">사진 아이콘</span></i
+                        >
+                      </div>
+                      <div class="box-anchor-img">
+                        <img
+                          class="anchor-img"
+                          src="../asset/images/sub/@img_service.jpg"
+                          alt="" />
+                        <img class="anchor-img" src="" alt="" />
+                      </div>
                     </li>
                     <li class="item-history" data-year="2025" data-img="">
                       <span class="date">2025. 03</span
@@ -726,14 +739,16 @@
                 </div>
               </div>
               <div class="ci-box-cont">
+                <!-- 웹접근성) alt 값 수정 -->
                 <img
                   src="../asset/images/sub/@img_ci_cont01.png"
                   class="ci-img-pc"
-                  alt="워드마크는 KFINCO의 이미지를 형성하는 대표적인 상징 요소로  KFINCO의 아이덴티티를 구축하고 통합적인 이미지를 형성하는 가장 중요한 역할을 합니다. 건물의 형태 & 미래를 향해 열린 문 + 조합원과의 연결 +고객의 지속적인 성장" />
+                  alt="워드마크는 KFINCO의 이미지를 형성하는 대표적인 상징 요소로  KFINCO의 아이덴티티를 구축하고 통합적인 이미지를 형성하는 가장 중요한 역할을 합니다. 건물의 형태 & 미래를 향해 열린 문  단단한 건설과 투명한 금융 + 고객의 지속적인 성장 창의와 혁신 +  조합원과의 연결 밝고 희망찬 미래" />
                 <img
                   src="../asset/images/sub/@img_ci_cont_mo.jpg"
                   class="ci-img-mo"
-                  alt="워드마크는 KFINCO의 이미지를 형성하는 대표적인 상징 요소로  KFINCO의 아이덴티티를 구축하고 통합적인 이미지를 형성하는 가장 중요한 역할을 합니다. 건물의 형태 & 미래를 향해 열린 문 + 조합원과의 연결 +고객의 지속적인 성장" />
+                  alt="워드마크는 KFINCO의 이미지를 형성하는 대표적인 상징 요소로  KFINCO의 아이덴티티를 구축하고 통합적인 이미지를 형성하는 가장 중요한 역할을 합니다. 건물의 형태 & 미래를 향해 열린 문  단단한 건설과 투명한 금융 + 고객의 지속적인 성장 창의와 혁신 +  조합원과의 연결 밝고 희망찬 미래" />
+                <!-- //웹접근성) alt 값 수정 -->
               </div>
             </div>
             <div class="ci-box mo-hide">

@@ -106,7 +106,11 @@
               <div class="anc-wrap">
                 <div class="anc-inner">
                   <div class="anc-box" id="">
-                    <button class="anc-item active">조직 및 인원 현황</button>
+                    <!-- 웹접근성) 선택됨 글자 추가  <span class="blind">(선택됨)</span>-->
+                    <button class="anc-item active">
+                      조직 및 인원 현황<span class="blind">(선택됨)</span>
+                    </button>
+                    <!-- //웹접근성) 선택됨 글자 추가  <span class="blind">(선택됨)</span>-->
                     <button class="anc-item">임원현황</button>
                     <button class="anc-item">임원선임방법</button>
                     <button class="anc-item" id="focusBtn01" tabindex="0">
@@ -756,25 +760,25 @@
       });
 
       /*웹접근성 포커스 */
-      const tabBtn = document.getElementById("focusBtn01");
-      const firstContent = document.querySelector(".focusCont01");
-      const tabBtn_last = document.getElementById("focusBtn03");
-      tabBtn.addEventListener("keydown", (e) => {
-        // Tab 키인지
-        if (e.key !== "Tab") return;
+      // const tabBtn = document.getElementById("focusBtn01");
+      // const firstContent = document.querySelector(".focusCont01");
+      // const tabBtn_last = document.getElementById("focusBtn03");
+      // tabBtn.addEventListener("keydown", (e) => {
+      //   // Tab 키인지
+      //   if (e.key !== "Tab") return;
 
-        // Shift+Tab은 제외 (뒤로 가기니까)
-        if (e.shiftKey) return;
+      //   // Shift+Tab은 제외 (뒤로 가기니까)
+      //   if (e.shiftKey) return;
 
-        // 조건: 포커스 + active 클래스
-        if (
-          document.activeElement === tabBtn &&
-          tabBtn.classList.contains("active")
-        ) {
-          e.preventDefault(); // 기본 Tab 이동 막고
-          firstContent.focus(); // 원하는 곳으로 이동
-        }
-      });
+      //   // 조건: 포커스 + active 클래스
+      //   if (
+      //     document.activeElement === tabBtn &&
+      //     tabBtn.classList.contains("active")
+      //   ) {
+      //     e.preventDefault(); // 기본 Tab 이동 막고
+      //     firstContent.focus(); // 원하는 곳으로 이동
+      //   }
+      // });
 
       // const tabBtn = document.getElementById("focusBtn01");
       // const firstFocus = document.querySelector(".focusCont01");

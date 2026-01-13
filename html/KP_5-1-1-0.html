@@ -129,11 +129,8 @@
               </div>
               <div class="chk-area">
                 <div class="chk-box">
-                  <input
-                    type="checkbox"
-                    id="chk01"
-                    name="chkbox01"
-                    class="blind" />
+                  <input type="checkbox" id="chk01" name="chkbox01" />
+                  <!-- 웹접근성) blind클래스 삭제-->
                   <label for="chk01">동의합니다.</label>
                 </div>
               </div>
@@ -142,11 +139,18 @@
               </div>
             </div>
             <!-- [dev] 2025.10.28 기획 변경 - 버튼 수정  -->
+
+            <!-- 웹접근성) title="새창열림" 추가 -->
             <div class="btn-area justify-center">
               <button class="btn primary large">간편인증</button>
-              <button class="btn primary large">휴대폰인증</button>
-              <button class="btn primary large">조합원 인증서</button>
+              <button class="btn primary large" title="새창 열림">
+                휴대폰인증
+              </button>
+              <button class="btn primary large" title="새창 열림">
+                조합원 인증서
+              </button>
             </div>
+            <!-- //웹접근성) title="새창열림" 추가 -->
             <!-- [dev] 2025.10.28 기획 변경 - 버튼 수정  -->
             <div class="cs-terms-txt-m">
               ※ 원활한 상담 지원 및 답변 확인을 위해 본인인증이 필요합니다.

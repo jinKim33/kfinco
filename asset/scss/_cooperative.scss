@@ -812,7 +812,11 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-
+      > ul {
+        > li {
+          margin-top: 0.8rem;
+        }
+      }
       &.center {
         margin-top: 10rem;
       }
@@ -959,6 +963,7 @@
             display: flex;
             flex-direction: column;
             align-items: center;
+            margin-top: 0;
           }
         }
         .mo-w50p {
@@ -992,7 +997,7 @@
           }
         }
         .mo-48 {
-          margin-top: 3rem !important;
+          margin-top: 5rem !important;
           width: 66%;
           margin-left: 0.8rem;
         }

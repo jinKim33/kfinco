@@ -244,16 +244,13 @@
                     <dd>
                       <div class="input-upload">
                         <div class="btn-area">
+                          <!-- 웹접근성) 파일추가 텍스트 삭제, blind클래스 삭제, primary클래스 삭제 -->
                           <label
                             for="fileUpload"
-                            class="btn-line primary small btn-upload"
+                            class="btn-line small btn-upload"
                             aria-label="파일 추가">
-                            <input
-                              type="file"
-                              id="fileUpload"
-                              class="blind"
-                              multiple />
-                            파일추가
+                            <input type="file" id="fileUpload" multiple />
+                            <!-- //  웹접근성) 파일추가 텍스트 삭제, blind클래스 삭제 -->
                           </label>
                           <button
                             class="btn-line secondary small"
@@ -269,22 +266,49 @@
                           </button>
                           <!-- // [dev] 첨부파일 등록 시 -->
                         </div>
+                        <!-- 웹접근성) 이미지설명 추가-->
                         <div class="add-file-area">
                           <ul>
                             <li>
-                              안내의 말씀 건설법률 .hwp
-                              <button
-                                aria-label="해당파일 삭제"
-                                class="btn-delete-file"></button>
+                              <div class="add-file-btn">
+                                안내의 말씀 건설법률 .hwp
+                                <button
+                                  aria-label="해당파일 삭제"
+                                  class="btn-delete-file"></button>
+                              </div>
+                              <div class="img-txt-wrap">
+                                <label class="img-txt-title" for="fileImg01"
+                                  >이미지 설명1</label
+                                >
+                                <div class="img-txt-area">
+                                  <textarea name="" id="fileImg01">
+ddd</textarea
+                                  >
+                                </div>
+                              </div>
                             </li>
+                            <!-- data 1씩 추가 -->
                             <li>
-                              주소록 .hwpg
-                              <button
-                                aria-label="해당파일 삭제"
-                                class="btn-delete-file"></button>
+                              <div class="add-file-btn">
+                                안내의 말씀 건설법률 .hwp
+                                <button
+                                  aria-label="해당파일 삭제"
+                                  class="btn-delete-file"></button>
+                              </div>
+                              <div class="img-txt-wrap">
+                                <label class="img-txt-title" for="fileImg02"
+                                  >이미지 설명2</label
+                                >
+                                <div class="img-txt-area">
+                                  <textarea name="" id="fileImg02">
+ddd</textarea
+                                  >
+                                </div>
+                              </div>
                             </li>
                           </ul>
                         </div>
+                        <!-- //웹접근성) 이미지설명 추가-->
                         <p>
                           ※ 첨부파일은 jpg, pdf, hwp, doc, docx, ppt, pptx 만
                           가능, 용량은 5MB 이하만 등록 가능합니다.
