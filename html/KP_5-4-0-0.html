@@ -1,13 +1,729 @@
+<!-- KP_5-4-0-0.html -->
 <!DOCTYPE html>
 <html lang="ko">
   <head>
+    <title>고객지원 > 자주하는 질문</title>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>고객지원 > 자주하는 질문</title>
-    <script src="../asset/js/head.js"></script>
+    <meta
+      name="description"
+      content="kfinco 전문건설공제조합 홈페이지에 오신 것을 환영합니다." />
+
+    <meta property="og:type" content="website" />
+    <!--<meta property="og:title" content="[사이트 주제]" />
+<meta property="og:description" content="[사이트 설명]" />-->
+    <meta property="og:locale" content="ko_KR" />
+
+    <script src="/asset/js/head.js"></script>
+
+    <script src="/asset/js/vue-3.5.24/vue.global.js"></script>
+    <script src="/asset/js/lodash-4.17.21/lodash.min.js"></script>
+    <script src="/asset/js/jquery-3.7.1/jquery.min.js"></script>
+    <script src="/asset/js/moment-2.30.1/moment-with-locales.min.js"></script>
+
+    <style>
+      [v-cloak] {
+        display: none;
+      }
+    </style>
   </head>
-  <body>
-    <script src="../asset/js/header.js"></script>
+
+  <body id="wrap">
+    <!--<script src="/asset/js/header.js"></script>-->
+    <header class="header" id="header">
+      <div class="header-wrap">
+        <h1 class="logo">
+          <a href="/" class="link-home">
+            <span class="blind">K-FINCO 전문건설공제조합</span>
+          </a>
+        </h1>
+        <nav class="nav" aria-label="메인 메뉴">
+          <ul class="gnb">
+            <li class="menu">
+              <a href="javascript:void(0);" class="link-menu">조합</a>
+              <ul class="menu-depth2">
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/corp/ceo">CEO</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/corp/introduce">조합소개</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/corp/network/general">조직소개</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/corp/kfinco-way">K-FINCO's Way</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/corp/recruit/info">인재채용</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/corp/directions">오시는길</a>
+                  </strong>
+                </li>
+              </ul>
+            </li>
+            <li class="menu">
+              <a href="javascript:void(0);" class="link-menu">사업</a>
+              <ul class="menu-depth2">
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/service/subscription/subscription"
+                      >가입 및 출자</a
+                    >
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/service/guarantee/info">보증</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/service/loan/info">융자</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/service/insurance/info">공제</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/service/rating/info">신용평가</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/service/rent/lease">임대 및 대관</a>
+                  </strong>
+                  <!--<ul class="sub-menu-list"><li class="sub-menu"><a href="/service/rent/lease">임대</a></li><li class="sub-menu"><a href="/service/rent/rental">대관</a></li></ul>-->
+                </li>
+              </ul>
+            </li>
+            <li class="menu">
+              <a href="javascript:void(0);" class="link-menu">공시</a>
+              <ul class="menu-depth2">
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/disclosure/performance/financial"> 경영실적</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/disclosure/kfinco-rating">신용평가등급</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/disclosure/pr-expenses">기관장 업무추진비</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/disclosure/risk">리스크 관리</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/disclosure/insurance/insurance-business"
+                      >공제(보험)공시</a
+                    >
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/disclosure/fund">자금운용</a>
+                  </strong>
+                </li>
+              </ul>
+            </li>
+            <li class="menu">
+              <a href="javascript:void(0);" class="link-menu">홍보센터</a>
+              <ul class="menu-depth2">
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/pr/notice">공지사항</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/pr/press">보도자료</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/pr/video">홍보영상</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/pr/brochure/ebrochure">E-홍보센터</a>
+                  </strong>
+                </li>
+              </ul>
+            </li>
+            <li class="menu">
+              <a href="javascript:void(0);" class="link-menu">고객지원</a>
+              <ul class="menu-depth2">
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/cs/gate">고객센터</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/cs/faq/list">자주하는 질문</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/cs/pds/forms">통합자료실</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/cs/status">발급사실/진행현황</a>
+                  </strong>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+        <div class="header-tools">
+          <div class="lang-switch-drop-down">
+            <button
+              class="btn-lang"
+              aria-expanded="false"
+              aria-controls="langList">
+              KOR
+            </button>
+            <ul
+              id="langList"
+              role="listbox"
+              class="lang-list"
+              style="display: none">
+              <li role="option" class="lang-item">
+                <a href="/">KOR</a>
+              </li>
+              <li role="option" class="lang-item">
+                <a href="/eng/">ENG</a>
+              </li>
+            </ul>
+          </div>
+          <div class="search-wrap">
+            <div class="btn-area">
+              <button
+                aria-label="검색"
+                aria-expanded="false"
+                aria-controls="site-search-area"
+                class="btn-search-toggle"></button>
+            </div>
+            <form class="search-form" @submit.prevent.stop>
+              <div id="site-search-area" class="input-area">
+                <label for="site-search" class="blind">사이트 검색</label>
+                <input type="hidden" />
+                <!-- 숨겨진 입력 필드 추가 / input이 하나밖에 없어 엔터시 submit이 발동하는것을 차단 -->
+                <input
+                  type="search"
+                  id="site-search"
+                  class="finco-input-text"
+                  placeholder="검색어 입력"
+                  v-model="searchKeyword"
+                  @keyup.enter="searchForHeader" />
+                <button
+                  type="button"
+                  aria-label="검색 실행"
+                  class="btn-search"
+                  @click="searchForHeader"></button>
+              </div>
+            </form>
+          </div>
+          <button
+            class="btn-mobile-menu"
+            aria-label="메뉴 열기"
+            aria-expanded="false"></button>
+        </div>
+      </div>
+    </header>
+    <div class="all-menu-wrap" data-lenis-prevent>
+      <div class="all-menu-dim"></div>
+      <div class="all-menu-container">
+        <div class="header-wrap">
+          <h1 class="logo">
+            <a href="/" class="link-home" aria-label="홈"></a>
+          </h1>
+          <div class="header-tools">
+            <div class="lang-switch-drop-down">
+              <button
+                class="btn-lang"
+                aria-expanded="false"
+                aria-controls="langList">
+                KOR
+              </button>
+              <ul id="langList" role="listbox" class="lang-list">
+                <li role="option" class="lang-item">
+                  <a href="/">KOR</a>
+                </li>
+                <li role="option" class="lang-item">
+                  <a href="/eng/">ENG</a>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              class="btn-mobile-menu"
+              aria-label="메뉴 열기"
+              aria-expanded="false"></button>
+          </div>
+        </div>
+        <nav class="nav" aria-label="전체 메뉴">
+          <ul class="all-menu">
+            <li class="menu">
+              <h2 class="depth1-tit">조합</h2>
+              <ul class="all-menu-depth2" aria-hidden="true">
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/corp/ceo">CEO</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/corp/introduce">조합소개</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/corp/network/general">조직소개</a>
+                  </strong>
+                  <ul class="sub-menu-list">
+                    <li class="sub-menu">
+                      <a href="/corp/network/general">일반현황</a>
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/corp/network/organization">조직구성도</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/corp/kfinco-way">K-FINCO's Way</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/corp/recruit/info">인재채용</a>
+                  </strong>
+                  <ul class="sub-menu-list">
+                    <li class="sub-menu">
+                      <a href="/corp/recruit/info">인재상</a>
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/corp/recruit/faq">채용FAQ</a>
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/corp/recruit/list">채용공고</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/corp/directions">오시는길</a>
+                  </strong>
+                </li>
+              </ul>
+            </li>
+            <li class="menu">
+              <h2 class="depth1-tit">사업</h2>
+              <ul class="all-menu-depth2" aria-hidden="true">
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/service/subscription/subscription"
+                      >가입 및 출자</a
+                    >
+                  </strong>
+                  <ul class="sub-menu-list">
+                    <li class="sub-menu">
+                      <a href="/service/subscription/subscription"
+                        >가입 및 출자</a
+                      >
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/service/subscription/cert">자본금 확인서</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/service/guarantee/info">보증</a>
+                  </strong>
+                  <ul class="sub-menu-list">
+                    <li class="sub-menu">
+                      <a href="/service/guarantee/info">보증소개</a>
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/service/guarantee/list">보증상품</a>
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/service/guarantee/requisition">보증금 청구</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/service/loan/info">융자</a>
+                  </strong>
+                  <ul class="sub-menu-list">
+                    <li class="sub-menu">
+                      <a href="/service/loan/info">융자소개</a>
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/service/loan/list">융자상품</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/service/insurance/info">공제</a>
+                  </strong>
+                  <ul class="sub-menu-list">
+                    <li class="sub-menu">
+                      <a href="/service/insurance/info">공제소개</a>
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/service/insurance/list">공제상품</a>
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/service/insurance/compensation">공제보상</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/service/rating/info">신용평가</a>
+                  </strong>
+                  <ul class="sub-menu-list">
+                    <li class="sub-menu">
+                      <a href="/service/rating/info">신용평가 개요</a>
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/service/rating/system">신용평가 체계</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/service/rent/lease">임대 및 대관</a>
+                  </strong>
+                  <ul class="sub-menu-list">
+                    <li class="sub-menu">
+                      <a href="/service/rent/lease">임대</a>
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/service/rent/rental">대관</a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li class="menu">
+              <h2 class="depth1-tit">공시</h2>
+              <ul class="all-menu-depth2" aria-hidden="true">
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/disclosure/performance/financial">경영실적</a>
+                  </strong>
+                  <ul class="sub-menu-list">
+                    <li class="sub-menu">
+                      <a href="/disclosure/performance/financial">결산현황</a>
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/disclosure/performance/business"
+                        >사업현황 및 실적</a
+                      >
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/disclosure/kfinco-rating">신용평가등급</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/disclosure/pr-expenses">기관장 업무추진비</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/disclosure/risk">리스크 관리</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/disclosure/insurance/insurance-business"
+                      >공제(보험)공시</a
+                    >
+                  </strong>
+                  <ul class="sub-menu-list">
+                    <li class="sub-menu">
+                      <a href="/disclosure/insurance/insurance-business"
+                        >공제경영공시</a
+                      >
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/disclosure/insurance/insurance-product"
+                        >공제상품공시</a
+                      >
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/disclosure/fund">자금운용</a>
+                  </strong>
+                </li>
+              </ul>
+            </li>
+            <li class="menu">
+              <h2 class="depth1-tit">홍보센터</h2>
+              <ul class="all-menu-depth2" aria-hidden="true">
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/pr/notice">공지사항</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/pr/press">보도자료</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/pr/video">홍보영상</a>
+                  </strong>
+                </li>
+                <li>
+                  <strong class="sub-menu-title">
+                    <a href="/pr/brochure/ebrochure">E-홍보센터</a>
+                  </strong>
+                  <ul class="sub-menu-list">
+                    <li class="sub-menu">
+                      <a href="/pr/brochure/ebrochure">E-홍보자료</a>
+                    </li>
+                    <li class="sub-menu">
+                      <a href="/pr/brochure/econ">ECON+매거진</a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li class="menu">
+              <h2 class="depth1-tit">고객지원</h2>
+              <div class="menu-flex">
+                <ul class="all-menu-depth2" aria-hidden="true">
+                  <li>
+                    <strong class="sub-menu-title">
+                      <a href="/cs/gate">고객센터</a>
+                    </strong>
+                    <ul class="sub-menu-list">
+                      <li class="sub-menu">
+                        <a href="/cs/qna/info">민원업무상담</a>
+                      </li>
+                      <li class="sub-menu">
+                        <a href="/cs/law-center/info">법률상담센터</a>
+                      </li>
+                      <li class="sub-menu">
+                        <a href="/cs/clean/info">클린센터</a>
+                      </li>
+                      <li class="sub-menu">
+                        <a href="/cs/safety/info">안전신문고</a>
+                      </li>
+                      <li class="sub-menu">
+                        <a href="/cs/qna/list" v-if="kfincoAuthType"
+                          >문의/처리결과 확인</a
+                        >
+                        <a
+                          href="/cs/gate#target-section"
+                          onclick="closeAllMenu()"
+                          v-else
+                          >문의/처리결과 확인</a
+                        >
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <strong class="sub-menu-title">
+                      <a href="/cs/faq/list">자주하는 질문</a>
+                    </strong>
+                  </li>
+                  <li>
+                    <strong class="sub-menu-title">
+                      <a href="/cs/pds/forms">통합자료실</a>
+                    </strong>
+                    <ul class="sub-menu-list">
+                      <li class="sub-menu">
+                        <a href="/cs/pds/forms">서식</a>
+                      </li>
+                      <li class="sub-menu">
+                        <a href="/cs/pds/terms-guarantee">약관</a>
+                      </li>
+                      <li class="sub-menu">
+                        <a href="/cs/pds/business-guide">업무안내자료</a>
+                      </li>
+                      <li class="sub-menu">
+                        <a href="/cs/pds/etc/list">기타자료</a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+                <ul class="all-menu-depth2" aria-hidden="true">
+                  <li>
+                    <strong class="sub-menu-title">
+                      <a href="/cs/status">발급사실/진행현황</a>
+                    </strong>
+                    <ul class="sub-menu-list">
+                      <li class="sub-menu">
+                        <span>보증서발급사실</span>
+                      </li>
+                      <li class="sub-menu">
+                        <span>기계보증 발급현황</span>
+                      </li>
+                      <li class="sub-menu">
+                        <span>현장별 하도급대금지급보증 현장조회</span>
+                      </li>
+                      <li class="sub-menu">
+                        <span>공제증권 발급사실</span>
+                      </li>
+                      <li class="sub-menu">
+                        <span>제증명 발급사실</span>
+                      </li>
+                      <li class="sub-menu">
+                        <span>보증가능금액확인서 발급사실</span>
+                      </li>
+                      <li class="sub-menu">
+                        <span>보증금청구 진행상황</span>
+                      </li>
+                      <li class="sub-menu">
+                        <span>365 보증서 출력센터</span>
+                      </li>
+                      <li class="sub-menu">
+                        <span>조합원 검색</span>
+                      </li>
+                      <li class="sub-menu">
+                        <span>현장별 기계보증(미확정 채권자)</span>
+                      </li>
+                      <li class="sub-menu">
+                        <span>현장별 기계보증(계약등록 제한)</span>
+                      </li>
+                      <li class="sub-menu">
+                        <span>공제보상 진행현황 조회</span>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+          <div class="btns">
+            <ul>
+              <li>
+                <a
+                  href="https://ebiz.kfinco.co.kr"
+                  class="btn btn-line gray small"
+                  role="button"
+                  >조합원용 인터넷창구</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://mch.kfinco.co.kr/"
+                  class="btn btn-line gray small"
+                  role="button"
+                  >기계업자용 인터넷창구</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www3.startsupport.com/kfinco"
+                  target="_blank"
+                  class="btn btn-line gray small"
+                  role="button"
+                  >원격지원</a
+                >
+              </li>
+              <li>
+                <a
+                  href="javascript:layerPopupFn.openFn('layer_popup_app_download');"
+                  class="btn btn-line gray small"
+                  role="button"
+                  >K-FINCO 앱 다운로드</a
+                >
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="btn-allmenu-close-wrapper">
+        <button type="button" class="btn-allmenu-close">
+          <span class="blind">전체메뉴 닫기</span>
+        </button>
+      </div>
+    </div>
+
+    <div
+      id="layer_popup_app_download"
+      class="popup-box dimmed"
+      tabindex="0"
+      style="display: none">
+      <div class="popup-container small space-zero">
+        <div class="popup-header">
+          <strong class="popup_tit">K-FINCO APP 다운로드</strong>
+        </div>
+        <div class="popup-body" data-lenis-prevent>
+          <div class="pop-txt-info text-left">
+            휴대폰 카메라 모드에서 QR을 찍으시면<br />
+            다운 받으실 수 있습니다.
+          </div>
+
+          <div class="qr-area">
+            <div class="qr-code">
+              <img
+                src="/asset/images/sub/qr_code.svg"
+                alt="K-FINCO 안드로이드 앱 다운 QR코드" />
+            </div>
+
+            <div class="qr-code">
+              <img
+                src="/asset/images/sub/qr_code_ios.svg"
+                alt="K-FINCO iOS 앱 다운 QR코드" />
+            </div>
+          </div>
+        </div>
+        <div class="popup_footer">
+          <a
+            href="javascript:void(0);"
+            class="modal_off"
+            tabindex="-1"
+            onclick="layerPopupFn.closeFn('layer_popup_app_download');"
+            ><span class="blind">닫기</span></a
+          >
+        </div>
+      </div>
+      <!-- popup_container 영역 종료 -->
+    </div>
 
     <main class="container">
       <div class="section-wrap">
@@ -46,12 +762,14 @@
               <fieldset>
                 <legend class="blind">질문검색</legend>
                 <div class="finco-input-box">
-                  <label for="search-input" class="blind">검색하기</label>
+                  <label for="search-input" class="blind">검색어 입력</label>
                   <input
                     id="search-input"
                     type="text"
                     placeholder="검색어를 입력하세요"
-                    class="finco-input" />
+                    class="finco-input"
+                    v-model="faqSearchKeyword"
+                    @keyup.enter.prevent="categoryClick('')" />
                   <button
                     type="button"
                     class="btn-clear"
@@ -59,11 +777,11 @@
                   <button
                     type="button"
                     class="btn-search"
-                    aria-label="검색"></button>
+                    aria-label="검색"
+                    @click="categoryClick('')"></button>
                 </div>
               </fieldset>
             </div>
-            <!-- 웹접근성) div -> button태그로 변경 -->
             <div class="tab-wrap mt80">
               <div class="tabs tab-round" id="">
                 <button
@@ -71,9 +789,9 @@
                   aria-controls="tab_1"
                   aria-selected="true"
                   role="tab"
-                  class="tab active"
-                  data-tab="tab1"
-                  data-tabnumb="tab_1">
+                  class="tab"
+                  :class="{active : qnaGubun == ''}"
+                  @click="categoryClick('')">
                   전체
                 </button>
                 <button
@@ -82,8 +800,8 @@
                   aria-selected="false"
                   role="tab"
                   class="tab"
-                  data-tab="tab2"
-                  data-tabnumb="tab_2">
+                  :class="{active : qnaGubun == 1}"
+                  @click="categoryClick('1')">
                   가입/출자
                 </button>
                 <button
@@ -92,8 +810,8 @@
                   aria-selected="false"
                   role="tab"
                   class="tab"
-                  data-tab="tab3"
-                  data-tabnumb="tab_3">
+                  :class="{active : qnaGubun == 2}"
+                  @click="categoryClick('2')">
                   약정
                 </button>
                 <button
@@ -102,8 +820,8 @@
                   aria-selected="false"
                   role="tab"
                   class="tab"
-                  data-tab="tab4"
-                  data-tabnumb="tab_4">
+                  :class="{active : qnaGubun == 3}"
+                  @click="categoryClick('3')">
                   보증
                 </button>
                 <button
@@ -112,8 +830,8 @@
                   aria-selected="false"
                   role="tab"
                   class="tab"
-                  data-tab="tab5"
-                  data-tabnumb="tab_5">
+                  :class="{active : qnaGubun == 10}"
+                  @click="categoryClick('10')">
                   건설기계
                 </button>
                 <button
@@ -122,8 +840,8 @@
                   aria-selected="false"
                   role="tab"
                   class="tab"
-                  data-tab="tab6"
-                  data-tabnumb="tab_6">
+                  :class="{active : qnaGubun == 4}"
+                  @click="categoryClick('4')">
                   융자
                 </button>
                 <button
@@ -132,8 +850,8 @@
                   aria-selected="false"
                   role="tab"
                   class="tab"
-                  data-tab="tab7"
-                  data-tabnumb="tab_7">
+                  :class="{active : qnaGubun == 5}"
+                  @click="categoryClick('5')">
                   신용평가
                 </button>
                 <button
@@ -142,8 +860,8 @@
                   aria-selected="false"
                   role="tab"
                   class="tab"
-                  data-tab="tab8"
-                  data-tabnumb="tab_8">
+                  :class="{active : qnaGubun == 7}"
+                  @click="categoryClick('7')">
                   공제
                 </button>
                 <button
@@ -152,8 +870,8 @@
                   aria-selected="false"
                   role="tab"
                   class="tab"
-                  data-tab="tab9"
-                  data-tabnumb="tab_9">
+                  :class="{active : qnaGubun == 8}"
+                  @click="categoryClick('8')">
                   보상
                 </button>
                 <button
@@ -162,8 +880,8 @@
                   aria-selected="false"
                   role="tab"
                   class="tab"
-                  data-tab="tab10"
-                  data-tabnumb="tab_10">
+                  :class="{active : qnaGubun == 9}"
+                  @click="categoryClick('9')">
                   전산(모바일앱)
                 </button>
                 <button
@@ -172,600 +890,1219 @@
                   aria-selected="false"
                   role="tab"
                   class="tab"
-                  data-tab="tab11"
-                  data-tabnumb="tab_11">
+                  :class="{active : qnaGubun == 11}"
+                  @click="categoryClick('11')">
                   기타
                 </button>
               </div>
+
               <div
                 id="tab_1"
                 role="tabpanel"
                 aria-labelledby="tab1"
-                hidden="false"
                 class="tab-content active">
                 <div class="faq_area">
-                  <div class="faq_box">
+                  <div class="faq_box active">
                     <div class="question alink">
                       <i class="ico-que" aria-label="질문"></i
-                      ><span class="label">경영 · 홍보 · 법률</span>
-                      <span class="question_txt"
-                        >통합업종으로 보증가능금액확인서를 발급할 수
-                        있나요?</span
-                      >
-                      <button
-                        class="more_view"
-                        aria-controls="acc-cont01"
-                        aria-expanded="false">
-                        <span class="blind">내용 펼치기</span
-                        ><!-- DEV)-->
-                      </button>
-                    </div>
-                    <div
-                      class="answer"
-                      hidden
-                      id="acc01"
-                      aria-controls="acc-cont01"
-                      aria-expanded="false">
-                      <div class="answer-box">
-                        <span class="ico-answer" aria-label="답변"></span>
-                        <div class="answer-txt">
-                          아니오.&nbsp;종전 업종으로 발급한 보증가능금액확인서도
-                          유효합니다.&nbsp; ※&nbsp;통합업종 확인서의
-                          유효기간&nbsp;:&nbsp;종전 업종 발급 확인서
-                          유효기간까지 예시)&nbsp;보증가능금액확인서 보유
-                          여부&nbsp;:&nbsp;토공(O)&nbsp;포장(O)&nbsp;⇒&nbsp;지반포장(O)
-                        </div>
-                      </div>
-                      <div class="attach">
-                        <ul>
-                          <li>
-                            <span class="txt"
-                              ><i class="attach-icon"
-                                ><img
-                                  src="../asset/images/common/ico_file.svg"
-                                  alt="첨부파일 아이콘" /></i
-                              >입찰유의서(기계설비)_7.hwp</span
-                            >
-                            <span>
-                              <button class="btn-line xsmall preview">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                class="btn-line xsmall download"
-                                download=""
-                                >다운로드</a
-                              >
-                            </span>
-                          </li>
-                          <li>
-                            <span class="txt"
-                              ><i class="attach-icon"
-                                ><img
-                                  src="../asset/images/common/ico_file.svg"
-                                  alt="첨부파일 아이콘" /></i
-                              >개인사업자용_필요서류.zip</span
-                            >
-                            <span>
-                              <a
-                                href="javascript:void(0);"
-                                class="btn-line xsmall download"
-                                download=""
-                                >다운로드</a
-                              >
-                            </span>
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="faq_box">
-                    <div class="question alink">
-                      <i class="ico-que" aria-label="질문"></i
-                      ><span class="label">경영 · 홍보 · 법률</span>
-                      <span class="question_txt"
-                        >통합업종으로 보증가능금액확인서를 발급할 수
-                        있나요?</span
-                      >
-                      <button
-                        class="more_view"
-                        aria-controls="acc-cont01"
-                        aria-expanded="false">
-                        <span class="blind">내용 펼치기</span>
-                      </button>
-                    </div>
-                    <div
-                      class="answer"
-                      hidden
-                      id="acc-cont01"
-                      role="region"
-                      aria-labelledby="acc01">
-                      <div class="answer-box">
-                        <span class="ico-answer" aria-label="답변"></span>
-                        <div class="answer-txt">
-                          아니오.&nbsp;종전 업종으로 발급한 보증가능금액확인서도
-                          유효합니다.&nbsp; ※&nbsp;통합업종 확인서의
-                          유효기간&nbsp;:&nbsp;종전 업종 발급 확인서
-                          유효기간까지 예시)&nbsp;보증가능금액확인서 보유
-                          여부&nbsp;:&nbsp;토공(O)&nbsp;포장(O)&nbsp;⇒&nbsp;지반포장(O)
-                        </div>
-                      </div>
-                      <div class="attach">
-                        <ul>
-                          <li>
-                            <span class="txt"
-                              ><i class="attach-icon"
-                                ><img
-                                  src="../asset/images/common/ico_file.svg"
-                                  alt="첨부파일 아이콘" /></i
-                              >입찰유의서(기계설비)_7.hwp</span
-                            >
-                            <span>
-                              <button class="btn-line xsmall preview">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                class="btn-line xsmall download"
-                                download=""
-                                >다운로드</a
-                              >
-                            </span>
-                          </li>
-                          <li>
-                            <span class="txt"
-                              ><i class="attach-icon"
-                                ><img
-                                  src="../asset/images/common/ico_file.svg"
-                                  alt="첨부파일 아이콘" /></i
-                              >개인사업자용_필요서류.zip</span
-                            >
-                            <span>
-                              <a
-                                href="javascript:void(0);"
-                                class="btn-line xsmall download"
-                                download=""
-                                >다운로드</a
-                              >
-                            </span>
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="faq_box">
-                    <div class="question alink">
-                      <i class="ico-que" aria-label="질문"></i
-                      ><span class="label">경영 · 홍보 · 법률</span>
-                      <span class="question_txt"
-                        >통합업종으로 보증가능금액확인서를 발급할 수
-                        있나요?</span
-                      >
-                      <button
-                        class="more_view"
-                        id="acc02"
-                        aria-controls="acc-cont02"
-                        aria-expanded="false">
+                      ><span class="label">약정</span
+                      ><span class="question_txt">약정 관련 안내</span
+                      ><button class="more_view" aria-expanded="true">
                         더보기
                       </button>
                     </div>
-                    <div
-                      class="answer"
-                      hidden
-                      id="acc-cont02"
-                      role="region"
-                      aria-labelledby="acc02">
+                    <div class="answer" style="display: block">
                       <div class="answer-box">
                         <span class="ico-answer" aria-label="답변"></span>
                         <div class="answer-txt">
-                          아니오.&nbsp;종전 업종으로 발급한 보증가능금액확인서도
-                          유효합니다.&nbsp; ※&nbsp;통합업종 확인서의
-                          유효기간&nbsp;:&nbsp;종전 업종 발급 확인서
-                          유효기간까지 예시)&nbsp;보증가능금액확인서 보유
-                          여부&nbsp;:&nbsp;토공(O)&nbsp;포장(O)&nbsp;⇒&nbsp;지반포장(O)
+                          <ol class="list-num03">
+                            <li>
+                              약정 시 필요 서류: 조합 홈페이지 &gt; 사업 &gt;
+                              가입 및 출자 &gt; 5. 약정 및 업무거래에서 확인
+                              부탁드립니다.
+                            </li>
+                            <li>
+                              갱신: 약정기간은 3년입니다. 다만, 추가출자나
+                              신용등급 변화 등 필요에 따라 기간 내에도
+                              갱신해야하는 경우가 발생할 수 있습니다.
+                            </li>
+                            <li>
+                              대표자 방문 여부: 2016년 민법 개정에 따라
+                              '입보면제 약정 조합원(보증한도 10억원 이내 사용
+                              등)', '제3자연대보증인 없이 약정하는 개인사업자
+                              조합원'을 제외하고는 대표자의 지점 방문이
+                              필요합니다. 자세한 사항은 소속지점으로 문의
+                              부탁드립니다.
+                            </li>
+                          </ol>
                         </div>
                       </div>
-                      <div class="attach">
-                        <ul>
-                          <li>
-                            <span class="txt"
-                              ><i class="attach-icon"
-                                ><img
-                                  src="../asset/images/common/ico_file.svg"
-                                  alt="첨부파일 아이콘" /></i
-                              >입찰유의서(기계설비)_7.hwp</span
-                            >
-                            <span>
-                              <button class="btn-line xsmall preview">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                class="btn-line xsmall download"
-                                download=""
-                                >다운로드</a
-                              >
-                            </span>
-                          </li>
-                          <li>
-                            <span class="txt"
-                              ><i class="attach-icon"
-                                ><img
-                                  src="../asset/images/common/ico_file.svg"
-                                  alt="첨부파일 아이콘" /></i
-                              >개인사업자용_필요서류.zip</span
-                            >
-                            <span>
-                              <a
-                                href="javascript:void(0);"
-                                class="btn-line xsmall download"
-                                download=""
-                                >다운로드</a
-                              >
-                            </span>
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="faq_box">
-                    <div class="question alink">
-                      <i class="ico-que" aria-label="질문"></i
-                      ><span class="label">서류반환</span>
-                      <span class="question_txt"
-                        >통합업종으로 보증가능금액확인서를 다시 발급해야
-                        하나요?</span
-                      >
-                      <button
-                        class="more_view"
-                        id="acc03"
-                        aria-controls="acc-cont03"
-                        aria-expanded="false">
-                        <span class="blind">내용 펼치기</span>
-                      </button>
-                    </div>
-                    <div
-                      class="answer"
-                      hidden
-                      id="acc03"
-                      aria-controls="acc-cont03"
-                      aria-expanded="false">
-                      <div class="answer-box">
-                        <span class="ico-answer" aria-label="답변"></span>
-                        <div class="answer-txt">
-                          아니오.&nbsp;종전 업종으로 발급한 보증가능금액확인서도
-                          유효합니다.&nbsp; ※&nbsp;통합업종 확인서의
-                          유효기간&nbsp;:&nbsp;종전 업종 발급 확인서
-                          유효기간까지 예시)&nbsp;보증가능금액확인서 보유
-                          여부&nbsp;:&nbsp;토공(O)&nbsp;포장(O)&nbsp;⇒&nbsp;지반포장(O)
-                        </div>
-                      </div>
-                      <div class="attach">
-                        <ul>
-                          <li>
-                            <span class="txt"
-                              ><i class="attach-icon"
-                                ><img
-                                  src="../asset/images/common/ico_file.svg"
-                                  alt="첨부파일 아이콘" /></i
-                              >입찰유의서(기계설비)_7.hwp</span
-                            >
-                            <span>
-                              <button class="btn-line xsmall preview">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                class="btn-line xsmall download"
-                                download=""
-                                >다운로드</a
-                              >
-                            </span>
-                          </li>
-                          <li>
-                            <span class="txt"
-                              ><i class="attach-icon"
-                                ><img
-                                  src="../asset/images/common/ico_file.svg"
-                                  alt="첨부파일 아이콘" /></i
-                              >개인사업자용_필요서류.zip</span
-                            >
-                            <span>
-                              <a
-                                href="javascript:void(0);"
-                                class="btn-line xsmall download"
-                                download=""
-                                >다운로드</a
-                              >
-                            </span>
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="faq_box">
-                    <div class="question alink">
-                      <i class="ico-que" aria-label="질문"></i
-                      ><span class="label">지원서작성</span>
-                      <span class="question_txt"
-                        >시설물 특례전환시 전환업종에 대한 조합출자를 즉시 해야
-                        하나요?</span
-                      >
-                      <button
-                        class="more_view"
-                        id="acc04"
-                        aria-controls="acc-cont04"
-                        aria-expanded="false">
-                        <span class="blind">내용 펼치기</span>
-                      </button>
-                    </div>
-                    <div
-                      class="answer"
-                      hidden
-                      id="acc-cont05"
-                      role="region"
-                      aria-labelledby="acc05">
-                      <div class="answer-box">
-                        <span class="ico-answer" aria-label="답변"></span>
-                        <div class="answer-txt">
-                          아니오.&nbsp;종전 업종으로 발급한 보증가능금액확인서도
-                          유효합니다.&nbsp; ※&nbsp;통합업종 확인서의
-                          유효기간&nbsp;:&nbsp;종전 업종 발급 확인서
-                          유효기간까지 예시)&nbsp;보증가능금액확인서 보유
-                          여부&nbsp;:&nbsp;토공(O)&nbsp;포장(O)&nbsp;⇒&nbsp;지반포장(O)
-                        </div>
-                      </div>
-
-                      <div class="attach">
-                        <ul>
-                          <li>
-                            <span class="txt"
-                              ><i class="attach-icon"
-                                ><img
-                                  src="../asset/images/common/ico_file.svg"
-                                  alt="첨부파일 아이콘" /></i
-                              >입찰유의서(기계설비)_7.hwp</span
-                            >
-                            <span>
-                              <button class="btn-line xsmall preview">
-                                미리보기
-                              </button>
-                              <a
-                                href="javascript:void(0);"
-                                class="btn-line xsmall download"
-                                download=""
-                                >다운로드</a
-                              >
-                            </span>
-                          </li>
-                          <li>
-                            <span class="txt"
-                              ><i class="attach-icon"
-                                ><img
-                                  src="../asset/images/common/ico_file.svg"
-                                  alt="첨부파일 아이콘" /></i
-                              >개인사업자용_필요서류.zip</span
-                            >
-                            <span>
-                              <a
-                                href="javascript:void(0);"
-                                class="btn-line xsmall download"
-                                download=""
-                                >다운로드</a
-                              >
-                            </span>
-                          </li>
-                        </ul>
-                      </div>
+                      <!--v-if-->
                     </div>
                   </div>
                   <!-- .faq_box 종료 -->
                 </div>
-                <!-- pagination -->
                 <nav class="pagination" aria-label="페이지 네비게이션">
                   <ul class="list-pagination">
+                    <li><!--v-if--></li>
+                    <li><!--v-if--></li>
                     <li>
-                      <a
-                        href="javascript:void(0);"
-                        class="btn-go-first"
-                        aria-label="첫 페이지로 이동"></a>
-                    </li>
-                    <li>
-                      <a
-                        href="javascript:void(0);"
-                        class="btn-prev"
-                        aria-label="이전 페이지"></a>
-                    </li>
-                    <li>
-                      <a
-                        href="javascript:void(0);"
+                      <span
+                        href="/cs/faq/list?page=1&amp;qnaGubun=2&amp;faqSearchKeyword="
                         aria-current="page"
-                        class="page active">
-                        1
-                      </a>
+                        class="page active"
+                        aria-label="1페이지"
+                        >1</span
+                      >
                     </li>
-                    <li><a href="javascript:void(0);" class="page">2</a></li>
-                    <li><a href="javascript:void(0);" class="page">3</a></li>
-                    <li><a href="javascript:void(0);" class="page">4</a></li>
-                    <li><a href="javascript:void(0);" class="page">5</a></li>
-                    <li><a href="javascript:void(0);" class="page">6</a></li>
-                    <li><a href="javascript:void(0);" class="page">7</a></li>
-                    <li><a href="javascript:void(0);" class="page">8</a></li>
-                    <li><a href="javascript:void(0);" class="page">9</a></li>
-                    <li><a href="javascript:void(0);" class="page">10</a></li>
-                    <li>
-                      <a
-                        href="javascript:void(0);"
-                        class="btn-next"
-                        aria-label="다음 페이지"></a>
-                    </li>
-                    <li>
-                      <a
-                        href="javascript:void(0);"
-                        class="btn-go-last"
-                        aria-label="마지막 페이지로 이동"></a>
-                    </li>
+                    <li><!--v-if--></li>
+                    <li><!--v-if--></li>
                   </ul>
                 </nav>
-                <!-- // pagination -->
-              </div>
-
-              <div
-                id="tab_2"
-                role="tabpanel"
-                aria-labelledby="tab2"
-                hidden="true"
-                class="tab-content">
-                <h3>탭 2 내용</h3>
-                <p>여기는 탭 2의 콘텐츠입니다.</p>
-              </div>
-
-              <div
-                id="tab_3"
-                role="tabpanel"
-                aria-labelledby="tab3"
-                hidden="true"
-                class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
-              </div>
-
-              <div
-                id="tab_4"
-                role="tabpanel"
-                aria-labelledby="tab4"
-                hidden="true"
-                class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
-              </div>
-
-              <div
-                id="tab_5"
-                role="tabpanel"
-                aria-labelledby="tab5"
-                hidden="true"
-                class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
-              </div>
-
-              <div
-                id="tab_6"
-                role="tabpanel"
-                aria-labelledby="tab6"
-                hidden="true"
-                class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
-              </div>
-
-              <div
-                id="tab_7"
-                role="tabpanel"
-                aria-labelledby="tab7"
-                hidden="true"
-                class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
-              </div>
-              <div
-                id="tab_8"
-                role="tabpanel"
-                aria-labelledby="tab8"
-                hidden="true"
-                class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
-              </div>
-              <div
-                id="tab_9"
-                role="tabpanel"
-                aria-labelledby="tab9"
-                hidden="true"
-                class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
-              </div>
-              <div
-                id="tab_10"
-                role="tabpanel"
-                aria-labelledby="tab10"
-                hidden="true"
-                class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
-              </div>
-              <div
-                id="tab_11"
-                role="tabpanel"
-                aria-labelledby="tab11"
-                hidden="true"
-                class="tab-content">
-                <h3>탭 3 내용</h3>
-                <p>여기는 탭 3의 콘텐츠입니다.</p>
+                <!--<div class="box-line">
+                            <div class="box-line-img">
+                                <img
+                                        src="/asset/images/common/ico_question_mark_64.svg"
+                                        alt="" />
+                            </div>
+                            <div class="box-line-txt tit-block">
+                                <p class="tit">원하시는 답변을 찾지 못하셨나요?</p>
+                                <p class="txt">본인인증 후 민원업무상담를 이용해보세요.</p>
+                            </div>
+                            <div class="box-line-right">
+                                <a
+                                        href="/cs/gate"
+                                        class="btn gray large"
+                                        role="button">
+                                    민원업무상담
+                                </a>
+                            </div>
+                        </div>-->
               </div>
             </div>
-            <!-- //웹접근성) div -> button태그로 변경 -->
           </div>
         </div>
       </div>
     </main>
-    <script src="../asset/js/footer.js"></script>
-    <!-- 팝업 시작 -->
+
+    <footer class="footer">
+      <div class="footer-wrap">
+        <div class="corp-area">
+          <div class="top-area">
+            <span class="logo"
+              ><a href="/" class="link-home"
+                ><span class="blind">kfinco 전문건설공제조합</span></a
+              ></span
+            >
+            <div class="wrap-corp-info">
+              <div class="info">
+                <address class="corp-address">
+                  서울시 동작구 보라매로5길 15 (신대방동, 전문건설회관)
+                </address>
+                <span class="tel"
+                  >대표전화<a href="tel:0232842000">02-3284-2000</a></span
+                >
+              </div>
+              <span class="copy"
+                >Copyright © 2025 KFINCO. All rights reserved.</span
+              >
+            </div>
+          </div>
+          <div class="bottom-area">
+            <div class="family-site">
+              <button
+                class="btn-family-site"
+                aria-expanded="false"
+                aria-controls="familySiteList">
+                관련 사이트
+              </button>
+              <ul
+                id="familySiteList"
+                role="listbox"
+                class="family-site-list"
+                hidden="">
+                <li role="option" class="family-site-item">
+                  <a
+                    href="https://www.ricon.re.kr"
+                    class="link-family-site"
+                    target="_blank"
+                    >대한건설정책연구원</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a
+                    href="https://www.molit.go.kr"
+                    class="link-family-site"
+                    target="_blank"
+                    >국토교통부</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a
+                    href="https://www.koscacc.kr"
+                    class="link-family-site"
+                    target="_blank"
+                    >코스카컨트리클럽</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a
+                    href="https://www.kiscon.net"
+                    class="link-family-site"
+                    target="_blank"
+                    >KISCON</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a
+                    href="https://www.kfinco.sc.kr"
+                    class="link-family-site"
+                    target="_blank"
+                    >전문건설공제조합 기술교육원</a
+                  >
+                </li>
+                <li role="option" class="family-site-item">
+                  <a
+                    href="https://www.safekorea.go.kr"
+                    class="link-family-site"
+                    target="_blank"
+                    >재난안전정보시스템</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="group-mark">
+              <button
+                class="mark wa"
+                onclick="layerPopupFn.openFn('layer_popup_wa')">
+                <img
+                  src="/asset/images/common/@img_web_access.png"
+                  alt="과학기술정보토인부 웹접근성" />
+              </button>
+              <button
+                class="mark isms"
+                onclick="layerPopupFn.openFn('layer_popup_isms')">
+                <img
+                  src="/asset/images/common/@img_isms.png"
+                  alt="정보보호 관리체계인증 ISMS" />
+              </button>
+              <a href="/disclosure/kfinco-rating" class="mark fitch">
+                <img
+                  src="/asset/images/common/@img_fitch.png"
+                  alt="FitchRatings A+ stable" />
+              </a>
+              <a href="/disclosure/kfinco-rating" class="mark snpGlobal">
+                <img
+                  src="/asset/images/common/@img_snpGlobal.png"
+                  alt="S&amp;P  Global A+ stable" />
+              </a>
+            </div>
+          </div>
+          <!--<div class="btn-area go-pc">
+                <a href="javascript:void(0);" download="" class="btn-line white medium">
+                    PC버전
+                </a>
+            </div>-->
+        </div>
+
+        <div class="footer-link-area">
+          <ul class="list-footer-link">
+            <li class="item-footer-link">
+              <a href="/term?type=1" class="link-footer">
+                <em class="accent">개인정보처리방침</em>
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="/term?type=2" class="link-footer"> 신용정보활용체제 </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="/term?type=3" class="link-footer">
+                영상정보처리기기운영 관리방침
+              </a>
+            </li>
+            <li class="item-footer-link">
+              <a href="/cs/clean/info" class="link-footer"> 클린센터 </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
     <div
-      id="layer_popup_01"
+      id="layer_popup_wa"
       class="popup-box dimmed"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="popupTitle"
-      tabindex="-1"
       tabindex="0"
       style="display: none">
       <div class="popup-container xl">
-        <div class="popup-header">
-          <strong class="popup_tit" style="border-bottom: 0"
-            >보증서 발급사실</strong
-          >
-          <img
-            src="../asset/images/sub/temp6.jpg"
-            alt=""
-            style="margin-top: 30px; border-bottom: 2px solid #000" />
+        <div class="popup-header border-bottom">
+          <strong class="popup_tit">정보통신접근성 품질인증서</strong>
         </div>
         <div class="popup-body" data-lenis-prevent>
-          <img
-            src="../asset/images/sub/temp5.jpg"
-            alt=""
-            style="margin-top: 30px" />
+          <div class="certi-img-area">
+            <img src="/asset/images/sub/@img_web_acc_document.png" alt="" />
+          </div>
         </div>
         <div class="popup_footer">
-          <div class="btn-area justify-center">
-            <a
-              href="javascript:void(0);"
-              class="btn primary large"
-              role="button">
-              조회
-            </a>
+          <button
+            class="modal_off"
+            tabindex="-1"
+            onclick="layerPopupFn.closeFn('layer_popup_wa');">
+            <span class="blind">닫기</span>
+          </button>
+        </div>
+      </div>
+      <!-- popup_container 영역 종료 -->
+    </div>
+
+    <div
+      id="layer_popup_isms"
+      class="popup-box dimmed"
+      tabindex="0"
+      style="display: none">
+      <div class="popup-container xl">
+        <div class="popup-header border-bottom">
+          <strong class="popup_tit">정보보호 관리체계 인증서</strong>
+        </div>
+        <div class="popup-body" data-lenis-prevent>
+          <div class="certi-img-area">
+            <img src="/asset/images/sub/@img_web_isms_document.png" alt="" />
           </div>
+        </div>
+        <div class="popup_footer">
+          <button
+            class="modal_off"
+            tabindex="-1"
+            onclick="layerPopupFn.closeFn('layer_popup_isms');">
+            <span class="blind">닫기</span>
+          </button>
+        </div>
+      </div>
+      <!-- popup_container 영역 종료 -->
+    </div>
+
+    <!-- top 메뉴 -->
+    <button href="#header" class="btn-top">
+      <span class="blind">상단으로 이동</span>
+    </button>
+    <!-- // top 메뉴 -->
+
+    <div
+      id="layer_popup_login"
+      class="popup-box dimmed"
+      tabindex="0"
+      style="display: none">
+      <div class="popup-container type-login">
+        <div class="popup-body" data-lenis-prevent>
+          <h1 class="login-tit">
+            <strong>대한민국 대표 건설금융 파트너</strong>
+            <img
+              src="/asset/images/sub/ci_white.svg"
+              alt="전문건설공제조합 Korea Finance for Construction" />
+          </h1>
+          <div class="login-area">
+            <h2 class="tit">
+              조합원 인증
+              <span>해당 업무는 조합원 인증이 필요합니다.</span>
+            </h2>
+            <h3 class="sub-tit">조합 아이디 로그인</h3>
+
+            <!-- 인증서 로그인 용-->
+            <form
+              id="login_src"
+              name="login_src"
+              method="post"
+              action="/member/id-login">
+              <input type="hidden" name="Rtn_flag" :value="login.loginType" />
+              <input type="hidden" name="Rtn_URL" :value="login.rtnUrl" />
+              <input type="hidden" name="mem_id" value="" />
+              <input type="hidden" name="mem_pwd" value="" />
+              <input type="hidden" name="enc_mem_id" value="" />
+
+              <input type="hidden" name="tmp_gubun" value="1" />
+            </form>
+
+            <!-- ID/PW 로그인용 -->
+            <form
+              id="loginForm"
+              name="loginForm"
+              method="POST"
+              action="/member/id-login">
+              <input
+                type="hidden"
+                name="Rtn_flag"
+                id="Rtn_flag"
+                :value="login.loginType" />
+              <input type="hidden" name="Rtn_URL" :value="login.rtnUrl" />
+
+              <div class="form-box">
+                <div class="form-item">
+                  <label for="mem_id" class="blind">아이디 입력</label
+                  ><!--dev) 25-12-17 추가-->
+                  <input
+                    type="text"
+                    id="mem_id"
+                    name="mem_id"
+                    placeholder="아이디(조합원번호)를 입력해 주세요."
+                    v-model="login.id" />
+                </div>
+                <div class="form-item pwd">
+                  <label for="mem_pwd" class="blind">비밀번호 입력</label
+                  ><!--dev) 25-12-17 추가-->
+                  <input
+                    :type="showPwd ? 'text' : 'password'"
+                    id="mem_pwd"
+                    name="mem_pwd"
+                    placeholder="비밀번호를 입력해 주세요."
+                    v-model="login.pw" />
+                  <button type="button" class="ico-eye" @click="togglePwd()">
+                    비밀번호 보이기
+                  </button>
+                </div>
+              </div>
+
+              <div class="search-box">
+                <a href="https://ebiz.kfinco.co.kr/zone/eza00001w.jsp"
+                  >조합원번호 찾기</a
+                >
+                <a href="https://ebiz.kfinco.co.kr/zone/eza00002w.jsp"
+                  >비밀번호 찾기</a
+                >
+              </div>
+              <button
+                type="button"
+                class="btn primary large"
+                id="loginBtn"
+                name="loginBtn"
+                @click="loginClickListener">
+                로그인
+              </button>
+            </form>
+            <h3 class="sub-tit">인증서 로그인</h3>
+            <a
+              href="javascript:void(0)"
+              onclick="javascript:Go_Ceritify();return false;"
+              title="새창 열림"
+              class="btn secondary large"
+              role="button">
+              인증서 로그인
+            </a>
+            <ul class="bottom-download">
+              <li>
+                <span class="name"
+                  >로그인이 안될 때 (설치 후 인터넷 재실행)</span
+                >
+                <a
+                  href="/util/download?filePath=/member/팝업차단해제.reg"
+                  download=""
+                  class="download btn-line xsmall"
+                  >다운로드</a
+                >
+              </li>
+              <li v-show="login.loginType == 'bid'">
+                <span class="name">입찰정보/물가정보/일위대가제공서비스</span>
+                <a
+                  href="/util/download?filePath=/member/입찰정보_물가정보_일위대가정보_사용메뉴얼.pdf"
+                  download=""
+                  class="download btn-line xsmall"
+                  >다운로드</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="popup_footer">
           <a
             href="javascript:void(0);"
             class="modal_off"
             tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_01');"
+            onclick="layerPopupFn.closeFn('layer_popup_login');"
             ><span class="blind">닫기</span></a
           >
         </div>
       </div>
       <!-- popup_container 영역 종료 -->
     </div>
+
+    <script>
+      function Go_Ceritify() {
+        var window_left = (screen.width - 900) / 2;
+        var window_top = (screen.height - 950) / 2;
+
+        var winProperty =
+          "resizable=yes,status=no,width=750,height=570,top=" +
+          window_top +
+          ",left=" +
+          window_left;
+
+        var popCeritify = window.open(
+          "/member/ceritify_login",
+          "CeritifyLogin",
+          winProperty
+        );
+
+        popCeritify.focus();
+      }
+    </script>
+    <!-- Quick menu -->
+    <nav class="quick-menu" aria-label="퀵 메뉴">
+      <ul class="quick-list">
+        <li>
+          <a
+            href="https://ebiz.kfinco.co.kr"
+            target="_blank"
+            class="quick-link pc"
+            >인터넷 창구</a
+          >
+          <a
+            href="https://app.kfinco.co.kr/app/download.do"
+            target="_blank"
+            class="quick-link mobile"
+            >모바일앱</a
+          >
+          <ul class="list-user">
+            <li class="item-user union">
+              <a
+                href="https://ebiz.kfinco.co.kr"
+                target="_blank"
+                class="quick-link"
+                >조합원용</a
+              >
+            </li>
+            <li class="item-user operator">
+              <a
+                href="https://mch.kfinco.co.kr/"
+                target="_blank"
+                class="quick-link"
+                >기계업자용</a
+              >
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="/#extra-services" class="quick-link pc">부가서비스</a>
+          <a href="/corp/directions" class="quick-link mobile">지점찾기</a>
+        </li>
+        <li>
+          <a href="/cs/pds/forms" class="quick-link">통합자료실</a>
+        </li>
+        <li>
+          <a href="/cs/status" class="quick-link pc">발급사실/<br />진행현황</a>
+          <a href="/cs/status" class="quick-link mobile">발급<br />진행현황</a>
+        </li>
+        <li class="quick-hide">
+          <a
+            href="https://www3.startsupport.com/kfinco"
+            target="_blank"
+            class="quick-link"
+            >원격지원</a
+          >
+        </li>
+      </ul>
+    </nav>
+    <!-- // Quick menu -->
+
+    <!-- 팝업 시작 -->
+
     <!-- 팝업  영역 END -->
 
-    <script src="../asset/js/swiper-10.3.1.min.js"></script>
-    <script src="../asset/js/common.js"></script>
+    <!-- 퍼블리싱 공통 스크립트 -->
+    <script src="/asset/js/swiper-10.3.1.min.js"></script>
+    <script src="/asset/js/common.js?ver=251229"></script>
+
+    <!-- 2025년 개편 이전 스크립트 -->
+    <script src="/asset/js/common_function.js"></script>
+
+    <!-- 개발 공통 스크립트 -->
+    <script src="/asset/js/axios-1.13.2/axios.min.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-MGQEPKH49P"></script>
     <script>
-      document.querySelector(".item-issued").addEventListener("click", () => {
-        document.getElementById("layer_popup_01").style.display = "block";
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-MGQEPKH49P");
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        //로그인 후 처리
+
+        let errorstring = "";
+        if (errorstring) {
+          alert(errorstring);
+          return;
+        }
+
+        let Rtn_flag = "";
+        if (!Rtn_flag) {
+          return;
+        }
+
+        if ("bid" == Rtn_flag) {
+          //입찰 물가 일위대가
+          let MemID = "";
+          let MemPW = "";
+
+          var varWin = window.open(
+            "http://bid.kfinco.co.kr?MemID=" + MemID + "&MemPW=" + MemPW,
+            "kscfcBid",
+            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes"
+          );
+          if (
+            varWin == null ||
+            typeof varWin == "undefined" ||
+            (varWin == null && varWin.outerWidth == 0) ||
+            (varWin != null && varWin.outerHeight == 0) ||
+            varWin.test == "undefined"
+          ) {
+            alert(
+              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다."
+            );
+          }
+        } else if ("ocg" == Rtn_flag) {
+          let MemID = "";
+          let MemPW = "";
+
+          varWin = window.open(
+            "http://www.ocg.kr?MemID=" + MemID + "&MemPW=" + MemPW,
+            "kscfcOcg",
+            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes"
+          );
+          if (
+            varWin == null ||
+            typeof varWin == "undefined" ||
+            (varWin == null && varWin.outerWidth == 0) ||
+            (varWin != null && varWin.outerHeight == 0) ||
+            varWin.test == "undefined"
+          ) {
+            alert(
+              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다."
+            );
+          } else {
+            self.close();
+          }
+        } else if ("sale" == Rtn_flag) {
+          layerPopupFn.openFn("layer_popup_legal_education");
+        }
       });
+    </script>
+
+    <script>
+      <!-- OS 정의 -->
+      const OS = {
+        PC: 0,
+        Android: 1,
+        iOS: 2,
+      };
+      Object.freeze(OS);
+
+      const commonVueData = {
+        debug: false,
+        searchKeyword: "",
+        prepared: false,
+        showPwd: false,
+
+        login: {
+          id: "",
+          pw: "",
+          loginType: "",
+          rtnUrl: "",
+        },
+        kfincoAuthType: "",
+      };
+
+      const commonVue = {
+        data() {
+          return commonVueData;
+        },
+        created() {
+          const $this = this;
+        },
+        mounted() {},
+        methods: {
+          makeEncodeUrl(filePath, fileName) {
+            let encodePath = encodeURIComponent(filePath);
+            let encodeName = encodeURIComponent(fileName);
+
+            return "/util/download?filePath=" + encodePath + "/" + encodeName;
+          },
+          searchForHeader: function (e) {
+            const $this = this;
+
+            if (!$this.searchKeyword) {
+              alert("검색어를 입력해주세요.");
+              return;
+            }
+
+            window.location.href =
+              "/search-result?searchKeyword=" + $this.searchKeyword;
+          },
+          loginPopupOpen: function (loginType, rtnUrl) {
+            if (!loginType) {
+              this.login.loginType = "";
+            }
+
+            this.login.rtnUrl = rtnUrl;
+
+            this.login.loginType = loginType;
+
+            layerPopupFn.openFn("layer_popup_login");
+          },
+          loginGongdongOpen(loginType, rtnUrl) {
+            if (!loginType) {
+              this.login.loginType = "";
+            }
+
+            this.login.rtnUrl = rtnUrl;
+            this.login.loginType = loginType;
+
+            Go_Ceritify();
+          },
+          logout() {
+            const $this = this;
+
+            if (!confirm("인증 해제하시겠습니까?")) {
+              return;
+            }
+
+            axios
+              .get("/auth-clear", {
+                params: {},
+                headers: {},
+              })
+              .then(function (response) {
+                switch (response.status) {
+                  case 200:
+                    break;
+                  default:
+                    alert("error");
+                    return;
+                }
+
+                if (!response.data.success) {
+                  alert("내부 오류 처리");
+                  return;
+                }
+
+                window.location.reload();
+              })
+              .catch(function (error) {
+                // 에러인 경우 실행
+                //console.log(error);
+              })
+              .then(function () {
+                // 항상 실행
+              });
+          },
+          addCommas(value) {
+            if (!value) {
+              return "";
+            }
+
+            return parseFloat(value).toLocaleString("en-US", {
+              minimumFractionDigits: 0,
+              maximumFractionDigits: 0,
+            });
+          },
+
+          faqInit() {
+            const questions = document.querySelectorAll(".alink");
+
+            questions.forEach(function (question) {
+              question.addEventListener("click", function () {
+                const faqBox = this.closest(".faq_box");
+                const answer = this.nextElementSibling;
+
+                if (faqBox.classList.contains("active")) {
+                  faqBox.classList.remove("active");
+                  answer.style.display = "none";
+                } else {
+                  faqBox.classList.add("active");
+                  answer.style.display = "block";
+                }
+                lenis.resize();
+              });
+            });
+          },
+          accordionUpdate() {
+            const triggers = document.querySelectorAll(".alink .more");
+
+            triggers.forEach((btn) => {
+              // 초기 상태 동기화
+              const panel = document.getElementById(
+                btn.getAttribute("aria-controls")
+              );
+              if (btn.getAttribute("aria-expanded") === "true") {
+                panel.hidden = false;
+              } else {
+                panel.hidden = true;
+              }
+
+              // 클릭 이벤트
+              btn.addEventListener("click", () => {
+                const expanded = btn.getAttribute("aria-expanded") === "true";
+                btn.setAttribute("aria-expanded", String(!expanded));
+                panel.hidden = expanded;
+              });
+            });
+          },
+          //시간 관련
+          dateFormatter(value, format) {
+            if (!value || value == "") {
+              return "";
+            }
+
+            // 출판일 포멧
+            const changed = moment(value).format(format);
+            return changed;
+          },
+          dateYYYYMMDD: function (value) {
+            return this.dateFormatter(value, "YYYY-MM-DD");
+          },
+          dateYYYYMMDD2: function (value) {
+            return this.dateFormatter(value, "YYYY.MM.DD");
+          },
+          //화면 관련
+          decodeHtml: function (html) {
+            var txt = document.createElement("textarea");
+            txt.innerHTML = html;
+            return txt.value;
+          },
+          replaceBr: function (value) {
+            if (!value) {
+              return "";
+            }
+
+            let replaced = value.replace(/(?:\r\n|\r|\n)/g, "<br />");
+            return replaced;
+          },
+          focusAndScroll(id) {
+            const el = document.getElementById(id);
+            el.focus();
+            el.scrollIntoView({ behavior: "smooth", block: "center" });
+          },
+          focusAndScrollFast(id) {
+            const el = document.getElementById(id);
+            //el.focus();
+            el.scrollIntoView({ behavior: "instant", block: "nearest" });
+          },
+          userAgentCheck() {
+            const varUA = navigator.userAgent.toLowerCase(); //userAgent 값 얻기
+
+            if (varUA.indexOf("android") > -1) {
+              return OS.Android;
+            } else if (
+              varUA.indexOf("iphone") > -1 ||
+              varUA.indexOf("ipad") > -1 ||
+              varUA.indexOf("ipod") > -1
+            ) {
+              return OS.iOS;
+            } else {
+              return OS.PC;
+            }
+          },
+          loginClickListener() {
+            // 1. 공백 유효성 검사
+            if (this.login.id.trim() === "") {
+              alert("아이디를 입력해주세요.");
+              // Vue 2/3 모두에서 사용할 수 있는 DOM 접근 방식
+              this.$nextTick(() => {
+                document.getElementById("mem_id").focus();
+              });
+              return; // 폼 전송 중단
+            }
+
+            if (this.login.pw.trim() === "") {
+              alert("비밀번호를 입력해주세요.");
+              this.$nextTick(() => {
+                document.getElementById("mem_pwd").focus();
+              });
+              return; // 폼 전송 중단
+            }
+
+            // --- 2. 아이디/패스워드 검사 (form 방식을 이용하면 화면이 깜빡임으로)
+            // 그렇다고 전체를 ajax로 마이그레이션하기에는 너무 거대하다.
+
+            const parameter = {
+              mem_id: this.login.id,
+              mem_pwd: this.login.pw,
+            };
+
+            axios
+              .postForm("/member/id-login-check", parameter, {
+                headers: {
+                  //"Authorization" : $this.token
+                },
+              })
+              .then(function (response) {
+                switch (response.status) {
+                  case 200:
+                    break;
+                  default:
+                    alert("error");
+                    return;
+                }
+
+                if (!response.data.success) {
+                  //로그인하지 못하는 경우
+                  alert(response.data.detail);
+                  return;
+                }
+
+                // --- 3. 모든 검사를 통과했을 때 ---
+
+                // DOM에서 폼 요소를 직접 가져와서 submit() 메서드를 호출
+                const loginForm = document.getElementById("loginForm");
+
+                // JavaScript의 폼 전송 함수 호출
+                if (loginForm) {
+                  // 이 시점에서 /member/id-login 경로로 POST 요청이 서버로 전송됩니다.
+                  loginForm.submit();
+                } else {
+                  console.error("로그인 폼 ID(loginForm)를 찾을 수 없습니다.");
+                }
+              })
+              .catch(function (error) {
+                // 에러인 경우 실행
+                //console.log(error);
+                alert("오류가 발생하였습니다.");
+              })
+              .then(function () {
+                // 항상 실행
+              });
+          },
+          getLoginTypeName() {
+            if (!this.kfincoAuthType) {
+              return "";
+            }
+
+            //1:휴대폰인증, 2:간편인증, 3:조합원인증
+            switch (this.kfincoAuthType) {
+              case "1":
+                return "휴대폰인증";
+              case "2":
+                return "간편인증";
+              case "3":
+                return "조합원 인증서";
+            }
+          },
+          togglePwd() {
+            this.showPwd = !this.showPwd;
+          },
+        },
+      };
+    </script>
+
+    <script></script>
+
+    <script>
+      const SortOption = {
+        NEWEST: 1,
+        POPULAR: 2,
+        NAME: 3,
+      };
+      Object.freeze(SortOption);
+
+      const pageCommonData = {
+        baseUrl: "",
+
+        paging: {
+          curPage: 1,
+          curBlock: 1,
+          prePage: 1,
+          nextPage: 1,
+          pageSize: 10,
+          blockSize: 10,
+          totalCount: 0,
+          totalPageCount: 0,
+          totalBlockCount: 0,
+          blockList: [],
+        },
+      };
+
+      const pageCommon = {
+        data: pageCommonData,
+        mounted() {
+          const $this = this;
+
+          $this.baseUrl = window.location.pathname;
+
+          if ($this.userAgentCheck() !== OS.PC) {
+            $this.paging.blockSize = 5;
+          }
+        },
+        methods: {
+          calculatePage: function () {
+            const $this = this;
+            $this.paging.totalPageCount = Math.ceil(
+              ($this.paging.totalCount * 1.0) / $this.paging.pageSize
+            );
+            $this.paging.totalBlockCount = Math.ceil(
+              ($this.paging.totalPageCount * 1.0) / $this.paging.blockSize
+            );
+            $this.paging.curBlock = Math.floor(
+              ($this.paging.curPage - 1) / $this.paging.blockSize + 1
+            );
+            var startPage =
+              ($this.paging.curBlock - 1) * $this.paging.blockSize + 1;
+            var endPage = startPage + $this.paging.blockSize - 1;
+
+            if (endPage > $this.paging.totalPageCount) {
+              endPage = $this.paging.totalPageCount;
+            }
+
+            $this.paging.blockList = [];
+            for (var i = startPage; i <= endPage; i++) {
+              $this.paging.blockList.push(i);
+            }
+
+            $this.paging.prePage = $this.paging.curPage - 1;
+            $this.paging.nextPage = $this.paging.curPage + 1;
+          },
+          getPageUrl(page) {
+            const $this = this;
+
+            let url =
+              $this.baseUrl + "?page=" + page + $this.getCustomPageUrl();
+
+            return url;
+          },
+        },
+      };
+    </script>
+    <!-- 미리보기 관련 Vue 스크립트-->
+    <script>
+      const viewerVueData = {};
+
+      const viewerVue = {
+        data() {
+          return viewerVueData;
+        },
+        created() {
+          const $this = this;
+        },
+        mounted() {},
+        methods: {
+          canView: function (filePath, filename, originalFilename) {
+            const $this = this;
+
+            if (true) {
+              return false;
+            }
+
+            //파일 판별
+            const nameTemp = originalFilename ? originalFilename : filename;
+            if (!nameTemp) {
+              return true;
+            }
+
+            const ext = $this.getFileExtension(nameTemp);
+            if (!ext) {
+              return false;
+            }
+
+            switch (ext) {
+              case "pdf":
+              case "xls":
+              case "xlsx":
+              case "ppt":
+              case "pptx":
+              case "hwp":
+                return true;
+              default:
+                return false;
+            }
+          },
+          openViewer: function (filePath, filename, originalFilename) {
+            const $this = this;
+
+            //파일 판별
+            const nameTemp = originalFilename ? originalFilename : filename;
+            if (!nameTemp) {
+              return;
+            }
+
+            const ext = $this.getFileExtension(nameTemp);
+            if (!ext) {
+              return;
+            }
+
+            switch (ext) {
+              case "pdf":
+              case "xls":
+              case "xlsx":
+              case "ppt":
+              case "pptx":
+              case "hwp":
+                {
+                  let encodePath = encodeURIComponent(filePath);
+                  let encodeName = encodeURIComponent(
+                    encodeURIComponent(nameTemp)
+                  );
+
+                  let url =
+                    "/viewer/index.html?fileId=" + filePath + "/" + encodeName;
+                  window.open(url);
+                }
+                break;
+            }
+          },
+          getFileExtension(fileName) {
+            // 파일명에서 마지막 '.'의 위치를 찾습니다.
+            const lastDotIndex = fileName.lastIndexOf(".");
+
+            // '.'가 없거나 파일명의 시작에 있다면 유효하지 않습니다.
+            if (lastDotIndex < 1) {
+              return false;
+            }
+
+            // 마지막 마침표 뒤의 문자열을 추출하여 확장자로 사용합니다.
+            const extension = fileName
+              .substring(lastDotIndex + 1)
+              .toLowerCase();
+            return extension;
+          },
+        },
+      };
+    </script>
+
+    <script>
+      var vueData = {
+        faqList: [],
+        qnaGubun: "2",
+        faqSearchKeyword: "",
+      };
+
+      const { createApp } = Vue;
+
+      createApp({
+        data() {
+          return vueData;
+        },
+        mixins: [commonVue, pageCommon, viewerVue],
+        mounted() {
+          const $this = this;
+
+          setTimeout(function () {
+            $this.bindFaqList();
+          }, 1);
+        },
+        methods: {
+          bindFaqList: function () {
+            const $this = this;
+
+            axios
+              .get("/api/faq/list", {
+                params: {
+                  page: $this.paging.curPage,
+                  size: $this.paging.pageSize,
+                  qnaGubun: $this.qnaGubun,
+                  searchKeyword: $this.faqSearchKeyword,
+                },
+                headers: {
+                  //"Authorization" : $this.token
+                },
+              })
+              .then(function (response) {
+                switch (response.status) {
+                  case 200:
+                    break;
+                  default:
+                    alert("error");
+                    return;
+                }
+
+                if (!response.data.success) {
+                  alert("내부 오류 처리");
+                  return;
+                }
+
+                $this.paging.totalCount = response.data.totalCount;
+                $this.faqList = response.data.list;
+
+                $this.calculatePage();
+              })
+              .catch(function (error) {
+                // 에러인 경우 실행
+                //console.log(error);
+              })
+              .then(function () {
+                // 항상 실행
+
+                $this.prepared = true;
+
+                $this.$nextTick(function () {
+                  faq();
+                  //$this.accordionUpdate();
+                  initLenis();
+                });
+              });
+          },
+          getCategoryName: function (qnaGubun) {
+            //1: 가입 및 출자, 2:약정, 3:보증: 4:융자, 5:신용평가, 7:공제, 8:보상, 9:전산, 10:건설기계, 11:기타
+            switch (qnaGubun) {
+              case 1:
+                return "가입 및 출자";
+              case 2:
+                return "약정";
+              case 3:
+                return "보증";
+              case 4:
+                return "융자";
+              case 5:
+                return "신용평가";
+              /*case 6:
+                        return "";*/
+              case 7:
+                return "공제";
+              case 8:
+                return "보상";
+              case 9:
+                return "전산";
+              case 10:
+                return "건설기계";
+              case 11:
+                return "기타";
+            }
+          },
+          categoryClick: function (qnaGubun) {
+            const $this = this;
+
+            window.location.href =
+              "/cs/faq/list?page=1" +
+              "&qnaGubun=" +
+              qnaGubun +
+              "&faqSearchKeyword=" +
+              $this.faqSearchKeyword;
+          },
+          getCustomPageUrl: function () {
+            const $this = this;
+
+            return (
+              "&qnaGubun=" +
+              $this.qnaGubun +
+              "&faqSearchKeyword=" +
+              $this.faqSearchKeyword
+            );
+          },
+          getStatus: function (status) {
+            const $this = this;
+
+            switch (status) {
+              case "0":
+                return "답변대기중";
+              case "2":
+                return "답변완료";
+            }
+          },
+        },
+      }).mount("#wrap");
     </script>
   </body>
 </html>

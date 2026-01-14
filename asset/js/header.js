@@ -202,7 +202,7 @@
   txt += '    <div class="header-tools">';
   txt += '      <div class="lang-switch-drop-down">';
   txt +=
-    '        <button class="btn-lang" aria-expanded="false" aria-controls="langList">KOR</button>';
+    '        <button class="btn-lang" aria-expanded="false" aria-controls="langList"  title="언어선택">KOR</button>';
   txt += '        <ul id="langList" role="listbox" class="lang-list">';
   txt +=
     '          <li role="option" class="lang-item"><a href="../html/main.html">KOR</a></li>';
@@ -218,7 +218,7 @@
   txt += '        <form class="search-form">';
   txt += '          <div id="site-search-area" class="input-area">';
   txt +=
-    '            <label for="site-search" class="blind">사이트 검색</label>';
+    '            <label for="site-search" class="blind">검색어 입력</label>';
   txt +=
     '            <input type="text" id="site-search" class="finco-input-text" placeholder="검색어 입력" />';
   txt +=
@@ -240,8 +240,8 @@
             <a href="/" class="link-home" aria-label="홈"></a>
           </h1>
     <div class="header-tools">
-      <div class="lang-switch-drop-down">
-        <button class="btn-lang" aria-expanded="false" aria-controls="langList">
+      <div class="lang-switch-drop-down"> 
+        <button class="btn-lang" aria-expanded="false" aria-controls="langList" title="언어선택">
           KOR
         </button>
         <ul id="langList" role="listbox" class="lang-list">

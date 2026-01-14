@@ -186,25 +186,14 @@ function headerMenu() {
     // 다른 메뉴 닫기 (포커스 이동 시 여러 개 열리지 않게)
     document.querySelectorAll(".menu-depth2.active").forEach((el) => {
       el.classList.remove("active");
-      el.setAttribute("aria-hidden", "true");
       const parent = el.closest(".menu");
-      if (parent)
-        parent
-          .querySelector(".link-menu")
-          .setAttribute("aria-expanded", "false");
+      if (parent) parent.querySelector(".link-menu");
     });
 
     subMenu.classList.add("active");
-    subMenu.setAttribute("aria-hidden", "false");
-    const link = item.querySelector(".link-menu");
-    link && link.setAttribute("aria-expanded", "true");
   }
-
   function closeSubMenu(item, subMenu) {
     subMenu.classList.remove("active");
-    subMenu.setAttribute("aria-hidden", "true");
-    const link = item.querySelector(".link-menu");
-    link && link.setAttribute("aria-expanded", "false");
   }
 }
 function serviceHover() {

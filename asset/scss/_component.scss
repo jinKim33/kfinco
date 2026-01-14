@@ -682,6 +682,7 @@ component
 .title-area {
   display: flex;
   justify-content: space-between;
+  padding: 4px 3px 0 0;
 }
 .page-title {
   .ico-page-tag {
@@ -2428,9 +2429,8 @@ component
       width: 45rem;
 
       &.main-popup-small {
-        max-height: 42rem;   // 원하는 값
+        max-height: 42rem; // 원하는 값
       }
-
 
       .main-popup-title {
         @include sub-title02(700);
@@ -3937,7 +3937,7 @@ fieldset {
       textarea {
         height: 100%;
         &:focus {
-          outline: 3px solid #333;
+          outline: 3px dashed #333;
         }
       }
     }

@@ -82,6 +82,9 @@ button {
   -moz-appearance: none;
   appearance: none;
   resize: none;
+  &:focus-visible {
+    outline: 3px solid skyblue;
+  }
 }
 
 textarea {

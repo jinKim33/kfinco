@@ -303,91 +303,95 @@
 }
 
 .list-deduction-prd {
-  .card-deduction-prd {
-    display: flex;
-    align-items: center;
-    height: 8rem;
-    position: relative;
-    // padding: 2.55rem 8rem;
-    padding: 4rem 8rem;
-    border-radius: 2rem;
-    overflow: hidden;
-    color: $white;
-    background-position: 50% 50%;
-    background-repeat: no-repeat;
-    background-size: cover;
-    transition: all 1s cubic-bezier(0.25, 1, 0.5, 1);
-    cursor: pointer;
-    &.hover {
-      height: 38.9rem;
-      .tit {
-        @include page-sub-title01(700);
-      }
-      .desc {
-        display: block;
-      }
-      .btn-view-detail {
-        display: flex;
-      }
-    }
-    .tit {
-      position: relative;
-      @include sub-title02(700);
-    }
-    .desc {
-      display: none;
-      position: relative;
-      margin-top: 2.4rem;
-      line-height: 1.6;
-      @include body1(400);
-    }
-    .btn-view-detail {
-      display: none;
-      position: relative;
-      gap: 2rem;
-      align-items: center;
-      margin-top: 3rem;
-      color: $white;
-      @include label(500);
-      &::after {
-        content: "";
-        display: block;
-        width: 3.2rem;
-        height: 3.2rem;
-        background: url(../images/common/ico_arrow_btn_white_32.svg) no-repeat
-          center / cover;
-      }
-    }
-    &::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background-color: rgba(0, 0, 0, 0.6);
-      pointer-events: none;
-    }
-    & + .card-deduction-prd {
+  li {
+    & + li {
       margin-top: 1rem;
     }
-    &:nth-child(1) {
-      background-image: url(../images/sub/@img_deduction01.jpg);
-    }
-    &:nth-child(2) {
-      background-image: url(../images/sub/@img_deduction02.jpg);
-    }
-    &:nth-child(3) {
-      background-image: url(../images/sub/@img_deduction03.jpg);
-    }
-    &:nth-child(4) {
-      background-image: url(../images/sub/@img_deduction04.jpg);
-    }
-    &:nth-child(5) {
-      background-image: url(../images/sub/@img_deduction05.jpg);
-    }
-    &:nth-child(6) {
-      background-image: url(../images/sub/@img_deduction06.jpg);
-    }
-    &:nth-child(7) {
-      background-image: url(../images/sub/@img_deduction07.jpg);
+    .card-deduction-prd {
+      display: flex;
+      align-items: center;
+      height: 8rem;
+      position: relative;
+      // padding: 2.55rem 8rem;
+      padding: 4rem 8rem;
+      border-radius: 2rem;
+      overflow: hidden;
+      color: $white;
+      background-position: 50% 50%;
+      background-repeat: no-repeat;
+      background-size: cover;
+      transition: all 1s cubic-bezier(0.25, 1, 0.5, 1);
+      cursor: pointer;
+      width: 100%;
+      &.hover {
+        height: 38.9rem;
+        .tit {
+          @include page-sub-title01(700);
+        }
+        .desc {
+          display: block;
+        }
+        .btn-view-detail {
+          display: flex;
+        }
+      }
+      .tit {
+        position: relative;
+        @include sub-title02(700);
+      }
+      .desc {
+        display: none;
+        position: relative;
+        margin-top: 2.4rem;
+        line-height: 1.6;
+        @include body1(400);
+      }
+      .btn-view-detail {
+        display: none;
+        position: relative;
+        gap: 2rem;
+        align-items: center;
+        margin-top: 3rem;
+        color: $white;
+        @include label(500);
+        &::after {
+          content: "";
+          display: block;
+          width: 3.2rem;
+          height: 3.2rem;
+          background: url(../images/common/ico_arrow_btn_white_32.svg) no-repeat
+            center / cover;
+        }
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-color: rgba(0, 0, 0, 0.6);
+        pointer-events: none;
+      }
+      &:nth-child(1) {
+        background-image: url(../images/sub/@img_deduction01.jpg);
+      }
+      &:nth-child(2) {
+        background-image: url(../images/sub/@img_deduction02.jpg);
+      }
+      &:nth-child(3) {
+        background-image: url(../images/sub/@img_deduction03.jpg);
+      }
+      &:nth-child(4) {
+        background-image: url(../images/sub/@img_deduction04.jpg);
+      }
+      &:nth-child(5) {
+        background-image: url(../images/sub/@img_deduction05.jpg);
+      }
+      &:nth-child(6) {
+        background-image: url(../images/sub/@img_deduction06.jpg);
+      }
+      &:nth-child(7) {
+        background-image: url(../images/sub/@img_deduction07.jpg);
+      }
     }
   }
 }
