@@ -1601,15 +1601,6 @@ component
       }
     }
     .question {
-      position: relative;
-      display: flex;
-      align-items: center;
-      padding: 4.7rem 4rem 4.7rem 4rem;
-      font-weight: 600;
-      background-color: #fff;
-      font-size: 2rem;
-      color: #333;
-      line-height: 1.2;
       .ico-que {
         display: block;
         margin-right: 4rem;
@@ -1628,9 +1619,7 @@ component
         @include label(600);
         margin-right: 5.5rem;
       }
-      .question_txt {
-        flex: 1;
-      }
+
       .more_view {
         position: absolute;
         top: 0;
@@ -1638,9 +1627,16 @@ component
         width: 100%;
         height: 100%;
         border: 0 none;
-        font-size: 0;
         cursor: pointer;
-
+        position: relative;
+        display: flex;
+        align-items: center;
+        padding: 4.7rem 4rem 4.7rem 4rem;
+        font-weight: 600;
+        background-color: #fff;
+        font-size: 2rem;
+        color: #333;
+        line-height: 1.2;
         &::before,
         &::after {
           content: "";
@@ -1829,8 +1825,7 @@ component
     .accordion-title {
       transition: all 0.3s;
       position: relative;
-      @include sub-title02(600);
-      padding: 4rem 6rem;
+      // padding: 4rem 6rem;
       background-color: $grayscale09;
       display: block;
       width: 100%;
@@ -1840,13 +1835,13 @@ component
         margin-right: 2.4rem;
       }
       .more {
-        position: absolute;
-        top: 0;
-        right: 0;
+        @include sub-title02(600);
+
+        padding: 4rem 6rem;
         width: 100%;
         height: 100%;
         border: 0 none;
-        font-size: 0;
+        text-align: left;
         cursor: pointer;
 
         &::before,
@@ -1918,22 +1913,22 @@ component
       .accordion-title {
         display: flex;
         justify-content: space-between;
-        padding: 3.35rem 4rem;
         border-bottom: 0.1rem solid $grayscale-line03;
         background-color: transparent;
-
+        padding: 0;
         .label {
           margin: 0;
           @include body1(700);
         }
         .btn-more {
-          position: absolute;
-          left: 0;
-          top: 0;
+          // position: absolute;
+          // left: 0;
+          // top: 0;
           display: block;
+          padding: 3.35rem 4rem;
           width: 100%;
           height: 100%;
-
+          text-align: left;
           &::after {
             position: absolute;
             right: 4rem;
@@ -2064,13 +2059,14 @@ component
         background-color: transparent;
         display: flex;
         justify-content: space-between;
-        padding: 2.4rem 4rem;
+        // padding: 2.4rem 4rem;
         .title {
           margin: 0;
           @include body1(600);
           color: $black;
         }
         .more {
+          padding: 2.4rem 4rem;
           &::before,
           &::after {
             width: 1.4rem;
@@ -5759,20 +5755,23 @@ select {
     border-width: 0.1rem;
     .faq_box {
       .question {
-        padding: 2.4rem 1.6rem;
-        @include body2(700);
         .ico-que,
         .label {
           display: none;
         }
-        .more_view::before,
-        .more_view::after {
-          width: 1.4rem;
-          height: 0.2rem;
-          right: 1.6rem;
+        .more_view {
+          padding: 2.4rem 1.6rem;
+          @include body2(700);
+          &::before,
+          &::after {
+            width: 1.4rem;
+            height: 0.2rem;
+            right: 1.6rem;
+          }
         }
         .question_txt {
           padding-right: 4rem;
+          text-align: left;
         }
       }
       .answer {
@@ -7276,12 +7275,12 @@ select {
       display: block; //KP_2-1-0-0 방문약정시 필요서류
       .accordion-box {
         .accordion-title {
-          padding: 2.4rem 5.6rem 2.4rem 1.6rem;
           .label {
             @include body2(700);
             line-height: 1.5;
           }
           .btn-more {
+            padding: 2.4rem 5.6rem 2.4rem 1.6rem;
             &::after {
               right: 1.6rem;
             }

@@ -8,6 +8,28 @@
     @include page-sub-title01;
     margin-bottom: 6rem;
   }
+  .box-anchor-img {
+    position: relative;
+    width: 42rem;
+    height: 25.2rem;
+    border-radius: 0 4rem 0 0;
+    margin-top: 12.9rem;
+    overflow: hidden;
+    img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: auto;
+      transition: opacity 0.3s ease;
+      opacity: 0;
+      object-fit: cover;
+      &.active {
+        opacity: 1;
+        z-index: 1;
+      }
+    }
+  }
   .column-left {
     position: relative;
     padding-right: 15rem;
@@ -25,28 +47,6 @@
         }
         & + .year {
           margin-top: 2.4rem;
-        }
-      }
-    }
-    .box-anchor-img {
-      position: relative;
-      width: 42rem;
-      height: 25.2rem;
-      border-radius: 0 4rem 0 0;
-      margin-top: 12.9rem;
-      overflow: hidden;
-      img {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: auto;
-        transition: opacity 0.3s ease;
-        opacity: 0;
-        object-fit: cover;
-        &.active {
-          opacity: 1;
-          z-index: 1;
         }
       }
     }
@@ -70,13 +70,14 @@
       display: flex;
       align-items: flex-start;
       .list-history {
-        position: relative;
+        // position: relative;
         padding-left: 14rem;
         padding-bottom: 0;
         width: 100%;
         .item-history {
           .item-history-txt {
             display: flex;
+            width: 100%;
             gap: 6rem;
             padding: 3.95rem 2rem;
             border-top: 0.1rem solid #ddd;
@@ -84,11 +85,13 @@
           }
           .box-anchor-img {
             margin-top: 2rem;
-            position: relative;
+            position: absolute;
             width: 42rem;
             height: 25.2rem;
             border-radius: 0 4rem 0 0;
             overflow: hidden;
+            z-index: 222;
+            background-color: red;
           }
           &[data-img]:not([data-img=""]) {
             &:hover {
