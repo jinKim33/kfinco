@@ -1681,7 +1681,9 @@
           swiperEl.querySelector(".swiper-pagination").style.display = "none";
           swiperEl.querySelector(".swiper-indicator").style.display = "none";
         }
-
+        document.querySelectorAll(".main-banner").forEach((el, i) => {
+          el.setAttribute("aria-label", i + 1 + "번째 슬라이드");
+        });
         // 일시정지/재생 버튼
         const btnPause = document.querySelector(".btn-pause");
         let autoPlay = true;
