@@ -1666,6 +1666,10 @@
 
       const swiperEl = document.querySelector(".direct-swiper");
       const slideCount = swiperEl.querySelectorAll(".swiper-slide").length;
+      const renderPaginationBullet = (index, className) =>
+        `<li><button type="button" class="${className}"><span class="blind">"슬라이드 ${
+          index + 1
+        }번 보기</span></button></li>`;
 
       function directSwiper() {
         const swiper = new Swiper(".direct-swiper", {
