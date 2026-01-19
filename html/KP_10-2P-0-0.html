@@ -22,29 +22,40 @@
           <strong class="popup_tit">공유하기</strong>
         </div>
         <div class="popup-body" data-lenis-prevent>
+          <!-- 웹접근성) title="새창열기" 추가 -->
           <div class="share-list">
-            <button type="button" class="item">
-              <img src="../asset/images/sub/ico_share_facebook.svg" alt="" />
+            <button
+              type="button"
+              class="item"
+              @click="facebookShare()"
+              title="새창열기">
+              <img src="/asset/images/sub/ico_share_facebook.svg" alt="" />
               <span class="item-txt">페이스북</span>
             </button>
-            <button type="button" class="item">
-              <img src="../asset/images/sub/ico_share_kakao.svg" alt="" />
+            <button
+              type="button"
+              class="item"
+              @click="kakaoShare()"
+              title="새창열기">
+              <img src="/asset/images/sub/ico_share_kakao.svg" alt="" />
               <span class="item-txt">카카오톡</span>
             </button>
-            <button type="button" class="item">
-              <img src="../asset/images/sub/ico_share_url.svg" alt="" />
+            <button type="button" class="item" @click="copyClipboard()">
+              <img src="/asset/images/sub/ico_share_url.svg" alt="" />
               <span class="item-txt">URL 복사</span>
             </button>
           </div>
+          <!-- //웹접근성) title="새창열기" 추가 -->
         </div>
         <div class="popup_footer">
+          <!-- 웹접근성) tabindex="-1"삭제 -->
           <a
             href="javascript:void(0);"
             class="modal_off"
-            tabindex="-1"
             onclick="layerPopupFn.closeFn('layer_popup_share');"
             ><span class="blind">닫기</span></a
           >
+          <!--// 웹접근성) tabindex="-1"삭제 -->
         </div>
       </div>
       <!-- popup_container 영역 종료 -->

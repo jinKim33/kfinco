@@ -595,12 +595,12 @@ function faq() {
         faqBox.classList.remove("active");
         answer.setAttribute("hidden", "");
         answer.style.display = "none";
-        if (blindText) blindText.textContent = "내용 펼치기";
+        // if (blindText) blindText.textContent = "내용 펼치기";
       } else {
         faqBox.classList.add("active");
         answer.removeAttribute("hidden");
         answer.style.display = "block";
-        if (blindText) blindText.textContent = "내용 접기";
+        // if (blindText) blindText.textContent = "내용 접기";
       }
 
       if (window.lenis) lenis.resize();
@@ -914,6 +914,7 @@ function subVisual() {
 /* dev) 25-12-19  수정  */
 function initTopButton() {
   const topBtn = document.querySelector(".btn-top");
+  const skipNav = document.querySelector(".skip a");
   if (!topBtn || !lenis) return;
 
   lenis.on("scroll", (e) => {
@@ -925,6 +926,7 @@ function initTopButton() {
   topBtn.addEventListener("click", (e) => {
     e.preventDefault();
     lenis.scrollTo(0);
+    skipNav.focus();
   });
 }
 
