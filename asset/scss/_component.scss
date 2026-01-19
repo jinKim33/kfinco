@@ -132,7 +132,7 @@ component
       background: url(../images/common/ico_home_16.svg) no-repeat center / cover;
     }
     .link-bread {
-      display: block;
+      display: inline-block;
       width: inherit;
       height: inherit;
       color: #666;
@@ -1307,6 +1307,7 @@ component
       }
       a {
         text-decoration: underline;
+        &:focus + .tooltip,
         &:hover + .tooltip {
           display: block;
         }

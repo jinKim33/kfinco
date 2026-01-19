@@ -196,53 +196,138 @@ function headerMenu() {
     subMenu.classList.remove("active");
   }
 }
+
+//main-ourservice 웹접근성) 키보드 포커스 수정
 function serviceHover() {
   const services = document.querySelectorAll(".box-service > div");
-  services.forEach((service) => {
-    const parent = service.parentElement;
+  if (!services.length) return;
+  const parent = document.querySelector(".box-service");
+  if (!parent) return;
+  const isTouchDevice = window.matchMedia("(hover: none)").matches;
 
-    parent.addEventListener("mouseleave", () => {
-      if (navigator.maxTouchPoints > 0) return;
-
-      parent.classList.remove("change");
-      services.forEach((s) => {
-        s.classList.remove("active");
+  const activate = (service) => {
+    parent.classList.add("change");
+    services.forEach((s) => {
+      if (s === service) {
+        s.classList.add("active");
         s.classList.remove("inactive-hover");
-      });
+      } else {
+        s.classList.remove("active");
+        s.classList.add("inactive-hover");
+      }
     });
+  };
 
+  const reset = () => {
+    parent.classList.remove("change");
+    services.forEach((s) => {
+      s.classList.remove("active");
+      s.classList.remove("inactive-hover");
+    });
+  };
+
+  // 마우스 아웃
+  parent.addEventListener("mouseleave", () => {
+    if (isTouchDevice) return;
+    reset();
+  });
+
+  // 키보드 포커스 완전 이탈
+  parent.addEventListener("focusout", (e) => {
+    if (isTouchDevice) return;
+    if (parent.contains(e.relatedTarget)) return;
+    reset();
+  });
+
+  services.forEach((service) => {
+    // 마우스 hover
     service.addEventListener("mouseenter", () => {
-      if (navigator.maxTouchPoints > 0) return;
-
-      parent.classList.add("change");
-      services.forEach((s) => {
-        if (s === service) {
-          s.classList.add("active");
-          s.classList.remove("inactive-hover");
-        } else {
-          s.classList.remove("active");
-          s.classList.add("inactive-hover");
-        }
-      });
+      if (isTouchDevice) return;
+      activate(service);
     });
 
-    //pc 외
-    service.addEventListener("click", () => {
-      if (navigator.maxTouchPoints < 1) return;
+    // 키보드 focus
+    service.addEventListener("focusin", () => {
+      if (isTouchDevice) return;
+      activate(service);
+    });
 
-      parent.classList.add("change");
-      services.forEach((s) => {
-        if (s === service) {
-          s.classList.add("active");
-          s.classList.remove("inactive-hover");
-        } else {
-          s.classList.remove("active");
-          s.classList.add("inactive-hover");
-        }
-      });
+    // 터치
+    service.addEventListener("click", () => {
+      if (!isTouchDevice) return;
+      activate(service);
     });
   });
 }
+
+// function serviceHover() {
+//   const services = document.querySelectorAll(".box-service > div");
+//   services.forEach((service) => {
+//     const parent = service.parentElement;
+//     parent.addEventListener("mouseleave", () => {
+//       if (navigator.maxTouchPoints > 0) return;
+
+//       parent.classList.remove("change");
+//       services.forEach((s) => {
+//         s.classList.remove("active");
+//         s.classList.remove("inactive-hover");
+//       });
+//     });
+//     parent.addEventListener("focus", () => {
+//       if (navigator.maxTouchPoints > 0) return;
+
+//       parent.classList.remove("change");
+//       services.forEach((s) => {
+//         s.classList.remove("active");
+//         s.classList.remove("inactive-hover");
+//       });
+//     });
+
+//     service.addEventListener("mouseenter", () => {
+//       if (navigator.maxTouchPoints > 0) return;
+
+//       parent.classList.add("change");
+//       services.forEach((s) => {
+//         if (s === service) {
+//           s.classList.add("active");
+//           s.classList.remove("inactive-hover");
+//         } else {
+//           s.classList.remove("active");
+//           s.classList.add("inactive-hover");
+//         }
+//       });
+//     });
+//     service.addEventListener("focusin", () => {
+//       if (navigator.maxTouchPoints > 0) return;
+
+//       parent.classList.add("change");
+//       services.forEach((s) => {
+//         if (s === service) {
+//           s.classList.add("active");
+//           s.classList.remove("inactive-hover");
+//         } else {
+//           s.classList.remove("active");
+//           s.classList.add("inactive-hover");
+//         }
+//       });
+//     });
+//     //pc 외
+//     service.addEventListener("click", () => {
+//       if (navigator.maxTouchPoints < 1) return;
+
+//       parent.classList.add("change");
+//       services.forEach((s) => {
+//         if (s === service) {
+//           s.classList.add("active");
+//           s.classList.remove("inactive-hover");
+//         } else {
+//           s.classList.remove("active");
+//           s.classList.add("inactive-hover");
+//         }
+//       });
+//     });
+//   });
+// }
 
 /*popup*/
 document.querySelectorAll(".btn_move").forEach(function (btn) {
@@ -821,6 +906,18 @@ const defaultSwiper = function () {
           },
         });
       }, 200);
+    });
+
+    //슬라이드 1개 일경우 화살표버튼 숨기기
+    const slideCount = el.querySelectorAll(".item-ceo-act").length;
+    const controlBox = el.querySelector(".control-box");
+    if (slideCount <= 3) {
+      controlBox.style.display = "none";
+    }
+
+    //슬라이드 aria-label
+    el.querySelectorAll(".item-ceo-act").forEach((el, i) => {
+      el.setAttribute("aria-label", i + 1 + "번째 슬라이드");
     });
   });
 };

@@ -615,8 +615,8 @@
       justify-content: center;
       .swiper-pagination-bullet {
         opacity: 1;
-        width: 0.6rem;
-        height: 0.6rem;
+        width: 1.7rem;
+        height: 1.7rem;
         margin: 0 0.6rem;
         background-color: rgba($color: $black, $alpha: 0.4);
       }
@@ -639,13 +639,16 @@
     .link-detail {
       min-height: inherit;
       display: block;
-      &:focus-visible,
-      &:focus {
-        .thumb-img {
-          border: 3px solid #005fcc;
-          outline-offset: 2px;
-        }
+      &:focus-visible {
+        border: 3px solid #005fcc;
       }
+      // &:focus-visible,
+      // &:focus {
+      //   .thumb-img {
+      //     border: 3px solid #005fcc;
+      //     outline-offset: 2px;
+      //   }
+      // }
     }
 
     .wrap-info-txt {
