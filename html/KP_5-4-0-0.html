@@ -762,7 +762,7 @@
               <fieldset>
                 <legend class="blind">질문검색</legend>
                 <div class="finco-input-box">
-                  <label for="search-input" class="blind">검색어 입력</label>
+                  <label for="search-input" class="blind">검색하기</label>
                   <input
                     id="search-input"
                     type="text"
@@ -784,7 +784,7 @@
             </div>
             <div class="tab-wrap mt80">
               <div class="tabs tab-round" id="">
-                <button
+                <div
                   id="tab1"
                   aria-controls="tab_1"
                   aria-selected="true"
@@ -793,8 +793,8 @@
                   :class="{active : qnaGubun == ''}"
                   @click="categoryClick('')">
                   전체
-                </button>
-                <button
+                </div>
+                <div
                   id="tab2"
                   aria-controls="tab_2"
                   aria-selected="false"
@@ -803,8 +803,8 @@
                   :class="{active : qnaGubun == 1}"
                   @click="categoryClick('1')">
                   가입/출자
-                </button>
-                <button
+                </div>
+                <div
                   id="tab3"
                   aria-controls="tab_3"
                   aria-selected="false"
@@ -813,8 +813,8 @@
                   :class="{active : qnaGubun == 2}"
                   @click="categoryClick('2')">
                   약정
-                </button>
-                <button
+                </div>
+                <div
                   id="tab4"
                   aria-controls="tab_4"
                   aria-selected="false"
@@ -823,8 +823,8 @@
                   :class="{active : qnaGubun == 3}"
                   @click="categoryClick('3')">
                   보증
-                </button>
-                <button
+                </div>
+                <div
                   id="tab5"
                   aria-controls="tab_5"
                   aria-selected="false"
@@ -833,8 +833,8 @@
                   :class="{active : qnaGubun == 10}"
                   @click="categoryClick('10')">
                   건설기계
-                </button>
-                <button
+                </div>
+                <div
                   id="tab6"
                   aria-controls="tab_6"
                   aria-selected="false"
@@ -843,8 +843,8 @@
                   :class="{active : qnaGubun == 4}"
                   @click="categoryClick('4')">
                   융자
-                </button>
-                <button
+                </div>
+                <div
                   id="tab7"
                   aria-controls="tab_7"
                   aria-selected="false"
@@ -853,8 +853,8 @@
                   :class="{active : qnaGubun == 5}"
                   @click="categoryClick('5')">
                   신용평가
-                </button>
-                <button
+                </div>
+                <div
                   id="tab8"
                   aria-controls="tab_8"
                   aria-selected="false"
@@ -863,8 +863,8 @@
                   :class="{active : qnaGubun == 7}"
                   @click="categoryClick('7')">
                   공제
-                </button>
-                <button
+                </div>
+                <div
                   id="tab9"
                   aria-controls="tab_9"
                   aria-selected="false"
@@ -873,8 +873,8 @@
                   :class="{active : qnaGubun == 8}"
                   @click="categoryClick('8')">
                   보상
-                </button>
-                <button
+                </div>
+                <div
                   id="tab10"
                   aria-controls="tab_10"
                   aria-selected="false"
@@ -883,8 +883,8 @@
                   :class="{active : qnaGubun == 9}"
                   @click="categoryClick('9')">
                   전산(모바일앱)
-                </button>
-                <button
+                </div>
+                <div
                   id="tab11"
                   aria-controls="tab_11"
                   aria-selected="false"
@@ -893,71 +893,141 @@
                   :class="{active : qnaGubun == 11}"
                   @click="categoryClick('11')">
                   기타
-                </button>
+                </div>
               </div>
 
               <div
                 id="tab_1"
                 role="tabpanel"
                 aria-labelledby="tab1"
+                hidden="false"
                 class="tab-content active">
-                <div class="faq_area">
-                  <div class="faq_box active">
+                <div class="faq_area" v-if="paging.totalCount > 0">
+                  <div class="faq_box" v-for="item in faqList">
+                    <!-- 웹접근성) aria-labelledby 연결 -->
                     <div class="question alink">
-                      <button class="more_view" aria-expanded="true">
-                        <i class="ico-que" aria-label="질문"></i
-                        ><span class="label">약정</span
-                        ><span class="question_txt">약정 관련 안내</span>
+                      <i class="ico-que" aria-label="질문"></i
+                      ><span class="label"
+                        >{{getCategoryName(item.qnaGubun)}}</span
+                      >
+                      <span class="question_txt" id="question1"
+                        >{{item.qnaTitle}}</span
+                      >
+                      <button class="more_view" aria-labelledby="question1">
+                        더보기
                       </button>
                     </div>
-                    <div class="answer" style="display: block">
+                    <!-- //웹접근성) aria-labelledby 연결 -->
+                    <div class="answer" style="">
                       <div class="answer-box">
                         <span class="ico-answer" aria-label="답변"></span>
-                        <div class="answer-txt">
-                          <ol class="list-num03">
-                            <li>
-                              약정 시 필요 서류: 조합 홈페이지 &gt; 사업 &gt;
-                              가입 및 출자 &gt; 5. 약정 및 업무거래에서 확인
-                              부탁드립니다.
-                            </li>
-                            <li>
-                              갱신: 약정기간은 3년입니다. 다만, 추가출자나
-                              신용등급 변화 등 필요에 따라 기간 내에도
-                              갱신해야하는 경우가 발생할 수 있습니다.
-                            </li>
-                            <li>
-                              대표자 방문 여부: 2016년 민법 개정에 따라
-                              '입보면제 약정 조합원(보증한도 10억원 이내 사용
-                              등)', '제3자연대보증인 없이 약정하는 개인사업자
-                              조합원'을 제외하고는 대표자의 지점 방문이
-                              필요합니다. 자세한 사항은 소속지점으로 문의
-                              부탁드립니다.
-                            </li>
-                          </ol>
-                        </div>
+                        <div class="answer-txt" v-html="item.qnaRe"></div>
                       </div>
-                      <!--v-if-->
+                      <div
+                        class="attach"
+                        v-if="item.faqAttachModelList && item.faqAttachModelList.length > 0">
+                        <ul>
+                          <li v-for="attach in item.faqAttachModelList">
+                            <span class="txt">
+                              <i class="attach-icon">
+                                <img
+                                  src="/asset/images/common/ico_file.svg"
+                                  alt="첨부파일 아이콘" />
+                              </i>
+                              {{attach.filenameOriginal}}
+                            </span>
+                            <span>
+                              <button
+                                class="btn-line xsmall preview"
+                                v-if="canView(attach.filepath, attach.filenameSave)"
+                                @click="openViewer(attach.filepath, attach.filenameSave)">
+                                미리보기
+                              </button>
+                              <a
+                                :href="'/util/download?filePath=' + attach.filepath + '/' + attach.filenameSave + '&downloadName=' + attach.filenameSave"
+                                class="btn-line xsmall download"
+                                download=""
+                                >다운로드</a
+                              >
+                            </span>
+                          </li>
+                        </ul>
+                      </div>
                     </div>
                   </div>
+
                   <!-- .faq_box 종료 -->
                 </div>
-                <nav class="pagination" aria-label="페이지 네비게이션">
+
+                <nav
+                  class="pagination"
+                  aria-label="페이지 네비게이션"
+                  v-if="paging.totalCount > 0">
                   <ul class="list-pagination">
-                    <li><!--v-if--></li>
-                    <li><!--v-if--></li>
                     <li>
-                      <span
-                        href="/cs/faq/list?page=1&amp;qnaGubun=2&amp;faqSearchKeyword="
+                      <a
+                        :href="getPageUrl(1)"
+                        class="btn-go-first"
+                        aria-label="첫 페이지로 이동"
+                        v-if="paging.curPage != 1"></a>
+                    </li>
+                    <li>
+                      <a
+                        :href="getPageUrl(paging.curPage-1)"
+                        class="btn-prev"
+                        aria-label="이전 페이지"
+                        v-if="paging.curPage != 1"></a>
+                    </li>
+
+                    <li v-for="page in paging.blockList">
+                      <a
+                        :href="getPageUrl(page)"
                         aria-current="page"
-                        class="page active"
-                        aria-label="1페이지"
-                        >1</span
+                        class="page"
+                        :class="{active: page == paging.curPage}"
+                        :aria-label="page + '페이지'"
+                        v-if="page != paging.curPage"
+                        >{{page}}</a
+                      >
+                      <span
+                        :href="getPageUrl(page)"
+                        aria-current="page"
+                        class="page"
+                        :class="{active: page == paging.curPage}"
+                        :aria-label="page + '페이지'"
+                        v-else-if="page == paging.curPage"
+                        >{{page}}</span
                       >
                     </li>
-                    <li><!--v-if--></li>
-                    <li><!--v-if--></li>
+
+                    <li>
+                      <a
+                        :href="getPageUrl(paging.curPage+1)"
+                        class="btn-next"
+                        aria-label="다음 페이지"
+                        v-if="paging.totalPageCount > 0 && paging.curPage != paging.totalPageCount"></a>
+                    </li>
+                    <li>
+                      <a
+                        :href="getPageUrl(paging.totalPageCount)"
+                        class="btn-go-last"
+                        aria-label="마지막 페이지로 이동"
+                        v-if="paging.totalPageCount > 0 && paging.curPage != paging.totalPageCount"></a>
+                    </li>
                   </ul>
                 </nav>
+
+                <div
+                  class="search-result"
+                  v-else-if="paging.totalCount == 0 && prepared == true">
+                  <strong>검색 결과가 없습니다.</strong>
+                  <p class="search-txt">
+                    필요한 정보가 있으시다면
+                    <a href="/cs/gate" class="search-link">상담/문의</a>를
+                    이용해주세요.
+                  </p>
+                </div>
+
                 <!--<div class="box-line">
                             <div class="box-line-img">
                                 <img
@@ -1609,7 +1679,7 @@
               maximumFractionDigits: 0,
             });
           },
-
+          /*웹접근성) 내용접기, 펼치기 수정 */
           faqInit() {
             const questions = document.querySelectorAll(".alink");
 
@@ -1617,13 +1687,16 @@
               question.addEventListener("click", function () {
                 const faqBox = this.closest(".faq_box");
                 const answer = this.nextElementSibling;
+                const moreView = this.querySelector(".more_view");
 
                 if (faqBox.classList.contains("active")) {
                   faqBox.classList.remove("active");
                   answer.style.display = "none";
+                  moreView.textContent = "내용 접기";
                 } else {
                   faqBox.classList.add("active");
                   answer.style.display = "block";
+                  moreView.textContent = "내용 펼치기";
                 }
                 lenis.resize();
               });
@@ -1974,7 +2047,7 @@
     <script>
       var vueData = {
         faqList: [],
-        qnaGubun: "2",
+        qnaGubun: "5",
         faqSearchKeyword: "",
       };
 

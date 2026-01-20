@@ -1154,6 +1154,7 @@ function allMenu() {
     btnMobileMenu.addEventListener("click", () => {
       allMenuWrap.classList.add("active");
       btnMobileMenu.setAttribute("aria-expanded", "true");
+      btnMobileMenu.setAttribute("aria-label", "메뉴 닫기");
       document.body.style.overflow = "hidden";
     });
   }
@@ -1163,6 +1164,8 @@ function allMenu() {
     btnAllMenuClose.addEventListener("click", () => {
       allMenuWrap.classList.remove("active");
       btnMobileMenu.setAttribute("aria-expanded", "false");
+      btnMobileMenu.setAttribute("aria-label", "메뉴 열기");
+
       document.body.style.overflow = "";
     });
   }

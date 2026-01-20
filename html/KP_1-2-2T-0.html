@@ -1,730 +1,16 @@
-<!-- KP_1-2-2T-0.html -->
 <!DOCTYPE html>
 <html lang="ko">
   <head>
-    <title>조합 > 조직소개 > 조직구성도</title>
-
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
       content="kfinco 전문건설공제조합 홈페이지에 오신 것을 환영합니다." />
-
-    <meta property="og:type" content="website" />
-    <!--<meta property="og:title" content="[사이트 주제]" />
-<meta property="og:description" content="[사이트 설명]" />-->
-    <meta property="og:locale" content="ko_KR" />
-
-    <script src="/asset/js/head.js"></script>
-
-    <script src="/asset/js/vue-3.5.24/vue.global.js"></script>
-    <script src="/asset/js/lodash-4.17.21/lodash.min.js"></script>
-    <script src="/asset/js/jquery-3.7.1/jquery.min.js"></script>
-    <script src="/asset/js/moment-2.30.1/moment-with-locales.min.js"></script>
-
-    <style>
-      [v-cloak] {
-        display: none;
-      }
-    </style>
+    <title>조합 > 조직소개 > 조직구성도</title>
+    <script src="../asset/js/head.js"></script>
   </head>
-
-  <body id="wrap">
-    <!--<script src="/asset/js/header.js"></script>-->
-    <header class="header" id="header">
-      <div class="header-wrap">
-        <h1 class="logo">
-          <a href="/" class="link-home">
-            <span class="blind">K-FINCO 전문건설공제조합</span>
-          </a>
-        </h1>
-        <nav class="nav" aria-label="메인 메뉴">
-          <ul class="gnb">
-            <li class="menu">
-              <a href="javascript:void(0);" class="link-menu">조합</a>
-              <ul class="menu-depth2">
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/corp/ceo">CEO</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/corp/introduce">조합소개</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/corp/network/general">조직소개</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/corp/kfinco-way">K-FINCO's Way</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/corp/recruit/info">인재채용</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/corp/directions">오시는길</a>
-                  </strong>
-                </li>
-              </ul>
-            </li>
-            <li class="menu">
-              <a href="javascript:void(0);" class="link-menu">사업</a>
-              <ul class="menu-depth2">
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/service/subscription/subscription"
-                      >가입 및 출자</a
-                    >
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/service/guarantee/info">보증</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/service/loan/info">융자</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/service/insurance/info">공제</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/service/rating/info">신용평가</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/service/rent/lease">임대 및 대관</a>
-                  </strong>
-                  <!--<ul class="sub-menu-list"><li class="sub-menu"><a href="/service/rent/lease">임대</a></li><li class="sub-menu"><a href="/service/rent/rental">대관</a></li></ul>-->
-                </li>
-              </ul>
-            </li>
-            <li class="menu">
-              <a href="javascript:void(0);" class="link-menu">공시</a>
-              <ul class="menu-depth2">
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/disclosure/performance/financial"> 경영실적</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/disclosure/kfinco-rating">신용평가등급</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/disclosure/pr-expenses">기관장 업무추진비</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/disclosure/risk">리스크 관리</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/disclosure/insurance/insurance-business"
-                      >공제(보험)공시</a
-                    >
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/disclosure/fund">자금운용</a>
-                  </strong>
-                </li>
-              </ul>
-            </li>
-            <li class="menu">
-              <a href="javascript:void(0);" class="link-menu">홍보센터</a>
-              <ul class="menu-depth2">
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/pr/notice">공지사항</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/pr/press">보도자료</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/pr/video">홍보영상</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/pr/brochure/ebrochure">E-홍보센터</a>
-                  </strong>
-                </li>
-              </ul>
-            </li>
-            <li class="menu">
-              <a href="javascript:void(0);" class="link-menu">고객지원</a>
-              <ul class="menu-depth2">
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/cs/gate">고객센터</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/cs/faq/list">자주하는 질문</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/cs/pds/forms">통합자료실</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/cs/status">발급사실/진행현황</a>
-                  </strong>
-                </li>
-              </ul>
-            </li>
-          </ul>
-        </nav>
-        <div class="header-tools">
-          <div class="lang-switch-drop-down">
-            <button
-              class="btn-lang"
-              aria-expanded="false"
-              aria-controls="langList">
-              KOR
-            </button>
-            <ul
-              id="langList"
-              role="listbox"
-              class="lang-list"
-              style="display: none">
-              <li role="option" class="lang-item">
-                <a href="/">KOR</a>
-              </li>
-              <li role="option" class="lang-item">
-                <a href="/eng/">ENG</a>
-              </li>
-            </ul>
-          </div>
-          <div class="search-wrap">
-            <div class="btn-area">
-              <button
-                aria-label="검색"
-                aria-expanded="false"
-                aria-controls="site-search-area"
-                class="btn-search-toggle"></button>
-            </div>
-            <form class="search-form" @submit.prevent.stop>
-              <div id="site-search-area" class="input-area">
-                <label for="site-search" class="blind">사이트 검색</label>
-                <input type="hidden" />
-                <!-- 숨겨진 입력 필드 추가 / input이 하나밖에 없어 엔터시 submit이 발동하는것을 차단 -->
-                <input
-                  type="search"
-                  id="site-search"
-                  class="finco-input-text"
-                  placeholder="검색어 입력"
-                  v-model="searchKeyword"
-                  @keyup.enter="searchForHeader" />
-                <button
-                  type="button"
-                  aria-label="검색 실행"
-                  class="btn-search"
-                  @click="searchForHeader"></button>
-              </div>
-            </form>
-          </div>
-          <button
-            class="btn-mobile-menu"
-            aria-label="메뉴 열기"
-            aria-expanded="false"></button>
-        </div>
-      </div>
-    </header>
-    <div class="all-menu-wrap" data-lenis-prevent>
-      <div class="all-menu-dim"></div>
-      <div class="all-menu-container">
-        <div class="header-wrap">
-          <h1 class="logo">
-            <a href="/" class="link-home" aria-label="홈"></a>
-          </h1>
-          <div class="header-tools">
-            <div class="lang-switch-drop-down">
-              <button
-                class="btn-lang"
-                aria-expanded="false"
-                aria-controls="langList">
-                KOR
-              </button>
-              <ul id="langList" role="listbox" class="lang-list">
-                <li role="option" class="lang-item">
-                  <a href="/">KOR</a>
-                </li>
-                <li role="option" class="lang-item">
-                  <a href="/eng/">ENG</a>
-                </li>
-              </ul>
-            </div>
-
-            <button
-              class="btn-mobile-menu"
-              aria-label="메뉴 열기"
-              aria-expanded="false"></button>
-          </div>
-        </div>
-        <nav class="nav" aria-label="전체 메뉴">
-          <ul class="all-menu">
-            <li class="menu">
-              <h2 class="depth1-tit">조합</h2>
-              <ul class="all-menu-depth2" aria-hidden="true">
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/corp/ceo">CEO</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/corp/introduce">조합소개</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/corp/network/general">조직소개</a>
-                  </strong>
-                  <ul class="sub-menu-list">
-                    <li class="sub-menu">
-                      <a href="/corp/network/general">일반현황</a>
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/corp/network/organization">조직구성도</a>
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/corp/kfinco-way">K-FINCO's Way</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/corp/recruit/info">인재채용</a>
-                  </strong>
-                  <ul class="sub-menu-list">
-                    <li class="sub-menu">
-                      <a href="/corp/recruit/info">인재상</a>
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/corp/recruit/faq">채용FAQ</a>
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/corp/recruit/list">채용공고</a>
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/corp/directions">오시는길</a>
-                  </strong>
-                </li>
-              </ul>
-            </li>
-            <li class="menu">
-              <h2 class="depth1-tit">사업</h2>
-              <ul class="all-menu-depth2" aria-hidden="true">
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/service/subscription/subscription"
-                      >가입 및 출자</a
-                    >
-                  </strong>
-                  <ul class="sub-menu-list">
-                    <li class="sub-menu">
-                      <a href="/service/subscription/subscription"
-                        >가입 및 출자</a
-                      >
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/service/subscription/cert">자본금 확인서</a>
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/service/guarantee/info">보증</a>
-                  </strong>
-                  <ul class="sub-menu-list">
-                    <li class="sub-menu">
-                      <a href="/service/guarantee/info">보증소개</a>
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/service/guarantee/list">보증상품</a>
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/service/guarantee/requisition">보증금 청구</a>
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/service/loan/info">융자</a>
-                  </strong>
-                  <ul class="sub-menu-list">
-                    <li class="sub-menu">
-                      <a href="/service/loan/info">융자소개</a>
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/service/loan/list">융자상품</a>
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/service/insurance/info">공제</a>
-                  </strong>
-                  <ul class="sub-menu-list">
-                    <li class="sub-menu">
-                      <a href="/service/insurance/info">공제소개</a>
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/service/insurance/list">공제상품</a>
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/service/insurance/compensation">공제보상</a>
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/service/rating/info">신용평가</a>
-                  </strong>
-                  <ul class="sub-menu-list">
-                    <li class="sub-menu">
-                      <a href="/service/rating/info">신용평가 개요</a>
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/service/rating/system">신용평가 체계</a>
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/service/rent/lease">임대 및 대관</a>
-                  </strong>
-                  <ul class="sub-menu-list">
-                    <li class="sub-menu">
-                      <a href="/service/rent/lease">임대</a>
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/service/rent/rental">대관</a>
-                    </li>
-                  </ul>
-                </li>
-              </ul>
-            </li>
-            <li class="menu">
-              <h2 class="depth1-tit">공시</h2>
-              <ul class="all-menu-depth2" aria-hidden="true">
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/disclosure/performance/financial">경영실적</a>
-                  </strong>
-                  <ul class="sub-menu-list">
-                    <li class="sub-menu">
-                      <a href="/disclosure/performance/financial">결산현황</a>
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/disclosure/performance/business"
-                        >사업현황 및 실적</a
-                      >
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/disclosure/kfinco-rating">신용평가등급</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/disclosure/pr-expenses">기관장 업무추진비</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/disclosure/risk">리스크 관리</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/disclosure/insurance/insurance-business"
-                      >공제(보험)공시</a
-                    >
-                  </strong>
-                  <ul class="sub-menu-list">
-                    <li class="sub-menu">
-                      <a href="/disclosure/insurance/insurance-business"
-                        >공제경영공시</a
-                      >
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/disclosure/insurance/insurance-product"
-                        >공제상품공시</a
-                      >
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/disclosure/fund">자금운용</a>
-                  </strong>
-                </li>
-              </ul>
-            </li>
-            <li class="menu">
-              <h2 class="depth1-tit">홍보센터</h2>
-              <ul class="all-menu-depth2" aria-hidden="true">
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/pr/notice">공지사항</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/pr/press">보도자료</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/pr/video">홍보영상</a>
-                  </strong>
-                </li>
-                <li>
-                  <strong class="sub-menu-title">
-                    <a href="/pr/brochure/ebrochure">E-홍보센터</a>
-                  </strong>
-                  <ul class="sub-menu-list">
-                    <li class="sub-menu">
-                      <a href="/pr/brochure/ebrochure">E-홍보자료</a>
-                    </li>
-                    <li class="sub-menu">
-                      <a href="/pr/brochure/econ">ECON+매거진</a>
-                    </li>
-                  </ul>
-                </li>
-              </ul>
-            </li>
-            <li class="menu">
-              <h2 class="depth1-tit">고객지원</h2>
-              <div class="menu-flex">
-                <ul class="all-menu-depth2" aria-hidden="true">
-                  <li>
-                    <strong class="sub-menu-title">
-                      <a href="/cs/gate">고객센터</a>
-                    </strong>
-                    <ul class="sub-menu-list">
-                      <li class="sub-menu">
-                        <a href="/cs/qna/info">민원업무상담</a>
-                      </li>
-                      <li class="sub-menu">
-                        <a href="/cs/law-center/info">법률상담센터</a>
-                      </li>
-                      <li class="sub-menu">
-                        <a href="/cs/clean/info">클린센터</a>
-                      </li>
-                      <li class="sub-menu">
-                        <a href="/cs/safety/info">안전신문고</a>
-                      </li>
-                      <li class="sub-menu">
-                        <a href="/cs/qna/list" v-if="kfincoAuthType"
-                          >문의/처리결과 확인</a
-                        >
-                        <a
-                          href="/cs/gate#target-section"
-                          onclick="closeAllMenu()"
-                          v-else
-                          >문의/처리결과 확인</a
-                        >
-                      </li>
-                    </ul>
-                  </li>
-                  <li>
-                    <strong class="sub-menu-title">
-                      <a href="/cs/faq/list">자주하는 질문</a>
-                    </strong>
-                  </li>
-                  <li>
-                    <strong class="sub-menu-title">
-                      <a href="/cs/pds/forms">통합자료실</a>
-                    </strong>
-                    <ul class="sub-menu-list">
-                      <li class="sub-menu">
-                        <a href="/cs/pds/forms">서식</a>
-                      </li>
-                      <li class="sub-menu">
-                        <a href="/cs/pds/terms-guarantee">약관</a>
-                      </li>
-                      <li class="sub-menu">
-                        <a href="/cs/pds/business-guide">업무안내자료</a>
-                      </li>
-                      <li class="sub-menu">
-                        <a href="/cs/pds/etc/list">기타자료</a>
-                      </li>
-                    </ul>
-                  </li>
-                </ul>
-                <ul class="all-menu-depth2" aria-hidden="true">
-                  <li>
-                    <strong class="sub-menu-title">
-                      <a href="/cs/status">발급사실/진행현황</a>
-                    </strong>
-                    <ul class="sub-menu-list">
-                      <li class="sub-menu">
-                        <span>보증서발급사실</span>
-                      </li>
-                      <li class="sub-menu">
-                        <span>기계보증 발급현황</span>
-                      </li>
-                      <li class="sub-menu">
-                        <span>현장별 하도급대금지급보증 현장조회</span>
-                      </li>
-                      <li class="sub-menu">
-                        <span>공제증권 발급사실</span>
-                      </li>
-                      <li class="sub-menu">
-                        <span>제증명 발급사실</span>
-                      </li>
-                      <li class="sub-menu">
-                        <span>보증가능금액확인서 발급사실</span>
-                      </li>
-                      <li class="sub-menu">
-                        <span>보증금청구 진행상황</span>
-                      </li>
-                      <li class="sub-menu">
-                        <span>365 보증서 출력센터</span>
-                      </li>
-                      <li class="sub-menu">
-                        <span>조합원 검색</span>
-                      </li>
-                      <li class="sub-menu">
-                        <span>현장별 기계보증(미확정 채권자)</span>
-                      </li>
-                      <li class="sub-menu">
-                        <span>현장별 기계보증(계약등록 제한)</span>
-                      </li>
-                      <li class="sub-menu">
-                        <span>공제보상 진행현황 조회</span>
-                      </li>
-                    </ul>
-                  </li>
-                </ul>
-              </div>
-            </li>
-          </ul>
-          <div class="btns">
-            <ul>
-              <li>
-                <a
-                  href="https://ebiz.kfinco.co.kr"
-                  class="btn btn-line gray small"
-                  role="button"
-                  >조합원용 인터넷창구</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://mch.kfinco.co.kr/"
-                  class="btn btn-line gray small"
-                  role="button"
-                  >기계업자용 인터넷창구</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://www3.startsupport.com/kfinco"
-                  target="_blank"
-                  class="btn btn-line gray small"
-                  role="button"
-                  >원격지원</a
-                >
-              </li>
-              <li>
-                <a
-                  href="javascript:layerPopupFn.openFn('layer_popup_app_download');"
-                  class="btn btn-line gray small"
-                  role="button"
-                  >K-FINCO 앱 다운로드</a
-                >
-              </li>
-            </ul>
-          </div>
-        </nav>
-      </div>
-      <div class="btn-allmenu-close-wrapper">
-        <button type="button" class="btn-allmenu-close">
-          <span class="blind">전체메뉴 닫기</span>
-        </button>
-      </div>
-    </div>
-
-    <div
-      id="layer_popup_app_download"
-      class="popup-box dimmed"
-      tabindex="0"
-      style="display: none">
-      <div class="popup-container small space-zero">
-        <div class="popup-header">
-          <strong class="popup_tit">K-FINCO APP 다운로드</strong>
-        </div>
-        <div class="popup-body" data-lenis-prevent>
-          <div class="pop-txt-info text-left">
-            휴대폰 카메라 모드에서 QR을 찍으시면<br />
-            다운 받으실 수 있습니다.
-          </div>
-
-          <div class="qr-area">
-            <div class="qr-code">
-              <img
-                src="/asset/images/sub/qr_code.svg"
-                alt="K-FINCO 안드로이드 앱 다운 QR코드" />
-            </div>
-
-            <div class="qr-code">
-              <img
-                src="/asset/images/sub/qr_code_ios.svg"
-                alt="K-FINCO iOS 앱 다운 QR코드" />
-            </div>
-          </div>
-        </div>
-        <div class="popup_footer">
-          <a
-            href="javascript:void(0);"
-            class="modal_off"
-            tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_app_download');"
-            ><span class="blind">닫기</span></a
-          >
-        </div>
-      </div>
-      <!-- popup_container 영역 종료 -->
-    </div>
-
+  <body>
+    <script src="../asset/js/header.js"></script>
     <main class="container">
       <div class="section-wrap">
         <div class="section-title">
@@ -737,12 +23,12 @@
               <nav aria-label="breadcrumb">
                 <ol class="breadcrumb">
                   <li class="breadcrumb-item depth-1 home">
-                    <a href="javascript:void(0);" class="link-bread">
+                    <div class="link-bread">
                       <span class="blind">홈</span>
-                    </a>
+                    </div>
                   </li>
                   <li class="breadcrumb-item depth-2">
-                    <a href="javascript:void(0);" class="link-bread">조합</a>
+                    <div class="link-bread">조합</div>
                   </li>
                   <li
                     class="breadcrumb-item depth-3 active"
@@ -769,7 +55,9 @@
                   role="tab"
                   aria-selected="false"
                   aria-controls="tab01"
-                  onclick="location.href='/corp/network/general'">
+                  data-tab="tab1"
+                  data-tabnumb="tab01"
+                  data-url="KP_1-2-1T-0.html">
                   일반현황
                 </button>
                 <button
@@ -779,8 +67,9 @@
                   aria-selected="true"
                   aria-controls="tab02"
                   data-tab="tab2"
-                  data-tabnumb="tab02">
-                  조직구성도
+                  data-tabnumb="tab02"
+                  data-url="KP_1-2-2T-0.html">
+                  조직 구성도
                 </button>
               </div>
             </div>
@@ -790,7 +79,6 @@
               aria-labelledby="tab1"
               hidden="true"
               class="tab-content"></div>
-
             <div
               id="tab02"
               role="tabpanel"
@@ -802,7 +90,7 @@
                   <div class="visual-sub-bg">
                     <div class="overlay"></div>
                     <img
-                      src="/asset/images/sub/@img_sub_visual_group.jpg"
+                      src="../asset/images/sub/@img_sub_visual_group.jpg"
                       alt=""
                       class="img-bg" />
                     <div class="visual-sub-txt">
@@ -810,9 +98,7 @@
                         >본부와 전국 지점이 긴밀히 협력하여, <br />전국 어디서나
                         신뢰할 수 있는 금융서비스를 제공합니다.</strong
                       >
-                      <!-- 웹접근성) 빈 버튼 삭제 -->
-                      <!-- <button class="btn-file-download"></button> -->
-                      <!-- //웹접근성) 빈 버튼 삭제 -->
+                      <button class="btn-file-download"></button>
                     </div>
                   </div>
                 </div>
@@ -821,7 +107,7 @@
               <div class="wrap-visual-mo">
                 <figure class="img-visual">
                   <img
-                    src="/asset/images/sub/@img_sub_visual_group.jpg"
+                    src="../asset/images/sub/@img_sub_visual_group.jpg"
                     alt="" />
                 </figure>
               </div>
@@ -834,54 +120,247 @@
                     있습니다.
                   </p>
                   <!-- //dev) 25-10-29 글자추가 28지점 -->
+
+                  <!-- 웹접근성) 마크업 구조 변경 -->
                   <div class="org-chart">
                     <ul class="level1">
                       <li class="item-level1">
-                        <div class="node highest">총회</div>
+                        <strong class="node highest">총회</strong>
                       </li>
                       <li class="item-level1">
                         <ul class="level2">
                           <li class="item-level2">
-                            <div class="node mo-w50p">운영위원회</div>
-                            <div class="node mo-48">이사회</div>
-                          </li>
-
-                          <li class="item-level2 center">
-                            <div
-                              class="node highlight"
-                              style="cursor: pointer"
-                              onclick="layerPopupFn.openFn('layer_popup_executive');">
-                              이사장
-                            </div>
-                            <div class="node highlight">전무이사</div>
-                            <ul class="level3">
-                              <li
-                                class="item-level3"
-                                v-for="division in divisionList">
-                                <button
-                                  class="node"
-                                  @click="loadDivision(division, null)">
-                                  {{division.name}}
-                                </button>
-                                <button
-                                  class="item-level4 node"
-                                  v-for="dept in division.deptList"
-                                  @click="loadDivision(division, dept)">
-                                  {{dept.name}}
-                                </button>
+                            <ul>
+                              <li>
+                                <strong class="node mo-w50p">운영위원회</strong>
+                              </li>
+                              <li>
+                                <div class="node mo-48">이사회</div>
                               </li>
                             </ul>
                           </li>
+                          <li class="item-level2 center">
+                            <ul>
+                              <li>
+                                <button
+                                  class="node highlight"
+                                  onclick="layerPopupFn.openFn('layer_popup_01')">
+                                  이사장
+                                </button>
+                                <button
+                                  class="node highlight"
+                                  onclick="layerPopupFn.openFn('layer_popup_01')">
+                                  전무이사
+                                </button>
+                                <ul class="level3">
+                                  <li class="item-level3">
+                                    <button class="node">경영기획본부</button>
+                                    <ul>
+                                      <li>
+                                        <button
+                                          class="item-level4 node"
+                                          onclick="layerPopupFn.openFn('layer_popup_02')">
+                                          기획조정팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="item-level4 node">
+                                          인재개발팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="item-level4 node">
+                                          경영지원팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="item-level4 node">
+                                          회계팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="item-level4 node">
+                                          대외홍보팀
+                                        </button>
+                                      </li>
+                                    </ul>
+                                  </li>
+                                  <li class="item-level3">
+                                    <button class="node">미래혁신본부</button>
+                                    <ul>
+                                      <li>
+                                        <button class="item-level4 node">
+                                          미래기획팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="item-level4 node">
+                                          리스크관리팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="item-level4 node">
+                                          디지털혁신팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="item-level4 node">
+                                          IT개발팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="item-level4 node">
+                                          IT운영팀
+                                        </button>
+                                      </li>
+                                    </ul>
+                                  </li>
+                                  <li class="item-level3">
+                                    <button class="node">영업지원본부</button>
+                                    <ul>
+                                      <li>
+                                        <button class="node item-level4">
+                                          영업기획팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="node item-level4">
+                                          영업홍보팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="node item-level4">
+                                          신용심사팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="node item-level4">
+                                          공제기획팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="node item-level4">
+                                          공제보상팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="node item-level4">
+                                          영업기획팀
+                                        </button>
+                                      </li>
+                                    </ul>
+                                  </li>
+                                  <li class="item-level3">
+                                    <button class="node">채권관리본부</button>
+                                    <ul>
+                                      <li>
+                                        <button class="node item-level4">
+                                          채권기획팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="node item-level4">
+                                          법무지원팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="node item-level4">
+                                          보상심사팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="node item-level4">
+                                          하자보상팀
+                                        </button>
+                                      </li>
+                                    </ul>
+                                  </li>
+                                  <li class="item-level3">
+                                    <button class="node">자산운용본부</button>
 
+                                    <ul>
+                                      <li>
+                                        <button class="node item-level4">
+                                          투자기획팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="node item-level4">
+                                          자금운용팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="node item-level4">
+                                          대체투자팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="node item-level4">
+                                          부동산관리팀
+                                        </button>
+                                      </li>
+                                    </ul>
+                                  </li>
+                                  <li class="item-level3">
+                                    <button class="node">기술교육원</button>
+                                    <ul>
+                                      <li>
+                                        <button class="node item-level4">
+                                          교학팀
+                                        </button>
+                                      </li>
+                                      <li>
+                                        <button class="node item-level4">
+                                          교육지원팀
+                                        </button>
+                                      </li>
+                                    </ul>
+                                  </li>
+                                  <li class="item-level3">
+                                    <button class="node">감사실</button>
+                                    <ul>
+                                      <li>
+                                        <button class="item-level4 node">
+                                          감사실
+                                        </button>
+                                      </li>
+                                    </ul>
+                                  </li>
+                                  <li class="item-level3">
+                                    <button class="node">정보보호실</button>
+                                    <ul>
+                                      <li>
+                                        <button class="node item-level4">
+                                          정보보호실
+                                        </button>
+                                      </li>
+                                    </ul>
+                                  </li>
+                                </ul>
+                              </li>
+                            </ul>
+                          </li>
                           <li class="item-level2">
-                            <span class="node mo-w50p"> 리스크관리위원회 </span>
-                            <span class="node mo-48">감사</span>
-                            <!--<span class="node square-high">감사실</span>-->
+                            <ul>
+                              <li>
+                                <span class="node mo-w50p">
+                                  리스크관리위원회
+                                </span>
+                              </li>
+
+                              <li>
+                                <span class="node mo-48"> 감사 </span>
+                              </li>
+                              <!-- <li>
+                                <span class="node square-high">감사실</span>
+                              </li> -->
+                            </ul>
                           </li>
                         </ul>
                       </li>
                     </ul>
                   </div>
+                  <!-- //웹접근성) 마크업 구조 변경 -->
                 </div>
               </div>
               <div class="section-sub">
@@ -895,180 +374,72 @@
                       <div class="group-flex">
                         <button
                           class="btn-alink"
-                          @click="loadBranch('중앙지점', 2)">
+                          onclick="layerPopupFn.openFn('layer_popup_03')">
                           중앙지점
                         </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('영등포지점', 3)">
-                          영등포지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('사당지점', 4)">
-                          사당지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('잠실지점', 5)">
-                          잠실지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('양재지점', 6)">
-                          양재지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('강남지점', 7)">
-                          강남지점
-                        </button>
+                        <button class="btn-alink">영등포지점</button>
+                        <button class="btn-alink">사당지점</button>
+                        <button class="btn-alink">잠실지점</button>
+                        <button class="btn-alink">양재지점</button>
+                        <button class="btn-alink">강남지점</button>
                       </div>
                     </li>
 
                     <li class="branch-row">
                       <strong class="region">경기, 인천</strong>
                       <div class="group-flex">
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('인천지점', 8)">
-                          인천지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('수원지점', 9)">
-                          수원지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('성남지점', 11)">
-                          성남지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('의정부지점', 10)">
-                          의정부지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('일산지점', 12)">
-                          일산지점
-                        </button>
+                        <button class="btn-alink">인천지점</button>
+                        <button class="btn-alink">수원지점</button>
+                        <button class="btn-alink">성남지점</button>
+                        <button class="btn-alink">의정부지점</button>
+                        <button class="btn-alink">일산지점</button>
                       </div>
                     </li>
 
                     <li class="branch-row">
                       <strong class="region">대전, 충청</strong>
                       <div class="group-flex">
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('대전지점', 13)">
-                          대전지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('청주지점', 15)">
-                          청주지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('예산지점', 14)">
-                          예산지점
-                        </button>
+                        <button class="btn-alink">대전지점</button>
+                        <button class="btn-alink">청주지점</button>
+                        <button class="btn-alink">예산지점</button>
                       </div>
                     </li>
 
                     <li class="branch-row">
                       <strong class="region">부산, 울산, 경남</strong>
                       <div class="group-flex">
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('부산지점', 23)">
-                          부산지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('울산지점', 24)">
-                          울산지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('창원지점', 25)">
-                          창원지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('진주지점', 26)">
-                          진주지점
-                        </button>
+                        <button class="btn-alink">부산지점</button>
+                        <button class="btn-alink">울산지점</button>
+                        <button class="btn-alink">창원지점</button>
+                        <button class="btn-alink">진주지점</button>
                       </div>
                     </li>
 
                     <li class="branch-row">
                       <strong class="region">대구, 경북</strong>
                       <div class="group-flex">
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('대구지점', 16)">
-                          대구지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('포항지점', 17)">
-                          포항지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('안동지점', 18)">
-                          안동지점
-                        </button>
+                        <button class="btn-alink">대구지점</button>
+                        <button class="btn-alink">포항지점</button>
+                        <button class="btn-alink">안동지점</button>
                       </div>
                     </li>
 
                     <li class="branch-row">
                       <strong class="region">광주, 전라</strong>
                       <div class="group-flex">
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('광주지점', 19)">
-                          광주지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('전주지점', 20)">
-                          전주지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('순천지점', 21)">
-                          순천지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('목포지점', 22)">
-                          목포지점
-                        </button>
+                        <button class="btn-alink">광주지점</button>
+                        <button class="btn-alink">전주지점</button>
+                        <button class="btn-alink">순천지점</button>
+                        <button class="btn-alink">목포지점</button>
                       </div>
                     </li>
 
                     <li class="branch-row">
                       <strong class="region">강원, 제주</strong>
                       <div class="group-flex">
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('춘천지점', 27)">
-                          춘천지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('강릉지점', 28)">
-                          강릉지점
-                        </button>
-                        <button
-                          class="btn-alink"
-                          @click="loadBranch('제주지점', 29)">
-                          제주지점
-                        </button>
+                        <button class="btn-alink">춘천지점</button>
+                        <button class="btn-alink">강릉지점</button>
+                        <button class="btn-alink">제주지점</button>
                       </div>
                     </li>
                   </ul>
@@ -1079,440 +450,25 @@
         </div>
       </div>
     </main>
-
-    <footer class="footer">
-      <div class="footer-wrap">
-        <div class="corp-area">
-          <div class="top-area">
-            <span class="logo"
-              ><a href="/" class="link-home"
-                ><span class="blind">kfinco 전문건설공제조합</span></a
-              ></span
-            >
-            <div class="wrap-corp-info">
-              <div class="info">
-                <address class="corp-address">
-                  서울시 동작구 보라매로5길 15 (신대방동, 전문건설회관)
-                </address>
-                <span class="tel"
-                  >대표전화<a href="tel:0232842000">02-3284-2000</a></span
-                >
-              </div>
-              <span class="copy"
-                >Copyright © 2025 KFINCO. All rights reserved.</span
-              >
-            </div>
-          </div>
-          <div class="bottom-area">
-            <div class="family-site">
-              <button
-                class="btn-family-site"
-                aria-expanded="false"
-                aria-controls="familySiteList">
-                관련 사이트
-              </button>
-              <ul
-                id="familySiteList"
-                role="listbox"
-                class="family-site-list"
-                hidden="">
-                <li role="option" class="family-site-item">
-                  <a
-                    href="https://www.ricon.re.kr"
-                    class="link-family-site"
-                    target="_blank"
-                    >대한건설정책연구원</a
-                  >
-                </li>
-                <li role="option" class="family-site-item">
-                  <a
-                    href="https://www.molit.go.kr"
-                    class="link-family-site"
-                    target="_blank"
-                    >국토교통부</a
-                  >
-                </li>
-                <li role="option" class="family-site-item">
-                  <a
-                    href="https://www.koscacc.kr"
-                    class="link-family-site"
-                    target="_blank"
-                    >코스카컨트리클럽</a
-                  >
-                </li>
-                <li role="option" class="family-site-item">
-                  <a
-                    href="https://www.kiscon.net"
-                    class="link-family-site"
-                    target="_blank"
-                    >KISCON</a
-                  >
-                </li>
-                <li role="option" class="family-site-item">
-                  <a
-                    href="https://www.kfinco.sc.kr"
-                    class="link-family-site"
-                    target="_blank"
-                    >전문건설공제조합 기술교육원</a
-                  >
-                </li>
-                <li role="option" class="family-site-item">
-                  <a
-                    href="https://www.safekorea.go.kr"
-                    class="link-family-site"
-                    target="_blank"
-                    >재난안전정보시스템</a
-                  >
-                </li>
-              </ul>
-            </div>
-            <div class="group-mark">
-              <button
-                class="mark wa"
-                onclick="layerPopupFn.openFn('layer_popup_wa')">
-                <img
-                  src="/asset/images/common/@img_web_access.png"
-                  alt="과학기술정보토인부 웹접근성" />
-              </button>
-              <button
-                class="mark isms"
-                onclick="layerPopupFn.openFn('layer_popup_isms')">
-                <img
-                  src="/asset/images/common/@img_isms.png"
-                  alt="정보보호 관리체계인증 ISMS" />
-              </button>
-              <a href="/disclosure/kfinco-rating" class="mark fitch">
-                <img
-                  src="/asset/images/common/@img_fitch.png"
-                  alt="FitchRatings A+ stable" />
-              </a>
-              <a href="/disclosure/kfinco-rating" class="mark snpGlobal">
-                <img
-                  src="/asset/images/common/@img_snpGlobal.png"
-                  alt="S&amp;P  Global A+ stable" />
-              </a>
-            </div>
-          </div>
-          <!--<div class="btn-area go-pc">
-                <a href="javascript:void(0);" download="" class="btn-line white medium">
-                    PC버전
-                </a>
-            </div>-->
-        </div>
-
-        <div class="footer-link-area">
-          <ul class="list-footer-link">
-            <li class="item-footer-link">
-              <a href="/term?type=1" class="link-footer">
-                <em class="accent">개인정보처리방침</em>
-              </a>
-            </li>
-            <li class="item-footer-link">
-              <a href="/term?type=2" class="link-footer"> 신용정보활용체제 </a>
-            </li>
-            <li class="item-footer-link">
-              <a href="/term?type=3" class="link-footer">
-                영상정보처리기기운영 관리방침
-              </a>
-            </li>
-            <li class="item-footer-link">
-              <a href="/cs/clean/info" class="link-footer"> 클린센터 </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </footer>
-
-    <div
-      id="layer_popup_wa"
-      class="popup-box dimmed"
-      tabindex="0"
-      style="display: none">
-      <div class="popup-container xl">
-        <div class="popup-header border-bottom">
-          <strong class="popup_tit">정보통신접근성 품질인증서</strong>
-        </div>
-        <div class="popup-body" data-lenis-prevent>
-          <div class="certi-img-area">
-            <img src="/asset/images/sub/@img_web_acc_document.png" alt="" />
-          </div>
-        </div>
-        <div class="popup_footer">
-          <button
-            class="modal_off"
-            tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_wa');">
-            <span class="blind">닫기</span>
-          </button>
-        </div>
-      </div>
-      <!-- popup_container 영역 종료 -->
-    </div>
-
-    <div
-      id="layer_popup_isms"
-      class="popup-box dimmed"
-      tabindex="0"
-      style="display: none">
-      <div class="popup-container xl">
-        <div class="popup-header border-bottom">
-          <strong class="popup_tit">정보보호 관리체계 인증서</strong>
-        </div>
-        <div class="popup-body" data-lenis-prevent>
-          <div class="certi-img-area">
-            <img src="/asset/images/sub/@img_web_isms_document.png" alt="" />
-          </div>
-        </div>
-        <div class="popup_footer">
-          <button
-            class="modal_off"
-            tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_isms');">
-            <span class="blind">닫기</span>
-          </button>
-        </div>
-      </div>
-      <!-- popup_container 영역 종료 -->
-    </div>
-
-    <!-- top 메뉴 -->
-    <button href="#header" class="btn-top">
-      <span class="blind">상단으로 이동</span>
-    </button>
-    <!-- // top 메뉴 -->
-
-    <div
-      id="layer_popup_login"
-      class="popup-box dimmed"
-      tabindex="0"
-      style="display: none">
-      <div class="popup-container type-login">
-        <div class="popup-body" data-lenis-prevent>
-          <h1 class="login-tit">
-            <strong>대한민국 대표 건설금융 파트너</strong>
-            <img
-              src="/asset/images/sub/ci_white.svg"
-              alt="전문건설공제조합 Korea Finance for Construction" />
-          </h1>
-          <div class="login-area">
-            <h2 class="tit">
-              조합원 인증
-              <span>해당 업무는 조합원 인증이 필요합니다.</span>
-            </h2>
-            <h3 class="sub-tit">조합 아이디 로그인</h3>
-
-            <!-- 인증서 로그인 용-->
-            <form
-              id="login_src"
-              name="login_src"
-              method="post"
-              action="/member/id-login">
-              <input type="hidden" name="Rtn_flag" :value="login.loginType" />
-              <input type="hidden" name="Rtn_URL" :value="login.rtnUrl" />
-              <input type="hidden" name="mem_id" value="" />
-              <input type="hidden" name="mem_pwd" value="" />
-              <input type="hidden" name="enc_mem_id" value="" />
-
-              <input type="hidden" name="tmp_gubun" value="1" />
-            </form>
-
-            <!-- ID/PW 로그인용 -->
-            <form
-              id="loginForm"
-              name="loginForm"
-              method="POST"
-              action="/member/id-login">
-              <input
-                type="hidden"
-                name="Rtn_flag"
-                id="Rtn_flag"
-                :value="login.loginType" />
-              <input type="hidden" name="Rtn_URL" :value="login.rtnUrl" />
-
-              <div class="form-box">
-                <div class="form-item">
-                  <label for="mem_id" class="blind">아이디 입력</label
-                  ><!--dev) 25-12-17 추가-->
-                  <input
-                    type="text"
-                    id="mem_id"
-                    name="mem_id"
-                    placeholder="아이디(조합원번호)를 입력해 주세요."
-                    v-model="login.id" />
-                </div>
-                <div class="form-item pwd">
-                  <label for="mem_pwd" class="blind">비밀번호 입력</label
-                  ><!--dev) 25-12-17 추가-->
-                  <input
-                    :type="showPwd ? 'text' : 'password'"
-                    id="mem_pwd"
-                    name="mem_pwd"
-                    placeholder="비밀번호를 입력해 주세요."
-                    v-model="login.pw" />
-                  <button type="button" class="ico-eye" @click="togglePwd()">
-                    비밀번호 보이기
-                  </button>
-                </div>
-              </div>
-
-              <div class="search-box">
-                <a href="https://ebiz.kfinco.co.kr/zone/eza00001w.jsp"
-                  >조합원번호 찾기</a
-                >
-                <a href="https://ebiz.kfinco.co.kr/zone/eza00002w.jsp"
-                  >비밀번호 찾기</a
-                >
-              </div>
-              <button
-                type="button"
-                class="btn primary large"
-                id="loginBtn"
-                name="loginBtn"
-                @click="loginClickListener">
-                로그인
-              </button>
-            </form>
-            <h3 class="sub-tit">인증서 로그인</h3>
-            <a
-              href="javascript:void(0)"
-              onclick="javascript:Go_Ceritify();return false;"
-              title="새창 열림"
-              class="btn secondary large"
-              role="button">
-              인증서 로그인
-            </a>
-            <ul class="bottom-download">
-              <li>
-                <span class="name"
-                  >로그인이 안될 때 (설치 후 인터넷 재실행)</span
-                >
-                <a
-                  href="/util/download?filePath=/member/팝업차단해제.reg"
-                  download=""
-                  class="download btn-line xsmall"
-                  >다운로드</a
-                >
-              </li>
-              <li v-show="login.loginType == 'bid'">
-                <span class="name">입찰정보/물가정보/일위대가제공서비스</span>
-                <a
-                  href="/util/download?filePath=/member/입찰정보_물가정보_일위대가정보_사용메뉴얼.pdf"
-                  download=""
-                  class="download btn-line xsmall"
-                  >다운로드</a
-                >
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div class="popup_footer">
-          <a
-            href="javascript:void(0);"
-            class="modal_off"
-            tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_login');"
-            ><span class="blind">닫기</span></a
-          >
-        </div>
-      </div>
-      <!-- popup_container 영역 종료 -->
-    </div>
-
-    <script>
-      function Go_Ceritify() {
-        var window_left = (screen.width - 900) / 2;
-        var window_top = (screen.height - 950) / 2;
-
-        var winProperty =
-          "resizable=yes,status=no,width=750,height=570,top=" +
-          window_top +
-          ",left=" +
-          window_left;
-
-        var popCeritify = window.open(
-          "/member/ceritify_login",
-          "CeritifyLogin",
-          winProperty
-        );
-
-        popCeritify.focus();
-      }
-    </script>
-    <!-- Quick menu -->
-    <nav class="quick-menu" aria-label="퀵 메뉴">
-      <ul class="quick-list">
-        <li>
-          <a
-            href="https://ebiz.kfinco.co.kr"
-            target="_blank"
-            class="quick-link pc"
-            >인터넷 창구</a
-          >
-          <a
-            href="https://app.kfinco.co.kr/app/download.do"
-            target="_blank"
-            class="quick-link mobile"
-            >모바일앱</a
-          >
-          <ul class="list-user">
-            <li class="item-user union">
-              <a
-                href="https://ebiz.kfinco.co.kr"
-                target="_blank"
-                class="quick-link"
-                >조합원용</a
-              >
-            </li>
-            <li class="item-user operator">
-              <a
-                href="https://mch.kfinco.co.kr/"
-                target="_blank"
-                class="quick-link"
-                >기계업자용</a
-              >
-            </li>
-          </ul>
-        </li>
-        <li>
-          <a href="/#extra-services" class="quick-link pc">부가서비스</a>
-          <a href="/corp/directions" class="quick-link mobile">지점찾기</a>
-        </li>
-        <li>
-          <a href="/cs/pds/forms" class="quick-link">통합자료실</a>
-        </li>
-        <li>
-          <a href="/cs/status" class="quick-link pc">발급사실/<br />진행현황</a>
-          <a href="/cs/status" class="quick-link mobile">발급<br />진행현황</a>
-        </li>
-        <li class="quick-hide">
-          <a
-            href="https://www3.startsupport.com/kfinco"
-            target="_blank"
-            class="quick-link"
-            >원격지원</a
-          >
-        </li>
-      </ul>
-    </nav>
-    <!-- // Quick menu -->
-
+    <script src="../asset/js/footer.js"></script>
     <!-- 팝업 시작 -->
-    <!-- TODO : 팝업 연결 -->
-
-    <!-- 임원 팝업 -->
     <div
-      id="layer_popup_executive"
+      id="layer_popup_01"
       class="popup-box dimmed"
-      tabindex="１"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="popupTitle"
+      tabindex="-1"
+      tabindex="0"
       style="display: none">
       <div class="popup-container xl">
         <div class="popup-header">
           <strong class="popup_tit">부서별 업무 및 연락처</strong>
         </div>
-        <div class="popup-body" data-lenis-prevent>
+        <div class="popup-body" data-lenis-prevent="">
           <!-- 직원 -->
           <div class="page-sub-sub-title">
-            <h3 class="title">임원실</h3>
+            <h3 class="title">경영기획본부</h3>
           </div>
           <!-- //직원 -->
 
@@ -1527,12 +483,12 @@
               <div class="title-box">
                 <div class="title-sec">
                   <!-- <div class="title-item">
-                              <span class="title-dt">전화</span>
-                              <span class="title-dd"
-                                >총회 및 운영위원회 업무, 대외기관 업무, 예산의 편성 및
-                                통제 등</span
-                              >
-                            </div> -->
+                    <span class="title-dt">전화</span>
+                    <span class="title-dd"
+                      >총회 및 운영위원회 업무, 대외기관 업무, 예산의 편성 및
+                      통제 등</span
+                    >
+                  </div> -->
                   <strong class="title-left">임원실</strong>
                 </div>
                 <div class="title-sec">
@@ -1547,6 +503,9 @@
                 </div>
               </div>
               <div class="pop-table-wrap scroll">
+                <div class="swipe-guide fade-out" aria-hidden="true">
+                  <p class="blind">테이블 스크롤 안내</p>
+                </div>
                 <table class="pop-table">
                   <caption>
                     임원현황 테이블
@@ -1558,9 +517,9 @@
                   </colgroup>
                   <thead>
                     <tr>
-                      <th>직책</th>
+                      <th>직위</th>
                       <th>성명</th>
-                      <th>전화번호</th>
+                      <th>임기</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -1575,39 +534,29 @@
                       <td>02-3284-2009</td>
                     </tr>
                     <tr>
-                      <td>전무이사</td>
-                      <td>박성진</td>
+                      <td>감사</td>
+                      <td>장석명</td>
                       <td>02-3284-2009</td>
                     </tr>
                     <tr>
-                      <td>이사</td>
-                      <td>김재관</td>
+                      <td>감사</td>
+                      <td>장석명</td>
                       <td>02-3284-2009</td>
                     </tr>
                     <tr>
-                      <td>이사</td>
-                      <td>이수진</td>
-                      <td>02-3284-2008</td>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
                     </tr>
                     <tr>
-                      <td>이사</td>
-                      <td>이상훈</td>
-                      <td>02-3284-2010</td>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
                     </tr>
                     <tr>
-                      <td>이사</td>
-                      <td>한근수</td>
-                      <td>02-3284-2010</td>
-                    </tr>
-                    <tr>
-                      <td>이사</td>
-                      <td>박진동</td>
-                      <td>02-3284-2010</td>
-                    </tr>
-                    <tr>
-                      <td>이사</td>
-                      <td>한진봉</td>
-                      <td>043-879-2301</td>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
                     </tr>
                   </tbody>
                 </table>
@@ -1688,92 +637,126 @@
             href="javascript:void(0);"
             class="modal_off"
             tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_executive');"
+            onclick="layerPopupFn.closeFn('layer_popup_01');"
             ><span class="blind">닫기</span></a
           >
         </div>
       </div>
       <!-- popup_container 영역 종료 -->
     </div>
-
-    <!-- 직원 팝업 -->
+    <!-- 팝업  영역 END -->
+    <!-- 팝업 시작 -->
     <div
-      id="layer_popup_department"
+      id="layer_popup_02"
       class="popup-box dimmed"
-      tabindex="１"
-      style="display: none">
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="popupTitle"
+      tabindex="-1"
+      tabindex="0"
+      style="display: block">
       <div class="popup-container xl">
         <div class="popup-header">
           <strong class="popup_tit">부서별 업무 및 연락처</strong>
         </div>
-        <div class="popup-body" data-lenis-prevent>
+        <div class="popup-body" data-lenis-prevent="">
           <!-- 직원 -->
           <div class="page-sub-sub-title">
-            <h3 class="title">{{divisionSelected.name}}</h3>
+            <h3 class="title">경영기획본부</h3>
           </div>
           <div class="tab-wrap">
             <div class="tab-inner">
-              <!-- 웹접근성) aira-selected 수정 -->
               <div class="tabs tab-square" id="">
                 <button
-                  class="tab"
-                  :class="{active : deptSelected == dept}"
+                  class="tab active"
                   role="tab"
-                  :id="'tab_square' + index"
-                  :aria-controls="'tabcont' + index"
-                  :aria-selected="deptSelected === dept ? 'true' : 'false'"
-                  :data-tab="'tab-square' + index"
-                  :data-tabnumb="'tabcont' + index"
-                  v-for="(dept,index) in divisionSelected.deptList"
-                  @click="deptClick(dept)">
-                  {{dept.name}}
+                  id="tab_square01"
+                  aria-controls="tabcont1"
+                  aria-selected="true"
+                  data-tab="tab-square01"
+                  data-tabnumb="tabcont1">
+                  기획조정실
+                </button>
+                <button
+                  id="tab_square02"
+                  class="tab"
+                  role="tab"
+                  aria-controls="tabcont2"
+                  aria-selected="false"
+                  data-tab="tab-square02"
+                  data-tabnumb="tabcont2">
+                  인재개발팀
+                </button>
+                <button
+                  id="tab_square03"
+                  class="tab"
+                  role="tab"
+                  aria-controls="tabcont3"
+                  aria-selected="false"
+                  data-tab="tab-square03"
+                  data-tabnumb="tabcont3">
+                  경영지원실
+                </button>
+                <button
+                  id="tab_square04"
+                  class="tab"
+                  role="tab"
+                  aria-controls="tabcont4"
+                  aria-selected="false"
+                  data-tab="tab-square04"
+                  data-tabnumb="tabcont4">
+                  회계팀
+                </button>
+                <button
+                  id="tab_square05"
+                  class="tab"
+                  role="tab"
+                  aria-controls="tabcont5"
+                  aria-selected="false"
+                  data-tab="tab-square04"
+                  data-tabnumb="tabcont4">
+                  대외홍보팀
                 </button>
               </div>
-              <!-- //웹접근성) aira-selected 수정-->
             </div>
             <div
-              :id="'tabcont' + index"
-              class="tab-content"
-              :class="{active : deptSelected == dept}"
+              id="tabcont1-1"
+              class="tab-content active"
               role="tabpanel"
-              :aria-labelledby="'tab_square' + index"
-              hidden="true"
-              v-for="(dept,index) in divisionSelected.deptList">
+              aria-labelledby="tab_square01"
+              hidden="true">
               <div class="title-box">
                 <div class="title-sec">
                   <div class="title-item">
                     <span class="title-dt">관련업무</span>
-                    <span class="title-dd">{{dept.works}}</span>
+                    <span class="title-dd"
+                      >총회 및 운영위원회 업무, 대외기관 업무, 예산의 편성 및
+                      통제 등</span
+                    >
                   </div>
                   <!-- <strong class="title-left">임원실</strong> -->
                 </div>
-                <div class="title-sec" v-if="dept.tel">
+                <div class="title-sec">
                   <div class="title-item">
                     <span class="title-dt">전화</span>
-                    <span class="title-dd">{{dept.tel}}</span>
+                    <span class="title-dd">02-3284-2000</span>
                   </div>
                   <div class="title-item">
                     <span class="title-dt">팩스</span>
-                    <span class="title-dd">{{dept.fax}}</span>
+                    <span class="title-dd">0502-284-2000</span>
                   </div>
                 </div>
               </div>
-
               <div class="pop-table-wrap scroll">
-                <div class="swipe-guide fade-out" aria-hidden="true">
-                  <p class="blind">테이블 스크롤 안내</p>
-                </div>
                 <table class="pop-table">
                   <caption>
                     임원현황 테이블
                   </caption>
-
                   <colgroup>
                     <col style="width: 24%" />
                     <col style="width: auto" />
                     <col style="width: auto" />
                   </colgroup>
-
                   <thead>
                     <tr>
                       <th>직책</th>
@@ -1781,12 +764,41 @@
                       <th>담당업무</th>
                     </tr>
                   </thead>
-
                   <tbody>
-                    <tr v-for="employee in dept.employeeList">
-                      <td>{{employee.posName}}</td>
-                      <td>{{employee.phone}}</td>
-                      <td>{{employee.business}}</td>
+                    <tr>
+                      <td>팀장</td>
+                      <td>02-3284-2008</td>
+                      <td>기획조정팀 업무 총괄</td>
+                    </tr>
+                    <tr>
+                      <td>부부장</td>
+                      <td>02-3284-2009</td>
+                      <td>기획조정팀 부총괄</td>
+                    </tr>
+                    <tr>
+                      <td>차장</td>
+                      <td>02-3284-2008</td>
+                      <td>총회, 운영위원회, 직제, 정원조정 등</td>
+                    </tr>
+                    <tr>
+                      <td>과장</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
+                    </tr>
+                    <tr>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
+                    </tr>
+                    <tr>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
+                    </tr>
+                    <tr>
+                      <td>감사</td>
+                      <td>장석명</td>
+                      <td>02-3284-2009</td>
                     </tr>
                   </tbody>
                 </table>
@@ -1794,7 +806,7 @@
             </div>
 
             <div
-              id="tabcont2"
+              id="tabcont2-1"
               class="tab-content"
               role="tabpanel"
               aria-labelledby="tab_square02"
@@ -1804,7 +816,7 @@
             </div>
 
             <div
-              id="tabcont3"
+              id="tabcont3-1"
               class="tab-content"
               role="tabpanel"
               aria-labelledby="tab_square03"
@@ -1813,7 +825,7 @@
               <p>여기는 탭 3의 콘텐츠입니다.</p>
             </div>
             <div
-              id="tabcont4"
+              id="tabcont4-1"
               class="tab-content"
               role="tabpanel"
               aria-labelledby="tab_square04"
@@ -1822,42 +834,13 @@
               <p>여기는 탭 4의 콘텐츠입니다.</p>
             </div>
             <div
-              id="tabcont5"
+              id="tabcont5-1"
               class="tab-content"
               role="tabpanel"
               aria-labelledby="tab_square05"
               hidden="true">
               <h3>탭 2 내용</h3>
               <p>여기는 탭 5의 콘텐츠입니다.</p>
-            </div>
-
-            <div
-              id="tabcont6"
-              class="tab-content"
-              role="tabpanel"
-              aria-labelledby="tab_square06"
-              hidden="true">
-              <h3>탭 3 내용</h3>
-              <p>여기는 탭 6의 콘텐츠입니다.</p>
-            </div>
-            <div
-              id="tabcont7"
-              class="tab-content"
-              role="tabpanel"
-              aria-labelledby="tab_square07"
-              hidden="true">
-              <h3>탭 2 내용</h3>
-              <p>여기는 탭 7의 콘텐츠입니다.</p>
-            </div>
-
-            <div
-              id="tabcont8"
-              class="tab-content"
-              role="tabpanel"
-              aria-labelledby="tab_square08"
-              hidden="true">
-              <h3>탭 3 내용</h3>
-              <p>여기는 탭 8의 콘텐츠입니다.</p>
             </div>
           </div>
           <!-- //직원 -->
@@ -1867,35 +850,36 @@
             href="javascript:void(0);"
             class="modal_off"
             tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_department');"
+            onclick="layerPopupFn.closeFn('layer_popup_02');"
             ><span class="blind">닫기</span></a
           >
         </div>
       </div>
       <!-- popup_container 영역 종료 -->
     </div>
+    <!-- 팝업  영역 END -->
 
-    <!-- 지점 팝업 -->
+    <!-- 팝업 시작 -->
     <div
-      id="layer_popup_branch"
+      id="layer_popup_03"
       class="popup-box dimmed"
-      tabindex="１"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="popupTitle"
+      tabindex="-1"
+      tabindex="0"
       style="display: none">
       <div class="popup-container xl">
         <div class="popup-header">
           <strong class="popup_tit">지점 정보</strong>
         </div>
-        <div class="popup-body" data-lenis-prevent>
+        <div class="popup-body" data-lenis-prevent="">
           <div class="title-area">
-            <span style="font-size: 20px; font-weight: bold"
-              >{{branch.office.name}}</span
-            >
-            <!-- 지점 찾기에서 빠른업무로 퍼블 변경됨 확인 필요-->
+            <span style="font-size: 20px; font-weight: bold">강남지점</span>
             <a
-              href="javascript:void(0)"
+              href="javascript:void(0);"
               class="btn secondary small search pc-flex"
-              role="button"
-              @click="mapSelectPopupOpen(branch.office.name, branch.office.latitude, branch.office.longitude, branch.office.address1 + ' ' + branch.office.address2)">
+              role="button">
               길찾기
             </a>
           </div>
@@ -1904,8 +888,8 @@
               <div class="title-item">
                 <span class="title-dt">주소</span>
                 <span class="title-dd"
-                  >{{branch.office.address1}} {{branch.office.address2}}(우
-                  {{branch.office.postcode}})</span
+                  >서울시 강남구 강남대로 456 (역삼동, 한석타워 13층)(우
+                  06123)</span
                 >
               </div>
               <!-- <strong class="title-left">임원실</strong> -->
@@ -1913,19 +897,16 @@
             <div class="title-sec">
               <div class="title-item">
                 <span class="title-dt">전화</span>
-                <span class="title-dd">{{branch.office.tel}}</span>
+                <span class="title-dd">02-3284-2000</span>
               </div>
               <div class="title-item">
                 <span class="title-dt">팩스</span>
-                <span class="title-dd">{{branch.office.fax}}</span>
+                <span class="title-dd">0502-284-2000</span>
               </div>
             </div>
           </div>
 
           <div class="pop-table-wrap scroll">
-            <div class="swipe-guide fade-out" aria-hidden="true">
-              <p class="blind">테이블 스크롤 안내</p>
-            </div>
             <table class="pop-table">
               <caption>
                 강남 지점정보 테이블
@@ -1943,10 +924,46 @@
                 </tr>
               </thead>
               <tbody>
-                <tr v-for="employee in branch.employeeList">
-                  <td>{{employee.posName}}</td>
-                  <td>{{employee.phone}}</td>
-                  <td class="text-left">{{employee.business}}</td>
+                <tr>
+                  <td>지점장</td>
+                  <td>02-3284-2008</td>
+                  <td class="text-left">지점업무 총괄</td>
+                </tr>
+                <tr>
+                  <td>부지점장</td>
+                  <td>02-3284-2009</td>
+                  <td class="text-left">
+                    영업업무, 홍보업무, 사전사후관리업무 총괄
+                  </td>
+                </tr>
+                <tr>
+                  <td>차장</td>
+                  <td>02-3284-2008</td>
+                  <td class="text-left">
+                    보상업무(계약/선급금), 회생 및 상각, 사전관리업무
+                  </td>
+                </tr>
+                <tr>
+                  <td>차장</td>
+                  <td>02-3284-2009</td>
+                  <td class="text-left">
+                    보증업무(총괄), 신인도심사업무, 담보업무
+                  </td>
+                </tr>
+                <tr>
+                  <td>과장</td>
+                  <td>02-3284-2009</td>
+                  <td class="text-left">보상업무(하자), 대의원업무</td>
+                </tr>
+                <tr>
+                  <td>주임</td>
+                  <td>02-3284-2009</td>
+                  <td class="text-left">보상업무(하자), 신용정보집중업무</td>
+                </tr>
+                <tr>
+                  <td>사원</td>
+                  <td>02-3284-2009</td>
+                  <td class="text-left">출자업무(기재사항변경), 업무이관</td>
                 </tr>
               </tbody>
             </table>
@@ -1957,50 +974,7 @@
             href="javascript:void(0);"
             class="modal_off"
             tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_branch');"
-            ><span class="blind">닫기</span></a
-          >
-        </div>
-      </div>
-      <!-- popup_container 영역 종료 -->
-    </div>
-
-    <!-- 지도 선택 팝업 시작 -->
-    <div
-      id="layer_popup_map_select"
-      class="popup-box dimmed"
-      tabindex="0"
-      style="display: none">
-      <div class="popup-container small">
-        <div class="popup-header">
-          <strong class="popup_tit">지도선택</strong>
-        </div>
-        <div class="popup-body" data-lenis-prevent>
-          <div class="pop-txt text-left">
-            길찾기에 이용하실 지도를 선택해주세요.
-          </div>
-          <div class="map-list">
-            <!--<div class="map-item" @click="googleMapOpen()">
-                    <img src="/asset/images/sub/icon_google.png" alt="구글맵" />
-                    <span class="map-item-txt">구글맵</span>
-                </div>-->
-
-            <div class="map-item" @click="naverMapOpen()">
-              <img src="/asset/images/sub/icon_naver.png" alt="네이버지도" />
-              <span class="map-item-txt">네이버 지도</span>
-            </div>
-            <div class="map-item" @click="kakaoMapOpen()">
-              <img src="/asset/images/sub/icon_kakao.png" alt="카카오 지도" />
-              <span class="map-item-txt">카카오 지도</span>
-            </div>
-          </div>
-        </div>
-        <div class="popup_footer">
-          <a
-            href="javascript:void(0);"
-            class="modal_off"
-            tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_map_select');"
+            onclick="layerPopupFn.closeFn('layer_popup_03');"
             ><span class="blind">닫기</span></a
           >
         </div>
@@ -2009,899 +983,30 @@
     </div>
     <!-- 팝업  영역 END -->
 
-    <!-- 팝업  영역 END -->
-
-    <!-- 퍼블리싱 공통 스크립트 -->
-    <script src="/asset/js/swiper-10.3.1.min.js"></script>
-    <script src="/asset/js/common.js?ver=251229"></script>
-
-    <!-- 2025년 개편 이전 스크립트 -->
-    <script src="/asset/js/common_function.js"></script>
-
-    <!-- 개발 공통 스크립트 -->
-    <script src="/asset/js/axios-1.13.2/axios.min.js"></script>
-
-    <!-- Google tag (gtag.js) -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-MGQEPKH49P"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-
-      gtag("config", "G-MGQEPKH49P");
-    </script>
+    <script src="../asset/js/swiper-10.3.1.min.js"></script>
+    <script src="../asset/js/common.js"></script>
 
     <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        //로그인 후 처리
+      const tabs = document.querySelectorAll(".tab");
 
-        let errorstring = "";
-        if (errorstring) {
-          alert(errorstring);
-          return;
-        }
-
-        let Rtn_flag = "";
-        if (!Rtn_flag) {
-          return;
-        }
-
-        if ("bid" == Rtn_flag) {
-          //입찰 물가 일위대가
-          let MemID = "";
-          let MemPW = "";
-
-          var varWin = window.open(
-            "http://bid.kfinco.co.kr?MemID=" + MemID + "&MemPW=" + MemPW,
-            "kscfcBid",
-            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes"
-          );
-          if (
-            varWin == null ||
-            typeof varWin == "undefined" ||
-            (varWin == null && varWin.outerWidth == 0) ||
-            (varWin != null && varWin.outerHeight == 0) ||
-            varWin.test == "undefined"
-          ) {
-            alert(
-              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다."
-            );
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          const url = tab.dataset.url;
+          if (url) {
+            // 실제 페이지 이동
+            window.location.href = url;
           }
-        } else if ("ocg" == Rtn_flag) {
-          let MemID = "";
-          let MemPW = "";
-
-          varWin = window.open(
-            "http://www.ocg.kr?MemID=" + MemID + "&MemPW=" + MemPW,
-            "kscfcOcg",
-            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes"
-          );
-          if (
-            varWin == null ||
-            typeof varWin == "undefined" ||
-            (varWin == null && varWin.outerWidth == 0) ||
-            (varWin != null && varWin.outerHeight == 0) ||
-            varWin.test == "undefined"
-          ) {
-            alert(
-              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다."
-            );
-          } else {
-            self.close();
-          }
-        } else if ("sale" == Rtn_flag) {
-          layerPopupFn.openFn("layer_popup_legal_education");
-        }
+        });
       });
-    </script>
-
-    <script>
-      <!-- OS 정의 -->
-      const OS = {
-        PC: 0,
-        Android: 1,
-        iOS: 2,
-      };
-      Object.freeze(OS);
-
-      const commonVueData = {
-        debug: false,
-        searchKeyword: "",
-        prepared: false,
-        showPwd: false,
-
-        login: {
-          id: "",
-          pw: "",
-          loginType: "",
-          rtnUrl: "",
-        },
-        kfincoAuthType: "",
-      };
-
-      const commonVue = {
-        data() {
-          return commonVueData;
-        },
-        created() {
-          const $this = this;
-        },
-        mounted() {},
-        methods: {
-          makeEncodeUrl(filePath, fileName) {
-            let encodePath = encodeURIComponent(filePath);
-            let encodeName = encodeURIComponent(fileName);
-
-            return "/util/download?filePath=" + encodePath + "/" + encodeName;
-          },
-          searchForHeader: function (e) {
-            const $this = this;
-
-            if (!$this.searchKeyword) {
-              alert("검색어를 입력해주세요.");
-              return;
-            }
-
-            window.location.href =
-              "/search-result?searchKeyword=" + $this.searchKeyword;
-          },
-          loginPopupOpen: function (loginType, rtnUrl) {
-            if (!loginType) {
-              this.login.loginType = "";
-            }
-
-            this.login.rtnUrl = rtnUrl;
-
-            this.login.loginType = loginType;
-
-            layerPopupFn.openFn("layer_popup_login");
-          },
-          loginGongdongOpen(loginType, rtnUrl) {
-            if (!loginType) {
-              this.login.loginType = "";
-            }
-
-            this.login.rtnUrl = rtnUrl;
-            this.login.loginType = loginType;
-
-            Go_Ceritify();
-          },
-          logout() {
-            const $this = this;
-
-            if (!confirm("인증 해제하시겠습니까?")) {
-              return;
-            }
-
-            axios
-              .get("/auth-clear", {
-                params: {},
-                headers: {},
-              })
-              .then(function (response) {
-                switch (response.status) {
-                  case 200:
-                    break;
-                  default:
-                    alert("error");
-                    return;
-                }
-
-                if (!response.data.success) {
-                  alert("내부 오류 처리");
-                  return;
-                }
-
-                window.location.reload();
-              })
-              .catch(function (error) {
-                // 에러인 경우 실행
-                //console.log(error);
-              })
-              .then(function () {
-                // 항상 실행
-              });
-          },
-          addCommas(value) {
-            if (!value) {
-              return "";
-            }
-
-            return parseFloat(value).toLocaleString("en-US", {
-              minimumFractionDigits: 0,
-              maximumFractionDigits: 0,
-            });
-          },
-
-          faqInit() {
-            const questions = document.querySelectorAll(".alink");
-
-            questions.forEach(function (question) {
-              question.addEventListener("click", function () {
-                const faqBox = this.closest(".faq_box");
-                const answer = this.nextElementSibling;
-
-                if (faqBox.classList.contains("active")) {
-                  faqBox.classList.remove("active");
-                  answer.style.display = "none";
-                } else {
-                  faqBox.classList.add("active");
-                  answer.style.display = "block";
-                }
-                lenis.resize();
-              });
-            });
-          },
-          accordionUpdate() {
-            const triggers = document.querySelectorAll(".alink .more");
-
-            triggers.forEach((btn) => {
-              // 초기 상태 동기화
-              const panel = document.getElementById(
-                btn.getAttribute("aria-controls")
-              );
-              if (btn.getAttribute("aria-expanded") === "true") {
-                panel.hidden = false;
-              } else {
-                panel.hidden = true;
-              }
-
-              // 클릭 이벤트
-              btn.addEventListener("click", () => {
-                const expanded = btn.getAttribute("aria-expanded") === "true";
-                btn.setAttribute("aria-expanded", String(!expanded));
-                panel.hidden = expanded;
-              });
-            });
-          },
-          //시간 관련
-          dateFormatter(value, format) {
-            if (!value || value == "") {
-              return "";
-            }
-
-            // 출판일 포멧
-            const changed = moment(value).format(format);
-            return changed;
-          },
-          dateYYYYMMDD: function (value) {
-            return this.dateFormatter(value, "YYYY-MM-DD");
-          },
-          dateYYYYMMDD2: function (value) {
-            return this.dateFormatter(value, "YYYY.MM.DD");
-          },
-          //화면 관련
-          decodeHtml: function (html) {
-            var txt = document.createElement("textarea");
-            txt.innerHTML = html;
-            return txt.value;
-          },
-          replaceBr: function (value) {
-            if (!value) {
-              return "";
-            }
-
-            let replaced = value.replace(/(?:\r\n|\r|\n)/g, "<br />");
-            return replaced;
-          },
-          focusAndScroll(id) {
-            const el = document.getElementById(id);
-            el.focus();
-            el.scrollIntoView({ behavior: "smooth", block: "center" });
-          },
-          focusAndScrollFast(id) {
-            const el = document.getElementById(id);
-            //el.focus();
-            el.scrollIntoView({ behavior: "instant", block: "nearest" });
-          },
-          userAgentCheck() {
-            const varUA = navigator.userAgent.toLowerCase(); //userAgent 값 얻기
-
-            if (varUA.indexOf("android") > -1) {
-              return OS.Android;
-            } else if (
-              varUA.indexOf("iphone") > -1 ||
-              varUA.indexOf("ipad") > -1 ||
-              varUA.indexOf("ipod") > -1
-            ) {
-              return OS.iOS;
-            } else {
-              return OS.PC;
-            }
-          },
-          loginClickListener() {
-            // 1. 공백 유효성 검사
-            if (this.login.id.trim() === "") {
-              alert("아이디를 입력해주세요.");
-              // Vue 2/3 모두에서 사용할 수 있는 DOM 접근 방식
-              this.$nextTick(() => {
-                document.getElementById("mem_id").focus();
-              });
-              return; // 폼 전송 중단
-            }
-
-            if (this.login.pw.trim() === "") {
-              alert("비밀번호를 입력해주세요.");
-              this.$nextTick(() => {
-                document.getElementById("mem_pwd").focus();
-              });
-              return; // 폼 전송 중단
-            }
-
-            // --- 2. 아이디/패스워드 검사 (form 방식을 이용하면 화면이 깜빡임으로)
-            // 그렇다고 전체를 ajax로 마이그레이션하기에는 너무 거대하다.
-
-            const parameter = {
-              mem_id: this.login.id,
-              mem_pwd: this.login.pw,
-            };
-
-            axios
-              .postForm("/member/id-login-check", parameter, {
-                headers: {
-                  //"Authorization" : $this.token
-                },
-              })
-              .then(function (response) {
-                switch (response.status) {
-                  case 200:
-                    break;
-                  default:
-                    alert("error");
-                    return;
-                }
-
-                if (!response.data.success) {
-                  //로그인하지 못하는 경우
-                  alert(response.data.detail);
-                  return;
-                }
-
-                // --- 3. 모든 검사를 통과했을 때 ---
-
-                // DOM에서 폼 요소를 직접 가져와서 submit() 메서드를 호출
-                const loginForm = document.getElementById("loginForm");
-
-                // JavaScript의 폼 전송 함수 호출
-                if (loginForm) {
-                  // 이 시점에서 /member/id-login 경로로 POST 요청이 서버로 전송됩니다.
-                  loginForm.submit();
-                } else {
-                  console.error("로그인 폼 ID(loginForm)를 찾을 수 없습니다.");
-                }
-              })
-              .catch(function (error) {
-                // 에러인 경우 실행
-                //console.log(error);
-                alert("오류가 발생하였습니다.");
-              })
-              .then(function () {
-                // 항상 실행
-              });
-          },
-          getLoginTypeName() {
-            if (!this.kfincoAuthType) {
-              return "";
-            }
-
-            //1:휴대폰인증, 2:간편인증, 3:조합원인증
-            switch (this.kfincoAuthType) {
-              case "1":
-                return "휴대폰인증";
-              case "2":
-                return "간편인증";
-              case "3":
-                return "조합원 인증서";
-            }
-          },
-          togglePwd() {
-            this.showPwd = !this.showPwd;
-          },
-        },
-      };
-    </script>
-
-    <script></script>
-
-    <script>
-      const mapCommonData = {
-        mapSelect: {
-          name: null,
-          lat: null,
-          lon: null,
-          address: null,
-        },
-      };
-
-      const mapCommon = {
-        data: mapCommonData,
-        mounted() {
-          const $this = this;
-        },
-        methods: {
-          async bindOfficeList(sidoCode) {
-            try {
-              const response = await axios.get("/api/office/list", {
-                params: {
-                  page: 1,
-                  size: 100,
-                  sidoCode: sidoCode,
-                },
-              });
-
-              if (response.status !== 200 || !response.data.success) {
-                alert("내부 오류 처리");
-                return [];
-              }
-
-              // 리스트만 반환
-              return response.data.list || [];
-            } catch (error) {
-              //console.error(error);
-              return [];
-            }
-          },
-          mapSelectPopupOpen(name, lat, lon, address) {
-            const $this = this;
-
-            $this.mapSelect.name = name;
-            $this.mapSelect.lat = lat;
-            $this.mapSelect.lon = lon;
-            $this.mapSelect.address = address;
-
-            layerPopupFn.openFn("layer_popup_map_select");
-          },
-          googleMapOpen() {
-            const $this = this;
-
-            if (false) {
-              const mapUrl =
-                "https://www.google.com/maps/search/?api=1&query=" +
-                encodeURIComponent($this.mapSelect.address);
-              window.open(mapUrl, "_blank");
-            } else {
-              const mapUrl =
-                "https://www.google.com/maps?q=" +
-                $this.mapSelect.lat +
-                "," +
-                $this.mapSelect.lon;
-              window.open(mapUrl, "_blank");
-            }
-
-            layerPopupFn.closeFn("layer_popup_map_select");
-          },
-          naverMapOpen() {
-            const $this = this;
-
-            const zoom = 15; // 1~18 사이 (작을수록 넓게)
-            if (true) {
-              const mapUrl =
-                "https://map.naver.com/v5/search/" +
-                encodeURIComponent($this.mapSelect.address);
-              window.open(mapUrl, "_blank");
-            } else {
-              const mapUrl =
-                "https://map.naver.com/v5/?c=" +
-                $this.mapSelect.lon +
-                "," +
-                $this.mapSelect.lat +
-                "," +
-                zoom +
-                ",0,0,0,dh";
-              window.open(mapUrl, "_blank");
-            }
-
-            layerPopupFn.closeFn("layer_popup_map_select");
-          },
-          kakaoMapOpen() {
-            const $this = this;
-
-            if (true) {
-              const mapUrl =
-                "https://map.kakao.com/link/search/" +
-                encodeURIComponent($this.mapSelect.address);
-              window.open(mapUrl, "_blank");
-            } else {
-              const mapUrl =
-                "https://map.kakao.com/link/map/" +
-                $this.mapSelect.name +
-                "," +
-                $this.mapSelect.lat +
-                "," +
-                $this.mapSelect.lon;
-              //const mapUrl = "https://map.kakao.com/link/map/" + $this.mapSelect.lat + "," + $this.mapSelect.lon;
-              window.open(mapUrl, "_blank");
-            }
-
-            layerPopupFn.closeFn("layer_popup_map_select");
-          },
-        },
-      };
-    </script>
-
-    <script>
-      var vueData = {
-        divisionMap: new Map(),
-        divisionList: [],
-
-        divisionSelected: {},
-        deptSelected: {},
-
-        branch: {
-          office: {},
-          employeeList: {},
-        },
-      };
-
-      const { createApp } = Vue;
-
-      createApp({
-        data() {
-          return vueData;
-        },
-        mixins: [commonVue, mapCommon],
-        mounted() {
-          const $this = this;
-
-          setTimeout(function () {
-            $this.init();
-          }, 1);
-        },
-        methods: {
-          init() {
-            const $this = this;
-
-            $this.divisionList.push({
-              name: "경영기획본부",
-              deptList: [
-                {
-                  name: "기획조정팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6403",
-                  works:
-                    "총회 및 운영위원회 업무, 대외기관 업무, 예산의 편성 및 통제 등",
-                  employeeList: [],
-                },
-                {
-                  name: "인재개발팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6447",
-                  works:
-                    "인사제도 계획 수립, 직원 채용·평가·승진, 인사 및 노무관리, 직원 복지 관련 업무 등",
-                  employeeList: [],
-                },
-                {
-                  name: "경영지원팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6445",
-                  works:
-                    "총무관련 업무, 중요 인장 관리, 인쇄물 발주 및 관리 등",
-                  employeeList: [],
-                },
-                {
-                  name: "회계팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6446",
-                  works: "회계 관련 업무 총괄",
-                  employeeList: [],
-                },
-                {
-                  name: "대외홍보팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6430",
-                  works:
-                    "조합원 해외진출 지원, 해외기관 교류 및 협력, 홍보업무 등",
-                  employeeList: [],
-                },
-              ],
-            });
-
-            $this.divisionList.push({
-              name: "미래혁신본부",
-              deptList: [
-                {
-                  name: "미래기획팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6430",
-                  works: "조합 신사업 기획 및 실행 등",
-                  employeeList: [],
-                },
-                {
-                  name: "리스크관리팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6412",
-                  works:
-                    "리스크 현황 조사 ·분석 ·모니터링, 리스크 지표 관리·점검 ·보고, 리스크관리위원회 운영관리 등",
-                  employeeList: [],
-                },
-                {
-                  name: "디지털혁신팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6412",
-                  works:
-                    "차세대 정보시스템 구축, 정보시스템 프로세스 혁신 및 자동화 등",
-                  employeeList: [],
-                },
-                {
-                  name: "IT개발팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6415",
-                  works:
-                    "IT시스템 개발 및 유지보수, 업무 전산화, 전산프로그램 개발 등",
-                  employeeList: [],
-                },
-                {
-                  name: "IT운영팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6416",
-                  works:
-                    "IT시스템 운영 지원, 비영업업무 관련 IT 시스템 개발 및 유지보수 등",
-                  employeeList: [],
-                },
-              ],
-            });
-
-            $this.divisionList.push({
-              name: "영업지원본부",
-              deptList: [
-                {
-                  name: "영업기획팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6421",
-                  works:
-                    "영업제도 기획·연구, 보증·융자관련 신상품 개발, 영업전략 및 정책 수립 등",
-                  employeeList: [],
-                },
-                {
-                  name: "영업홍보팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6422",
-                  works: "영업홍보 전략 수립, 영업활동 방안 수립 등",
-                  employeeList: [],
-                },
-                {
-                  name: "신용심사팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6424",
-                  works:
-                    "신용평가업무 총괄, 신용평가모델 연구·개발·개선, 신용정보의 수집 등",
-                  employeeList: [],
-                },
-                {
-                  name: "공제기획팀",
-                  tel: "02-3284-2000",
-                  fax: " 0502-284-6427",
-                  works:
-                    "공제사업 총괄, 공제제도 기획·운용·연구, 공제상품의 개발 등",
-                  employeeList: [],
-                },
-                {
-                  name: "공제보상팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6428",
-                  works: "공제 보상업무 총괄, 공제사고 접수 및 공제금 지급 등",
-                  employeeList: [],
-                },
-              ],
-            });
-
-            $this.divisionList.push({
-              name: "채권관리본부",
-              deptList: [
-                {
-                  name: "채권기획팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6433",
-                  works:
-                    "사후관리업무 총괄, 관리채권의 관리 및 회수, 보증금 지급승인 등",
-                  employeeList: [],
-                },
-                {
-                  name: "법무지원팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6436",
-                  works: "소송 업무, 법률문제의 상담·답변 등",
-                  employeeList: [],
-                },
-                {
-                  name: "보상심사팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6439",
-                  works:
-                    "계약·선급금 보증 관리 및 보증금 지급 심사, 주요 보증채권자 관리 등",
-                  employeeList: [],
-                },
-                {
-                  name: "하자보상팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6442",
-                  works: "하자보증금 지급, 기술분쟁 조사·중재·처리 등",
-                  employeeList: [],
-                },
-              ],
-            });
-
-            $this.divisionList.push({
-              name: "자산운용본부",
-              deptList: [
-                {
-                  name: "투자기획팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6408",
-                  works: "자금 운용계획 수립·조정, 총자금의 운용·조달 등",
-                  employeeList: [],
-                },
-                {
-                  name: "자금운용팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6406",
-                  works:
-                    "주식·채권투자 등 수익증권 투자, 주식·채권 금융상품 조사·연구 등",
-                  employeeList: [],
-                },
-                {
-                  name: "대체투자팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6409",
-                  works:
-                    "대체투자상품 조사·연구·개발, 국내 및 해외 사모투자 등",
-                  employeeList: [],
-                },
-                {
-                  name: "부동산관리팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6409",
-                  works: "본부 및 지점회관 운영관리 등",
-                  employeeList: [],
-                },
-              ],
-            });
-
-            $this.divisionList.push({
-              name: "기술교육원",
-              deptList: [
-                {
-                  name: "교학팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6462",
-                  works:
-                    "교육운영 계획 수립, 교육생 모집/학생 생활지도, 우선선정직종 훈련 및 홍보 등",
-                  employeeList: [],
-                },
-                {
-                  name: "교육지원팀",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6465",
-                  works:
-                    "컨소시엄 교육 및 계획수립, 건설기술자 학사관리시스템 유지보수, 교육원 홍보 등",
-                  employeeList: [],
-                },
-              ],
-            });
-
-            $this.divisionList.push({
-              name: "감사실",
-              deptList: [
-                {
-                  name: "감사실",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6456",
-                  works:
-                    "감사수행, 제도개선, 민원처리, 사이버감사실 운영, 대외감사 수감 등",
-                  employeeList: [],
-                },
-              ],
-            });
-
-            $this.divisionList.push({
-              name: "정보보호실",
-              deptList: [
-                {
-                  name: "정보보호실",
-                  tel: "02-3284-2000",
-                  fax: "0502-284-6413",
-                  works:
-                    "정보보호 관리체계 수립, 관리, 운영, 인증관리, 침해사고 예방 및 대응 등",
-                  employeeList: [],
-                },
-              ],
-            });
-          },
-          async loadDivision(division, dept) {
-            const $this = this;
-
-            $this.divisionSelected = division;
-            if (dept) {
-              $this.deptSelected = dept;
-            } else {
-              $this.deptSelected = $this.divisionSelected.deptList[0];
-            }
-
-            for (let i = 0; i < division.deptList.length; i++) {
-              const item = division.deptList[i];
-              item.employeeList = await $this.bindEmployeeList(item.name);
-            }
-
-            $this.departmentPopupOpen();
-          },
-          async bindEmployeeList(deptName) {
-            try {
-              const response = await axios.get("/api/employee/list", {
-                params: {
-                  page: 1,
-                  size: 999,
-                  deptName: deptName,
-                },
-              });
-
-              if (response.status !== 200 || !response.data.success) {
-                alert("내부 오류 처리");
-                return [];
-              }
-
-              // 리스트만 반환
-              return response.data.list || [];
-            } catch (error) {
-              //console.error(error);
-              return [];
-            } finally {
-              //initLenis();
-            }
-          },
-          async loadBranch(officeName, officeCode) {
-            const $this = this;
-
-            $this.branch.office = await $this.bindOfficeDetail(officeCode);
-            $this.branch.employeeList = await $this.bindEmployeeList(
-              officeName
-            );
-
-            layerPopupFn.openFn("layer_popup_branch");
-          },
-          async bindOfficeDetail(officeCode) {
-            try {
-              const response = await axios.get(
-                "/api/office/detail/" + officeCode,
-                {
-                  params: {},
-                  headers: {
-                    //"Authorization": this.token
-                  },
-                }
-              );
-
-              if (response.status !== 200) {
-                alert("error");
-                return null;
-              }
-
-              if (!response.data.success) {
-                alert("내부 오류 처리");
-                return null;
-              }
-
-              // detail을 바로 반환
-              return response.data.detail;
-            } catch (error) {
-              //console.log(error);
-              return null;
-            }
-          },
-          departmentPopupOpen: function (division, dept) {
-            //TODO : 조직 정보 DB 호출 → 팝업에 데이터 주입 → 팝업 오픈
-            layerPopupFn.openFn("layer_popup_department");
-          },
-          deptClick(dept) {
-            const $this = this;
-
-            $this.deptSelected = dept;
-          },
-        },
-      }).mount("#wrap");
+      document.querySelector(".btn").addEventListener("click", function () {
+        document.getElementById("layer_popup_01").style.display = "block";
+      });
+      document.querySelector(".btn2").addEventListener("click", function () {
+        document.getElementById("layer_popup_02").style.display = "block";
+      });
+      document.querySelector(".btn3").addEventListener("click", function () {
+        document.getElementById("layer_popup_03").style.display = "block";
+      });
     </script>
   </body>
 </html>

@@ -24,12 +24,12 @@
               <nav aria-label="breadcrumb">
                 <ol class="breadcrumb">
                   <li class="breadcrumb-item depth-1 home">
-                    <a href="javascript:void(0);" class="link-bread">
+                    <div class="link-bread">
                       <span class="blind">홈</span>
-                    </a>
+                    </div>
                   </li>
                   <li class="breadcrumb-item depth-2">
-                    <a href="javascript:void(0);" class="link-bread">사업</a>
+                    <div  class="link-bread">사업</a>
                   </li>
                   <li class="breadcrumb-item depth-3" aria-current="page">
                     가입 및 출자
@@ -59,10 +59,11 @@
                   data-url="KP_2-1-1T-0.html">
                   가입 및 출자
                 </button>
+                <!-- 웹접근성) aria-selected = "true" -->
                 <button
                   class="tab active"
                   role="tab"
-                  aria-selected="false"
+                  aria-selected="true"
                   aria-controls="tab02"
                   id="tab2"
                   data-tab="tab2"
@@ -70,6 +71,7 @@
                   data-url="KP_2-1-2T-0.html">
                   자본금 확인서
                 </button>
+                <!--// 웹접근성) aria-selected = "true" -->
               </div>
             </div>
             <div
@@ -201,12 +203,12 @@
                       <div class="accordion-area type-line gray">
                         <div class="accordion-box faq_box active">
                           <div class="accordion-title alink">
+                            <span class="label" id="capConfirm01">자본금확인서 효력해지</span>
                             <button
                               class="btn-more"
                               id="accordian-01"
                               aria-controls="cont12"
-                              aria-expanded="true">
-                              <span class="label">자본금확인서 효력해지</span>
+                              aria-expanded="true"  aria-labelledby="capConfirm01">
                             </button>
                           </div>
                           <div
@@ -286,12 +288,12 @@
                       <div class="accordion-area type-line gray">
                         <div class="accordion-box faq_box active">
                           <div class="accordion-title alink">
+                            <span class="label" id="capConfirm02">기타사항</span>
                             <button
                               class="btn-more"
                               id="accordian-02"
                               aria-controls="cont02"
-                              aria-expanded="true">
-                              <span class="label">기타사항</span>
+                              aria-expanded="true" aria-labelledby="capConfirm02">
                             </button>
                           </div>
                           <div

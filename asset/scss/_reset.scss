@@ -49,7 +49,7 @@ a {
   text-decoration: none;
   transition: outline 0.3s ease-in;
   &:focus-visible {
-    outline: 3px solid skyblue;
+    outline: 3px solid red;
     border-radius: 5px;
   }
 }
@@ -83,7 +83,7 @@ button {
   appearance: none;
   resize: none;
   &:focus-visible {
-    outline: 3px solid skyblue;
+    outline: 3px solid red;
   }
 }
 

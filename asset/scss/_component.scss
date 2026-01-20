@@ -1917,17 +1917,16 @@ component
         justify-content: space-between;
         border-bottom: 0.1rem solid $grayscale-line03;
         background-color: transparent;
-        padding: 0;
+        padding: 3.35rem 4rem;
         .label {
           margin: 0;
           @include body1(700);
         }
         .btn-more {
-          // position: absolute;
-          // left: 0;
-          // top: 0;
+          position: absolute;
+          left: 0;
+          top: 0;
           display: block;
-          padding: 3.35rem 4rem;
           width: 100%;
           height: 100%;
           text-align: left;
@@ -3935,7 +3934,7 @@ fieldset {
       textarea {
         height: 100%;
         &:focus {
-          outline: 3px dahed #333;
+          outline: 3px dashed #333;
         }
       }
     }
