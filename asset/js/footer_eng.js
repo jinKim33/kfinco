@@ -17,7 +17,7 @@ s(function () {
               <span class="mark wa"
                 ><img
                   src="../asset/images/common/@img_web_access.png"
-                  alt="과학기술정보토인부 웹접근성"
+                  alt="과학기술정보통신부 웹접근성"
               /></span>
               <span class="mark isms"
                 ><img

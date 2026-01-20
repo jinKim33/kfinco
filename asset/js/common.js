@@ -568,7 +568,7 @@ function tabMenu() {
           siblingContents.forEach((c) => c.classList.remove("active"));
           targetContent.classList.add("active");
 
-          if (window.lenis) {
+          if (lenis) {
             // 즉시
             lenis.resize();
 
@@ -688,7 +688,7 @@ function faq() {
         // if (blindText) blindText.textContent = "내용 접기";
       }
 
-      if (window.lenis) lenis.resize();
+      if (lenis) lenis.resize();
     });
   });
 }
