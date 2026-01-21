@@ -1621,7 +1621,7 @@
       id="layer_popup_login"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none">
+      style="display: block">
       <div class="popup-container type-login">
         <div class="popup-body" data-lenis-prevent>
           <h1 class="login-tit">
@@ -1676,6 +1676,7 @@
                     placeholder="아이디(조합원번호)를 입력해 주세요."
                     v-model="login.id" />
                 </div>
+                <!-- 웹접근성) 눈 아이콘 토글 클래스 추가, 비밀번호 숨기기 글자 토글 추가-->
                 <div class="form-item pwd">
                   <label for="mem_pwd" class="blind">비밀번호 입력</label
                   ><!--dev) 25-12-17 추가-->
@@ -1685,10 +1686,18 @@
                     name="mem_pwd"
                     placeholder="비밀번호를 입력해 주세요."
                     v-model="login.pw" />
-                  <button type="button" class="ico-eye" @click="togglePwd()">
-                    비밀번호 보이기
+                  <button
+                    type="button"
+                    class="ico-eye"
+                    :class="{on : showPwd}"
+                    @click="togglePwd()">
+                    <span class="blind">
+                      {{ showPwd ? '비밀번호 숨기기' : '비밀번호 보이기'
+                      }}</span
+                    >
                   </button>
                 </div>
+                <!-- //웹접근성) 눈 아이콘 토글 클래스 추가, 비밀번호 숨기기 글자 토글 추가-->
               </div>
 
               <div class="search-box">
@@ -1871,7 +1880,7 @@
       aria-modal="true"
       aria-labelledby="popupTitle"
       tabindex="-1"
-      style="display: none"
+      style="display: block"
       v-show="popup.isShow">
       <div class="popup-container main-popup">
         <div class="popup-body" data-lenis-prevent>
