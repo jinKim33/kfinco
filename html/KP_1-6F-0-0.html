@@ -856,18 +856,24 @@
                             <button
                               class="btn-line medium search"
                               @click="mapSelectPopupOpen(currentNearOffice.name, currentNearOffice.latitude, currentNearOffice.longitude, currentNearOffice.address1 + ' ' + currentNearOffice.address2)">
-                              길 찾기
+                              <span class="blind"
+                                >{{currentNearOffice.name}}</span
+                              >길 찾기
                             </button>
                             <!-- // [dev] 2025.10.30 디자인 반영 - search 클래스 추가 -->
                             <button
                               class="btn-line medium traffic"
                               @click="trafficPopupOpen(currentNearOffice)">
-                              교통안내
+                              <span class="blind"
+                                >{{currentNearOffice.name}}</span
+                              >교통안내
                             </button>
                             <button
                               class="btn medium openBtn secondary print"
                               @click="print(currentNearOffice)">
-                              인쇄하기
+                              <span class="blind"
+                                >{{currentNearOffice.name}}</span
+                              >인쇄하기
                             </button>
                           </div>
                         </div>
@@ -1004,7 +1010,8 @@
                               class="btn-line medium search"
                               role="button"
                               @click="mapSelectPopupOpen(hqOffice.name, hqOffice.latitude, hqOffice.longitude, hqOffice.address1 + ' ' + hqOffice.address2)">
-                              길 찾기
+                              <span class="blind">{{hqOffice.name}}</span>길
+                              찾기
                             </button>
                             <!-- // [dev] 2025.10.30 디자인 반영 - search 클래스 추가 -->
                             <!-- dev) 25-10-29 mo-only 클래스추가 -->
@@ -1012,13 +1019,15 @@
                               class="btn-line medium mo-only"
                               role="button"
                               @click="trafficPopupOpen(hqOffice)">
-                              교통안내
+                              <span class="blind">{{hqOffice.name}}</span
+                              >교통안내
                             </button>
                             <!-- //dev) 25-10-29 mo-only 클래스추가 -->
                             <button
                               class="btn medium openBtn secondary print"
                               @click="print(hqOffice)">
-                              인쇄하기
+                              <span class="blind">{{hqOffice.name}}</span
+                              >인쇄하기
                             </button>
                           </div>
                         </div>
