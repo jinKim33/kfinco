@@ -25,9 +25,7 @@
                     </div>
                   </li>
                   <li class="breadcrumb-item depth-2">
-                    <div  class="link-bread"
-                      >고객지원</a
-                    >
+                    <div class="link-bread">고객지원</div>
                   </li>
                   <li class="breadcrumb-item depth-3" aria-current="page">
                     고객센터
@@ -264,13 +262,23 @@
                     <dd>
                       <div class="input-upload">
                         <div class="btn-area">
-                          <!-- 웹접근성) 파일추가 텍스트 삭제, blind클래스 삭제, primary클래스 삭제 -->
                           <label
                             for="fileUpload"
                             class="btn-line primary small btn-upload"
                             >파일추가
-                            <input type="file" id="fileUpload" multiple />
+                            <input
+                              type="file"
+                              id="fileUpload"
+                              multiple
+                              @change="handleFileUpload" />
                           </label>
+
+                          <!-- <label
+                            for="fileUpload"
+                            class="btn-line primary small btn-upload"
+                            >파일추가
+                            <input type="file" id="fileUpload" multiple />
+                          </label> -->
                           <!-- //  웹접근성) 파일추가 텍스트 삭제, blind클래스 삭제 -->
                           <button
                             class="btn-line secondary small"

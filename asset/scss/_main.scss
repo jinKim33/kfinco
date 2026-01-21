@@ -412,7 +412,10 @@ main
       color: $white;
       height: 32rem;
       background-color: #354972;
-
+      &:focus-visible {
+        outline-offset: -2px;
+        box-shadow: 0 0 0 3px #0e6f36;
+      }
       /*공제상품 및 보증 서비스 배너*/
       &.color01 {
         background-color: #163c6e;

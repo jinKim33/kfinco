@@ -3016,7 +3016,7 @@ component
         margin-left: 2rem;
         @include sub-title02(500);
       }
-      &:focus-visible{
+      &:focus-visible {
         outline-offset: -2px;
       }
     }
@@ -4027,6 +4027,11 @@ fieldset {
   }
   & > .btn-area {
     margin-top: 8rem;
+    .btn {
+      &:focus-visible {
+        outline-offset: -2px;
+      }
+    }
   }
 }
 
@@ -4165,9 +4170,6 @@ fieldset {
     padding: 8px;
     min-width: 100px;
     cursor: pointer;
-    &:focus-visible {
-      border: 3px solid #333;
-    }
   }
   input[type="file"] {
     position: absolute;
@@ -4178,6 +4180,10 @@ fieldset {
     cursor: pointer;
     z-index: 11;
     font-size: 0;
+    &:focus-visible {
+      opacity: 1;
+      border: 1px solid red;
+    }
   }
   p {
     margin-top: 1.6rem;
@@ -4960,6 +4966,7 @@ select {
           background: url(../images/common/ico_arrow_down_20.svg) no-repeat
             center / cover;
         }
+        margin-right: 1rem;
       }
       .btn-lang {
         &.active {
