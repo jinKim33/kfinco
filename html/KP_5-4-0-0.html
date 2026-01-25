@@ -1,5 +1,5 @@
 <!-- KP_5-4-0-0.html -->
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
   <head>
     <title>고객지원 > 자주하는 질문</title>
@@ -8,7 +8,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="kfinco 전문건설공제조합 홈페이지에 오신 것을 환영합니다." />
+      content="kfinco 전문건설공제조합 홈페이지에 오신 것을 환영합니다."
+    />
 
     <meta property="og:type" content="website" />
     <!--<meta property="og:title" content="[사이트 주제]" />
@@ -207,14 +208,16 @@
             <button
               class="btn-lang"
               aria-expanded="false"
-              aria-controls="langList">
+              aria-controls="langList"
+            >
               KOR
             </button>
             <ul
               id="langList"
               role="listbox"
               class="lang-list"
-              style="display: none">
+              style="display: none"
+            >
               <li role="option" class="lang-item">
                 <a href="/">KOR</a>
               </li>
@@ -229,7 +232,8 @@
                 aria-label="검색"
                 aria-expanded="false"
                 aria-controls="site-search-area"
-                class="btn-search-toggle"></button>
+                class="btn-search-toggle"
+              ></button>
             </div>
             <form class="search-form" @submit.prevent.stop>
               <div id="site-search-area" class="input-area">
@@ -242,19 +246,22 @@
                   class="finco-input-text"
                   placeholder="검색어 입력"
                   v-model="searchKeyword"
-                  @keyup.enter="searchForHeader" />
+                  @keyup.enter="searchForHeader"
+                />
                 <button
                   type="button"
                   aria-label="검색 실행"
                   class="btn-search"
-                  @click="searchForHeader"></button>
+                  @click="searchForHeader"
+                ></button>
               </div>
             </form>
           </div>
           <button
             class="btn-mobile-menu"
             aria-label="메뉴 열기"
-            aria-expanded="false"></button>
+            aria-expanded="false"
+          ></button>
         </div>
       </div>
     </header>
@@ -270,7 +277,8 @@
               <button
                 class="btn-lang"
                 aria-expanded="false"
-                aria-controls="langList">
+                aria-controls="langList"
+              >
                 KOR
               </button>
               <ul id="langList" role="listbox" class="lang-list">
@@ -286,7 +294,8 @@
             <button
               class="btn-mobile-menu"
               aria-label="메뉴 열기"
-              aria-expanded="false"></button>
+              aria-expanded="false"
+            ></button>
           </div>
         </div>
         <nav class="nav" aria-label="전체 메뉴">
@@ -687,7 +696,8 @@
       id="layer_popup_app_download"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none">
+      style="display: none"
+    >
       <div class="popup-container small space-zero">
         <div class="popup-header">
           <strong class="popup_tit">K-FINCO APP 다운로드</strong>
@@ -702,13 +712,15 @@
             <div class="qr-code">
               <img
                 src="/asset/images/sub/qr_code.svg"
-                alt="K-FINCO 안드로이드 앱 다운 QR코드" />
+                alt="K-FINCO 안드로이드 앱 다운 QR코드"
+              />
             </div>
 
             <div class="qr-code">
               <img
                 src="/asset/images/sub/qr_code_ios.svg"
-                alt="K-FINCO iOS 앱 다운 QR코드" />
+                alt="K-FINCO iOS 앱 다운 QR코드"
+              />
             </div>
           </div>
         </div>
@@ -717,7 +729,7 @@
             href="javascript:void(0);"
             class="modal_off"
             tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_app_download');"
+            onclick="layerPopupFn.closeFn('layer_popup_app_download')"
             ><span class="blind">닫기</span></a
           >
         </div>
@@ -748,7 +760,8 @@
                   </li>
                   <li
                     class="breadcrumb-item depth-3 active"
-                    aria-current="page">
+                    aria-current="page"
+                  >
                     자주하는 질문
                   </li>
                 </ol>
@@ -769,21 +782,25 @@
                     placeholder="검색어를 입력하세요"
                     class="finco-input"
                     v-model="faqSearchKeyword"
-                    @keyup.enter.prevent="categoryClick('')" />
+                    @keyup.enter.prevent="categoryClick('')"
+                  />
                   <button
                     type="button"
                     class="btn-clear"
-                    aria-label="검색어 삭제"></button>
+                    aria-label="검색어 삭제"
+                  ></button>
                   <button
                     type="button"
                     class="btn-search"
                     aria-label="검색"
-                    @click="categoryClick('')"></button>
+                    @click="categoryClick('')"
+                  ></button>
                 </div>
               </fieldset>
             </div>
             <div class="tab-wrap mt80">
               <div class="tabs tab-round" id="">
+                <!-- 웹접근성) button으로 변경-->
                 <button
                   id="tab1"
                   aria-controls="tab_1"
@@ -791,7 +808,8 @@
                   role="tab"
                   class="tab"
                   :class="{active : qnaGubun == ''}"
-                  @click="categoryClick('')">
+                  @click="categoryClick('')"
+                >
                   전체
                 </button>
                 <button
@@ -801,7 +819,8 @@
                   role="tab"
                   class="tab"
                   :class="{active : qnaGubun == 1}"
-                  @click="categoryClick('1')">
+                  @click="categoryClick('1')"
+                >
                   가입/출자
                 </button>
                 <button
@@ -811,7 +830,8 @@
                   role="tab"
                   class="tab"
                   :class="{active : qnaGubun == 2}"
-                  @click="categoryClick('2')">
+                  @click="categoryClick('2')"
+                >
                   약정
                 </button>
                 <button
@@ -821,7 +841,8 @@
                   role="tab"
                   class="tab"
                   :class="{active : qnaGubun == 3}"
-                  @click="categoryClick('3')">
+                  @click="categoryClick('3')"
+                >
                   보증
                 </button>
                 <button
@@ -831,7 +852,8 @@
                   role="tab"
                   class="tab"
                   :class="{active : qnaGubun == 10}"
-                  @click="categoryClick('10')">
+                  @click="categoryClick('10')"
+                >
                   건설기계
                 </button>
                 <button
@@ -841,7 +863,8 @@
                   role="tab"
                   class="tab"
                   :class="{active : qnaGubun == 4}"
-                  @click="categoryClick('4')">
+                  @click="categoryClick('4')"
+                >
                   융자
                 </button>
                 <button
@@ -851,7 +874,8 @@
                   role="tab"
                   class="tab"
                   :class="{active : qnaGubun == 5}"
-                  @click="categoryClick('5')">
+                  @click="categoryClick('5')"
+                >
                   신용평가
                 </button>
                 <button
@@ -861,7 +885,8 @@
                   role="tab"
                   class="tab"
                   :class="{active : qnaGubun == 7}"
-                  @click="categoryClick('7')">
+                  @click="categoryClick('7')"
+                >
                   공제
                 </button>
                 <button
@@ -871,7 +896,8 @@
                   role="tab"
                   class="tab"
                   :class="{active : qnaGubun == 8}"
-                  @click="categoryClick('8')">
+                  @click="categoryClick('8')"
+                >
                   보상
                 </button>
                 <button
@@ -881,7 +907,8 @@
                   role="tab"
                   class="tab"
                   :class="{active : qnaGubun == 9}"
-                  @click="categoryClick('9')">
+                  @click="categoryClick('9')"
+                >
                   전산(모바일앱)
                 </button>
                 <button
@@ -891,7 +918,8 @@
                   role="tab"
                   class="tab"
                   :class="{active : qnaGubun == 11}"
-                  @click="categoryClick('11')">
+                  @click="categoryClick('11')"
+                >
                   기타
                 </button>
               </div>
@@ -901,7 +929,8 @@
                 role="tabpanel"
                 aria-labelledby="tab1"
                 hidden="false"
-                class="tab-content active">
+                class="tab-content active"
+              >
                 <div class="faq_area" v-if="paging.totalCount > 0">
                   <div class="faq_box" v-for="item in faqList">
                     <!-- 웹접근성) aria-labelledby 연결 -->
@@ -925,14 +954,16 @@
                       </div>
                       <div
                         class="attach"
-                        v-if="item.faqAttachModelList && item.faqAttachModelList.length > 0">
+                        v-if="item.faqAttachModelList && item.faqAttachModelList.length > 0"
+                      >
                         <ul>
                           <li v-for="attach in item.faqAttachModelList">
                             <span class="txt">
                               <i class="attach-icon">
                                 <img
                                   src="/asset/images/common/ico_file.svg"
-                                  alt="첨부파일 아이콘" />
+                                  alt="첨부파일 아이콘"
+                                />
                               </i>
                               {{attach.filenameOriginal}}
                             </span>
@@ -940,7 +971,8 @@
                               <button
                                 class="btn-line xsmall preview"
                                 v-if="canView(attach.filepath, attach.filenameSave)"
-                                @click="openViewer(attach.filepath, attach.filenameSave)">
+                                @click="openViewer(attach.filepath, attach.filenameSave)"
+                              >
                                 미리보기
                               </button>
                               <a
@@ -962,21 +994,24 @@
                 <nav
                   class="pagination"
                   aria-label="페이지 네비게이션"
-                  v-if="paging.totalCount > 0">
+                  v-if="paging.totalCount > 0"
+                >
                   <ul class="list-pagination">
                     <li>
                       <a
                         :href="getPageUrl(1)"
                         class="btn-go-first"
                         aria-label="첫 페이지로 이동"
-                        v-if="paging.curPage != 1"></a>
+                        v-if="paging.curPage != 1"
+                      ></a>
                     </li>
                     <li>
                       <a
                         :href="getPageUrl(paging.curPage-1)"
                         class="btn-prev"
                         aria-label="이전 페이지"
-                        v-if="paging.curPage != 1"></a>
+                        v-if="paging.curPage != 1"
+                      ></a>
                     </li>
 
                     <li v-for="page in paging.blockList">
@@ -1005,21 +1040,24 @@
                         :href="getPageUrl(paging.curPage+1)"
                         class="btn-next"
                         aria-label="다음 페이지"
-                        v-if="paging.totalPageCount > 0 && paging.curPage != paging.totalPageCount"></a>
+                        v-if="paging.totalPageCount > 0 && paging.curPage != paging.totalPageCount"
+                      ></a>
                     </li>
                     <li>
                       <a
                         :href="getPageUrl(paging.totalPageCount)"
                         class="btn-go-last"
                         aria-label="마지막 페이지로 이동"
-                        v-if="paging.totalPageCount > 0 && paging.curPage != paging.totalPageCount"></a>
+                        v-if="paging.totalPageCount > 0 && paging.curPage != paging.totalPageCount"
+                      ></a>
                     </li>
                   </ul>
                 </nav>
 
                 <div
                   class="search-result"
-                  v-else-if="paging.totalCount == 0 && prepared == true">
+                  v-else-if="paging.totalCount == 0 && prepared == true"
+                >
                   <strong>검색 결과가 없습니다.</strong>
                   <p class="search-txt">
                     필요한 정보가 있으시다면
@@ -1082,14 +1120,16 @@
               <button
                 class="btn-family-site"
                 aria-expanded="false"
-                aria-controls="familySiteList">
+                aria-controls="familySiteList"
+              >
                 관련 사이트
               </button>
               <ul
                 id="familySiteList"
                 role="listbox"
                 class="family-site-list"
-                hidden="">
+                hidden=""
+              >
                 <li role="option" class="family-site-item">
                   <a
                     href="https://www.ricon.re.kr"
@@ -1143,27 +1183,33 @@
             <div class="group-mark">
               <button
                 class="mark wa"
-                onclick="layerPopupFn.openFn('layer_popup_wa')">
+                onclick="layerPopupFn.openFn('layer_popup_wa')"
+              >
                 <img
                   src="/asset/images/common/@img_web_access.png"
-                  alt="과학기술정보토인부 웹접근성" />
+                  alt="과학기술정보토인부 웹접근성"
+                />
               </button>
               <button
                 class="mark isms"
-                onclick="layerPopupFn.openFn('layer_popup_isms')">
+                onclick="layerPopupFn.openFn('layer_popup_isms')"
+              >
                 <img
                   src="/asset/images/common/@img_isms.png"
-                  alt="정보보호 관리체계인증 ISMS" />
+                  alt="정보보호 관리체계인증 ISMS"
+                />
               </button>
               <a href="/disclosure/kfinco-rating" class="mark fitch">
                 <img
                   src="/asset/images/common/@img_fitch.png"
-                  alt="FitchRatings A+ stable" />
+                  alt="FitchRatings A+ stable"
+                />
               </a>
               <a href="/disclosure/kfinco-rating" class="mark snpGlobal">
                 <img
                   src="/asset/images/common/@img_snpGlobal.png"
-                  alt="S&amp;P  Global A+ stable" />
+                  alt="S&amp;P  Global A+ stable"
+                />
               </a>
             </div>
           </div>
@@ -1201,7 +1247,8 @@
       id="layer_popup_wa"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none">
+      style="display: none"
+    >
       <div class="popup-container xl">
         <div class="popup-header border-bottom">
           <strong class="popup_tit">정보통신접근성 품질인증서</strong>
@@ -1215,7 +1262,8 @@
           <button
             class="modal_off"
             tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_wa');">
+            onclick="layerPopupFn.closeFn('layer_popup_wa')"
+          >
             <span class="blind">닫기</span>
           </button>
         </div>
@@ -1227,7 +1275,8 @@
       id="layer_popup_isms"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none">
+      style="display: none"
+    >
       <div class="popup-container xl">
         <div class="popup-header border-bottom">
           <strong class="popup_tit">정보보호 관리체계 인증서</strong>
@@ -1241,7 +1290,8 @@
           <button
             class="modal_off"
             tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_isms');">
+            onclick="layerPopupFn.closeFn('layer_popup_isms')"
+          >
             <span class="blind">닫기</span>
           </button>
         </div>
@@ -1259,14 +1309,16 @@
       id="layer_popup_login"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none">
+      style="display: none"
+    >
       <div class="popup-container type-login">
         <div class="popup-body" data-lenis-prevent>
           <h1 class="login-tit">
             <strong>대한민국 대표 건설금융 파트너</strong>
             <img
               src="/asset/images/sub/ci_white.svg"
-              alt="전문건설공제조합 Korea Finance for Construction" />
+              alt="전문건설공제조합 Korea Finance for Construction"
+            />
           </h1>
           <div class="login-area">
             <h2 class="tit">
@@ -1280,7 +1332,8 @@
               id="login_src"
               name="login_src"
               method="post"
-              action="/member/id-login">
+              action="/member/id-login"
+            >
               <input type="hidden" name="Rtn_flag" :value="login.loginType" />
               <input type="hidden" name="Rtn_URL" :value="login.rtnUrl" />
               <input type="hidden" name="mem_id" value="" />
@@ -1295,12 +1348,14 @@
               id="loginForm"
               name="loginForm"
               method="POST"
-              action="/member/id-login">
+              action="/member/id-login"
+            >
               <input
                 type="hidden"
                 name="Rtn_flag"
                 id="Rtn_flag"
-                :value="login.loginType" />
+                :value="login.loginType"
+              />
               <input type="hidden" name="Rtn_URL" :value="login.rtnUrl" />
 
               <div class="form-box">
@@ -1312,7 +1367,8 @@
                     id="mem_id"
                     name="mem_id"
                     placeholder="아이디(조합원번호)를 입력해 주세요."
-                    v-model="login.id" />
+                    v-model="login.id"
+                  />
                 </div>
                 <div class="form-item pwd">
                   <label for="mem_pwd" class="blind">비밀번호 입력</label
@@ -1322,7 +1378,8 @@
                     id="mem_pwd"
                     name="mem_pwd"
                     placeholder="비밀번호를 입력해 주세요."
-                    v-model="login.pw" />
+                    v-model="login.pw"
+                  />
                   <button type="button" class="ico-eye" @click="togglePwd()">
                     비밀번호 보이기
                   </button>
@@ -1342,17 +1399,22 @@
                 class="btn primary large"
                 id="loginBtn"
                 name="loginBtn"
-                @click="loginClickListener">
+                @click="loginClickListener"
+              >
                 로그인
               </button>
             </form>
             <h3 class="sub-tit">인증서 로그인</h3>
             <a
               href="javascript:void(0)"
-              onclick="javascript:Go_Ceritify();return false;"
+              onclick="
+                javascript: Go_Ceritify();
+                return false;
+              "
               title="새창 열림"
               class="btn secondary large"
-              role="button">
+              role="button"
+            >
               인증서 로그인
             </a>
             <ul class="bottom-download">
@@ -1384,7 +1446,7 @@
             href="javascript:void(0);"
             class="modal_off"
             tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_login');"
+            onclick="layerPopupFn.closeFn('layer_popup_login')"
             ><span class="blind">닫기</span></a
           >
         </div>
@@ -1406,7 +1468,7 @@
         var popCeritify = window.open(
           "/member/ceritify_login",
           "CeritifyLogin",
-          winProperty
+          winProperty,
         );
 
         popCeritify.focus();
@@ -1487,7 +1549,8 @@
     <!-- Google tag (gtag.js) -->
     <script
       async
-      src="https://www.googletagmanager.com/gtag/js?id=G-MGQEPKH49P"></script>
+      src="https://www.googletagmanager.com/gtag/js?id=G-MGQEPKH49P"
+    ></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
@@ -1521,7 +1584,7 @@
           var varWin = window.open(
             "http://bid.kfinco.co.kr?MemID=" + MemID + "&MemPW=" + MemPW,
             "kscfcBid",
-            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes"
+            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes",
           );
           if (
             varWin == null ||
@@ -1531,7 +1594,7 @@
             varWin.test == "undefined"
           ) {
             alert(
-              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다."
+              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다.",
             );
           }
         } else if ("ocg" == Rtn_flag) {
@@ -1541,7 +1604,7 @@
           varWin = window.open(
             "http://www.ocg.kr?MemID=" + MemID + "&MemPW=" + MemPW,
             "kscfcOcg",
-            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes"
+            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes",
           );
           if (
             varWin == null ||
@@ -1551,7 +1614,7 @@
             varWin.test == "undefined"
           ) {
             alert(
-              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다."
+              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다.",
             );
           } else {
             self.close();
@@ -1708,7 +1771,7 @@
             triggers.forEach((btn) => {
               // 초기 상태 동기화
               const panel = document.getElementById(
-                btn.getAttribute("aria-controls")
+                btn.getAttribute("aria-controls"),
               );
               if (btn.getAttribute("aria-expanded") === "true") {
                 panel.hidden = false;
@@ -1913,13 +1976,13 @@
           calculatePage: function () {
             const $this = this;
             $this.paging.totalPageCount = Math.ceil(
-              ($this.paging.totalCount * 1.0) / $this.paging.pageSize
+              ($this.paging.totalCount * 1.0) / $this.paging.pageSize,
             );
             $this.paging.totalBlockCount = Math.ceil(
-              ($this.paging.totalPageCount * 1.0) / $this.paging.blockSize
+              ($this.paging.totalPageCount * 1.0) / $this.paging.blockSize,
             );
             $this.paging.curBlock = Math.floor(
-              ($this.paging.curPage - 1) / $this.paging.blockSize + 1
+              ($this.paging.curPage - 1) / $this.paging.blockSize + 1,
             );
             var startPage =
               ($this.paging.curBlock - 1) * $this.paging.blockSize + 1;
@@ -2015,7 +2078,7 @@
                 {
                   let encodePath = encodeURIComponent(filePath);
                   let encodeName = encodeURIComponent(
-                    encodeURIComponent(nameTemp)
+                    encodeURIComponent(nameTemp),
                   );
 
                   let url =
