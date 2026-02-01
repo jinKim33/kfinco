@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
@@ -15,12 +15,14 @@
       aria-modal="true"
       aria-labelledby="popupTitle"
       tabindex="-1"
-      style="display: block">
+      style="display: block"
+    >
       <div class="popup-container xxl">
         <div class="popup-header">
           <strong class="popup_tit">출자금 예치표</strong>
         </div>
-        <div class="popup-body" data-lenis-prevent>
+        <!-- 웹접근성) tabindex="0" 추가 -->
+        <div class="popup-body" data-lenis-prevent tabindex="0">
           <div>
             <div class="title-box">
               <div class="title-sec">
@@ -60,7 +62,8 @@
                       id="division"
                       rowspan="2"
                       colspan="2"
-                      class="border-right">
+                      class="border-right"
+                    >
                       구분
                     </th>
                     <th id="corp" colspan="3" class="border-right">법인</th>
@@ -157,8 +160,7 @@
           <a
             href="javascript:void(0);"
             class="modal_off"
-            tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_01');"
+            onclick="layerPopupFn.closeFn('layer_popup_01')"
             ><span class="blind">닫기</span></a
           >
         </div>

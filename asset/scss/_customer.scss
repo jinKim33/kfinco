@@ -239,6 +239,9 @@
   .card-cs-center {
     flex: 1 1 calc((100% - 6rem) / 4);
     min-width: 25rem;
+    a {
+      display: block;
+    }
     .square-top {
       position: relative;
       .badge {
@@ -1052,8 +1055,8 @@
       background: url(../images/common/ico_chkbox_off_20.svg) no-repeat center /
         cover;
       &:checked {
-        background: url(../images/common/ico_chkbox_on_20.svg) no-repeat center /
-          cover;
+        background: url(../images/common/ico_chkbox_on_20.svg) no-repeat
+          center / cover;
       }
     }
     label {

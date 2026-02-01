@@ -1023,9 +1023,11 @@ component
       display: flex;
       align-items: center;
       justify-content: center;
+      margin: 0 0.2rem 0 0;
       &.pdlr0 {
         padding: 3.2rem 0rem;
       }
+
       &.active {
         background-color: $primary;
         color: $white;
@@ -4840,9 +4842,13 @@ select {
     display: flex;
     align-items: center;
     width: 100%;
-    padding: 2.9rem 0;
+    padding: 2.9rem;
     cursor: pointer;
     transition: background 0.2s;
+    &:focus {
+      outline-offset: -3px;
+    }
+
     .item-txt {
       margin-left: 2rem;
       @include sub-title02(500);

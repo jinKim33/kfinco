@@ -19,6 +19,13 @@
 
       .pop-detail-pd {
         padding: 0 4rem;
+        .videoSwiper {
+          textarea {
+            &:focus-visible {
+              outline-offset: -3px;
+            }
+          }
+        }
       }
     }
   }
