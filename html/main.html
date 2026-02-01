@@ -1524,25 +1524,27 @@
               <ul
                 class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal"
               >
-                <span
+                <!-- 웹접근성) span태그 -> a태그로 변경 필요 (그렇지 않으면 포커스 적용이 안됩니다.)-->
+                <a
                   class="swiper-pagination-bullet swiper-pagination-bullet-active"
                   tabindex="0"
                   role="button"
                   aria-label="1번째 배너로 이동"
                   aria-current="true"
-                ></span
-                ><span
+                  ><span class="blind">켜짐</span></a
+                ><a
                   class="swiper-pagination-bullet"
                   tabindex="0"
                   role="button"
                   aria-label="2번째 배너로 이동"
-                ></span
-                ><span
+                ></a
+                ><a
                   class="swiper-pagination-bullet"
                   tabindex="0"
                   role="button"
                   aria-label="3번째 배너로 이동"
-                ></span>
+                ></a>
+                <!-- 웹접근성) span태그 -> a태그로 변경 필요 -->
               </ul>
               <button class="btn-pause" aria-label="일시정지"></button>
             </div>
