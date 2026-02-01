@@ -1,6 +1,6 @@
 <!-- KP_2-1-0-0.html -->
 <!-- 변경 : KP_2-1-1T-0 -->
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
   <head>
     <title>사업 > 가입 및 출자 > 가입 및 출자</title>
@@ -9,14 +9,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="kfinco 전문건설공제조합 홈페이지에 오신 것을 환영합니다." />
+      content="kfinco 전문건설공제조합 홈페이지에 오신 것을 환영합니다."
+    />
 
     <meta property="og:type" content="website" />
     <!--<meta property="og:title" content="[사이트 주제]" />
 <meta property="og:description" content="[사이트 설명]" />-->
     <meta property="og:locale" content="ko_KR" />
 
-    <script src="/asset/js/head.js"></script>
+    <script src="/asset/js/head.js?date=20260126"></script>
 
     <script src="/asset/js/vue-3.5.24/vue.global.js"></script>
     <script src="/asset/js/lodash-4.17.21/lodash.min.js"></script>
@@ -32,6 +33,14 @@
 
   <body id="wrap">
     <!--<script src="/asset/js/header.js"></script>-->
+    <!--
+웹접근성) 본문 바로가기 (전페이지 공통 적용)
+화면 구조가 다른 메인만 제외
+-->
+    <div class="skip" id="skipNavi">
+      <a href="javascript:focusOnContents();">본문 바로가기</a>
+    </div>
+
     <header class="header" id="header">
       <div class="header-wrap">
         <h1 class="logo">
@@ -208,14 +217,17 @@
             <button
               class="btn-lang"
               aria-expanded="false"
-              aria-controls="langList">
+              aria-controls="langList"
+              title="언어선택"
+            >
               KOR
             </button>
             <ul
               id="langList"
               role="listbox"
               class="lang-list"
-              style="display: none">
+              style="display: none"
+            >
               <li role="option" class="lang-item">
                 <a href="/">KOR</a>
               </li>
@@ -230,7 +242,8 @@
                 aria-label="검색"
                 aria-expanded="false"
                 aria-controls="site-search-area"
-                class="btn-search-toggle"></button>
+                class="btn-search-toggle"
+              ></button>
             </div>
             <form class="search-form" @submit.prevent.stop>
               <div id="site-search-area" class="input-area">
@@ -243,19 +256,22 @@
                   class="finco-input-text"
                   placeholder="검색어 입력"
                   v-model="searchKeyword"
-                  @keyup.enter="searchForHeader" />
+                  @keyup.enter="searchForHeader"
+                />
                 <button
                   type="button"
                   aria-label="검색 실행"
                   class="btn-search"
-                  @click="searchForHeader"></button>
+                  @click="searchForHeader"
+                ></button>
               </div>
             </form>
           </div>
           <button
             class="btn-mobile-menu"
             aria-label="메뉴 열기"
-            aria-expanded="false"></button>
+            aria-expanded="false"
+          ></button>
         </div>
       </div>
     </header>
@@ -264,14 +280,16 @@
       <div class="all-menu-container">
         <div class="header-wrap">
           <h1 class="logo">
-            <a href="/" class="link-home" aria-label="홈"></a>
+            <a href="/" class="link-home" aria-label="홈으로 가기"></a>
           </h1>
           <div class="header-tools">
             <div class="lang-switch-drop-down">
               <button
                 class="btn-lang"
                 aria-expanded="false"
-                aria-controls="langList">
+                aria-controls="langList"
+                title="언어선택"
+              >
                 KOR
               </button>
               <ul id="langList" role="listbox" class="lang-list">
@@ -284,10 +302,7 @@
               </ul>
             </div>
 
-            <button
-              class="btn-mobile-menu"
-              aria-label="메뉴 열기"
-              aria-expanded="false"></button>
+            <!--<button class="btn-mobile-menu" aria-label="메뉴 열기" aria-expanded="false"></button>-->
           </div>
         </div>
         <nav class="nav" aria-label="전체 메뉴">
@@ -662,6 +677,7 @@
                   target="_blank"
                   class="btn btn-line gray small"
                   role="button"
+                  title="새창 열림"
                   >원격지원</a
                 >
               </li>
@@ -687,11 +703,17 @@
     <div
       id="layer_popup_app_download"
       class="popup-box dimmed"
-      tabindex="0"
-      style="display: none">
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="popupTitleDownload"
+      tabindex="-1"
+      style="display: none"
+    >
       <div class="popup-container small space-zero">
         <div class="popup-header">
-          <strong class="popup_tit">K-FINCO APP 다운로드</strong>
+          <strong class="popup_tit" id="popupTitleDownload"
+            >K-FINCO APP 다운로드</strong
+          >
         </div>
         <div class="popup-body" data-lenis-prevent>
           <div class="pop-txt-info text-left">
@@ -703,13 +725,15 @@
             <div class="qr-code">
               <img
                 src="/asset/images/sub/qr_code.svg"
-                alt="K-FINCO 안드로이드 앱 다운 QR코드" />
+                alt="K-FINCO 안드로이드 앱 다운 QR코드"
+              />
             </div>
 
             <div class="qr-code">
               <img
                 src="/asset/images/sub/qr_code_ios.svg"
-                alt="K-FINCO iOS 앱 다운 QR코드" />
+                alt="K-FINCO iOS 앱 다운 QR코드"
+              />
             </div>
           </div>
         </div>
@@ -717,8 +741,7 @@
           <a
             href="javascript:void(0);"
             class="modal_off"
-            tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_app_download');"
+            onclick="layerPopupFn.closeFn('layer_popup_app_download')"
             ><span class="blind">닫기</span></a
           >
         </div>
@@ -738,21 +761,20 @@
               <nav aria-label="breadcrumb">
                 <ol class="breadcrumb">
                   <li class="breadcrumb-item depth-1 home">
-                    <a href="javascript:void(0);" class="link-bread">
+                    <div class="link-bread">
                       <span class="blind">홈</span>
-                    </a>
+                    </div>
                   </li>
                   <li class="breadcrumb-item depth-2">
-                    <a href="javascript:void(0);" class="link-bread">사업</a>
+                    <div class="link-bread">사업</div>
                   </li>
                   <li class="breadcrumb-item depth-3">
-                    <a href="javascript:void(0);" class="link-bread"
-                      >가입 및 출자</a
-                    >
+                    <div class="link-bread">가입 및 출자</div>
                   </li>
                   <li
                     class="breadcrumb-item depth-4 active"
-                    aria-current="page">
+                    aria-current="page"
+                  >
                     가입 및 출자
                   </li>
                 </ol>
@@ -767,12 +789,13 @@
                 <button
                   class="tab active"
                   role="tab"
-                  aria-selected="false"
+                  aria-selected="true"
                   aria-controls="tab01"
                   data-tab="tab1"
                   data-tabnumb="tab01"
                   id="tab1"
-                  onclick="location.href='/service/subscription/subscription'">
+                  onclick="location.href = '/service/subscription/subscription'"
+                >
                   가입 및 출자
                 </button>
                 <button
@@ -783,7 +806,8 @@
                   id="tab2"
                   data-tab="tab2"
                   data-tabnumb="tab02"
-                  onclick="location.href='/service/subscription/cert'">
+                  onclick="location.href = '/service/subscription/cert'"
+                >
                   자본금 확인서
                 </button>
               </div>
@@ -794,7 +818,8 @@
               class="tab-content active"
               role="tabpanel"
               aria-labelledby="tab1"
-              hidden="true">
+              hidden="true"
+            >
               <div class="visual-pin">
                 <div class="wrap-visual-sub">
                   <div class="visual-sub-bg">
@@ -802,7 +827,8 @@
                     <img
                       src="/asset/images/sub/@img_Investment.jpg"
                       alt=""
-                      class="img-bg" />
+                      class="img-bg"
+                    />
                     <div class="visual-sub-txt">
                       <strong class="title"
                         >전문건설공제조합에 가입하고 <br />
@@ -822,15 +848,23 @@
               <div class="anc-wrap">
                 <div class="anc-inner">
                   <div class="anc-box" id="">
-                    <button class="anc-item active">조합원 자격</button>
-                    <button class="anc-item">신용 평가</button>
-                    <button class="anc-item pdlr0">
+                    <button class="anc-item active" aria-selected="true">
+                      조합원 자격
+                    </button>
+                    <button class="anc-item" aria-selected="false">
+                      신용 평가
+                    </button>
+                    <button class="anc-item pdlr0" aria-selected="false">
                       출자 예치 및 <br />
                       확인서 발급
                     </button>
-                    <button class="anc-item">건설업 등록</button>
-                    <button class="anc-item">청약</button>
-                    <button class="anc-item">약정 및 업무거래</button>
+                    <button class="anc-item" aria-selected="false">
+                      건설업 등록
+                    </button>
+                    <button class="anc-item" aria-selected="false">청약</button>
+                    <button class="anc-item" aria-selected="false">
+                      약정 및 업무거래
+                    </button>
                   </div>
                 </div>
               </div>
@@ -935,25 +969,19 @@
                   <div class="accordion-area type-line">
                     <div class="accordion-box faq_box">
                       <div class="accordion-title alink">
-                        <span class="label" id="creditAcc01"
+                        <span class="label"
                           >신용평가(미평가) : 최근 결산 재무제표를 제출할 수
                           없는 경우</span
                         >
-                        <button
-                          class="btn-more"
-                          id="accordian-01"
-                          aria-controls="cont01"
-                          aria-expanded="false"
-                          aria-labelledby="creditAcc01">
-                          <span class="blind">내용 펼치기</span>
-                        </button>
+                        <button class="btn-more"></button>
                       </div>
                       <div
                         class="accordion-cont"
                         id="cont01"
                         role="region"
                         aria-labelledby="accordian-01"
-                        hidden>
+                        hidden
+                      >
                         <ol class="list-num flex">
                           <li>
                             신용평가신청서 (미평가)
@@ -982,35 +1010,45 @@
                     </div>
                     <div class="accordion-box faq_box">
                       <div class="accordion-title alink">
-                        <span class="label" id="creditAcc02"
+                        <span class="label"
                           >신용평가(정식평가) : 최근 1개년 이상 결산 재무제표를
                           제출한 경우</span
                         >
-                        <!-- 웹접근성) aria-labelledby 추가-->
-                        <button
-                          class="btn-more"
-                          id="accordian-02"
-                          aria-controls="cont02"
-                          aria-expanded="false"
-                          aria-labelledby="creditAcc02">
-                          <span class="blind">내용 펼치기</span>
-                        </button>
+                        <button class="btn-more"></button>
                       </div>
                       <div
                         class="accordion-cont"
                         id="cont02"
                         role="region"
                         aria-labelledby="accordian-02"
-                        hidden>
+                        hidden
+                      >
                         <ol class="list-num flex">
-                          <li>신용평가신청서 및 조사서(정식평가)</li>
+                          <li>
+                            신용평가신청서 및 조사서(정식평가)
+                            <!--<div class="file-actions">
+                                                    <button
+                                                            type="button"
+                                                            class="preview btn-line xsmall"
+                                                            v-if="form.form3.formAttach && canView(form.form3.formAttach.filepath, form.form3.formAttach.filenameSave)"
+                                                            @click="openViewer(form.form3.formAttach.filepath, form.form3.formAttach.filenameSave)">
+                                                        미리보기
+                                                    </button>
+                                                    <a
+                                                            :href="'/util/download?filePath=' + form.form3.formAttach.filepath + '/' + form.form3.formAttach.filenameSave + '&downloadName=' + form.form3.formAttach.filenameSave"
+                                                            download=""
+                                                            class="download btn-line xsmall"
+                                                            v-if="form.form3.formAttach"
+                                                    >다운로드</a
+                                                    >
+                                                </div>-->
+                          </li>
                           <li>법인등기부등본 (개인사업자 : 사업자등록증)</li>
                           <li>법인 및 개인 신용정보제공동의서</li>
                           <li>재무자료 및 부가세자료</li>
                           <li>기타 신용평가에 필요한 자료</li>
                         </ol>
                       </div>
-                      <!--// 웹접근성) aria-labelledby 추가-->
                     </div>
                   </div>
                 </div>
@@ -1045,14 +1083,18 @@
                     <div class="column-right">
                       <button
                         class="btn-line secondary medium pc-only"
-                        onclick="layerPopupFn.openFn('layer_popup_01')">
+                        onclick="layerPopupFn.openFn('layer_popup_01', this)"
+                      >
+                        <!-- 웹접근성) this 추가-->
                         출자금 예치표
                       </button>
                       <!-- 모바일 버튼 : 디자인이 달라서 별도 분리-->
                       <button
                         class="btn-line-round secondary medium mo-only"
-                        onclick="layerPopupFn.openFn('layer_popup_01')">
-                        출자금 예치표
+                        onclick="layerPopupFn.openFn('layer_popup_01', this)"
+                      >
+                        <!-- 웹접근성) this 추가-->
+                        > 출자금 예치표
                       </button>
                     </div>
                   </div>
@@ -1071,11 +1113,13 @@
                           name="industry"
                           id="industry"
                           v-model="subscription.businessSelect"
-                          @change="bindCorporationList()">
+                          @change="bindCorporationList()"
+                        >
                           <option value="">선택</option>
                           <option
                             v-for="business in subscription.businessTypeList"
-                            :value="business">
+                            :value="business"
+                          >
                             {{business.name}}
                           </option>
                         </select>
@@ -1087,11 +1131,13 @@
                           id="operator"
                           ref="corporationSelect"
                           v-model="subscription.corporationSelect"
-                          @change="bindRatingList()">
+                          @change="bindRatingList()"
+                        >
                           <option value="">선택</option>
                           <option
                             v-for="corporation in subscription.corporationList"
-                            :value="corporation">
+                            :value="corporation"
+                          >
                             {{corporation.name}}
                           </option>
                         </select>
@@ -1102,11 +1148,13 @@
                           name="creditLabel"
                           id="creditLabel"
                           ref="ratingSelect"
-                          v-model="subscription.ratingSelect">
+                          v-model="subscription.ratingSelect"
+                        >
                           <option value="">선택</option>
                           <option
                             v-for="rating in subscription.ratingList"
-                            :value="rating">
+                            :value="rating"
+                          >
                             {{rating.name}}
                           </option>
                         </select>
@@ -1117,7 +1165,8 @@
                         <div class="label">필요한 좌 수</div>
                         <div
                           class="calc-box"
-                          v-if="subscription.ratingSelect.needCount">
+                          v-if="subscription.ratingSelect.needCount"
+                        >
                           {{subscription.ratingSelect.needCount}} 좌
                         </div>
                         <div class="calc-box" v-else>자동입력</div>
@@ -1142,7 +1191,8 @@
                         <div class="label bold">출자예치 최소 금액</div>
                         <div
                           class="calc-box result"
-                          v-if="subscription.ratingSelect.needCount">
+                          v-if="subscription.ratingSelect.needCount"
+                        >
                           {{addCommas(subscription.ratingSelect.needCount *
                           subscription.price)}} 원
                         </div>
@@ -1152,7 +1202,8 @@
                     <button
                       type="button"
                       class="btn-line-round medium add"
-                      @click="stackAdd">
+                      @click="stackAdd"
+                    >
                       업종추가하기
                     </button>
                   </div>
@@ -1164,7 +1215,8 @@
 
                   <div
                     class="box-blue summary"
-                    v-if="resultList != null && resultList.length > 0">
+                    v-if="resultList != null && resultList.length > 0"
+                  >
                     <ul>
                       <li v-for="item in resultList">
                         <div class="summary-tit">
@@ -1183,7 +1235,8 @@
                               <span class="img">
                                 <img
                                   src="/asset/images/sub/icon_multiply.svg"
-                                  alt="곱하기" />
+                                  alt="곱하기"
+                                />
                               </span>
                               <span class="txt01"
                                 >{{addCommas(subscription.price)}}원</span
@@ -1193,7 +1246,8 @@
                             <div class="text-center">
                               <img
                                 src="/asset/images/sub/icon_result.svg"
-                                alt="결과" />
+                                alt="결과"
+                              />
                             </div>
                             <div class="result">
                               {{addCommas(item.ratingSelect.needCount *
@@ -1220,13 +1274,14 @@
                   <div class="accordion-area type-line">
                     <div class="accordion-box faq_box">
                       <div class="accordion-title alink">
-                        <span class="label" id="creditAcc02">법인</span>
+                        <span class="label" id="creditAcc01">법인</span>
                         <button
                           class="btn-more"
                           id="accordian-03"
                           aria-controls="cont03"
                           aria-expanded="false"
-                          aria-labelledby="creditAcc01">
+                          aria-labelledby="creditAcc01"
+                        >
                           <span class="blind">내용 펼치기</span>
                         </button>
                       </div>
@@ -1235,7 +1290,8 @@
                         id="cont03"
                         role="region"
                         aria-labelledby="accordian-03"
-                        hidden>
+                        hidden
+                      >
                         <ol class="list-num flex">
                           <li>법인등기부등본</li>
                           <li>법인인감증명서</li>
@@ -1301,12 +1357,14 @@
                     </div>
                     <div class="accordion-box faq_box">
                       <div class="accordion-title alink">
-                        <span class="label">개인</span>
+                        <span class="label" id="creditAcc04">개인</span>
                         <button
                           class="btn-more"
                           id="accordian-04"
                           aria-controls="cont04"
-                          aria-expanded="false">
+                          aria-expanded="false"
+                          aria-labelledby="creditAcc04"
+                        >
                           <span class="blind">내용 펼치기</span>
                         </button>
                       </div>
@@ -1315,7 +1373,8 @@
                         id="cont04"
                         role="region"
                         aria-labelledby="accordian-04"
-                        hidden>
+                        hidden
+                      >
                         <ol class="list-num flex">
                           <li>사업자등록증 사본</li>
                           <li>개인인감증명서</li>
@@ -1433,13 +1492,13 @@
                   <div class="accordion-area type-line">
                     <div class="accordion-box faq_box">
                       <div class="accordion-title alink">
-                        <span class="label" id="creditAcc03">법인</span>
+                        <span class="label">법인</span>
                         <button
                           class="btn-more"
                           id="accordian-05"
                           aria-controls="cont05"
                           aria-expanded="false"
-                          aria-labelledby="creditAcc03">
+                        >
                           <span class="blind">내용 펼치기</span>
                         </button>
                       </div>
@@ -1448,7 +1507,8 @@
                         id="cont05"
                         role="region"
                         aria-labelledby="accordian-05"
-                        hidden>
+                        hidden
+                      >
                         <ol class="list-num flex">
                           <li>법인등기부등본</li>
                           <li>법인인감증명서</li>
@@ -1502,7 +1562,8 @@
                           class="btn-more"
                           id="accordian-06"
                           aria-controls="cont06"
-                          aria-expanded="false">
+                          aria-expanded="false"
+                        >
                           <span class="blind">내용 펼치기</span>
                         </button>
                       </div>
@@ -1511,7 +1572,8 @@
                         id="cont06"
                         role="region"
                         aria-labelledby="accordian-06"
-                        hidden>
+                        hidden
+                      >
                         <ol class="list-num flex">
                           <li>사업자등록증 사본</li>
                           <li>개인인감증명서</li>
@@ -1638,13 +1700,13 @@
                   <div class="accordion-area type-line">
                     <div class="accordion-box faq_box">
                       <div class="accordion-title alink">
-                        <span class="label" id="creditAcc04">법인조합원</span>
+                        <span class="label">법인조합원</span>
                         <button
                           class="btn-more"
                           id="accordian-07"
                           aria-controls="cont07"
                           aria-expanded="false"
-                          aria-labelledby="creditAcc04">
+                        >
                           <span class="blind">내용 펼치기</span>
                         </button>
                       </div>
@@ -1653,7 +1715,8 @@
                         id="cont07"
                         role="region"
                         aria-labelledby="accordian-07"
-                        hidden>
+                        hidden
+                      >
                         <!-- [dev] 2025.10.31 버튼 삭제 및 항목 수정 -->
                         <ol class="list-num flex">
                           <li>
@@ -1688,7 +1751,8 @@
                           class="btn-more"
                           id="accordian-08"
                           aria-controls="cont08"
-                          aria-expanded="false">
+                          aria-expanded="false"
+                        >
                           <span class="blind">내용 펼치기</span>
                         </button>
                       </div>
@@ -1697,7 +1761,8 @@
                         id="cont08"
                         role="region"
                         aria-labelledby="accordian-08"
-                        hidden>
+                        hidden
+                      >
                         <!-- [dev] 25.10.31 버튼 삭제 및 항목 수정 -->
                         <ol class="list-num flex">
                           <li>
@@ -1754,14 +1819,16 @@
                       v-if="form.form110.formAttach"
                       :href="'/util/download?filePath=' + form.form110.formAttach.filepath + '/' + form.form110.formAttach.filenameSave + '&downloadName=' + form.form110.formAttach.filenameSave"
                       download
-                      class="btn-line small download">
+                      class="btn-line small download"
+                    >
                       위임장 다운로드
                     </a>
 
                     <a
                       :href="'/util/download?filePath=' + form.etc5.filepath + '/' + form.etc5.filenameSave"
                       download
-                      class="btn-line small download">
+                      class="btn-line small download"
+                    >
                       본인서명사실 확인서 다운로드
                     </a>
                   </div>
@@ -1769,15 +1836,13 @@
                     <div class="accordion-area type-line gray">
                       <div class="accordion-box faq_box">
                         <div class="accordion-title alink">
-                          <span class="label" id="creditAcc05"
-                            >연대보증인 면제대상</span
-                          >
+                          <span class="label">연대보증인 면제대상</span>
                           <button
                             class="btn-more"
                             id="accordian-09"
                             aria-controls="cont09"
                             aria-expanded="false"
-                            aria-labelledby="creditAcc05">
+                          >
                             <span class="blind">내용 펼치기</span>
                           </button>
                         </div>
@@ -1786,7 +1851,8 @@
                           id="cont09"
                           role="region"
                           aria-labelledby="accordian-09"
-                          hidden="">
+                          hidden=""
+                        >
                           <ol class="list-num">
                             <li>공공기관</li>
                             <li>
@@ -1817,15 +1883,13 @@
                     <div class="accordion-area type-line gray">
                       <div class="accordion-box faq_box">
                         <div class="accordion-title alink">
-                          <span class="label" id="creditAcc06"
-                            >예치금 환급제한</span
-                          >
+                          <span class="label">예치금 환급제한</span>
                           <button
                             class="btn-more"
                             id="accordian-10"
                             aria-controls="cont10"
                             aria-expanded="false"
-                            id="creditAcc06">
+                          >
                             <span class="blind">내용 펼치기</span>
                           </button>
                         </div>
@@ -1834,7 +1898,8 @@
                           id="cont10"
                           role="region"
                           aria-labelledby="accordian-10"
-                          hidden="">
+                          hidden=""
+                        >
                           <p class="txt-cont">
                             확인서가 유효한 동안에는 해당 예치금을 반환하지
                             아니합니다. 다만, 신청인의 등록 미신청, 등록신청
@@ -1849,15 +1914,13 @@
                     <div class="accordion-area type-line gray">
                       <div class="accordion-box faq_box">
                         <div class="accordion-title alink">
-                          <span class="label" id="creditAcc07"
-                            >담보권의 실행
-                          </span>
+                          <span class="label">담보권의 실행 </span>
                           <button
                             class="btn-more"
                             id="accordian-11"
                             aria-controls="cont11"
                             aria-expanded="false"
-                            aria-labelledby="creditAcc07">
+                          >
                             <span class="blind">내용 펼치기</span>
                           </button>
                         </div>
@@ -1866,7 +1929,8 @@
                           id="cont11"
                           role="region"
                           aria-labelledby="accordian-11"
-                          hidden="">
+                          hidden=""
+                        >
                           <p class="txt-cont">
                             확인서 발급 후 다음 각 호의 1에 해당되는 사유가
                             발생한 조합원에 대한 조합의 채권을 보통의 수단으로는
@@ -1910,17 +1974,14 @@
                     <div class="accordion-area type-line gray">
                       <div class="accordion-box faq_box">
                         <div class="accordion-title alink">
-                          <span class="label" id="creditAcc08"
-                            >보증가능금액확인서 효력해지</span
-                          >
+                          <span class="label">보증가능금액확인서 효력해지</span>
                           <button
                             class="btn-more"
                             id="accordian-12"
                             aria-controls="cont12"
-                            aria-expanded="false">
-                            <span class="blind" aria-labelledby="creditAcc08"
-                              >내용 펼치기</span
-                            >
+                            aria-expanded="false"
+                          >
+                            <span class="blind">내용 펼치기</span>
                           </button>
                         </div>
                         <div
@@ -1928,7 +1989,8 @@
                           id="cont12"
                           role="region"
                           aria-labelledby="accordian-12"
-                          hidden="">
+                          hidden=""
+                        >
                           <ol class="list-num">
                             <li>
                               확인서 발급 이후 신청인이 다음 각 호의 1에
@@ -1997,12 +2059,13 @@
                     <div class="accordion-area type-line gray">
                       <div class="accordion-box faq_box">
                         <div class="accordion-title alink">
-                          <span class="label" id="creditAcc09">기타사항</span>
+                          <span class="label">기타사항</span>
                           <button
                             class="btn-more"
                             id="accordian-13"
                             aria-controls="cont13"
-                            aria-expanded="false"  aria-labelledby="creditAcc09">
+                            aria-expanded="false"
+                          >
                             <span class="blind">내용 펼치기</span>
                           </button>
                         </div>
@@ -2011,7 +2074,8 @@
                           id="cont13"
                           role="region"
                           aria-labelledby="accordian-13"
-                          hidden="">
+                          hidden=""
+                        >
                           <ol class="list-num">
                             <li>
                               전문공사를 시공하는 업종과 종합공사를 시공하는
@@ -2068,13 +2132,15 @@
 
                   <div
                     class="page-sub-title02"
-                    v-if="faq.faqList && faq.faqList.length > 0">
+                    v-if="faq.faqList && faq.faqList.length > 0"
+                  >
                     <h4 class="title">자주하시는 질문</h4>
                   </div>
                   <div class="accFaq-area">
                     <div
                       class="accFaq-box faq_box"
-                      v-for="(item, index) in faq.faqList">
+                      v-for="(item, index) in faq.faqList"
+                    >
                       <div class="accFaq-title alink">
                         <i class="label"></i>
                         <span class="accFaq-txt">{{item.qnaTitle}}</span>
@@ -2082,7 +2148,8 @@
                           class="more"
                           :id="'faqbtn' + index"
                           :aria-controls="'faq-cont' + index"
-                          aria-expanded="false">
+                          aria-expanded="false"
+                        >
                           <span class="blind">내용 펼치기</span>
                         </button>
                       </div>
@@ -2092,20 +2159,23 @@
                         :id="'faq-cont' + index"
                         role="region"
                         :aria-labelledby="'faqbtn' + index"
-                        hidden>
+                        hidden
+                      >
                         <i class="answer"></i>
                         <span class="accFaq-txt" v-html="item.qnaRe"></span>
 
                         <div
                           class="attach"
-                          v-if="item.faqAttachModelList && item.faqAttachModelList.length > 0">
+                          v-if="item.faqAttachModelList && item.faqAttachModelList.length > 0"
+                        >
                           <ul>
                             <li v-for="attach in item.faqAttachModelList">
                               <span class="txt">
                                 <i class="attach-icon">
                                   <img
                                     src="/asset/images/common/ico_file.svg"
-                                    alt="첨부파일 아이콘" />
+                                    alt="첨부파일"
+                                  />
                                 </i>
                                 {{attach.filenameOriginal}}
                               </span>
@@ -2113,7 +2183,8 @@
                                 <button
                                   class="btn-line xsmall preview"
                                   v-if="canView(attach.filepath, attach.filenameSave)"
-                                  @click="openViewer(attach.filepath, attach.filenameSave)">
+                                  @click="openViewer(attach.filepath, attach.filenameSave)"
+                                >
                                   미리보기
                                 </button>
                                 <a
@@ -2145,7 +2216,8 @@
                       <a
                         href="/corp/directions"
                         class="btn gray large"
-                        role="button">
+                        role="button"
+                      >
                         가까운 지점 찾기
                       </a>
                     </div>
@@ -2159,12 +2231,14 @@
               id="layer_popup_01"
               class="popup-box dimmed"
               tabindex="0"
-              style="display: none">
+              style="display: none"
+            >
               <div class="popup-container xxl">
                 <div class="popup-header">
                   <strong class="popup_tit">출자금 예치표</strong>
                 </div>
-                <div class="popup-body" data-lenis-prevent>
+                <div class="popup-body" data-lenis-prevent tabindex="0">
+                  <!-- 웹접근성)tabindex 추가 -->
                   <div>
                     <div class="title-box">
                       <div class="title-sec">
@@ -2209,7 +2283,8 @@
                               id="division"
                               rowspan="2"
                               colspan="2"
-                              class="border-right">
+                              class="border-right"
+                            >
                               구분
                             </th>
                             <th id="corp" colspan="3" class="border-right">
@@ -2331,8 +2406,7 @@
                   <a
                     href="javascript:void(0);"
                     class="modal_off"
-                    tabindex="-1"
-                    onclick="layerPopupFn.closeFn('layer_popup_01');"
+                    onclick="layerPopupFn.closeFn('layer_popup_01')"
                     ><span class="blind">닫기</span></a
                   >
                 </div>
@@ -2373,19 +2447,22 @@
               <button
                 class="btn-family-site"
                 aria-expanded="false"
-                aria-controls="familySiteList">
+                aria-controls="familySiteList"
+              >
                 관련 사이트
               </button>
               <ul
                 id="familySiteList"
                 role="listbox"
                 class="family-site-list"
-                hidden="">
+                hidden=""
+              >
                 <li role="option" class="family-site-item">
                   <a
                     href="https://www.ricon.re.kr"
                     class="link-family-site"
                     target="_blank"
+                    title="새창 열림"
                     >대한건설정책연구원</a
                   >
                 </li>
@@ -2394,6 +2471,7 @@
                     href="https://www.molit.go.kr"
                     class="link-family-site"
                     target="_blank"
+                    title="새창 열림"
                     >국토교통부</a
                   >
                 </li>
@@ -2402,6 +2480,7 @@
                     href="https://www.koscacc.kr"
                     class="link-family-site"
                     target="_blank"
+                    title="새창 열림"
                     >코스카컨트리클럽</a
                   >
                 </li>
@@ -2410,6 +2489,7 @@
                     href="https://www.kiscon.net"
                     class="link-family-site"
                     target="_blank"
+                    title="새창 열림"
                     >KISCON</a
                   >
                 </li>
@@ -2418,6 +2498,7 @@
                     href="https://www.kfinco.sc.kr"
                     class="link-family-site"
                     target="_blank"
+                    title="새창 열림"
                     >전문건설공제조합 기술교육원</a
                   >
                 </li>
@@ -2426,6 +2507,7 @@
                     href="https://www.safekorea.go.kr"
                     class="link-family-site"
                     target="_blank"
+                    title="새창 열림"
                     >재난안전정보시스템</a
                   >
                 </li>
@@ -2434,27 +2516,33 @@
             <div class="group-mark">
               <button
                 class="mark wa"
-                onclick="layerPopupFn.openFn('layer_popup_wa')">
+                onclick="layerPopupFn.openFn('layer_popup_wa')"
+              >
                 <img
                   src="/asset/images/common/@img_web_access.png"
-                  alt="과학기술정보토인부 웹접근성" />
+                  alt="과학기술정보통신부 웹접근성"
+                />
               </button>
               <button
                 class="mark isms"
-                onclick="layerPopupFn.openFn('layer_popup_isms')">
+                onclick="layerPopupFn.openFn('layer_popup_isms')"
+              >
                 <img
                   src="/asset/images/common/@img_isms.png"
-                  alt="정보보호 관리체계인증 ISMS" />
+                  alt="정보보호 관리체계인증 ISMS"
+                />
               </button>
               <a href="/disclosure/kfinco-rating" class="mark fitch">
                 <img
                   src="/asset/images/common/@img_fitch.png"
-                  alt="FitchRatings A+ stable" />
+                  alt="FitchRatings A+ stable"
+                />
               </a>
               <a href="/disclosure/kfinco-rating" class="mark snpGlobal">
                 <img
                   src="/asset/images/common/@img_snpGlobal.png"
-                  alt="S&amp;P  Global A+ stable" />
+                  alt="S&amp;P  Global A+ stable"
+                />
               </a>
             </div>
           </div>
@@ -2492,21 +2580,25 @@
       id="layer_popup_wa"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none">
+      style="display: none"
+    >
       <div class="popup-container xl">
         <div class="popup-header border-bottom">
           <strong class="popup_tit">정보통신접근성 품질인증서</strong>
         </div>
         <div class="popup-body" data-lenis-prevent>
           <div class="certi-img-area">
-            <img src="/asset/images/sub/@img_web_acc_document.png" alt="" />
+            <img
+              src="/asset/images/sub/@img_web_acc_document.png"
+              alt="정보통신접근성 품질인증서"
+            />
           </div>
         </div>
         <div class="popup_footer">
           <button
             class="modal_off"
-            tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_wa');">
+            onclick="layerPopupFn.closeFn('layer_popup_wa')"
+          >
             <span class="blind">닫기</span>
           </button>
         </div>
@@ -2518,7 +2610,8 @@
       id="layer_popup_isms"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none">
+      style="display: none"
+    >
       <div class="popup-container xl">
         <div class="popup-header border-bottom">
           <strong class="popup_tit">정보보호 관리체계 인증서</strong>
@@ -2531,8 +2624,8 @@
         <div class="popup_footer">
           <button
             class="modal_off"
-            tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_isms');">
+            onclick="layerPopupFn.closeFn('layer_popup_isms')"
+          >
             <span class="blind">닫기</span>
           </button>
         </div>
@@ -2550,14 +2643,16 @@
       id="layer_popup_login"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none">
+      style="display: none"
+    >
       <div class="popup-container type-login">
         <div class="popup-body" data-lenis-prevent>
           <h1 class="login-tit">
             <strong>대한민국 대표 건설금융 파트너</strong>
             <img
               src="/asset/images/sub/ci_white.svg"
-              alt="전문건설공제조합 Korea Finance for Construction" />
+              alt="전문건설공제조합 Korea Finance for Construction"
+            />
           </h1>
           <div class="login-area">
             <h2 class="tit">
@@ -2571,7 +2666,8 @@
               id="login_src"
               name="login_src"
               method="post"
-              action="/member/id-login">
+              action="/member/id-login"
+            >
               <input type="hidden" name="Rtn_flag" :value="login.loginType" />
               <input type="hidden" name="Rtn_URL" :value="login.rtnUrl" />
               <input type="hidden" name="mem_id" value="" />
@@ -2586,12 +2682,14 @@
               id="loginForm"
               name="loginForm"
               method="POST"
-              action="/member/id-login">
+              action="/member/id-login"
+            >
               <input
                 type="hidden"
                 name="Rtn_flag"
                 id="Rtn_flag"
-                :value="login.loginType" />
+                :value="login.loginType"
+              />
               <input type="hidden" name="Rtn_URL" :value="login.rtnUrl" />
 
               <div class="form-box">
@@ -2603,7 +2701,8 @@
                     id="mem_id"
                     name="mem_id"
                     placeholder="아이디(조합원번호)를 입력해 주세요."
-                    v-model="login.id" />
+                    v-model="login.id"
+                  />
                 </div>
                 <div class="form-item pwd">
                   <label for="mem_pwd" class="blind">비밀번호 입력</label
@@ -2613,9 +2712,16 @@
                     id="mem_pwd"
                     name="mem_pwd"
                     placeholder="비밀번호를 입력해 주세요."
-                    v-model="login.pw" />
-                  <button type="button" class="ico-eye" @click="togglePwd()">
-                    비밀번호 보이기
+                    v-model="login.pw"
+                  />
+                  <button
+                    type="button"
+                    class="ico-eye"
+                    :class="showPwd ? '' : 'on'"
+                    @click="togglePwd()"
+                  >
+                    <template v-if="!showPwd">비밀번호 보이기</template>
+                    <template v-if="showPwd">비밀번호 감추기</template>
                   </button>
                 </div>
               </div>
@@ -2633,17 +2739,22 @@
                 class="btn primary large"
                 id="loginBtn"
                 name="loginBtn"
-                @click="loginClickListener">
+                @click="loginClickListener"
+              >
                 로그인
               </button>
             </form>
             <h3 class="sub-tit">인증서 로그인</h3>
             <a
               href="javascript:void(0)"
-              onclick="javascript:Go_Ceritify();return false;"
+              onclick="
+                javascript: Go_Ceritify();
+                return false;
+              "
               title="새창 열림"
               class="btn secondary large"
-              role="button">
+              role="button"
+            >
               인증서 로그인
             </a>
             <ul class="bottom-download">
@@ -2655,6 +2766,7 @@
                   href="/util/download?filePath=/member/팝업차단해제.reg"
                   download=""
                   class="download btn-line xsmall"
+                  title="팝업차단해제 파일 다운로드"
                   >다운로드</a
                 >
               </li>
@@ -2664,6 +2776,7 @@
                   href="/util/download?filePath=/member/입찰정보_물가정보_일위대가정보_사용메뉴얼.pdf"
                   download=""
                   class="download btn-line xsmall"
+                  title="팝업차단해제 파일 다운로드"
                   >다운로드</a
                 >
               </li>
@@ -2674,8 +2787,7 @@
           <a
             href="javascript:void(0);"
             class="modal_off"
-            tabindex="-1"
-            onclick="layerPopupFn.closeFn('layer_popup_login');"
+            onclick="layerPopupFn.closeFn('layer_popup_login')"
             ><span class="blind">닫기</span></a
           >
         </div>
@@ -2697,7 +2809,7 @@
         var popCeritify = window.open(
           "/member/ceritify_login",
           "CeritifyLogin",
-          winProperty
+          winProperty,
         );
 
         popCeritify.focus();
@@ -2711,12 +2823,14 @@
             href="https://ebiz.kfinco.co.kr"
             target="_blank"
             class="quick-link pc"
+            title="새창 열림"
             >인터넷 창구</a
           >
           <a
             href="https://app.kfinco.co.kr/app/download.do"
             target="_blank"
             class="quick-link mobile"
+            title="새창 열림"
             >모바일앱</a
           >
           <ul class="list-user">
@@ -2725,6 +2839,7 @@
                 href="https://ebiz.kfinco.co.kr"
                 target="_blank"
                 class="quick-link"
+                title="새창 열림"
                 >조합원용</a
               >
             </li>
@@ -2733,6 +2848,7 @@
                 href="https://mch.kfinco.co.kr/"
                 target="_blank"
                 class="quick-link"
+                title="새창 열림"
                 >기계업자용</a
               >
             </li>
@@ -2754,6 +2870,7 @@
             href="https://www3.startsupport.com/kfinco"
             target="_blank"
             class="quick-link"
+            title="새창 열림"
             >원격지원</a
           >
         </li>
@@ -2766,7 +2883,7 @@
 
     <!-- 퍼블리싱 공통 스크립트 -->
     <script src="/asset/js/swiper-10.3.1.min.js"></script>
-    <script src="/asset/js/common.js?ver=251229"></script>
+    <script src="/asset/js/common.js?ver=260126"></script>
 
     <!-- 2025년 개편 이전 스크립트 -->
     <script src="/asset/js/common_function.js"></script>
@@ -2777,7 +2894,8 @@
     <!-- Google tag (gtag.js) -->
     <script
       async
-      src="https://www.googletagmanager.com/gtag/js?id=G-MGQEPKH49P"></script>
+      src="https://www.googletagmanager.com/gtag/js?id=G-MGQEPKH49P"
+    ></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
@@ -2789,6 +2907,13 @@
     </script>
 
     <script>
+      function focusOnContents() {
+        var target = document.getElementsByClassName("container")[0];
+        target.setAttribute("tabindex", "0");
+        target.focus();
+        target.setAttribute("tabindex", "-1");
+      }
+
       document.addEventListener("DOMContentLoaded", function () {
         //로그인 후 처리
 
@@ -2811,7 +2936,7 @@
           var varWin = window.open(
             "http://bid.kfinco.co.kr?MemID=" + MemID + "&MemPW=" + MemPW,
             "kscfcBid",
-            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes"
+            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes",
           );
           if (
             varWin == null ||
@@ -2821,7 +2946,7 @@
             varWin.test == "undefined"
           ) {
             alert(
-              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다."
+              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다.",
             );
           }
         } else if ("ocg" == Rtn_flag) {
@@ -2831,7 +2956,7 @@
           varWin = window.open(
             "http://www.ocg.kr?MemID=" + MemID + "&MemPW=" + MemPW,
             "kscfcOcg",
-            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes"
+            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes",
           );
           if (
             varWin == null ||
@@ -2841,7 +2966,7 @@
             varWin.test == "undefined"
           ) {
             alert(
-              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다."
+              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다.",
             );
           } else {
             self.close();
@@ -2902,7 +3027,7 @@
             window.location.href =
               "/search-result?searchKeyword=" + $this.searchKeyword;
           },
-          loginPopupOpen: function (loginType, rtnUrl) {
+          loginPopupOpen: function (loginType, rtnUrl, item) {
             if (!loginType) {
               this.login.loginType = "";
             }
@@ -2911,7 +3036,7 @@
 
             this.login.loginType = loginType;
 
-            layerPopupFn.openFn("layer_popup_login");
+            layerPopupFn.openFn("layer_popup_login", item);
           },
           loginGongdongOpen(loginType, rtnUrl) {
             if (!loginType) {
@@ -2995,7 +3120,7 @@
             triggers.forEach((btn) => {
               // 초기 상태 동기화
               const panel = document.getElementById(
-                btn.getAttribute("aria-controls")
+                btn.getAttribute("aria-controls"),
               );
               if (btn.getAttribute("aria-expanded") === "true") {
                 panel.hidden = false;
@@ -3227,7 +3352,7 @@
                 {
                   let encodePath = encodeURIComponent(filePath);
                   let encodeName = encodeURIComponent(
-                    encodeURIComponent(nameTemp)
+                    encodeURIComponent(nameTemp),
                   );
 
                   let url =
@@ -3441,7 +3566,7 @@
 
                   $this.$nextTick(function () {
                     this.$refs.corporationSelect.dispatchEvent(
-                      new Event("change")
+                      new Event("change"),
                     );
                   });
                 }
@@ -3583,7 +3708,7 @@
                 ) {
                   if (
                     !confirm(
-                      "동일 업종이 존재합니다.\n선택하신 내용으로 교체하시겠습니까?"
+                      "동일 업종이 존재합니다.\n선택하신 내용으로 교체하시겠습니까?",
                     )
                   ) {
                     return;

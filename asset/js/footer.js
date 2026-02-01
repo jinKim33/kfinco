@@ -85,28 +85,15 @@
                 </li>
               </ul>
             </div>
-            <div class="group-mark">
-              <span class="mark wa"
-                ><img
-                  src="../asset/images/common/@img_web_access.png"
-                  alt="과학기술정보통신부 웹접근성"
-              /></span>
-              <span class="mark isms"
-                ><img
-                  src="../asset/images/common/@img_isms.png"
-                  alt="정보보호 관리체계인증 ISMS"
-              /></span>
-              <span class="mark fitch"
-                ><img
-                  src="../asset/images/common/@img_fitch.png"
-                  alt="FitchRatings A+ stable"
-              /></span>
-              <span class="mark snpGlobal"
-                ><img
-                  src="../asset/images/common/@img_snpGlobal.png"
-                  alt="S&P  Global A+ stable"
-              /></span>
-            </div>
+            
+          <div class="group-mark">
+              <button class="mark wa" onclick="layerPopupFn.openFn('layer_popup_wa', this)">
+              <img src="/asset/images/common/@img_web_access.png" alt="과학기술정보통신부 웹접근성"></button>
+              <button class="mark isms" onclick="layerPopupFn.openFn('layer_popup_isms', this)">
+              <img src="/asset/images/common/@img_isms.png" alt="정보보호 관리체계인증 ISMS"></button>
+              <a href="/disclosure/kfinco-rating" class="mark fitch"><img src="/asset/images/common/@img_fitch.png" alt="FitchRatings A+ stable"></a>
+              <a href="/disclosure/kfinco-rating" class="mark snpGlobal"><img src="/asset/images/common/@img_snpGlobal.png" alt="S&amp;P  Global A+ stable"></a>
+          </div>
           </div>
           <div class="btn-area go-pc">
             <a
