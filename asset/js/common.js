@@ -399,7 +399,7 @@ function popupInit(popUpSelector) {
         popup.setAttribute("role", "dialog");
         popup.setAttribute("aria-modal", "true");
         popup.setAttribute("aria-hidden", "false");
-        popup.setAttribute("tabindex", "-1");
+        //popup.setAttribute("tabindex", "-1");
 
         popup.style.display = "block";
 
