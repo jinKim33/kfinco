@@ -460,6 +460,20 @@ function popupInit(popUpSelector) {
         ========================== */
         scrollY = window.scrollY;
         document.body.style.overflow = "hidden";
+
+        /* ==========================
+      스크롤이 존재할때  스크롤로 포커스 
+      ============================*/
+        const scroll = popup.querySelector(".popup-body");
+
+        const hasScroll =
+          scroll.scrollHeight > scroll.clientHeight ||
+          scroll.scrollWidth > scroll.clientWidth;
+        if (hasScroll) {
+          scroll.setAttribute("tabindex", "0");
+        } else {
+          scroll.removeAttribute("tabindex");
+        }
       },
 
       /* ==========================
