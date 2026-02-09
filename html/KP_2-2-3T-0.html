@@ -787,6 +787,7 @@
     <script src="../asset/js/swiper-10.3.1.min.js"></script>
     <script src="../asset/js/common.js"></script>
     <script>
+      /*웹접근성) 탭포커스 가게 수정 */
       function guarantee() {
         const buttons = document.querySelectorAll(".guarantee .btn-line-round");
 
@@ -873,6 +874,19 @@
               closeAll();
             }
           });
+
+          item.addEventListener("focusin", () => {
+            openItem(item);
+          });
+
+          item.addEventListener("focusout", () => {
+            if (fixedItem) {
+              openItem(fixedItem);
+            } else {
+              closeAll();
+            }
+          });
+
           item.querySelectorAll(".btn-line-round").forEach((btn) => {
             btn.addEventListener("click", (e) => {
               e.stopPropagation();
@@ -882,7 +896,7 @@
           });
         });
       }
-
+      /*웹접근성) 탭포커스 가게 수정 END */
       guarantee();
     </script>
   </body>
