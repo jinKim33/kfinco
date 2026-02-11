@@ -2609,9 +2609,6 @@ component
     }
     a:has(.pop-banner) {
       display: block;
-      &:focus-visible {
-        margin: 0 0.5rem;
-      }
     }
     .pop-banner {
       position: relative;
@@ -2621,7 +2618,9 @@ component
       background-color: $navy02;
       padding: 3.5rem 7rem;
       margin-top: 3.2rem;
-
+      &:focus-visible {
+        margin: 0 0.5rem;
+      }
       &::after,
       &::before {
         position: absolute;
