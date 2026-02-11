@@ -969,19 +969,21 @@
                   <div class="accordion-area type-line">
                     <div class="accordion-box faq_box">
                       <div class="accordion-title alink">
-                        <span class="label"
+                        <span class="label" id="creditAcc12"
                           >신용평가(미평가) : 최근 결산 재무제표를 제출할 수
                           없는 경우</span
-                        >
-                        <button class="btn-more"></button>
+                        ><button
+                          class="btn-more"
+                          aria-expanded="false"
+                          aria-labelledby="creditAcc12"></button>
                       </div>
                       <div
                         class="accordion-cont"
                         id="cont01"
                         role="region"
                         aria-labelledby="accordian-01"
-                        hidden
-                      >
+                        style="display: none"
+                        hidden="">
                         <ol class="list-num flex">
                           <li>
                             신용평가신청서 (미평가)
@@ -1010,19 +1012,20 @@
                     </div>
                     <div class="accordion-box faq_box">
                       <div class="accordion-title alink">
-                        <span class="label"
+                        <span class="label" id="creditAcc13"
                           >신용평가(정식평가) : 최근 1개년 이상 결산 재무제표를
                           제출한 경우</span
-                        >
-                        <button class="btn-more"></button>
+                        ><button
+                          class="btn-more"
+                          aria-expanded="false"
+                          aria-labelledby="creditAcc13"></button>
                       </div>
                       <div
                         class="accordion-cont"
                         id="cont02"
                         role="region"
                         aria-labelledby="accordian-02"
-                        hidden
-                      >
+                        hidden="">
                         <ol class="list-num flex">
                           <li>
                             신용평가신청서 및 조사서(정식평가)
@@ -1235,8 +1238,7 @@
                               <span class="img">
                                 <img
                                   src="/asset/images/sub/icon_multiply.svg"
-                                  alt="곱하기"
-                                />
+                                  alt="곱하기" />
                               </span>
                               <span class="txt01"
                                 >{{addCommas(subscription.price)}}원</span
@@ -1246,8 +1248,7 @@
                             <div class="text-center">
                               <img
                                 src="/asset/images/sub/icon_result.svg"
-                                alt="결과"
-                              />
+                                alt="결과" />
                             </div>
                             <div class="result">
                               {{addCommas(item.ratingSelect.needCount *
@@ -1267,7 +1268,7 @@
                       <span class="sum-num">{{addCommas(total)}}원</span>
                     </div>
                   </div>
-
+                  <!-- 웹접근성) button 태그에 aria-labelledby="id값" 추가 -->
                   <div class="page-sub-title02">
                     <h4 class="title">확인서 발급 시 필요서류</h4>
                   </div>
@@ -1280,8 +1281,7 @@
                           id="accordian-03"
                           aria-controls="cont03"
                           aria-expanded="false"
-                          aria-labelledby="creditAcc01"
-                        >
+                          aria-labelledby="creditAcc01">
                           <span class="blind">내용 펼치기</span>
                         </button>
                       </div>
@@ -1290,8 +1290,7 @@
                         id="cont03"
                         role="region"
                         aria-labelledby="accordian-03"
-                        hidden
-                      >
+                        hidden>
                         <ol class="list-num flex">
                           <li>법인등기부등본</li>
                           <li>법인인감증명서</li>
@@ -1363,8 +1362,7 @@
                           id="accordian-04"
                           aria-controls="cont04"
                           aria-expanded="false"
-                          aria-labelledby="creditAcc04"
-                        >
+                          aria-labelledby="creditAcc04">
                           <span class="blind">내용 펼치기</span>
                         </button>
                       </div>
@@ -1373,8 +1371,7 @@
                         id="cont04"
                         role="region"
                         aria-labelledby="accordian-04"
-                        hidden
-                      >
+                        hidden>
                         <ol class="list-num flex">
                           <li>사업자등록증 사본</li>
                           <li>개인인감증명서</li>
@@ -1492,14 +1489,15 @@
                   <div class="accordion-area type-line">
                     <div class="accordion-box faq_box">
                       <div class="accordion-title alink">
-                        <span class="label">법인</span>
+                        <span class="label" id="creditAcc05">법인</span>
                         <button
                           class="btn-more"
                           id="accordian-05"
                           aria-controls="cont05"
-                          aria-expanded="false"
-                        >
-                          <span class="blind">내용 펼치기</span>
+                          aria-expanded="false">
+                          <span class="blind" aria-labelledby="creditAcc05"
+                            >내용 펼치기</span
+                          >
                         </button>
                       </div>
                       <div
@@ -1507,8 +1505,7 @@
                         id="cont05"
                         role="region"
                         aria-labelledby="accordian-05"
-                        hidden
-                      >
+                        hidden>
                         <ol class="list-num flex">
                           <li>법인등기부등본</li>
                           <li>법인인감증명서</li>
@@ -1557,13 +1554,13 @@
                     </div>
                     <div class="accordion-box faq_box">
                       <div class="accordion-title alink">
-                        <span class="label">개인</span>
+                        <span class="label" id="creditAcc06">개인</span>
                         <button
                           class="btn-more"
                           id="accordian-06"
                           aria-controls="cont06"
                           aria-expanded="false"
-                        >
+                          aria-labelledby="creditAcc06">
                           <span class="blind">내용 펼치기</span>
                         </button>
                       </div>
@@ -1572,8 +1569,7 @@
                         id="cont06"
                         role="region"
                         aria-labelledby="accordian-06"
-                        hidden
-                      >
+                        hidden>
                         <ol class="list-num flex">
                           <li>사업자등록증 사본</li>
                           <li>개인인감증명서</li>
@@ -1705,8 +1701,7 @@
                           class="btn-more"
                           id="accordian-07"
                           aria-controls="cont07"
-                          aria-expanded="false"
-                        >
+                          aria-expanded="false">
                           <span class="blind">내용 펼치기</span>
                         </button>
                       </div>
@@ -1715,8 +1710,7 @@
                         id="cont07"
                         role="region"
                         aria-labelledby="accordian-07"
-                        hidden
-                      >
+                        hidden>
                         <!-- [dev] 2025.10.31 버튼 삭제 및 항목 수정 -->
                         <ol class="list-num flex">
                           <li>
@@ -1751,8 +1745,7 @@
                           class="btn-more"
                           id="accordian-08"
                           aria-controls="cont08"
-                          aria-expanded="false"
-                        >
+                          aria-expanded="false">
                           <span class="blind">내용 펼치기</span>
                         </button>
                       </div>
@@ -1761,8 +1754,7 @@
                         id="cont08"
                         role="region"
                         aria-labelledby="accordian-08"
-                        hidden
-                      >
+                        hidden>
                         <!-- [dev] 25.10.31 버튼 삭제 및 항목 수정 -->
                         <ol class="list-num flex">
                           <li>
@@ -1819,16 +1811,14 @@
                       v-if="form.form110.formAttach"
                       :href="'/util/download?filePath=' + form.form110.formAttach.filepath + '/' + form.form110.formAttach.filenameSave + '&downloadName=' + form.form110.formAttach.filenameSave"
                       download
-                      class="btn-line small download"
-                    >
+                      class="btn-line small download">
                       위임장 다운로드
                     </a>
 
                     <a
                       :href="'/util/download?filePath=' + form.etc5.filepath + '/' + form.etc5.filenameSave"
                       download
-                      class="btn-line small download"
-                    >
+                      class="btn-line small download">
                       본인서명사실 확인서 다운로드
                     </a>
                   </div>
@@ -1836,13 +1826,15 @@
                     <div class="accordion-area type-line gray">
                       <div class="accordion-box faq_box">
                         <div class="accordion-title alink">
-                          <span class="label">연대보증인 면제대상</span>
+                          <span class="label" id="creditAcc07"
+                            >연대보증인 면제대상</span
+                          >
                           <button
                             class="btn-more"
                             id="accordian-09"
                             aria-controls="cont09"
                             aria-expanded="false"
-                          >
+                            aria-labelledby="creditAcc07">
                             <span class="blind">내용 펼치기</span>
                           </button>
                         </div>
@@ -1851,8 +1843,7 @@
                           id="cont09"
                           role="region"
                           aria-labelledby="accordian-09"
-                          hidden=""
-                        >
+                          hidden="">
                           <ol class="list-num">
                             <li>공공기관</li>
                             <li>
@@ -1883,13 +1874,15 @@
                     <div class="accordion-area type-line gray">
                       <div class="accordion-box faq_box">
                         <div class="accordion-title alink">
-                          <span class="label">예치금 환급제한</span>
+                          <span class="label" id="creditAcc08"
+                            >예치금 환급제한</span
+                          >
                           <button
                             class="btn-more"
                             id="accordian-10"
                             aria-controls="cont10"
                             aria-expanded="false"
-                          >
+                            aria-labelledby="creditAcc08">
                             <span class="blind">내용 펼치기</span>
                           </button>
                         </div>
@@ -1898,8 +1891,7 @@
                           id="cont10"
                           role="region"
                           aria-labelledby="accordian-10"
-                          hidden=""
-                        >
+                          hidden="">
                           <p class="txt-cont">
                             확인서가 유효한 동안에는 해당 예치금을 반환하지
                             아니합니다. 다만, 신청인의 등록 미신청, 등록신청
@@ -1914,13 +1906,15 @@
                     <div class="accordion-area type-line gray">
                       <div class="accordion-box faq_box">
                         <div class="accordion-title alink">
-                          <span class="label">담보권의 실행 </span>
+                          <span class="label" id="creditAcc09"
+                            >담보권의 실행
+                          </span>
                           <button
                             class="btn-more"
                             id="accordian-11"
                             aria-controls="cont11"
                             aria-expanded="false"
-                          >
+                            aria-labelledby="creditAcc09">
                             <span class="blind">내용 펼치기</span>
                           </button>
                         </div>
@@ -1929,8 +1923,7 @@
                           id="cont11"
                           role="region"
                           aria-labelledby="accordian-11"
-                          hidden=""
-                        >
+                          hidden="">
                           <p class="txt-cont">
                             확인서 발급 후 다음 각 호의 1에 해당되는 사유가
                             발생한 조합원에 대한 조합의 채권을 보통의 수단으로는
@@ -1974,13 +1967,15 @@
                     <div class="accordion-area type-line gray">
                       <div class="accordion-box faq_box">
                         <div class="accordion-title alink">
-                          <span class="label">보증가능금액확인서 효력해지</span>
+                          <span class="label" id="creditAcc10"
+                            >보증가능금액확인서 효력해지</span
+                          >
                           <button
                             class="btn-more"
                             id="accordian-12"
                             aria-controls="cont12"
                             aria-expanded="false"
-                          >
+                            aria-labelledby="creditAcc10">
                             <span class="blind">내용 펼치기</span>
                           </button>
                         </div>
@@ -1989,8 +1984,7 @@
                           id="cont12"
                           role="region"
                           aria-labelledby="accordian-12"
-                          hidden=""
-                        >
+                          hidden="">
                           <ol class="list-num">
                             <li>
                               확인서 발급 이후 신청인이 다음 각 호의 1에
@@ -2059,13 +2053,13 @@
                     <div class="accordion-area type-line gray">
                       <div class="accordion-box faq_box">
                         <div class="accordion-title alink">
-                          <span class="label">기타사항</span>
+                          <span class="label" id="creditAcc11">기타사항</span>
                           <button
                             class="btn-more"
                             id="accordian-13"
                             aria-controls="cont13"
                             aria-expanded="false"
-                          >
+                            aria-labelledby="creditAcc11">
                             <span class="blind">내용 펼치기</span>
                           </button>
                         </div>
@@ -2074,8 +2068,7 @@
                           id="cont13"
                           role="region"
                           aria-labelledby="accordian-13"
-                          hidden=""
-                        >
+                          hidden="">
                           <ol class="list-num">
                             <li>
                               전문공사를 시공하는 업종과 종합공사를 시공하는
@@ -2132,15 +2125,13 @@
 
                   <div
                     class="page-sub-title02"
-                    v-if="faq.faqList && faq.faqList.length > 0"
-                  >
+                    v-if="faq.faqList && faq.faqList.length > 0">
                     <h4 class="title">자주하시는 질문</h4>
                   </div>
                   <div class="accFaq-area">
                     <div
                       class="accFaq-box faq_box"
-                      v-for="(item, index) in faq.faqList"
-                    >
+                      v-for="(item, index) in faq.faqList">
                       <div class="accFaq-title alink">
                         <i class="label"></i>
                         <span class="accFaq-txt">{{item.qnaTitle}}</span>
@@ -2148,8 +2139,7 @@
                           class="more"
                           :id="'faqbtn' + index"
                           :aria-controls="'faq-cont' + index"
-                          aria-expanded="false"
-                        >
+                          aria-expanded="false">
                           <span class="blind">내용 펼치기</span>
                         </button>
                       </div>
@@ -2159,23 +2149,20 @@
                         :id="'faq-cont' + index"
                         role="region"
                         :aria-labelledby="'faqbtn' + index"
-                        hidden
-                      >
+                        hidden>
                         <i class="answer"></i>
                         <span class="accFaq-txt" v-html="item.qnaRe"></span>
 
                         <div
                           class="attach"
-                          v-if="item.faqAttachModelList && item.faqAttachModelList.length > 0"
-                        >
+                          v-if="item.faqAttachModelList && item.faqAttachModelList.length > 0">
                           <ul>
                             <li v-for="attach in item.faqAttachModelList">
                               <span class="txt">
                                 <i class="attach-icon">
                                   <img
                                     src="/asset/images/common/ico_file.svg"
-                                    alt="첨부파일"
-                                  />
+                                    alt="첨부파일" />
                                 </i>
                                 {{attach.filenameOriginal}}
                               </span>
@@ -2183,8 +2170,7 @@
                                 <button
                                   class="btn-line xsmall preview"
                                   v-if="canView(attach.filepath, attach.filenameSave)"
-                                  @click="openViewer(attach.filepath, attach.filenameSave)"
-                                >
+                                  @click="openViewer(attach.filepath, attach.filenameSave)">
                                   미리보기
                                 </button>
                                 <a
@@ -2216,8 +2202,7 @@
                       <a
                         href="/corp/directions"
                         class="btn gray large"
-                        role="button"
-                      >
+                        role="button">
                         가까운 지점 찾기
                       </a>
                     </div>
@@ -2231,13 +2216,12 @@
               id="layer_popup_01"
               class="popup-box dimmed"
               tabindex="0"
-              style="display: none"
-            >
+              style="display: none">
               <div class="popup-container xxl">
                 <div class="popup-header">
                   <strong class="popup_tit">출자금 예치표</strong>
                 </div>
-                <div class="popup-body" data-lenis-prevent tabindex="0">
+                <div class="popup-body" data-lenis-prevent>
                   <!-- 웹접근성)tabindex 추가 -->
                   <div>
                     <div class="title-box">
@@ -2283,8 +2267,7 @@
                               id="division"
                               rowspan="2"
                               colspan="2"
-                              class="border-right"
-                            >
+                              class="border-right">
                               구분
                             </th>
                             <th id="corp" colspan="3" class="border-right">
@@ -2447,16 +2430,14 @@
               <button
                 class="btn-family-site"
                 aria-expanded="false"
-                aria-controls="familySiteList"
-              >
+                aria-controls="familySiteList">
                 관련 사이트
               </button>
               <ul
                 id="familySiteList"
                 role="listbox"
                 class="family-site-list"
-                hidden=""
-              >
+                hidden="">
                 <li role="option" class="family-site-item">
                   <a
                     href="https://www.ricon.re.kr"
@@ -2580,8 +2561,7 @@
       id="layer_popup_wa"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none"
-    >
+      style="display: none">
       <div class="popup-container xl">
         <div class="popup-header border-bottom">
           <strong class="popup_tit">정보통신접근성 품질인증서</strong>
@@ -2590,15 +2570,13 @@
           <div class="certi-img-area">
             <img
               src="/asset/images/sub/@img_web_acc_document.png"
-              alt="정보통신접근성 품질인증서"
-            />
+              alt="정보통신접근성 품질인증서" />
           </div>
         </div>
         <div class="popup_footer">
           <button
             class="modal_off"
-            onclick="layerPopupFn.closeFn('layer_popup_wa')"
-          >
+            onclick="layerPopupFn.closeFn('layer_popup_wa')">
             <span class="blind">닫기</span>
           </button>
         </div>
@@ -2610,8 +2588,7 @@
       id="layer_popup_isms"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none"
-    >
+      style="display: none">
       <div class="popup-container xl">
         <div class="popup-header border-bottom">
           <strong class="popup_tit">정보보호 관리체계 인증서</strong>
@@ -2624,8 +2601,7 @@
         <div class="popup_footer">
           <button
             class="modal_off"
-            onclick="layerPopupFn.closeFn('layer_popup_isms')"
-          >
+            onclick="layerPopupFn.closeFn('layer_popup_isms')">
             <span class="blind">닫기</span>
           </button>
         </div>
@@ -2643,16 +2619,14 @@
       id="layer_popup_login"
       class="popup-box dimmed"
       tabindex="0"
-      style="display: none"
-    >
+      style="display: none">
       <div class="popup-container type-login">
         <div class="popup-body" data-lenis-prevent>
           <h1 class="login-tit">
             <strong>대한민국 대표 건설금융 파트너</strong>
             <img
               src="/asset/images/sub/ci_white.svg"
-              alt="전문건설공제조합 Korea Finance for Construction"
-            />
+              alt="전문건설공제조합 Korea Finance for Construction" />
           </h1>
           <div class="login-area">
             <h2 class="tit">
@@ -2666,8 +2640,7 @@
               id="login_src"
               name="login_src"
               method="post"
-              action="/member/id-login"
-            >
+              action="/member/id-login">
               <input type="hidden" name="Rtn_flag" :value="login.loginType" />
               <input type="hidden" name="Rtn_URL" :value="login.rtnUrl" />
               <input type="hidden" name="mem_id" value="" />
@@ -2682,14 +2655,12 @@
               id="loginForm"
               name="loginForm"
               method="POST"
-              action="/member/id-login"
-            >
+              action="/member/id-login">
               <input
                 type="hidden"
                 name="Rtn_flag"
                 id="Rtn_flag"
-                :value="login.loginType"
-              />
+                :value="login.loginType" />
               <input type="hidden" name="Rtn_URL" :value="login.rtnUrl" />
 
               <div class="form-box">
@@ -2701,8 +2672,7 @@
                     id="mem_id"
                     name="mem_id"
                     placeholder="아이디(조합원번호)를 입력해 주세요."
-                    v-model="login.id"
-                  />
+                    v-model="login.id" />
                 </div>
                 <div class="form-item pwd">
                   <label for="mem_pwd" class="blind">비밀번호 입력</label
@@ -2712,14 +2682,12 @@
                     id="mem_pwd"
                     name="mem_pwd"
                     placeholder="비밀번호를 입력해 주세요."
-                    v-model="login.pw"
-                  />
+                    v-model="login.pw" />
                   <button
                     type="button"
                     class="ico-eye"
                     :class="showPwd ? '' : 'on'"
-                    @click="togglePwd()"
-                  >
+                    @click="togglePwd()">
                     <template v-if="!showPwd">비밀번호 보이기</template>
                     <template v-if="showPwd">비밀번호 감추기</template>
                   </button>
@@ -2739,8 +2707,7 @@
                 class="btn primary large"
                 id="loginBtn"
                 name="loginBtn"
-                @click="loginClickListener"
-              >
+                @click="loginClickListener">
                 로그인
               </button>
             </form>
@@ -2753,8 +2720,7 @@
               "
               title="새창 열림"
               class="btn secondary large"
-              role="button"
-            >
+              role="button">
               인증서 로그인
             </a>
             <ul class="bottom-download">
@@ -2809,7 +2775,7 @@
         var popCeritify = window.open(
           "/member/ceritify_login",
           "CeritifyLogin",
-          winProperty,
+          winProperty
         );
 
         popCeritify.focus();
@@ -2894,8 +2860,7 @@
     <!-- Google tag (gtag.js) -->
     <script
       async
-      src="https://www.googletagmanager.com/gtag/js?id=G-MGQEPKH49P"
-    ></script>
+      src="https://www.googletagmanager.com/gtag/js?id=G-MGQEPKH49P"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
@@ -2936,7 +2901,7 @@
           var varWin = window.open(
             "http://bid.kfinco.co.kr?MemID=" + MemID + "&MemPW=" + MemPW,
             "kscfcBid",
-            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes",
+            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes"
           );
           if (
             varWin == null ||
@@ -2946,7 +2911,7 @@
             varWin.test == "undefined"
           ) {
             alert(
-              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다.",
+              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다."
             );
           }
         } else if ("ocg" == Rtn_flag) {
@@ -2956,7 +2921,7 @@
           varWin = window.open(
             "http://www.ocg.kr?MemID=" + MemID + "&MemPW=" + MemPW,
             "kscfcOcg",
-            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes",
+            "width=1024,height=768,left=100,top=200,toolbar=no, location=yes, directories=yes, status=yes, menubar=yes, scrollbars=yes, copyhistory=yes, resizable=yes"
           );
           if (
             varWin == null ||
@@ -2966,7 +2931,7 @@
             varWin.test == "undefined"
           ) {
             alert(
-              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다.",
+              "팝업 차단 기능이 설정되어있습니다\n\n차단 기능을 해제(팝업허용) 한 후 다시 이용해 주십시오.\n\n만약 팝업 차단 기능을 해제하지 않으면\n정상적인 주문이 이루어지지 않습니다."
             );
           } else {
             self.close();
@@ -3120,7 +3085,7 @@
             triggers.forEach((btn) => {
               // 초기 상태 동기화
               const panel = document.getElementById(
-                btn.getAttribute("aria-controls"),
+                btn.getAttribute("aria-controls")
               );
               if (btn.getAttribute("aria-expanded") === "true") {
                 panel.hidden = false;
@@ -3352,7 +3317,7 @@
                 {
                   let encodePath = encodeURIComponent(filePath);
                   let encodeName = encodeURIComponent(
-                    encodeURIComponent(nameTemp),
+                    encodeURIComponent(nameTemp)
                   );
 
                   let url =
@@ -3566,7 +3531,7 @@
 
                   $this.$nextTick(function () {
                     this.$refs.corporationSelect.dispatchEvent(
-                      new Event("change"),
+                      new Event("change")
                     );
                   });
                 }
@@ -3708,7 +3673,7 @@
                 ) {
                   if (
                     !confirm(
-                      "동일 업종이 존재합니다.\n선택하신 내용으로 교체하시겠습니까?",
+                      "동일 업종이 존재합니다.\n선택하신 내용으로 교체하시겠습니까?"
                     )
                   ) {
                     return;
