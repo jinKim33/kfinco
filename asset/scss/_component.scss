@@ -7986,6 +7986,16 @@ select {
       }
     }
   }
+  .accordion-area {
+    .accordion-box {
+      .accordion-title {
+        .more {
+          padding: 2rem 3rem;
+          @include body1(600);
+        }
+      }
+    }
+  }
 }
 @media (min-width: 1025px) and (max-width: 1400px) {
   .header {
